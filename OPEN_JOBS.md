@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1083 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1082 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -573,7 +573,6 @@ _1083 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Amazon | Software Development Engineer, ElastiCache | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612878/software-development-engineer-elasticache) |
 |  | Amazon | Embedded Software Engineer, Leo MAC | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610936/embedded-software-engineer-leo-mac) |
 |  | Amazon | Software Development Engineer , Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10613731/software-development-engineer-amazon-leo-e-commerce) |
-|  | Amazon | Software Dev Engineer, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609809/software-dev-engineer-amazon-leo) |
 |  | Amazon | Software Development  Engineer, Aurora Control Plane | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10608779/software-development-engineer-aurora-control-plane) |
 |  | Amazon | Front End Development Engineer, DASH | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10594886/front-end-development-engineer-dash) |
 |  | Amazon | Front End Engineer , Amazon Leo | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10532696/front-end-engineer-amazon-leo) |
@@ -804,3 +803,4 @@ _1083 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | K2 Space | Photonic IC Design Engineer, Chip-to-System Integration | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5462957008) |
 |  | Stoke Space | Flight System Safety Responsible Engineer | Kent, Washington | 2026-10-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6233629004) |
 |  | Snowflake | Software Engineer | US-WA-Bellevue | 2026-10-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/e56587dc-dc46-43e5-a93e-94d479fdb754) |
+|  | Apple | AI Security Engineer - Red Team | Seattle | 2026-10-23 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690601/ai-security-engineer-red-team) |
