@@ -1308,6 +1308,18 @@
    "title": "Software Development Engineer, Autonomous AI Security",
    "url": "https://www.amazon.jobs/en/jobs/10609661/software-development-engineer-autonomous-ai-security"
   },
+  "amazon.jobs/job/10609725": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer prime video partner experience",
+   "entry": false,
+   "first_seen": 1796066710,
+   "last_seen": 1796066710,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "posted": 1795996800.0,
+   "source": "amazon:seattle-area",
+   "title": "Data Engineer, Prime Video Partner Experience",
+   "url": "https://www.amazon.jobs/en/jobs/10609725/data-engineer-prime-video-partner-experience"
+  },
   "amazon.jobs/job/10609809": {
    "company": "Amazon",
    "ct": "amazon|software dev engineer, amazon leo",
@@ -2123,6 +2135,18 @@
    "source": "rippling:Overland AI",
    "title": "Field Infrastructure Engineer ",
    "url": "https://ats.rippling.com/overland-ai/jobs/fef22d1b-2d0b-4b4a-a5f0-0f3ef5718fa2"
+  },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Computer-Vision-Engineer_R76266": {
+   "company": "Blue Origin",
+   "ct": "blue origin|computer vision engineer lunar permanence",
+   "entry": false,
+   "first_seen": 1796066710,
+   "last_seen": 1796066710,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "posted": 1796066715.928119,
+   "source": "workday:Blue Origin",
+   "title": "Computer Vision Engineer \u2013 Lunar Permanence",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Computer-Vision-Engineer_R76266"
   },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Reliability-Engineer--Spacecraft_R75634": {
    "company": "Blue Origin",
