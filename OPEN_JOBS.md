@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1077 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -652,7 +652,6 @@ _1077 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | University of Washington | AI Agent Builder | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Agent-Builder_REQ-0000139193) |
 |  | Gusto | Site Reliability Engineer  | Seattle, WA - Remote | 2026-11-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/gusto/jobs/8394537) |
 |  | Apple | CV/ML Systems Integration Engineer | Seattle | 2026-11-23 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200696418/cv-ml-systems-integration-engineer) |
-|  | Blue Origin | Reliability Engineer, Spacecraft | 7 Locations incl. Seattle-area WA | 2026-11-22 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Reliability-Engineer--Spacecraft_R75634) |
 |  | Anthropic | Research Engineer, Finetuning | Seattle, WA | 2026-11-21 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) |
 |  | F5 | AI-Driven Salesforce-Marketo Integration Engineer | Seattle | 2026-11-21 | 2026-11-30 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Marketing-Forward-Deployment-Engineer_RP1038606) |
 |  | SpaceX | Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance | Redmond, WA | 2026-11-20 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8947472002?gh_jid=8947472002) |
@@ -804,3 +803,4 @@ _1077 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Baseten | Product Platform - Backend Engineer | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/26af6cd9-6ef1-4d6b-b5f6-77a581e45dc4) |
 |  | Baseten | Software Engineer - Partner Platform | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/08bededd-d362-453e-b014-384a2003cbf1) |
 |  | Baseten | Software Engineer - Billing & Internal Tooling | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/34fd4416-49f3-4ef7-b9f8-5883f8d0710c) |
+|  | Baseten | Software Engineer - Identity & Authorization | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/86331c05-a6b0-4a9f-991d-b46091b696b5) |
