@@ -485,6 +485,7 @@ _1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Snowflake | Software Engineer — Engineering Systems, Continuous Integration | US-WA-Bellevue | 2026-11-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594) |
 |  | Salesforce | Slack Solution Engineer - Consumer Business Services | 14 Locations incl. Seattle-area WA | 2026-11-30 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384) |
 |  | Cisco | Leader, Software Engineering (Remote) | Seattle, Washington, US | 2026-11-30 | 2026-11-30 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Leader--Software-Engineering--Remote-_2030224) |
 |  | SpaceX | Site Reliability Engineer, Observability (Starlink) | Redmond, WA | 2026-11-30 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002) |
@@ -776,7 +777,6 @@ _1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
 |  | Apple | Product Design Engineer - Apple Vision Pro | Seattle | 2026-10-30 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200692107/product-design-engineer-apple-vision-pro) |
 |  | Apple | Human Factors Engineer, AIML Data Operations | Seattle | 2026-10-29 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200691851/human-factors-engineer-aiml-data-operations) |
-|  | The Pokemon Company | Software Development Engineer in Test (12-month Fixed Term) | Bellevue, Washington, United States | 2026-10-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pokemoncareers/jobs/8043351003) |
 |  | Shield AI | Ground System Full Stack Software Engineer (R4787) | Seattle, WA, US | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/fe8d16f9-53a0-49f9-9014-73f0c93253e4) |
 |  | Nuance Labs | Member of Technical Staff — Product Engineer | Seattle, Washington | 2026-10-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4470870009) |
 |  | Perplexity | Member of Technical Staff (Site Reliability Engineer, Cloud Infrastructure) | Seattle | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/5fe2b80d-9d59-42bb-90e6-9a0b78d7d403) |
