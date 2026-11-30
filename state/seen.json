@@ -13635,27 +13635,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "1fb0ff5f3bf2"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "c32cfb665972"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "126e955518fe"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "177fd99c9b5f"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "6da81615c6ae"
   },
   "oracle:Oracle": {
