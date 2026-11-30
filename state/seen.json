@@ -5748,6 +5748,18 @@
    "title": "Software Engineer, Visualization Tools | DoorDash Labs ",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8212984"
   },
+  "greenhouse.io/job/8213774": {
+   "company": "Waymo",
+   "ct": "waymo|system safety engineer strategic programs integration",
+   "entry": false,
+   "first_seen": 1796047811,
+   "last_seen": 1796047811,
+   "loc": "Mountain View, CA, USA, Kirkland, WA, USA",
+   "posted": 1790205183.0,
+   "source": "greenhouse:Waymo",
+   "title": "System Safety Engineer, Strategic Programs & Integration",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8213774"
+  },
   "greenhouse.io/job/8227563": {
    "company": "Stripe",
    "ct": "stripe|partner solutions engineer ecosystem",
@@ -13635,27 +13647,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "1fb0ff5f3bf2"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "c32cfb665972"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "126e955518fe"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "177fd99c9b5f"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "6da81615c6ae"
   },
   "oracle:Oracle": {

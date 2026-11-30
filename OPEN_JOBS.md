@@ -374,7 +374,6 @@ _782 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | TikTok | Data Scientist - TikTok Ads,  Ads Measurement   | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7099881617283680519) |
 |  | TikTok | Machine Learning Engineer, Ecommerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7083343567582873864) |
 |  | TikTok | Data Scientist - TikTok Ads | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7000975048551729445) |
-|  | City of Bellevue | Transportation Engineer (LTE) | Bellevue, WA |  | 2026-11-30 | [apply](https://www.governmentjobs.com/careers/bellevuewa/jobs/5558253/transportation-engineer-lte) |
 |  | Amazon | Software Development Engineer, VirtSat Team | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team) |
 |  | Amazon | Robotics Software Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612129/robotics-software-engineer-data-center-robotics) |
 |  | Amazon | Front End Engineer II, Amazon Connect - Contact Control Panel | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596640/front-end-engineer-ii-amazon-connect-contact-control-panel) |
@@ -624,6 +623,7 @@ _782 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | Allen Institute for AI | Research Scientist, Climate Modeling  | Seattle, WA | 2026-09-25 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8234335) |
 |  | Stripe | Partner Solutions Engineer, Ecosystem | US-Seattle | 2026-09-25 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8227563) |
 |  | SpaceX | Reliability Engineer | Redmond, WA | 2026-09-24 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8833870002?gh_jid=8833870002) |
+|  | Waymo | System Safety Engineer, Strategic Programs & Integration | Mountain View, CA, USA, Kirkland, WA, USA | 2026-09-23 | 2026-11-30 | [apply](https://careers.withwaymo.com/jobs?gh_jid=8213774) |
 |  | Palantir | Security Systems Engineer | Seattle, WA | 2026-09-23 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/98c244fc-444b-43ba-b152-30227191170b) |
 |  | Anduril | Software Engineer, Strategic Defense (Active Clearance) | Seattle, Washington, United States | 2026-09-22 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5244366007?gh_jid=5244366007) |
 |  | CoreWeave | Technical Support Engineer (Bare Metal) | Sunnyvale, CA / San Francisco, CA / Bellevue, WA / New York, NY | 2026-09-21 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4715039006&board=coreweave&gh_jid=4715039006) |
