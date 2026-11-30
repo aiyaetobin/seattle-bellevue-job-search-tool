@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1075 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -751,7 +751,6 @@ _1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | University of Washington | Systems Analyst - GHX | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Analyst---GHX_REQ-0000138395-1) |
 |  | University of Washington | Workday Finance Engineer | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Finance-Engineer_REQ-0000129735) |
 |  | University of Washington | AI Security Engineer | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000135281) |
-|  | University of Washington | HPC SYSTEMS ENGINEER | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/HPC-SYSTEMS-ENGINEER_REQ-0000137087) |
 |  | University of Washington | Network Operations Engineer | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511) |
 |  | University of Washington | Software Engineer | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics | Renton, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics_REQ-0000138240-1) |
@@ -804,3 +803,4 @@ _1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Baseten | Product Platform - Backend Engineer | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/26af6cd9-6ef1-4d6b-b5f6-77a581e45dc4) |
 |  | Baseten | Software Engineer - Partner Platform | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/08bededd-d362-453e-b014-384a2003cbf1) |
 |  | Baseten | Software Engineer - Billing & Internal Tooling | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/34fd4416-49f3-4ef7-b9f8-5883f8d0710c) |
+|  | Baseten | Software Engineer - Identity & Authorization | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/86331c05-a6b0-4a9f-991d-b46091b696b5) |
