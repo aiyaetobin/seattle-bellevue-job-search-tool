@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1081 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1080 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -751,7 +751,6 @@ _1081 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1) |
 |  | University of Washington | Workday Integration Engineer | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Integration-Engineer_REQ-0000137078) |
-|  | University of Washington | Systems Engineer - School of Medicine Dean's Office | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Engineer---School-of-Medicine-Dean-s-Office_REQ-0000137273) |
 |  | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232) |
 |  | University of Washington | Systems Analyst - GHX | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Analyst---GHX_REQ-0000138395-1) |
 |  | University of Washington | Workday Finance Engineer | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Finance-Engineer_REQ-0000129735) |
@@ -804,3 +803,4 @@ _1081 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Snowflake | Software Engineer | US-WA-Bellevue | 2026-10-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/e56587dc-dc46-43e5-a93e-94d479fdb754) |
 |  | Apple | AI Security Engineer - Red Team | Seattle | 2026-10-23 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690601/ai-security-engineer-red-team) |
 |  | Airwallex | Software Engineer, Infrastructure AI | US - Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/airwallex/5031c6ab-8fd3-4b2f-8c1d-4271e85075b0) |
+|  | Superhuman | Data Engineer, Business Units - Go | Hub - Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525) |
