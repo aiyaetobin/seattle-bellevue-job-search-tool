@@ -5784,6 +5784,18 @@
    "title": "Infrastructure Security Engineer",
    "url": "https://job-boards.greenhouse.io/xai/jobs/5090998007"
   },
+  "greenhouse.io/job/5134069007": {
+   "company": "Anduril",
+   "ct": "anduril|multinational digital infrastructure full stack sw eng",
+   "entry": false,
+   "first_seen": 1796061911,
+   "last_seen": 1796061911,
+   "loc": "Seattle, Washington, United States",
+   "posted": 1778514668.0,
+   "source": "greenhouse:Anduril",
+   "title": "Multinational Digital Infrastructure - Full Stack SW Eng. (US)",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5134069007?gh_jid=5134069007"
+  },
   "greenhouse.io/job/5156238007": {
    "company": "Xaira Therapeutics",
    "ct": "xaira therapeutics|ai in residence computational protein design",
@@ -17642,7 +17654,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
@@ -18045,8 +18057,8 @@
    "sig": "744a303f2f81"
   },
   "greenhouse:xAI": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
