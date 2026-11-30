@@ -8556,6 +8556,18 @@
    "title": "Software Engineer, Network (C++)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002"
   },
+  "greenhouse.io/job/8955830002": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer kernels cuda c",
+   "entry": false,
+   "first_seen": 1796072110,
+   "last_seen": 1796072110,
+   "loc": "Seattle, WA",
+   "posted": 1796071811.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Software Engineer, Kernels/CUDA (C++)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002"
+  },
   "greenhouse.io/job/8955832002": {
    "company": "SpaceX",
    "ct": "spacex|software engineer training inference c",
