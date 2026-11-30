@@ -516,13 +516,13 @@ _1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | TikTok | Software Engineer - AI Governance - TikTok Privacy and Security | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7695058405471602997) |
 |  | TikTok | Software Engineer - E-commerce Recommendation Infrastructure - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7255824380130609445) |
 |  | TikTok | Backend Software Engineer, Global E-commerce, US Shelf Growth & Campaign | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7662516728223615285) |
-|  | TikTok | Software Engineer – Global E-Commerce Search Infrastructure (TikTok Shop) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7576817735755516213) |
 |  | TikTok | TikTok Shop - Forward Deployed Engineer, Apps and API | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7686030152061405445) |
-|  | TikTok | Machine Learning Engineer (Content Ecology & Creator) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7595416370108533045) |
-|  | TikTok | Machine Learning Engineer, E-commerce Feed Recommendation  | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7276262058998368572) |
+|  | TikTok | Software Engineer – Global E-Commerce Search Infrastructure (TikTok Shop) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7576817735755516213) |
 |  | TikTok | Applied Scientist- TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7417952726062139698) |
-|  | TikTok | Research Scientist, TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7145349048839457031) |
+|  | TikTok | Machine Learning Engineer, E-commerce Feed Recommendation  | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7276262058998368572) |
 |  | TikTok | Research Scientist - TikTok E-Commerce Recommendation Foundation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7642078230849194293) |
+|  | TikTok | Machine Learning Engineer (Content Ecology & Creator) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7595416370108533045) |
+|  | TikTok | Research Scientist, TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7145349048839457031) |
 |  | TikTok | Network Engineer, Global BackBone | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7605339679789844789) |
 |  | TikTok | Machine Learning Engineer - Search Recommendation, E-commerce Search Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7278068779270408508) |
 |  | TikTok | LLM AIOps Development Engineer - Data Center Networking | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7605333525314685237) |
@@ -530,20 +530,20 @@ _1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | TikTok | Applied Scientist, Search, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7257707071751620924) |
 |  | TikTok | Machine Learning Engineer (LLM)- E-commerce Risk Control  | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7538573630772726034) |
 |  | TikTok | Software Engineer, Recommendation Infrastructure (Seattle) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7329694180132489482) |
+|  | TikTok | TikTok Shop - Data Scientist -  User Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7475518289738156306) |
 |  | TikTok | Data Scientist, Post Purchase Experience - TikTok Shop | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7680411766715959605) |
 |  | TikTok | Machine Learning Engineer - Global E-commerce Recommendation/Search | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7551574702218627335) |
 |  | TikTok | Machine Learning Engineer - E-commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7112323775379343623) |
-|  | TikTok | TikTok Shop - Data Scientist -  User Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7475518289738156306) |
 |  | TikTok | Mobility Operation Specialist (AI & Automation) - HR Operation - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7649834146469038341) |
 |  | TikTok | Site Reliability Engineer - Compute Platform | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7494051296631752978) |
 |  | TikTok | TikTok Shop - Data Scientist - Measurement（Governance & Experience） | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7629038970903644469) |
 |  | TikTok | TikTok Shop - Customer Solutions Engineer, Apps and API | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7540175526969166087) |
 |  | TikTok | Machine Learning Engineer, Ecommerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7176798113583024444) |
 |  | TikTok | Machine Learning Engineer, Search - Local Services Team | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7525740914134272264) |
-|  | TikTok | TikTok Shop - Strategy & Data Analyst, E-Commerce | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7619081961436924213) |
 |  | TikTok | Data Engineer, E-Commerce | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7184879550440950076) |
-|  | TikTok | Machine Learning Engineer (CV/NLP/Multimodal/LLM) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7089491336675838244) |
+|  | TikTok | TikTok Shop - Strategy & Data Analyst, E-Commerce | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7619081961436924213) |
 |  | TikTok | Algorithm Engineer, TikTok E-Commerce (Conversational AI) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7106759764545456398) |
+|  | TikTok | Machine Learning Engineer (CV/NLP/Multimodal/LLM) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7089491336675838244) |
 |  | TikTok | Research Engineer, AI/LLM/HPC Network | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7684190028438571269) |
 |  | TikTok | Machine Learning Engineer, Recommendation, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7177066013757638970) |
 |  | TikTok | Data Scientist - TikTok Ads,  Ads Measurement   | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7099881617283680519) |
@@ -567,7 +567,6 @@ _1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Amazon | Software Development Engineer , Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10613731/software-development-engineer-amazon-leo-e-commerce) |
 |  | Amazon | Software Dev Engineer, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609809/software-dev-engineer-amazon-leo) |
 |  | Amazon | Software Development Engineer,  Leo NOC and Leo Incident Management | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609631/software-development-engineer-leo-noc-and-leo-incident-management) |
-|  | Amazon | Software Development Engineer, Autonomous AI Security | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609661/software-development-engineer-autonomous-ai-security) |
 |  | Amazon | Software Development  Engineer, Aurora Control Plane | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10608779/software-development-engineer-aurora-control-plane) |
 |  | Amazon | Front End Development Engineer, DASH | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10594886/front-end-development-engineer-dash) |
 |  | Amazon | Front End Engineer , Amazon Leo | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10532696/front-end-engineer-amazon-leo) |
@@ -630,6 +629,7 @@ _1076 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | OpenAI | Software Engineer, Traffic Infrastructure | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/1d386acc-5fe0-44ed-b288-a6b1b891c9a8) |
 |  | OpenAI | Software Engineer, Space Foundations — Real-Time Systems | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) |
 |  | OpenAI | Software Engineer, Space Foundations — Search & Databases | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
+|  | Amazon | Software Development Engineer, Enterprise Foundational AI | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617055/software-development-engineer-enterprise-foundational-ai) |
 |  | Amazon | Network Development Engineer, AWS ADC Networking | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking) |
 |  | Amazon | Data Engineer, Prime Video Partner Experience | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609725/data-engineer-prime-video-partner-experience) |
 |  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
