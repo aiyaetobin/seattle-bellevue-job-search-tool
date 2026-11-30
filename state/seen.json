@@ -17714,12 +17714,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "ab6e5d4967cd"
   },
   "google:early-career": {
@@ -17749,7 +17749,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "91f784677a50"
   },
   "greenhouse:Anthropic": {
