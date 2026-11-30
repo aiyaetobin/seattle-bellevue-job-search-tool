@@ -1,8 +1,13 @@
 # jobwatch configuration. Edit freely; run `python jobwatch.py --check` after changes.
+# Changing a source's settings (or the filters) re-seeds it silently on the next run, so an edit
+# never floods you with alerts for jobs that were already open.
 
 [notify]
 max_per_run = 15        # individual alerts per run; the rest are summarised
 fail_alert_after = 6    # alert once if a source fails this many runs in a row
+# 🎓 entry-level-looking titles are sent at priority 4 (high). Other matching titles (e.g. a plain
+# "Software Engineer" that may still take new grads) use this: 3 = normal, 2 = silent, 1 = hidden.
+non_entry_priority = 3
 
 [filters]
 # A job matches if ANY of its locations contains one of these (whole-word, case-insensitive).
@@ -10,47 +15,96 @@ cities = [
   "seattle", "bellevue", "redmond", "kirkland", "bothell", "renton", "kent", "tukwila",
   "issaquah", "everett", "lynnwood", "mercer island", "sammamish", "woodinville",
   "shoreline", "burien", "federal way", "auburn", "snoqualmie", "mountlake terrace",
+  "kenmore", "newcastle", "seatac", "mukilteo", "edmonds",
 ]
 include_statewide = true   # also accept a location that is just "Washington" / "WA"
 include_remote = false     # accept "Remote - WA"/"Remote - US" style locations
 max_age_days = 14          # ignore (silently) listings that say they were posted longer ago
+exclude_internships = true # drop intern / co-op / postdoc / student-worker titles everywhere
 
-# Applied to company job boards (not to the curated Simplify feed):
-# a title must match title_regex and must NOT match exclude_title_regex.
+# Company job boards (not the curated new-grad trackers) are filtered by title:
+#  - must match title_regex (software/engineer/developer/data/ML/QA/IT ...)
+#  - must NOT match exclude_title_regex (senior, staff, lead, manager, II/III ...) unless the title
+#    says new grad / early career / university grad / 2027
+#  - must NOT match exclude_noncs_regex (mechanical, civil, sales, recruiter ...)
 # Defaults live in jobwatch.py; uncomment to override.
 # title_regex = "software|developer|engineer|data|qa|devops"
 # exclude_title_regex = "senior|staff|principal|lead|manager|director"
-# entry_regex = "new grad|university|early career|junior|associate|engineer i\\b"
-# exclude_extra = ["clearance", "ts/sci"]   # drop titles containing these
+# exclude_noncs_regex = "mechanical|civil|sales"
+# exclude_extra = ["clearance", "ts/sci", "phd"]   # drop titles containing these
 
-# ---------------------------------------------------------------------------
-# SOURCES
-# ---------------------------------------------------------------------------
-
-# 1) Curated new-grad feed from SimplifyJobs (crowd-sourced + scraped, covers hundreds of
-#    employers including Google, Meta, Apple, NVIDIA that have no public API). Tested.
+# =============================================================================
+# 1) NEW-GRAD TRACKERS (curated lists; every entry is treated as new-grad)
+#    They cover employers with no usable public feed (Meta, Microsoft, ByteDance, Uber ...).
+# =============================================================================
 [[sources]]
 type = "simplify"
 name = "newgrad"
 url = "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
-categories = ["Software", "AI/ML/Data", "Software Engineering", "Data Science, AI & Machine Learning"]
+categories = ["Software", "AI/ML/Data", "Software Engineering", "Data Science, AI & Machine Learning", "Quant"]
 
-# 2) Direct company feeds. These are faster than the Simplify feed (checked live every run).
-#    Tokens/queries below are from memory: run `python jobwatch.py --check` and set
-#    enabled = false (or fix the token) for anything marked FAIL.
+[[sources]]
+type = "simplify"          # same JSON format as Simplify
+name = "vanshb03-2027"
+url = "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/.github/scripts/listings.json"
+
+[[sources]]
+type = "markdown"
+name = "speedyapply-2027"
+url = "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
+
+[[sources]]
+type = "markdown"
+name = "jobright-newgrad"
+url = "https://raw.githubusercontent.com/jobright-ai/2026-Software-Engineer-New-Grad/master/README.md"
+
+# =============================================================================
+# 2) BIG EMPLOYERS, checked directly on their own career sites (fastest)
+# =============================================================================
 [[sources]]
 type = "amazon"
 name = "seattle-area"
-queries = ["software development engineer", "early career", "new grad", "front-end engineer", "systems development engineer", "quality assurance engineer"]
+queries = ["software development engineer", "early career", "new grad", "software engineer",
+           "front-end engineer", "systems development engineer", "data engineer", "quality assurance engineer"]
 locations = ["Seattle, WA", "Bellevue, WA", "Redmond, WA"]
 
+[[sources]]
+type = "google"            # Google's own "Early career" filter, Seattle + Kirkland offices
+name = "early-career"
+locations = ["Seattle, WA, USA", "Kirkland, WA, USA"]
+target_levels = ["EARLY"]
+
+[[sources]]
+type = "apple"
+name = "seattle"
+queries = ["software", "engineer", "new grad"]
+
+[[sources]]
+type = "tiktok"            # all TikTok jobs in Seattle (ByteDance comes through the trackers)
+name = "seattle"
+location_codes = ["CT_157"]
+
+[[sources]]
+type = "oracle"
+company = "Oracle"
+base = "https://eeho.fa.us2.oraclecloud.com"
+site = "CX_45001"
+queries = ["software", "engineer", "new grad"]
+
+# Microsoft moved to a careers site with no public feed (the old API is gone, the new one
+# rate-limits scripts). Microsoft roles still arrive via the trackers above; for the fastest
+# Microsoft alerts also create a job alert at https://jobs.careers.microsoft.com.
 [[sources]]
 enabled = false
 type = "microsoft"
 name = "redmond"
 queries = ["software engineer", "university graduate", "early career"]
-locations = ["Redmond, Washington, United States", "Seattle, Washington, United States", "Bellevue, Washington, United States"]
+locations = ["Redmond, Washington, United States"]
 
+# =============================================================================
+# 3) COMPANY JOB BOARDS (Greenhouse / Lever / Ashby / SmartRecruiters), all verified to
+#    have Seattle-area openings. One request each, so they're cheap to add.
+# =============================================================================
 [[sources]]
 type = "greenhouse"
 company = "Stripe"
@@ -60,11 +114,6 @@ token = "stripe"
 type = "greenhouse"
 company = "Airbnb"
 token = "airbnb"
-
-[[sources]]
-type = "greenhouse"
-company = "Dropbox"
-token = "dropbox"
 
 [[sources]]
 type = "greenhouse"
@@ -87,19 +136,245 @@ company = "Anduril"
 token = "andurilindustries"
 
 [[sources]]
+type = "greenhouse"
+company = "SpaceX"          # Starlink, Redmond
+token = "spacex"
+
+[[sources]]
+type = "greenhouse"
+company = "Allen Institute for AI"
+token = "thealleninstitute"
+
+[[sources]]
+type = "greenhouse"
+company = "Truveta"
+token = "truveta"
+
+[[sources]]
+type = "greenhouse"
+company = "Axon"
+token = "axon"
+
+[[sources]]
+type = "greenhouse"
+company = "Twitch"
+token = "twitch"
+
+[[sources]]
+type = "greenhouse"
+company = "DoorDash"
+token = "doordashusa"
+
+[[sources]]
+type = "greenhouse"
+company = "The Trade Desk"
+token = "thetradedesk"
+
+[[sources]]
+type = "greenhouse"
+company = "Lyft"
+token = "lyft"
+
+[[sources]]
+type = "greenhouse"
+company = "MongoDB"
+token = "mongodb"
+
+[[sources]]
+type = "greenhouse"
+company = "Okta"
+token = "okta"
+
+[[sources]]
+type = "greenhouse"
+company = "Epic Games"
+token = "epicgames"
+
+[[sources]]
+type = "greenhouse"
+company = "Tanium"
+token = "tanium"
+
+[[sources]]
+type = "greenhouse"
+company = "Qualtrics"
+token = "qualtrics"
+
+[[sources]]
+type = "greenhouse"
+company = "Robinhood"
+token = "robinhood"
+
+[[sources]]
+type = "greenhouse"
+company = "Smartsheet"
+token = "smartsheet"
+
+[[sources]]
+type = "greenhouse"
+company = "Elastic"
+token = "elastic"
+
+[[sources]]
+type = "greenhouse"
+company = "Samsara"
+token = "samsara"
+
+[[sources]]
+type = "greenhouse"
+company = "Brex"
+token = "brex"
+
+[[sources]]
+type = "greenhouse"
+company = "Waymo"
+token = "waymo"
+
+[[sources]]
+type = "greenhouse"
+company = "Flexport"
+token = "flexport"
+
+[[sources]]
+type = "greenhouse"
+company = "Scale AI"
+token = "scaleai"
+
+[[sources]]
+type = "greenhouse"
+company = "The Pokemon Company"
+token = "pokemoncareers"
+
+[[sources]]
+type = "greenhouse"
+company = "Gusto"
+token = "gusto"
+
+[[sources]]
+type = "greenhouse"
+company = "Stackline"
+token = "stackline"
+
+[[sources]]
+type = "greenhouse"
+company = "Scopely"
+token = "scopely"
+
+[[sources]]
+type = "greenhouse"
+company = "2K"
+token = "2k"
+
+[[sources]]
+type = "greenhouse"
+company = "USAFacts"
+token = "usafacts"
+
+[[sources]]
+type = "greenhouse"
+company = "OfferUp"
+token = "offerup"
+
+[[sources]]
 type = "lever"
 company = "Palantir"
 token = "palantir"
+
+[[sources]]
+type = "lever"
+company = "Zoox"
+token = "zoox"
+
+[[sources]]
+type = "lever"
+company = "Rover"
+token = "rover"
+
+[[sources]]
+type = "lever"
+company = "Lumotive"
+token = "lumotive"
+
+[[sources]]
+type = "lever"
+company = "Artera"
+token = "artera-2"
 
 [[sources]]
 type = "ashby"
 company = "OpenAI"
 token = "openai"
 
-# Workday sites (Boeing, T-Mobile, NVIDIA, Salesforce, Zillow ...). The address pattern is
-#   base   = https://<tenant>.wd<N>.myworkdayjobs.com
-#   tenant = <tenant>      site = the path segment after the host on the company's careers page
-# These are from memory and may need fixing; use --check, and disable what fails.
+[[sources]]
+type = "ashby"
+company = "Snowflake"
+token = "snowflake"
+
+[[sources]]
+type = "ashby"
+company = "Shield AI"
+token = "shield"
+
+[[sources]]
+type = "ashby"
+company = "Perplexity"
+token = "perplexity"
+
+[[sources]]
+type = "ashby"
+company = "Cohere"
+token = "cohere"
+
+[[sources]]
+type = "ashby"
+company = "Temporal"
+token = "temporal"
+
+[[sources]]
+type = "ashby"
+company = "UiPath"
+token = "uipath"
+
+[[sources]]
+type = "ashby"
+company = "Qumulo"
+token = "qumulo"
+
+[[sources]]
+type = "ashby"
+company = "Crusoe"
+token = "Crusoe"
+
+[[sources]]
+type = "ashby"
+company = "Collaborative Robotics"
+token = "cobot"
+
+[[sources]]
+type = "ashby"
+company = "Aurelian"
+token = "aurelian"
+
+[[sources]]
+type = "ashby"
+company = "Preference Model"
+token = "Preference-Model"
+
+[[sources]]
+type = "ashby"
+company = "Handshake"
+token = "handshake"
+
+[[sources]]
+type = "smartrecruiters"
+company = "ServiceNow"
+token = "ServiceNow"
+
+# =============================================================================
+# 4) WORKDAY SITES. jobwatch finds each site's Seattle-area location filter automatically,
+#    so "3 Locations" style postings are no longer missed.
+#    Address pattern: base = https://<tenant>.wd<N>.myworkdayjobs.com, site = path after the host.
+# =============================================================================
 [[sources]]
 type = "workday"
 company = "T-Mobile"
@@ -114,7 +389,23 @@ company = "Boeing"
 base = "https://boeing.wd1.myworkdayjobs.com"
 tenant = "boeing"
 site = "EXTERNAL_CAREERS"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "Boeing (subsidiaries)"
+base = "https://boeing.wd1.myworkdayjobs.com"
+tenant = "boeing"
+site = "external_subsidiary"
 queries = ["software"]
+
+[[sources]]
+type = "workday"
+company = "Blue Origin"
+base = "https://blueorigin.wd5.myworkdayjobs.com"
+tenant = "blueorigin"
+site = "BlueOrigin"
+queries = ["software", "engineer"]
 
 [[sources]]
 type = "workday"
@@ -131,3 +422,171 @@ base = "https://salesforce.wd12.myworkdayjobs.com"
 tenant = "salesforce"
 site = "External_Career_Site"
 queries = ["software engineer"]
+
+[[sources]]
+type = "workday"
+company = "Salesforce (new grad)"
+base = "https://salesforce.wd12.myworkdayjobs.com"
+tenant = "salesforce"
+site = "Futureforce_NewGradRoles"
+queries = [""]
+
+[[sources]]
+type = "workday"
+company = "Adobe"
+base = "https://adobe.wd5.myworkdayjobs.com"
+tenant = "adobe"
+site = "external_experienced"
+queries = ["software", "university"]
+
+[[sources]]
+type = "workday"
+company = "Expedia"
+base = "https://expedia.wd108.myworkdayjobs.com"
+tenant = "expedia"
+site = "search"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "Zillow"
+base = "https://zillow.wd5.myworkdayjobs.com"
+tenant = "zillow"
+site = "Zillow_Group_External"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "Nordstrom"
+base = "https://nordstrom.wd501.myworkdayjobs.com"
+tenant = "nordstrom"
+site = "nordstrom_careers"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "F5"
+base = "https://ffive.wd5.myworkdayjobs.com"
+tenant = "ffive"
+site = "f5jobs"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "Remitly"
+base = "https://remitly.wd5.myworkdayjobs.com"
+tenant = "remitly"
+site = "Remitly_Careers"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "Visa"
+base = "https://visa.wd5.myworkdayjobs.com"
+tenant = "visa"
+site = "Visa"
+queries = ["software"]
+
+[[sources]]
+type = "workday"
+company = "Sonos"
+base = "https://sonos.wd1.myworkdayjobs.com"
+tenant = "sonos"
+site = "Sonos"
+queries = ["software"]
+
+[[sources]]
+type = "workday"
+company = "Snap"
+base = "https://wd1.myworkdaysite.com"
+tenant = "snapchat"
+site = "snap"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "Cisco"
+base = "https://cisco.wd5.myworkdayjobs.com"
+tenant = "cisco"
+site = "cisco_careers"
+queries = ["software"]
+
+[[sources]]
+type = "workday"
+company = "CrowdStrike"
+base = "https://crowdstrike.wd5.myworkdayjobs.com"
+tenant = "crowdstrike"
+site = "crowdstrikecareers"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "Workday"
+base = "https://workday.wd5.myworkdayjobs.com"
+tenant = "workday"
+site = "Workday"
+queries = ["software"]
+
+[[sources]]
+type = "workday"
+company = "HPE"
+base = "https://hpe.wd5.myworkdayjobs.com"
+tenant = "hpe"
+site = "Jobsathpe"
+queries = ["software"]
+
+# =============================================================================
+# 5) GOVERNMENT
+# =============================================================================
+# governmentjobs.com (NEOGOV) boards. Newest postings first; title filter widened for public-sector
+# IT titles ("IT Application Developer", "IT Specialist 2", "College Career Graduate - Computer Science IT").
+# Most WA State jobs are in Olympia: add "olympia", "tumwater", "lacey" to cities if you'd take those.
+[[sources]]
+type = "neogov"
+company = "WA State"
+agency = "washington"
+queries = ["information technology", "software", "computer science", "data"]
+max_pages = 1
+title_regex = "\\bit\\b|information technology|software|developer|programmer|computer|cyber|\\bdata\\b|database|application|\\bweb\\b|engineer|college career graduate"
+
+[[sources]]
+type = "neogov"
+company = "King County"
+agency = "kingcounty"
+queries = ["", "information technology"]
+max_pages = 1
+title_regex = "\\bit\\b|information technology|software|developer|programmer|computer|cyber|\\bdata\\b|database|application|\\bweb\\b|engineer"
+
+[[sources]]
+type = "neogov"
+company = "City of Seattle"
+agency = "seattle"
+queries = ["", "information technology"]
+max_pages = 1
+title_regex = "\\bit\\b|information technology|software|developer|programmer|computer|cyber|\\bdata\\b|database|application|\\bweb\\b|engineer"
+
+[[sources]]
+type = "neogov"
+company = "City of Bellevue"
+agency = "bellevuewa"
+queries = ["", "information technology"]
+max_pages = 1
+title_regex = "\\bit\\b|information technology|software|developer|programmer|computer|cyber|\\bdata\\b|database|application|\\bweb\\b|engineer"
+
+[[sources]]
+type = "neogov"
+company = "Snohomish County"
+agency = "snohomish"
+queries = ["", "information technology"]
+max_pages = 1
+title_regex = "\\bit\\b|information technology|software|developer|programmer|computer|cyber|\\bdata\\b|database|application|\\bweb\\b|engineer"
+
+# Federal jobs (incl. Pathways Recent Graduates). Needs a free API key from
+# https://developer.usajobs.gov/apirequest/ : add repo secrets USAJOBS_API_KEY and
+# USAJOBS_USER_AGENT (= the email you registered with). Skipped until both are set.
+[[sources]]
+type = "usajobs"
+name = "seattle"
+requires_env = ["USAJOBS_API_KEY", "USAJOBS_USER_AGENT"]
+queries = ["software", "computer scientist", "information technology", "recent graduates"]
+title_regex = "\\bit\\b|information technology|software|developer|programmer|computer|cyber|\\bdata\\b|engineer|recent graduate"

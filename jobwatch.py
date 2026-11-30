@@ -7,6 +7,7 @@ Usage:
   python jobwatch.py                 # one run: fetch, diff against state, notify
   python jobwatch.py --loop 300      # run forever, every 300 seconds (local use)
   python jobwatch.py --check         # test every source, show how many jobs match
+  python jobwatch.py --check --only google   # test only sources whose name contains "google"
   python jobwatch.py --list          # print all currently-open matching jobs
   python jobwatch.py --dry-run       # like a normal run but sends/saves nothing
   python jobwatch.py --test-notify   # send one test notification
@@ -14,6 +15,8 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
+import html as htmllib
 import json
 import os
 import re
@@ -25,23 +28,52 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-UA = "jobwatch/1.0 (personal job alert script)"
+UA = "jobwatch/2.0 (personal job alert script)"
+# Bump when filtering logic changes in a way that would make old jobs look new: every source is then
+# re-seeded silently once instead of flooding you with alerts for jobs that were already open.
+FILTER_VERSION = "2"
+
 ENTRY_RE_DEFAULT = (
-    r"new[\s-]*grad|university[\s-]*grad|early[\s-]*career|entry[\s-]*level|junior|\bjr\.?\b|"
-    r"\bassociate\b|\bgraduate\b|\bcampus\b|apprentice|rotational|"
-    r"\b(engineer|developer|sde|swe|analyst)\s*(i|1)\b(?!\w)|\b2027\b"
+    r"new[\s-]*(college[\s-]*)?grad|university[\s-]*grad|college[\s-]*grad|recent[\s-]*grad|\bncg\b|"
+    r"early[\s-]*career|entry[\s-]*level|\bentry\b|junior|\bjr\.?\b|\bassociate\b|\bgraduate\b|\bcampus\b|"
+    r"apprentice|rotation(al)?\s*program|\b(engineer|developer|sde|swe|analyst|scientist)\s*(i|1)\b(?!\w)|"
+    r"\b2027\b|\b2026 start\b"
 )
+# Phrases strong enough that a "II"/"Senior"-looking word elsewhere should not drop the job
+# (e.g. Google titles its new-grad level "Software Engineer II, Early Career").
+ENTRY_STRONG_RE = r"new[\s-]*(college[\s-]*)?grad|university[\s-]*grad|early[\s-]*career|\bncg\b|\b2027\b"
 SENIOR_RE_DEFAULT = (
-    r"\bsenior\b|\bsr\.?\b|\bstaff\b|\bprincipal\b|\blead\b|\bmanager\b|\bdirector\b|\bhead of\b|"
-    r"\bvp\b|\barchitect\b|\bdistinguished\b|\bfellow\b|\b(iii|iv|v|vi|3|4|5)\b$|\bii\b$|\b2\b$"
+    r"\bsenior\b|\bsr\.?\b|(?<!technical )\bstaff\b|\bprincipal\b|\blead\b|\bmanager\b|\bdirector\b|"
+    r"\bhead of\b|\bvp\b|\bvice president\b|\barchitect\b|\bdistinguished\b|\bfellow\b|\bexpert\b|"
+    r"\b(iii|iv|vi)\b|\bii\b|\b(2|3|4|5|v)\b$|\b(engineer|developer|scientist)\s*(2|3|4|5)\b|"
+    r"\b[slp]mts\b|\bmgr\b|\bsvp\b|\bchief\b|technical leader|\bsupervisor\b"
 )
 TITLE_RE_DEFAULT = (
-    r"software|developer|engineer|\bsde\b|\bswe\b|\bsdet\b|data|machine learning|\bml\b|\bai\b|"
-    r"\bqa\b|quality|devops|\bsre\b|reliability|full[\s-]?stack|front[\s-]?end|back[\s-]?end|"
-    r"mobile|\bios\b|android|security|cloud|platform|infrastructure|analyst|solutions|support"
+    r"software|developer|programmer|\bsde\b|\bswe\b|\bsdet\b|engineer|scientist|"
+    r"\bdata\b.*\b(analyst|engineer|scientist)\b|analytics engineer|machine learning|\bml\b|\bai\b|"
+    r"\bqa\b|quality assurance|test automation|devops|\bsre\b|full[\s-]?stack|front[\s-]?end|back[\s-]?end|"
+    r"\bios\b|android|\bweb\b|\bit\b|information technology|cyber|systems analyst|business intelligence|"
+    r"technical staff"
+)
+# Engineering-but-not-CS and non-engineering titles. Applied to company job boards only.
+NONCS_RE_DEFAULT = (
+    r"\b(mechanical|civil|structural|chemical|electrical|propulsion|manufacturing|antenna|thermal|hvac|"
+    r"facilities|construction|materials|optical|rf|rfic|analog|mixed[\s-]signal|asic|pcb|"
+    r"technician|sales|account (executive|manager)|recruit\w*|marketing|counsel|attorney|paralegal|nurse|"
+    r"clinical|accountant|payroll|buyer|procurement|sourcing|supply chain|logistics|warehouse|driver|"
+    r"mechanic|machinist|welder|assembler|inspector|geotechnical|environmental|industrial|"
+    r"process engineer|field service|data annotation|annotator|translator|linguist|language analyst|"
+    r"battery|power electronics|harness|photonics|gnc|supplier|component|hardware (reliability|design)|"
+    r"integration (&|and) test|systems safety|solution strategist|product developer|propulsion|"
+    r"avionics|payload|cable|fiber amplifier|optics|electronic design|loads|lasers?|splunk)\b"
+)
+INTERN_RE_DEFAULT = (
+    r"\bintern(s|ship|ships)?\b|\bco-?op\b|\bpost-?doc(toral)?\b|\bstudent (worker|researcher)\b|"
+    r"\bwork[\s-]study\b"
 )
 
 
@@ -56,6 +88,7 @@ US_OTHER_NAMES = [n.lower() for n in (
     "north carolina", "south carolina", "north dakota", "south dakota", "rhode island", "west virginia"]
 FOREIGN_TOKENS = ("canada", "quebec", "ontario", "british columbia", "united kingdom", "england", "india",
                   "ireland", "israel", "germany", "australia", "scotland")
+CURATED_TYPES = {"simplify", "markdown"}  # hand-curated new-grad lists: no title filters, all entry-level
 
 
 # --------------------------------------------------------------------------- model
@@ -74,8 +107,20 @@ class Job:
         return canonical_url(self.url)
 
     def k_ct(self) -> str:
-        title = re.sub(r"\s+", " ", self.title.strip().lower())
-        return self.company.strip().lower() + "|" + title
+        return make_ct(self.company, self.title)
+
+
+def norm_company(c: str) -> str:
+    c = re.sub(r"[^a-z0-9 ]", " ", (c or "").lower())
+    c = re.sub(r"\b(the|inc|llc|ltd|corp|corporation|company|co|group|technologies|holdings)\b", " ", c)
+    return " ".join(c.split())
+
+
+def make_ct(company: str, title: str) -> str:
+    """Company+title key, loose enough that the same opening seen in two sources compares equal."""
+    t = re.sub(r"[^a-z0-9 ]", " ", (title or "").lower())
+    t = re.sub(r"\b(20\d\d|start|us|usa|united states|remote|hybrid|onsite)\b", " ", t)
+    return norm_company(company) + "|" + " ".join(t.split())
 
 
 def canonical_url(url: str) -> str:
@@ -89,13 +134,58 @@ def canonical_url(url: str) -> str:
     m = re.search(r"/jobs?/(\d{5,})", path) if host.endswith("amazon.jobs") else None
     if m:
         return f"amazon.jobs/job/{m.group(1)}"
+    path = re.sub(r"/(apply|application)$", "", path)
+    if host.endswith("greenhouse.io"):
+        m = re.search(r"/jobs/(\d+)", path)
+        if m:
+            return f"greenhouse.io/job/{m.group(1)}"
     return f"{host}{path}".lower()
 
 
+# --------------------------------------------------------------------------- time helpers
+def ts_iso(s):
+    if not s:
+        return None
+    try:
+        d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        return d.timestamp()
+    except ValueError:
+        return None
+
+
+def ts_fmt(s, *fmts):
+    for f in fmts:
+        try:
+            return datetime.strptime(str(s).strip(), f).replace(tzinfo=timezone.utc).timestamp()
+        except ValueError:
+            pass
+    return None
+
+
+def ts_relative(s, now=None):
+    """'Posted Today' / 'Posted 3 Days Ago' / '30+ Days Ago' / '8d' / '2mo' / '5h' -> unix seconds."""
+    now = now or time.time()
+    s = (s or "").lower().strip()
+    if not s:
+        return None
+    if "today" in s or "just" in s:
+        return now
+    if "yesterday" in s:
+        return now - 86400
+    m = re.search(r"(\d+)\+?\s*(h|hr|hour|d|day|w|wk|week|mo|month)s?\b", s)
+    if not m:
+        return None
+    mult = {"h": 3600, "hr": 3600, "hour": 3600, "d": 86400, "day": 86400, "w": 7 * 86400, "wk": 7 * 86400,
+            "week": 7 * 86400, "mo": 30 * 86400, "month": 30 * 86400}[m.group(2)]
+    return now - int(m.group(1)) * mult
+
+
 # --------------------------------------------------------------------------- http
-def http_json(url, method="GET", body=None, headers=None, timeout=25, retries=3):
+def http_text(url, method="GET", body=None, headers=None, timeout=25, retries=3, accept="application/json"):
     data = json.dumps(body).encode() if body is not None else None
-    hdrs = {"User-Agent": UA, "Accept": "application/json"}
+    hdrs = {"User-Agent": UA, "Accept": accept}
     if body is not None:
         hdrs["Content-Type"] = "application/json"
     hdrs.update(headers or {})
@@ -104,19 +194,39 @@ def http_json(url, method="GET", body=None, headers=None, timeout=25, retries=3)
         try:
             req = urllib.request.Request(url, data=data, headers=hdrs, method=method)
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return json.loads(r.read().decode("utf-8", "replace"))
+                return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             last = e
             if e.code not in (429, 500, 502, 503, 504):
                 break
-        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             last = e
         time.sleep(1.5 * (attempt + 1))
-    raise RuntimeError(f"{url} -> {last}")
+    raise RuntimeError(f"{url[:120]} -> {last}")
+
+
+def http_json(url, method="GET", body=None, headers=None, timeout=25, retries=3):
+    txt = http_text(url, method, body, headers, timeout, retries)
+    try:
+        return json.loads(txt)
+    except json.JSONDecodeError as e:
+        raise RuntimeError(f"{url[:120]} -> not JSON ({e})") from None
+
+
+def http_html(url, headers=None, timeout=30):
+    return http_text(url, headers=headers, timeout=timeout, accept="text/html,application/xhtml+xml")
+
+
+def strip_html(s: str) -> str:
+    s = re.sub(r"<br\s*/?>|</br>", "\n", s or "", flags=re.I)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)  # markdown links -> text
+    s = htmllib.unescape(s).replace("**", "").replace("__", "")
+    return "\n".join(" ".join(line.split()) for line in s.split("\n")).strip()
 
 
 # --------------------------------------------------------------------------- parsers
-# Each parser takes already-decoded JSON and returns a list[Job]. They are pure so they
+# Each parser takes already-decoded data and returns a list[Job]. They are pure so they
 # can be tested without network access.
 def parse_simplify(data, src):
     out = []
@@ -124,11 +234,11 @@ def parse_simplify(data, src):
     for x in data:
         if not x.get("active") or not x.get("is_visible", True):
             continue
-        if cats and x.get("category") not in cats:
+        if cats and x.get("category") and x.get("category") not in cats:
             continue
         out.append(Job(src["name"], x.get("company_name", "?"), x.get("title", "?"),
                        list(x.get("locations") or []), x.get("url", ""),
-                       x.get("date_posted"), entry=True, category=x.get("category", "")))
+                       x.get("date_posted"), entry=True, category=x.get("category") or ""))
     return out
 
 
@@ -137,7 +247,7 @@ def parse_greenhouse(data, src):
     for j in data.get("jobs", []):
         loc = (j.get("location") or {}).get("name", "")
         out.append(Job(src["name"], src["company"], j.get("title", "?"), [loc] if loc else [],
-                       j.get("absolute_url", ""), None))
+                       j.get("absolute_url", ""), ts_iso(j.get("first_published"))))
     return out
 
 
@@ -163,7 +273,7 @@ def parse_ashby(data, src):
             for s in (j.get("secondaryLocations") or [])]
         locs = [l for l in dict.fromkeys(locs) if l]
         out.append(Job(src["name"], src["company"], j.get("title", "?"), locs,
-                       j.get("jobUrl", ""), None))
+                       j.get("jobUrl", ""), ts_iso(j.get("publishedAt"))))
     return out
 
 
@@ -174,7 +284,7 @@ def parse_amazon(data, src):
         locs = [j.get("normalized_location") or "", j.get("location") or ""]
         locs = [l for l in dict.fromkeys(locs) if l]
         out.append(Job(src["name"], "Amazon", j.get("title", "?"), locs,
-                       "https://www.amazon.jobs" + path, None))
+                       "https://www.amazon.jobs" + path, ts_fmt(j.get("posted_date"), "%B %d, %Y")))
     return out
 
 
@@ -191,19 +301,179 @@ def parse_microsoft(data, src):
     return out
 
 
-def parse_workday(data, src):
+def parse_workday(data, src, area_label=None, now=None):
+    """area_label: set when results were already restricted to Seattle-area locations by a Workday
+    location facet; a vague '3 Locations' is then known to include one of them."""
     out = []
     base = src["base"].rstrip("/")
     for j in data.get("jobPostings", []):
         loc = j.get("locationsText", "")
+        if area_label and (not loc or re.fullmatch(r"\d+\s+locations?", loc.strip(), re.I)):
+            loc = f"{loc} incl. {area_label}".strip()
         out.append(Job(src["name"], src["company"], j.get("title", "?"), [loc] if loc else [],
-                       base + "/" + src["site"] + j.get("externalPath", ""), None))
+                       base + "/" + src["site"] + j.get("externalPath", ""),
+                       ts_relative(j.get("postedOn"), now)))
     return out
+
+
+def parse_google(d, src):
+    """d = decoded data array of the 'ds:1' block embedded in Google's careers results page."""
+    out = []
+    for x in (d[0] if d else None) or []:
+        try:
+            jid, title = x[0], x[1]
+            locs = [l[0] for l in (x[9] or []) if l]
+            posted = x[12][0] if len(x) > 12 and x[12] else None
+        except (IndexError, TypeError):
+            continue
+        out.append(Job(src["name"], (x[7] if len(x) > 7 and x[7] else "Google"), title, locs,
+                       f"https://www.google.com/about/careers/applications/jobs/results/{jid}", posted,
+                       entry=True if "EARLY" in src.get("target_levels", ["EARLY"]) else None))
+    return out
+
+
+def parse_apple(search, src):
+    out = []
+    for x in search.get("searchResults") or []:
+        pid, slug = x.get("positionId") or x.get("id", ""), x.get("transformedPostingTitle", "")
+        locs = [l.get("name") or l.get("city") or "" for l in x.get("locations") or []]
+        out.append(Job(src["name"], "Apple", x.get("postingTitle", "?"), [l for l in locs if l],
+                       f"https://jobs.apple.com/en-us/details/{pid}/{slug}".rstrip("/"),
+                       ts_fmt(x.get("postingDate"), "%b %d, %Y", "%B %d, %Y")))
+    return out
+
+
+def parse_tiktok(data, src):
+    out = []
+    for x in ((data.get("data") or {}).get("job_post_list")) or []:
+        c = x.get("city_info") or {}
+        parts, node = [], c
+        while node and len(parts) < 2:
+            parts.append(node.get("en_name") or node.get("name") or "")
+            node = node.get("parent")
+        rt = ((x.get("recruit_type") or {}).get("en_name") or "")
+        out.append(Job(src["name"], src.get("company", "TikTok"), x.get("title", "?"),
+                       [", ".join(p for p in parts if p)], f"https://lifeattiktok.com/search/{x.get('id')}",
+                       None, entry=True if re.search(r"grad|campus", rt, re.I) else None))
+    return out
+
+
+def parse_oracle(data, src):
+    out = []
+    base = src["base"].rstrip("/")
+    for it in data.get("items") or []:
+        for r in it.get("requisitionList") or []:
+            locs = [r.get("PrimaryLocation") or ""]
+            for s in r.get("secondaryLocations") or []:
+                locs.append(s.get("Name", "") if isinstance(s, dict) else str(s))
+            out.append(Job(src["name"], src["company"], r.get("Title", "?"), [l for l in locs if l],
+                           f"{base}/hcmUI/CandidateExperience/en/sites/{src['site']}/job/{r.get('Id')}",
+                           ts_fmt(r.get("PostedDate"), "%Y-%m-%d")))
+    return out
+
+
+def parse_smartrecruiters(data, src):
+    out = []
+    for p in data.get("content") or []:
+        l = p.get("location") or {}
+        loc = ", ".join(x for x in (l.get("city"), l.get("region"), l.get("country")) if x)
+        out.append(Job(src["name"], src["company"], p.get("name", "?").strip(), [loc] if loc else [],
+                       f"https://jobs.smartrecruiters.com/{src['token']}/{p.get('id')}",
+                       ts_iso(p.get("releasedDate"))))
+    return out
+
+
+def parse_neogov(page, src):
+    """HTML fragment from governmentjobs.com (NEOGOV), used by WA State, King County, Seattle, ..."""
+    out = []
+    for block in page.split('list-item" data-job-id="')[1:]:
+        a = re.search(r'<a[^>]*href="([^"]+/jobs/\d+[^"]*)"[^>]*>(.*?)</a>', block, re.S)
+        if not a:
+            continue
+        meta = re.search(r'class="list-meta">\s*<li>(.*?)</li>', block, re.S)
+        loc = strip_html(meta.group(1)) if meta else ""
+        out.append(Job(src["name"], src["company"], strip_html(a.group(2)), [loc] if loc else [],
+                       urllib.parse.urljoin("https://www.governmentjobs.com", htmllib.unescape(a.group(1))), None))
+    return out
+
+
+def parse_usajobs(data, src):
+    out = []
+    for it in ((data.get("SearchResult") or {}).get("SearchResultItems")) or []:
+        d = it.get("MatchedObjectDescriptor") or {}
+        locs = [l.get("LocationName", "") for l in d.get("PositionLocation") or []]
+        out.append(Job(src["name"], d.get("OrganizationName") or "US Federal", d.get("PositionTitle", "?"),
+                       [l for l in locs if l], d.get("PositionURI", ""), ts_iso(d.get("PublicationStartDate"))))
+    return out
+
+
+_MD_LINK = re.compile(r'href="(https?://[^"]+)"|\]\((https?://[^)\s]+)\)')
+
+
+def parse_markdown(text, src, now=None):
+    """GitHub-README job tables (speedyapply, jobright, ...). Columns are found from each table's header."""
+    out, cols, prev_company = [], None, ""
+    for line in text.splitlines():
+        line = line.strip()
+        if not line.startswith("|"):
+            cols = None  # a table ends at the first non-table line
+            continue
+        cells = [c.strip() for c in re.split(r"(?<!\\)\|", line.strip("|"))]
+        low = [strip_html(c).lower() for c in cells]
+        if "company" in low:
+            find = lambda *names: next((i for i, c in enumerate(low) if any(n in c for n in names)), None)
+            cols = {"company": find("company"), "title": find("position", "role", "title", "job"),
+                    "loc": find("location"), "age": find("age", "date", "posted")}
+            continue
+        if not cols or cols["title"] is None or set(line) <= set("|-: "):
+            continue
+        if "🔒" in line:  # closed
+            continue
+        get = lambda k: cells[cols[k]] if cols.get(k) is not None and cols[k] < len(cells) else ""
+        company = strip_html(get("company")).replace("🔥", "").strip()
+        if company in ("↳", "") or company.startswith("↳"):
+            company = prev_company
+        prev_company = company
+        links = [a or b for i, c in enumerate(cells) if i != cols["company"] for a, b in _MD_LINK.findall(c)]
+        links = [u for u in links if not re.search(r"imgur\.com|simplify\.jobs/p/|shields\.io", u)]
+        if not links:
+            continue
+        locs = [l.strip() for l in re.split(r"\n|;", strip_html(get("loc"))) if l.strip()]
+        locs = [l for l in locs if not re.fullmatch(r"\d+\s+locations?", l, re.I)]
+        age = strip_html(get("age"))
+        posted = ts_relative(age, now)
+        if posted is None and age:
+            posted = ts_fmt(f"{age} {datetime.now(timezone.utc).year}", "%b %d %Y", "%B %d %Y")
+            if posted and posted > (now or time.time()) + 86400:  # "Dec 30" seen in January
+                posted -= 365 * 86400
+        out.append(Job(src["name"], company, strip_html(get("title")), locs, links[0], posted, entry=True))
+    return out
+
+
+def extract_af_data(page, key="ds:1"):
+    """Pull the JSON 'data:' array out of an AF_initDataCallback({key: 'ds:1', ...}) script block."""
+    i = page.find(f"AF_initDataCallback({{key: '{key}'")
+    if i < 0:
+        raise RuntimeError(f"no {key} block (page layout changed?)")
+    j = page.find("data:", i) + 5
+    k = page.find(", sideChannel:", j)
+    return json.loads(page[j:k])
+
+
+def extract_hydration(page):
+    m = re.search(r'__staticRouterHydrationData\s*=\s*JSON\.parse\(("(?:[^"\\]|\\.)*")\)', page)
+    if not m:
+        raise RuntimeError("no hydration data (page layout changed?)")
+    return json.loads(json.loads(m.group(1)))
 
 
 # --------------------------------------------------------------------------- fetchers
 def fetch_simplify(src):
     return parse_simplify(http_json(src["url"], timeout=90), src)
+
+
+def fetch_markdown(src):
+    return parse_markdown(http_text(src["url"], timeout=60, accept="text/plain"), src)
 
 
 def fetch_greenhouse(src):
@@ -239,41 +509,179 @@ def fetch_microsoft(src):
     return jobs
 
 
+def workday_area_facets(facets, loc_ok):
+    """Find Workday location facet values that are in the Seattle area -> {facetParameter: [ids]}."""
+    found = {}
+
+    def walk(values, param):
+        for v in values or []:
+            if v.get("values"):
+                walk(v["values"], v.get("facetParameter") or param)
+            elif v.get("id") and loc_ok(v.get("descriptor", "")):
+                found.setdefault(param, []).append(v["id"])
+
+    for f in facets or []:
+        if re.search(r"location", f.get("facetParameter", ""), re.I):
+            walk(f.get("values"), f.get("facetParameter"))
+    return found
+
+
 def fetch_workday(src):
     jobs = []
     url = f"{src['base'].rstrip('/')}/wday/cxs/{src['tenant']}/{src['site']}/jobs"
-    # NOTE: the public job URL differs from the API URL; parse_workday builds it from base+site.
+    loc_ok = src["_filters"].loc_ok if src.get("_filters") else Filters({}).loc_ok
     for q in src.get("queries", ["software"]):
-        for page in range(src.get("max_pages", 2)):
-            data = http_json(url, "POST", {"appliedFacets": {}, "limit": 20, "offset": page * 20,
-                                           "searchText": q})
-            got = parse_workday(data, src)
+        first = http_json(url, "POST", {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q})
+        has_loc_facet = any(re.search(r"location", f.get("facetParameter", ""), re.I)
+                            for f in first.get("facets") or [])
+        facets = workday_area_facets(first.get("facets"), loc_ok) if src.get("location_facets", True) else {}
+        if has_loc_facet and src.get("location_facets", True) and not facets:
+            continue  # this board has no Seattle-area jobs for this query right now
+        if not facets:  # board without location facets: old behaviour, filter on locationsText only
+            jobs += parse_workday(first, src)
+            pages, body, label = range(1, src.get("max_pages", 2)), {"appliedFacets": {}}, None
+        else:
+            pages, body, label = range(src.get("max_pages", 5)), {"appliedFacets": facets}, "Seattle-area WA"
+        for page in pages:
+            data = http_json(url, "POST", {**body, "limit": 20, "offset": page * 20, "searchText": q})
+            got = parse_workday(data, src, label)
             jobs += got
             if len(got) < 20:
                 break
     return jobs
 
 
-FETCHERS = {"simplify": fetch_simplify, "greenhouse": fetch_greenhouse, "lever": fetch_lever,
-            "ashby": fetch_ashby, "amazon": fetch_amazon, "microsoft": fetch_microsoft,
-            "workday": fetch_workday}
+def fetch_google(src):
+    jobs = []
+    for q in src.get("queries", [""]):
+        params = [("location", l) for l in src.get("locations", ["Seattle, WA, USA", "Kirkland, WA, USA"])]
+        params += [("target_level", t) for t in src.get("target_levels", ["EARLY"])]
+        params += [("sort_by", "date")] + ([("q", q)] if q else [])
+        for page in range(1, src.get("max_pages", 3) + 1):
+            qs = urllib.parse.urlencode(params + [("page", page)])
+            d = extract_af_data(http_html("https://www.google.com/about/careers/applications/jobs/results?" + qs))
+            got = parse_google(d, src)
+            jobs += got
+            total = d[2] if len(d) > 2 and isinstance(d[2], int) else 0
+            if not got or page * max(len(got), 20) >= total:
+                break
+    return jobs
 
 
-def normalize_sources(cfg):
+def fetch_apple(src):
+    jobs = []
+    for q in src.get("queries", ["software", "engineer"]):
+        for loc in src.get("locations", ["seattle-SEA"]):
+            for page in range(1, src.get("max_pages", 2) + 1):
+                qs = urllib.parse.urlencode({"location": loc, "sort": "newest", "search": q, "page": page})
+                s = extract_hydration(http_html("https://jobs.apple.com/en-us/search?" + qs))
+                got = parse_apple((s.get("loaderData") or {}).get("search") or {}, src)
+                jobs += got
+                if len(got) < 20:
+                    break
+    return jobs
+
+
+def fetch_tiktok(src):
+    jobs = []
+    for q in src.get("queries", [""]):
+        for offset in range(0, src.get("max_results", 600), 100):
+            data = http_json("https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts", "POST",
+                             {"keyword": q, "limit": 100, "offset": offset,
+                              "location_code_list": src.get("location_codes", ["CT_157"])},
+                             {"website-path": src.get("website_path", "tiktok")})
+            got = parse_tiktok(data, src)
+            jobs += got
+            if len(got) < 100 or offset + 100 >= ((data.get("data") or {}).get("count") or 0):
+                break
+    return jobs
+
+
+def fetch_oracle(src):
+    jobs = []
+    for q in src.get("queries", ["software"]):
+        finder = (f"findReqs;siteNumber={src['site']},keyword={q},sortBy=POSTING_DATES_DESC,"
+                  f"limit={src.get('limit', 50)}")
+        url = (f"{src['base'].rstrip('/')}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?"
+               f"onlyData=true&expand=requisitionList.secondaryLocations&finder={urllib.parse.quote(finder, safe='=;,')}")
+        jobs += parse_oracle(http_json(url), src)
+    return jobs
+
+
+def fetch_smartrecruiters(src):
+    jobs = []
+    for city in src.get("cities", ["Seattle", "Bellevue", "Redmond", "Kirkland"]):
+        qs = urllib.parse.urlencode({"city": city, "limit": 100})
+        jobs += parse_smartrecruiters(http_json(
+            f"https://api.smartrecruiters.com/v1/companies/{src['token']}/postings?{qs}"), src)
+    return jobs
+
+
+def fetch_neogov(src):
+    jobs = []
+    for q in src.get("queries", [""]):
+        for page in range(1, src.get("max_pages", 2) + 1):
+            qs = urllib.parse.urlencode({"agency": src["agency"], "keywords": q, "sort": "PostingDate",
+                                         "isDescendingSort": "true", "page": page})
+            got = parse_neogov(http_html("https://www.governmentjobs.com/careers/home/index?" + qs,
+                                         headers={"X-Requested-With": "XMLHttpRequest"}), src)
+            jobs += got
+            if len(got) < 10:
+                break
+    return jobs
+
+
+def fetch_usajobs(src):
+    hdr = {"Host": "data.usajobs.gov", "User-Agent": os.environ["USAJOBS_USER_AGENT"],
+           "Authorization-Key": os.environ["USAJOBS_API_KEY"]}
+    jobs = []
+    for q in src.get("queries", ["software", "computer scientist", "information technology"]):
+        qs = urllib.parse.urlencode({"Keyword": q, "LocationName": src.get("location", "Seattle, Washington"),
+                                     "Radius": src.get("radius", 35), "ResultsPerPage": 100,
+                                     "SortField": "opendate", "SortDirection": "desc", "DatePosted": 30})
+        jobs += parse_usajobs(http_json("https://data.usajobs.gov/api/search?" + qs, headers=hdr), src)
+    return jobs
+
+
+FETCHERS = {"simplify": fetch_simplify, "markdown": fetch_markdown, "greenhouse": fetch_greenhouse,
+            "lever": fetch_lever, "ashby": fetch_ashby, "amazon": fetch_amazon, "microsoft": fetch_microsoft,
+            "workday": fetch_workday, "google": fetch_google, "apple": fetch_apple, "tiktok": fetch_tiktok,
+            "oracle": fetch_oracle, "smartrecruiters": fetch_smartrecruiters, "neogov": fetch_neogov,
+            "usajobs": fetch_usajobs}
+
+
+def normalize_sources(cfg, quiet=False):
     out = []
+    filters = Filters(cfg)
     for s in cfg.get("sources", []):
         s = dict(s)
         if s.get("enabled", True) is False:
             continue
+        missing = [e for e in s.get("requires_env", []) if not os.environ.get(e)]
+        if missing:
+            if not quiet:
+                print(f"[source skipped] {s['type']}:{s.get('name') or s.get('company')}: set {', '.join(missing)}",
+                      file=sys.stderr)
+            continue
         s.setdefault("name", s.get("company") or s["type"])
         s["name"] = f"{s['type']}:{s['name']}"
+        s["_filters"] = filters
         out.append(s)
     return out
 
 
+def source_sig(src, cfg):
+    pub = {k: v for k, v in src.items() if not k.startswith("_")}
+    blob = json.dumps([pub, cfg.get("filters", {}), FILTER_VERSION], sort_keys=True, default=str)
+    return hashlib.sha1(blob.encode()).hexdigest()[:12]
+
+
 def fetch_source(src):
+    t = time.time()
     try:
-        return src["name"], FETCHERS[src["type"]](src), None
+        jobs = FETCHERS[src["type"]](src)
+        print(f"  fetched {src['name']}: {len(jobs)} in {time.time() - t:.1f}s", file=sys.stderr)
+        return src["name"], jobs, None
     except Exception as e:  # isolate failures per source
         return src["name"], None, f"{type(e).__name__}: {e}"
 
@@ -288,8 +696,13 @@ class Filters:
         self.remote = f.get("include_remote", False)
         self.title_re = re.compile(f.get("title_regex", TITLE_RE_DEFAULT), re.I)
         self.senior_re = re.compile(f.get("exclude_title_regex", SENIOR_RE_DEFAULT), re.I)
+        self.noncs_re = re.compile(f.get("exclude_noncs_regex", NONCS_RE_DEFAULT), re.I)
         self.entry_re = re.compile(f.get("entry_regex", ENTRY_RE_DEFAULT), re.I)
+        self.strong_re = re.compile(ENTRY_STRONG_RE, re.I)
+        self.intern_re = re.compile(f.get("intern_regex", INTERN_RE_DEFAULT), re.I) \
+            if f.get("exclude_internships", True) else None
         self.extra_exclude = [re.compile(x, re.I) for x in f.get("exclude_extra", [])]
+        self._src_re = {}
 
     def loc_ok(self, loc: str) -> bool:
         text = loc.strip()
@@ -315,13 +728,41 @@ class Filters:
     def matching_locations(self, job: Job):
         return [l for l in job.locations if self.loc_ok(l)]
 
+    def display_loc(self, job: Job) -> str:
+        """Just the Seattle-area part of 'Denver, CO; San Francisco, CA; Seattle, WA' style strings."""
+        parts = []
+        for l in self.matching_locations(job):
+            bits = [b.strip() for b in re.split(r"[;|]| or ", l) if b.strip()]
+            parts += [b for b in bits if self.loc_ok(b)] or [l]
+        return "; ".join(dict.fromkeys(parts[:2]))
+
+    def _per_source(self, src, key):
+        """Optional per-source overrides of title_regex / exclude_title_regex / exclude_noncs_regex."""
+        if key not in src:
+            return None
+        ck = (key, src[key])
+        if ck not in self._src_re:
+            self._src_re[ck] = re.compile(src[key], re.I) if src[key] else None
+        return self._src_re[ck]
+
     def passes(self, job: Job, src: dict) -> bool:
         if not self.matching_locations(job):
             return False
+        if self.intern_re and self.intern_re.search(job.title):
+            return False
         if any(r.search(job.title) for r in self.extra_exclude):
             return False
-        if src.get("apply_title_filters", src["type"] != "simplify"):
-            if not self.title_re.search(job.title) or self.senior_re.search(job.title):
+        if src.get("apply_title_filters", src.get("type") not in CURATED_TYPES):
+            title_re = self._per_source(src, "title_regex") or self.title_re
+            senior_re = self._per_source(src, "exclude_title_regex") if "exclude_title_regex" in src \
+                else self.senior_re
+            noncs_re = self._per_source(src, "exclude_noncs_regex") if "exclude_noncs_regex" in src \
+                else self.noncs_re
+            if not title_re.search(job.title):
+                return False
+            if noncs_re and noncs_re.search(job.title):
+                return False
+            if senior_re and senior_re.search(job.title) and not self.strong_re.search(job.title):
                 return False
             if src.get("entry_only") and not self.is_entry(job):
                 return False
@@ -340,7 +781,7 @@ def load_state(path: Path):
             return s
         except json.JSONDecodeError:
             print(f"warning: {path} unreadable, starting fresh", file=sys.stderr)
-    return {"version": 1, "jobs": {}, "seeded": [], "sources": {}}
+    return {"version": 2, "jobs": {}, "seeded": [], "sources": {}}
 
 
 def save_state(path: Path, state):
@@ -390,13 +831,20 @@ class Notifier:
                 print(f"warning: discord send failed: {e}", file=sys.stderr)
 
 
+def age_text(posted, now):
+    if not posted:
+        return ""
+    h = max(0, (now - posted) / 3600)
+    return "posted just now" if h < 1 else f"posted {h:.0f}h ago" if h < 48 else f"posted {h / 24:.0f}d ago"
+
+
 # --------------------------------------------------------------------------- core
 def process(cfg, state, results, filters, notifier, now, srcs_by_name):
-    """Diff fetched results against state. Returns (pending_notifications, open_rows, summary)."""
+    """Diff fetched results against state. Returns (pending_notifications, open_rows, seeded, fail_alerts)."""
     jobs = state["jobs"]
     ct_index = {}
     for k, r in jobs.items():
-        ct_index.setdefault(r["ct"], r["source"])
+        ct_index.setdefault(make_ct(r["company"], r["title"]), r["source"])
     pending, open_rows = [], []
     seeded_counts, fail_alerts = {}, []
     notify_cfg = cfg.get("notify", {})
@@ -417,15 +865,18 @@ def process(cfg, state, results, filters, notifier, now, srcs_by_name):
                     open_rows.append(r)
             continue
         st["fail"], st["alerted"] = 0, False
-        first_time = name not in state["seeded"]
+        sig = source_sig(src, cfg)
+        # A new source, or one whose settings/filters changed, is seeded silently: everything it
+        # returns right now is recorded as already-open, so you aren't flooded with old jobs.
+        first_time = name not in state["seeded"] or st.get("sig") != sig
         max_age = src.get("max_age_days", cfg.get("filters", {}).get("max_age_days", 14)) * 86400
         matched = [j for j in fetched if filters.passes(j, src)]
         for j in matched:
-            k1, k2 = j.k_url(), j.k_ct()
             if not j.url:
                 continue
+            k1, k2 = j.k_url(), j.k_ct()
             entry = filters.is_entry(j)
-            loc = "; ".join(filters.matching_locations(j)[:2])
+            loc = filters.display_loc(j)
             known = jobs.get(k1)
             if known:
                 if now - known["last_seen"] > 86400:
@@ -445,8 +896,10 @@ def process(cfg, state, results, filters, notifier, now, srcs_by_name):
             elif not duplicate and not too_old:
                 pending.append(rec)
         if first_time:
-            state["seeded"].append(name)
+            if name not in state["seeded"]:
+                state["seeded"].append(name)
             seeded_counts.setdefault(name, 0)
+        st["sig"] = sig
 
     # prune stale records (60 days unseen)
     for k in [k for k, r in jobs.items() if now - r["last_seen"] > 60 * 86400]:
@@ -454,14 +907,17 @@ def process(cfg, state, results, filters, notifier, now, srcs_by_name):
     return pending, open_rows, seeded_counts, fail_alerts
 
 
-def send_notifications(cfg, notifier, pending, seeded_counts, fail_alerts):
+def send_notifications(cfg, notifier, pending, seeded_counts, fail_alerts, now=None):
+    now = now or time.time()
     cap = cfg.get("notify", {}).get("max_per_run", 15)
+    other_prio = cfg.get("notify", {}).get("non_entry_priority", 3)
     pending.sort(key=lambda r: (not r["entry"], -(r.get("posted") or r["first_seen"])))
     for r in pending[:cap]:
         star = "🎓 " if r["entry"] else ""
-        notifier.send(f"{star}{r['company']}: {r['title']}",
-                      f"{r['loc']}  ·  via {r['source'].split(':')[0]}", r["url"],
-                      priority=4 if r["entry"] else 3, tags=["mortar_board" if r["entry"] else "briefcase"])
+        extra = "  ·  ".join(x for x in (r["loc"], age_text(r.get("posted"), now),
+                                          "via " + r["source"].split(":")[0]) if x)
+        notifier.send(f"{star}{r['company']}: {r['title']}", extra, r["url"],
+                      priority=4 if r["entry"] else other_prio, tags=["mortar_board" if r["entry"] else "briefcase"])
     if len(pending) > cap:
         notifier.send(f"+{len(pending) - cap} more new jobs", "See OPEN_JOBS.md in your repo for the full list.",
                       priority=3, tags=["inbox_tray"])
@@ -469,7 +925,7 @@ def send_notifications(cfg, notifier, pending, seeded_counts, fail_alerts):
     if seeded_counts:
         notifier.send("jobwatch is live",
                       f"Tracking {total_seeded} currently-open matching roles from "
-                      f"{len(seeded_counts)} new source(s). You'll be alerted only for new ones. "
+                      f"{len(seeded_counts)} new or changed source(s). You'll be alerted only for new ones. "
                       "Open roles are listed in OPEN_JOBS.md.", priority=2, tags=["white_check_mark"])
     for name, err in fail_alerts:
         notifier.send(f"jobwatch source failing: {name}", err[:200], priority=3, tags=["warning"])
@@ -480,19 +936,20 @@ def write_open_jobs(path: Path, rows):
     for r in rows:
         if r["url"] not in seen:
             seen.add(r["url"]); uniq.append(r)
-    uniq.sort(key=lambda r: (not r["entry"], -r["first_seen"]))
+    uniq.sort(key=lambda r: (not r["entry"], -(r.get("posted") or r["first_seen"])))
     esc = lambda s: str(s).replace("|", "\\|")
     lines = ["# Open matching jobs", "",
              f"_{len(uniq)} roles. 🎓 = looks entry-level / new-grad. Newest first within each group._", "",
-             "| | Company | Title | Location | First seen (UTC) | Link |", "|---|---|---|---|---|---|"]
-    for r in uniq[:400]:
+             "| | Company | Title | Location | Posted | First seen (UTC) | Link |", "|---|---|---|---|---|---|---|"]
+    for r in uniq[:800]:
         ts = time.strftime("%Y-%m-%d", time.gmtime(r["first_seen"]))
+        posted = time.strftime("%Y-%m-%d", time.gmtime(r["posted"])) if r.get("posted") else ""
         lines.append(f"| {'🎓' if r['entry'] else ''} | {esc(r['company'])} | {esc(r['title'])} | "
-                     f"{esc(r['loc'])} | {ts} | [apply]({r['url']}) |")
-    path.write_text("\n".join(lines) + "\n")
+                     f"{esc(r['loc'])} | {posted} | {ts} | [apply]({r['url']}) |")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def fetch_all(sources, workers=6):
+def fetch_all(sources, workers=16):
     with ThreadPoolExecutor(max_workers=workers) as ex:
         return list(ex.map(fetch_source, sources))
 
@@ -506,32 +963,44 @@ def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=N
     notifier = Notifier(dry_run=dry_run)
     if not notifier.configured() and not dry_run:
         print("warning: NTFY_TOPIC / DISCORD_WEBHOOK_URL not set; alerts are only printed.", file=sys.stderr)
+    t = time.time()
     results = fetcher(sources)
     pending, open_rows, seeded, fails = process(cfg, state, results, filters, notifier, now, by_name)
-    send_notifications(cfg, notifier, pending, seeded, fails)
+    send_notifications(cfg, notifier, pending, seeded, fails, now)
     if not dry_run:
         save_state(state_path, state)
         write_open_jobs(open_path, open_rows)
     ok = sum(1 for _, _, e in results if not e)
-    print(f"done: {ok}/{len(results)} sources ok, {len(pending)} new, {sum(seeded.values())} seeded")
+    print(f"done in {time.time() - t:.0f}s: {ok}/{len(results)} sources ok, {len(pending)} new, "
+          f"{sum(seeded.values())} seeded")
     return pending
 
 
-def cmd_check(cfg):
+def select(sources, only):
+    return [s for s in sources if not only or only.lower() in s["name"].lower()]
+
+
+def cmd_check(cfg, only=None):
     filters = Filters(cfg)
-    for name, jobs, err in fetch_all(normalize_sources(cfg)):
+    sources = select(normalize_sources(cfg), only)
+    by_name = {s["name"]: s for s in sources}
+    bad = 0
+    for name, jobs, err in fetch_all(sources):
         if err:
+            bad += 1
             print(f"FAIL  {name}: {err}")
             continue
-        src = next(s for s in normalize_sources(cfg) if s["name"] == name)
-        m = [j for j in jobs if filters.passes(j, src)]
-        print(f"OK    {name}: {len(jobs)} fetched, {len(m)} match your filters")
+        m = [j for j in jobs if filters.passes(j, by_name[name])]
+        e = sum(1 for j in m if filters.is_entry(j))
+        warn = "   <- 0 fetched: check token/site" if not jobs else ""
+        print(f"OK    {name}: {len(jobs)} fetched, {len(m)} match ({e} entry-level){warn}")
+    print(f"\n{len(sources) - bad}/{len(sources)} sources OK")
 
 
-def cmd_list(cfg):
+def cmd_list(cfg, only=None):
     filters = Filters(cfg)
     rows = []
-    sources = normalize_sources(cfg)
+    sources = select(normalize_sources(cfg), only)
     by_name = {s["name"]: s for s in sources}
     for name, jobs, err in fetch_all(sources):
         if err:
@@ -540,13 +1009,17 @@ def cmd_list(cfg):
         rows += [(filters.is_entry(j), j) for j in jobs if filters.passes(j, by_name[name])]
     seen = set()
     for entry, j in sorted(rows, key=lambda x: (not x[0], -(x[1].posted or 0))):
-        if j.url in seen:
+        if j.k_url() in seen:
             continue
-        seen.add(j.url)
-        print(f"{'🎓' if entry else '  '} {j.company:22.22} {j.title:55.55} {'; '.join(filters.matching_locations(j))[:28]:28} {j.url}")
+        seen.add(j.k_url())
+        print(f"{'🎓' if entry else '  '} {j.company:22.22} {j.title:55.55} "
+              f"{filters.display_loc(j)[:28]:28} {j.url}")
 
 
 def main(argv=None):
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", default=str(HERE / "config.toml"))
     ap.add_argument("--state", default=str(HERE / "state" / "seen.json"))
@@ -554,20 +1027,26 @@ def main(argv=None):
     ap.add_argument("--loop", type=int, metavar="SECONDS")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--only", metavar="TEXT", help="with --check/--list: only sources whose name contains TEXT")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test-notify", action="store_true")
     a = ap.parse_args(argv)
-    cfg = tomllib.loads(Path(a.config).read_text())
+    cfg = tomllib.loads(Path(a.config).read_text(encoding="utf-8"))
     if a.test_notify:
         n = Notifier()
         n.send("jobwatch test", "If you can read this, notifications work.", "https://github.com", 3, ["tada"])
         return 0 if n.configured() else 1
     if a.check:
-        cmd_check(cfg); return 0
+        cmd_check(cfg, a.only); return 0
     if a.list:
-        cmd_list(cfg); return 0
+        cmd_list(cfg, a.only); return 0
     while True:
-        run_once(cfg, Path(a.state), Path(a.open_jobs), a.dry_run)
+        try:
+            run_once(cfg, Path(a.state), Path(a.open_jobs), a.dry_run)
+        except Exception as e:  # keep a local --loop alive through transient errors
+            if not a.loop:
+                raise
+            print(f"run failed: {e}", file=sys.stderr)
         if not a.loop:
             return 0
         time.sleep(a.loop)

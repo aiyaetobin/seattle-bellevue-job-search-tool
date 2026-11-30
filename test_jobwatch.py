@@ -93,6 +93,112 @@ class Parsers(unittest.TestCase):
         self.assertEqual(jw.canonical_url("https://A.com/p/?utm=1#f"), "a.com/p")
 
 
+class NewTitles(unittest.TestCase):
+    def setUp(self):
+        self.f = jw.Filters(CFG)
+        self.mk = lambda t: jw.Job("s", "C", t, ["Seattle, WA"], "u")
+
+    def test_new_grad_overrides_level_words(self):
+        gh = {"type": "greenhouse"}
+        self.assertTrue(self.f.passes(self.mk("Software Engineer II, Early Career"), gh))
+        self.assertTrue(self.f.passes(self.mk("New Graduate Engineer, Software - '26/'27 (Starlink)"), gh))
+        for t in ["Engineer 3, Sensor - SSP", "Software Engineering SMTS", "Mgr, Software Development",
+                  "Battery Test Engineer", "Mechanical Engineer", "Data Annotation Specialist",
+                  "Software Engineer III, Payments", "Supervisor, Quality Assurance"]:
+            self.assertFalse(self.f.passes(self.mk(t), gh), t)
+
+    def test_internships_dropped_everywhere(self):
+        for src in ({"type": "greenhouse"}, {"type": "simplify"}, {"type": "markdown"}):
+            self.assertFalse(self.f.passes(self.mk("Software Engineer Intern"), src))
+            self.assertFalse(self.f.passes(self.mk("Software Engineering Internship - Summer 2027"), src))
+        self.assertTrue(self.f.passes(self.mk("Software Engineer, Internal Tools"), {"type": "greenhouse"}))
+
+    def test_per_source_title_regex(self):
+        gov = {"type": "neogov", "title_regex": r"\bit\b|information technology"}
+        self.assertTrue(self.f.passes(self.mk("IT Specialist 1"), gov))
+        self.assertFalse(self.f.passes(self.mk("Correctional Officer 1"), gov))
+
+    def test_display_loc(self):
+        j = jw.Job("s", "C", "SWE", ["Denver, CO; San Francisco, CA; Seattle, WA"], "u")
+        self.assertEqual(self.f.display_loc(j), "Seattle, WA")
+
+    def test_ct_key_is_loose(self):
+        self.assertEqual(jw.make_ct("The Boeing Company", "Software Engineer - 2027 Start"),
+                         jw.make_ct("Boeing", "Software Engineer (2027)"))
+
+
+class NewParsers(unittest.TestCase):
+    def test_google(self):
+        page = ("x AF_initDataCallback({key: 'ds:1', hash: '2', data:[[[\"123\",\"Software Engineer II, Early Career\","
+                "\"u\",null,null,null,null,\"Google\",\"en\",[[\"Kirkland, WA, USA\"]],null,null,[1795083036,0]]],"
+                "null,1,20], sideChannel: {}});")
+        j = jw.parse_google(jw.extract_af_data(page), {"name": "g"})[0]
+        self.assertEqual((j.title, j.locations, j.posted, j.entry), ("Software Engineer II, Early Career",
+                                                                     ["Kirkland, WA, USA"], 1795083036, True))
+        self.assertTrue(j.url.endswith("/jobs/results/123"))
+
+    def test_apple(self):
+        s = {"searchResults": [{"positionId": "200695965", "transformedPostingTitle": "engineer-evolve",
+                                "postingTitle": "Engineer, Evolve", "postingDate": "Nov 20, 2026",
+                                "locations": [{"name": "Seattle"}]}]}
+        page = "__staticRouterHydrationData = JSON.parse(" + json.dumps(json.dumps({"loaderData": {"search": s}})) + ");"
+        j = jw.parse_apple(jw.extract_hydration(page)["loaderData"]["search"], {"name": "a"})[0]
+        self.assertEqual(j.url, "https://jobs.apple.com/en-us/details/200695965/engineer-evolve")
+        self.assertEqual(j.locations, ["Seattle"]); self.assertIsNotNone(j.posted)
+
+    def test_tiktok(self):
+        d = {"data": {"count": 1, "job_post_list": [{"id": "77", "title": "Backend SWE Graduate - 2027 Start",
+             "recruit_type": {"en_name": "Graduate"},
+             "city_info": {"en_name": "Seattle", "parent": {"en_name": "Washington", "parent": {"en_name": "USA"}}}}]}}
+        j = jw.parse_tiktok(d, {"name": "t"})[0]
+        self.assertEqual((j.locations, j.url, j.entry), (["Seattle, Washington"], "https://lifeattiktok.com/search/77", True))
+
+    def test_workday_facets_and_vague_locations(self):
+        f = jw.Filters({})
+        facets = [{"facetParameter": "locationMainGroup", "values": [{"facetParameter": "locations", "values": [
+            {"descriptor": "USA - Seattle, WA", "id": "s1"}, {"descriptor": "GBR - Bristol", "id": "b1"},
+            {"descriptor": "USA - Kent, OH", "id": "k1"}]}]}, {"facetParameter": "timeType", "values": []}]
+        self.assertEqual(jw.workday_area_facets(facets, f.loc_ok), {"locations": ["s1"]})
+        src = {"name": "n", "company": "B", "base": "https://b.wd1.myworkdayjobs.com", "site": "X"}
+        j = jw.parse_workday({"jobPostings": [{"title": "SWE", "externalPath": "/job/x", "locationsText": "2 Locations",
+                                               "postedOn": "Posted 3 Days Ago"}]}, src, "Seattle-area WA", now=1e9)[0]
+        self.assertTrue(f.loc_ok(j.locations[0])); self.assertEqual(j.posted, 1e9 - 3 * 86400)
+        j = jw.parse_workday({"jobPostings": [{"title": "SWE", "externalPath": "/job/x", "locationsText": "2 Locations"}]},
+                             src)[0]
+        self.assertFalse(f.loc_ok(j.locations[0]))  # without a facet a vague location is still skipped
+
+    def test_markdown_tables(self):
+        md = "\n".join([
+            "| Company | Position | Location | Salary | Posting | Age |", "|---|---|---|---|---|---|",
+            '| <a href="https://amazon.com"><strong>Amazon</strong></a> | SDE - VirtSat | Redmond, WA | $1 | '
+            '<a href="https://www.amazon.jobs/jobs/10612974/apply"><img src="https://i.imgur.com/x.png"></a> | 8d |',
+            "", "| Company | Job Title | Location | Work Model | Date Posted |", "| ----- | --- | --- | --- | --- |",
+            "| **[TikTok](https://www.tiktok.com)** | **[SWE Graduate](https://jobright.ai/jobs/info/1)** | Seattle, WA | On Site | Nov 29 |",
+            "| ↳ | **[SDE, Platform](https://jobright.ai/jobs/info/2)** | Bellevue, WA</br>Austin, TX | On Site | Nov 28 |",
+            "| **[Old](https://o.com)** | **[Closed role](https://o.com/j)** | Seattle, WA | 🔒 | Nov 1 |"])
+        out = jw.parse_markdown(md, {"name": "m"}, now=1e9)
+        self.assertEqual([(j.company, j.title) for j in out],
+                         [("Amazon", "SDE - VirtSat"), ("TikTok", "SWE Graduate"), ("TikTok", "SDE, Platform")])
+        self.assertEqual(out[0].url, "https://www.amazon.jobs/jobs/10612974/apply")
+        self.assertEqual(out[0].posted, 1e9 - 8 * 86400)
+        self.assertEqual(out[2].locations, ["Bellevue, WA", "Austin, TX"])
+
+    def test_neogov(self):
+        page = ('<li class="list-item" data-job-id="5521070"><h3><a class="item-details-link" '
+                'href="/careers/kingcounty/jobs/5521070/it-app-dev">IT Application Developer &amp; Analyst</a></h3>'
+                '<ul class="list-meta">\n<li>Seattle, WA</li><li>$40 Hourly</li></ul></li>')
+        j = jw.parse_neogov(page, {"name": "n", "company": "King County"})[0]
+        self.assertEqual((j.title, j.locations), ("IT Application Developer & Analyst", ["Seattle, WA"]))
+        self.assertEqual(j.url, "https://www.governmentjobs.com/careers/kingcounty/jobs/5521070/it-app-dev")
+
+    def test_greenhouse_posted_and_url_dedupe(self):
+        d = {"jobs": [{"title": "SWE", "location": {"name": "Seattle"}, "absolute_url": "https://x/1",
+                       "first_published": "2026-07-21T19:49:28-04:00"}]}
+        self.assertIsNotNone(jw.parse_greenhouse(d, {"name": "n", "company": "S"})[0].posted)
+        self.assertEqual(jw.canonical_url("https://boards.greenhouse.io/spacex/jobs/8565155002"),
+                         jw.canonical_url("https://job-boards.greenhouse.io/spacex/jobs/8565155002?gh_jid=1"))
+
+
 class Flow(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -184,6 +290,17 @@ class Flow(unittest.TestCase):
         self.assertEqual(md.count("[apply]"), 20)
         st = json.loads((self.tmp / "s.json").read_text())
         self.assertEqual(len(st["jobs"]), 20)
+
+    def test_changed_source_reseeds_silently(self):
+        a = self.J("simplify:newgrad", "SWE", ["Seattle, WA"], "https://c/1")
+        self.run_with([("simplify:newgrad", [a], None)])
+        cfg2 = json.loads(json.dumps(CFG)); cfg2["sources"][0]["categories"] = ["Software", "Quant"]
+        n = self.J("simplify:newgrad", "Newly visible", ["Seattle, WA"], "https://c/2", "Beta")
+        self.run_with([("simplify:newgrad", [a, n], None)], cfg=cfg2)
+        self.assertEqual([t for t, *_ in self.sent], ["jobwatch is live"])  # no flood after a config edit
+        m = self.J("simplify:newgrad", "Really new", ["Seattle, WA"], "https://c/3", "Gamma")
+        self.run_with([("simplify:newgrad", [a, n, m], None)], cfg=cfg2)
+        self.assertEqual(len(self.sent), 1); self.assertIn("Really new", self.sent[0][0])
 
     def test_state_corruption_recovers(self):
         (self.tmp / "s.json").write_text("{not json")

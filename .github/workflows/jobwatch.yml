@@ -2,7 +2,7 @@ name: jobwatch
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # every 10 minutes (GitHub may delay runs by several minutes)
+    - cron: "*/5 * * * *"    # every 5 minutes, GitHub's minimum (GitHub may delay runs by several minutes)
   workflow_dispatch:          # lets you run it manually from the Actions tab
 
 concurrency:
@@ -15,7 +15,7 @@ permissions:
 jobs:
   poll:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
 
@@ -27,6 +27,8 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}          # optional, see config.toml
+          USAJOBS_USER_AGENT: ${{ secrets.USAJOBS_USER_AGENT }}
         run: python jobwatch.py
 
       - name: Save state
