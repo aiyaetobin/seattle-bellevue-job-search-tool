@@ -7236,6 +7236,18 @@
    "title": "Software Engineer, ML Infrastructure (MDX)",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8283735"
   },
+  "greenhouse.io/job/8301253": {
+   "company": "Stripe",
+   "ct": "stripe|backend api engineer radar",
+   "entry": false,
+   "first_seen": 1796066414,
+   "last_seen": 1796066414,
+   "loc": "San Francisco, Seattle",
+   "posted": 1792437339.0,
+   "source": "greenhouse:Stripe",
+   "title": "Backend / API Engineer, Radar",
+   "url": "https://stripe.com/jobs/search?gh_jid=8301253"
+  },
   "greenhouse.io/job/8304878": {
    "company": "DoorDash",
    "ct": "doordash|software engineer reliability platform",
@@ -17678,7 +17690,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
