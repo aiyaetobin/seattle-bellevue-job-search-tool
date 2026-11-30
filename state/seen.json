@@ -1572,6 +1572,18 @@
    "title": "Data Engineer - Flex Analytics",
    "url": "https://www.amazon.jobs/jobs/10612772/apply"
   },
+  "amazon.jobs/job/10612814": {
+   "company": "Amazon",
+   "ct": "amazon|network development engineer aws adc networking",
+   "entry": false,
+   "first_seen": 1796058310,
+   "last_seen": 1796058310,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "posted": 1795996800.0,
+   "source": "amazon:seattle-area",
+   "title": "Network Development Engineer, AWS ADC Networking",
+   "url": "https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking"
+  },
   "amazon.jobs/job/10612828": {
    "company": "Amazon",
    "ct": "amazon|software development engineer ii, security automation",
@@ -17618,7 +17630,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
@@ -17653,7 +17665,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "91f784677a50"
   },
   "greenhouse:Anthropic": {
