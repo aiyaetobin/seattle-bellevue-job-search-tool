@@ -576,6 +576,18 @@
    "title": "Software Developer Engineer - Product Knowledge Store",
    "url": "https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store"
   },
+  "amazon.jobs/job/10591156": {
+   "company": "Amazon.com",
+   "ct": "amazon com|application security engineer asset",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793163600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Application Security Engineer, ASSET",
+   "url": "https://www.amazon.jobs/jobs/10591156/application-security-engineer-asset?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10591354": {
    "company": "Amazon",
    "ct": "amazon|system development engineer, controls development experience",
@@ -3096,6 +3108,18 @@
    "title": "Cloud & Customer Solutions Engineer -...",
    "url": "https://careers-amd.icims.com/jobs/91074/login?utm_source=aprameyak"
   },
+  "careers.amd.com/jobs/94505/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f": {
+   "company": "AMD",
+   "ct": "amd|software development engineer ai workload optimization",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793163600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer - AI Workload Optimization",
+   "url": "https://careers.amd.com/jobs/94505/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+  },
   "careers.dat.com/jobs/6091895004": {
    "company": "DAT Freight & Analytics",
    "ct": "dat freight analytics|software engineer 1",
@@ -3119,6 +3143,18 @@
    "source": "jibe:DocuSign",
    "title": "Cloud Ops Engineer",
    "url": "https://careers.docusign.com/jobs/30602"
+  },
+  "careers.t-mobile.com/embedded-software-engineer-broadband-cpe/job/A8C4C0B4771F37B0D2E280962F98F9BF": {
+   "company": "T-Mobile",
+   "ct": "t mobile|embedded software engineer broadband cpe",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793209020.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Embedded Software Engineer - Broadband CPE",
+   "url": "https://careers.t-mobile.com/embedded-software-engineer-broadband-cpe/job/A8C4C0B4771F37B0D2E280962F98F9BF"
   },
   "careers.tiktokusds.com/usds/position/7692944776280443141/detail": {
    "company": "TikTok USDS JV",
@@ -5124,6 +5160,18 @@
    "title": "Transportation Engineer (LTE)",
    "url": "https://www.governmentjobs.com/careers/bellevuewa/jobs/5558253/transportation-engineer-lte"
   },
+  "governmentjobs.com/careers/kingcounty/jobs/5528922/quality-assurance-engineer": {
+   "company": "King County, WA",
+   "ct": "king county wa|quality assurance engineer",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793163600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Quality Assurance Engineer",
+   "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5528922/quality-assurance-engineer"
+  },
   "greenhouse.io/job/4017331008": {
    "company": "Anthropic",
    "ct": "anthropic|research engineer knowledge team",
@@ -5255,6 +5303,18 @@
    "source": "greenhouse:Nintendo of America",
    "title": "CONTRACT - Gameplay Software Engineer ",
    "url": "https://careers.nintendo.com/?gh_jid=4341082009"
+  },
+  "greenhouse.io/job/4372950009": {
+   "company": "Nintendo of America",
+   "ct": "nintendo of america|devops engineer",
+   "entry": false,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Redmond, WA",
+   "posted": 1788546055.0,
+   "source": "greenhouse:Nintendo of America",
+   "title": "DevOps Engineer",
+   "url": "https://careers.nintendo.com/?gh_jid=4372950009"
   },
   "greenhouse.io/job/4470870009": {
    "company": "Nuance Labs",
@@ -14736,6 +14796,18 @@
    "title": "Machine Learning Engineer Graduate - Global E-commerce Recommendation/Search - 2026 Start (PhD)",
    "url": "https://www.linkedin.com/jobs/view/4299905975/"
   },
+  "linkedin.com/jobs/view/4356632296": {
+   "company": "iSoftStone",
+   "ct": "isoftstone|it support engineer",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793200020.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "IT Support Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4356632296/"
+  },
   "linkedin.com/jobs/view/4434210024": {
    "company": "Sinclair Inc.",
    "ct": "sinclair|contract associate engineer software development",
@@ -14747,6 +14819,18 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Contract Associate Engineer, Software Development",
    "url": "https://www.linkedin.com/jobs/view/4434210024/"
+  },
+  "linkedin.com/jobs/view/4457609522": {
+   "company": "Tata Consultancy Services",
+   "ct": "tata consultancy services|azure fabric data engineer",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793190960.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Azure Fabric Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4457609522/"
   },
   "linkedin.com/jobs/view/4458268407": {
    "company": "Amazon Web Services (AWS)",
@@ -14807,6 +14891,66 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Software Development Engineer, Leo Commerce Data Platform",
    "url": "https://www.linkedin.com/jobs/view/4465583627/"
+  },
+  "linkedin.com/jobs/view/4467401654": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer inventory genealogy",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793197740.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Inventory Genealogy",
+   "url": "https://www.linkedin.com/jobs/view/4467401654/"
+  },
+  "linkedin.com/jobs/view/4467407590": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|software dev engineer aws cx cloudscape",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793195280.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Dev Engineer, AWS CX - Cloudscape",
+   "url": "https://www.linkedin.com/jobs/view/4467407590/"
+  },
+  "linkedin.com/jobs/view/4467413522": {
+   "company": "Amazon",
+   "ct": "amazon|system development engineer secure endpoint connectivity cs security",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793195640.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "System Development Engineer, Secure Endpoint Connectivity, CS Security",
+   "url": "https://www.linkedin.com/jobs/view/4467413522/"
+  },
+  "linkedin.com/jobs/view/4467420163": {
+   "company": "Mott MacDonald",
+   "ct": "mott macdonald|graduate rail systems engineer",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793192295.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Graduate Rail Systems Engineer - 2027",
+   "url": "https://www.linkedin.com/jobs/view/4467420163/"
+  },
+  "linkedin.com/jobs/view/4467439217": {
+   "company": "PACCAR",
+   "ct": "paccar|electronic architecture engineer",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793205720.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Electronic Architecture Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4467439217/"
   },
   "linkedin.com/jobs/view/4467721514": {
    "company": "Amazon",
@@ -15024,6 +15168,54 @@
    "title": "Software Development Engineer, Fees Tech",
    "url": "https://www.linkedin.com/jobs/view/4476353361/"
   },
+  "linkedin.com/jobs/view/4476355097": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer platform engineering and services aft labor insights",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793197440.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Platform Engineering and Services (AFT Labor Insights)",
+   "url": "https://www.linkedin.com/jobs/view/4476355097/"
+  },
+  "linkedin.com/jobs/view/4476501884": {
+   "company": "Amazon",
+   "ct": "amazon|system dev engineer power amazon leo",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Redmond, WA",
+   "posted": 1793200920.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "System Dev Engineer - Power , Amazon Leo",
+   "url": "https://www.linkedin.com/jobs/view/4476501884/"
+  },
+  "linkedin.com/jobs/view/4476513286": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer piezo",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793209200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Piezo",
+   "url": "https://www.linkedin.com/jobs/view/4476513286/"
+  },
+  "linkedin.com/jobs/view/4476714428": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|software development engineer amazon dynamodb",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793197525.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon DynamoDB",
+   "url": "https://www.linkedin.com/jobs/view/4476714428/"
+  },
   "linkedin.com/jobs/view/4476792577": {
    "company": "Amazon",
    "ct": "amazon|applied scientist llm buy for me",
@@ -15084,6 +15276,42 @@
    "title": "Research Scientist / Engineer \u2013 Performance Optimization",
    "url": "https://www.linkedin.com/jobs/view/4476972332/"
   },
+  "linkedin.com/jobs/view/4481790060": {
+   "company": "Covetus",
+   "ct": "covetus|sap data quality analyst",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793200680.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "SAP Data Quality Analyst",
+   "url": "https://www.linkedin.com/jobs/view/4481790060/"
+  },
+  "linkedin.com/jobs/view/4482536221": {
+   "company": "Robinhood",
+   "ct": "robinhood|ai operations engineer",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793204220.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI Operations Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4482536221/"
+  },
+  "linkedin.com/jobs/view/4482543365": {
+   "company": "Boeing",
+   "ct": "boeing|systems engineer requirements integration verification",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Tukwila, WA",
+   "posted": 1793208540.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Systems Engineer \u2013 Requirements, Integration & Verification",
+   "url": "https://www.linkedin.com/jobs/view/4482543365/"
+  },
   "linkedin.com/jobs/view/4483436538": {
    "company": "Amazon Science",
    "ct": "amazon science|applied scientist north america sort centers amazon transportation services north america sort centers amazon transportation services",
@@ -15108,6 +15336,54 @@
    "title": "Technical Support Engineer",
    "url": "https://www.linkedin.com/jobs/view/4483671711/"
   },
+  "linkedin.com/jobs/view/4483878509": {
+   "company": "Sophus IT Solutions",
+   "ct": "sophus it solutions|site reliability engineer",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793195160.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Site Reliability Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4483878509/"
+  },
+  "linkedin.com/jobs/view/4484104488": {
+   "company": "US Tech Solutions",
+   "ct": "us tech solutions|genai conversational ai assistant designer content strategist 26 27364",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793208480.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "GenAI / Conversational AI Assistant Designer & Content Strategist - #26-27364",
+   "url": "https://www.linkedin.com/jobs/view/4484104488/"
+  },
+  "linkedin.com/jobs/view/4484487232": {
+   "company": "Annapurna Labs",
+   "ct": "annapurna labs|applied scientist neuron arg",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793200222.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Neuron ARG",
+   "url": "https://www.linkedin.com/jobs/view/4484487232/"
+  },
+  "linkedin.com/jobs/view/4484488518": {
+   "company": "King County Sheriff's Office",
+   "ct": "king county sheriff s office|tlt sda data technical analyst ppm i",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Renton, WA",
+   "posted": 1793204040.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "TLT/SDA Data Technical Analyst (PPM I)",
+   "url": "https://www.linkedin.com/jobs/view/4484488518/"
+  },
   "linkedin.com/jobs/view/4484588380": {
    "company": "JeffreyM Consulting",
    "ct": "jeffreym consulting|forward deployed engineer",
@@ -15119,6 +15395,66 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Forward Deployed Engineer",
    "url": "https://www.linkedin.com/jobs/view/4484588380/"
+  },
+  "linkedin.com/jobs/view/4484703375": {
+   "company": "T-Mobile",
+   "ct": "t mobile|software engineer billing platform",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793208000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer- Billing Platform",
+   "url": "https://www.linkedin.com/jobs/view/4484703375/"
+  },
+  "linkedin.com/jobs/view/4484706919": {
+   "company": "BCforward",
+   "ct": "bcforward|azure devops engineer",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Redmond, WA",
+   "posted": 1793211720.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Azure DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4484706919/"
+  },
+  "linkedin.com/jobs/view/4484722098": {
+   "company": "Auger",
+   "ct": "auger|software development engineer in test",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Bellevue, WA",
+   "posted": 1793211060.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer in Test",
+   "url": "https://www.linkedin.com/jobs/view/4484722098/"
+  },
+  "linkedin.com/jobs/view/4484728376": {
+   "company": "Amazon",
+   "ct": "amazon|application security engineer asset",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Seattle, WA",
+   "posted": 1793215800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Application Security Engineer, ASSET",
+   "url": "https://www.linkedin.com/jobs/view/4484728376/"
+  },
+  "linkedin.com/jobs/view/4484735234": {
+   "company": "Amazon",
+   "ct": "amazon|embedded software engineer amazon leo satellite broadband terminals",
+   "entry": true,
+   "first_seen": 1796051711,
+   "last_seen": 1796051711,
+   "loc": "Redmond, WA",
+   "posted": 1793216460.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Embedded Software Engineer, Amazon Leo Satellite Broadband Terminals",
+   "url": "https://www.linkedin.com/jobs/view/4484735234/"
   },
   "linkedin.com/jobs/view/4484747194": {
    "company": "ExtraHop",
