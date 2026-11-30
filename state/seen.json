@@ -18034,7 +18034,7 @@
   },
   "greenhouse:xAI": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
