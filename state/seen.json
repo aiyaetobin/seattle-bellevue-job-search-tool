@@ -2160,6 +2160,18 @@
    "title": "Computer Vision Engineer \u2013 Lunar Permanence",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Computer-Vision-Engineer_R76266"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mission-Operations-Ground-Software-DevOps-Engineer---Lunar-Permanence_R74241": {
+   "company": "Blue Origin",
+   "ct": "blue origin|mission operations ground software devops engineer lunar permanence",
+   "entry": false,
+   "first_seen": 1796068815,
+   "last_seen": 1796068815,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "posted": 1796068821.5240257,
+   "source": "workday:Blue Origin",
+   "title": "Mission Operations Ground Software DevOps Engineer - Lunar Permanence",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mission-Operations-Ground-Software-DevOps-Engineer---Lunar-Permanence_R74241"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Reliability-Engineer--Spacecraft_R75634": {
    "company": "Blue Origin",
    "ct": "blue origin|reliability engineer spacecraft",
@@ -17726,7 +17738,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
