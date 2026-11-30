@@ -3228,6 +3228,18 @@
    "title": "Leader, Software Engineering",
    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018"
   },
+  "cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Leader--Software-Engineering--Remote-_2030224": {
+   "company": "Cisco",
+   "ct": "cisco|leader software engineering",
+   "entry": false,
+   "first_seen": 1796056519,
+   "last_seen": 1796056519,
+   "loc": "Seattle, Washington, US",
+   "posted": 1796056528.0868409,
+   "source": "workday:Cisco",
+   "title": "Leader, Software Engineering (Remote)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Leader--Software-Engineering--Remote-_2030224"
+  },
   "cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041": {
    "company": "Cisco",
    "ct": "cisco|software engineer backend webex signaling",
@@ -9347,6 +9359,18 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer Graduate (E-Commerce) - 2027 Start",
    "url": "https://jobright.ai/jobs/info/6a798c5bb17cba5690362eeb?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6a7f484fe2030208f276cd13": {
+   "company": "SpaceX",
+   "ct": "spacex|new graduate engineer software 26 27 starlink",
+   "entry": true,
+   "first_seen": 1796056519,
+   "last_seen": 1796056519,
+   "loc": "Redmond, WA, United States",
+   "posted": 1795996800.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
+   "url": "https://jobright.ai/jobs/info/6a7f484fe2030208f276cd13?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6a83c45e9b859b2277670aa4": {
    "company": "TikTok",
@@ -17184,6 +17208,18 @@
    "title": "Research Scientist, Robotics Research - PhD New College Grad 2026",
    "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-jobs-2027": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1796056519,
+   "last_seen": 1796056519,
+   "loc": "US, WA, Seattle",
+   "posted": 1795624520.2166717,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Research Scientist, Robotics Research - PhD New College Grad 2026",
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-jobs-2027"
+  },
   "zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1": {
    "company": "Zillow",
    "ct": "zillow|av engineer",
@@ -18090,27 +18126,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
