@@ -19104,7 +19104,7 @@
   },
   "oracle:Oracle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "cc619fce64d2"
   },
   "rippling:Golden Analytics": {
