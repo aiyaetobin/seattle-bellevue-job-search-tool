@@ -35,7 +35,7 @@ HERE = Path(__file__).resolve().parent
 UA = "jobwatch/2.0 (personal job alert script)"
 # Bump when filtering logic changes in a way that would make old jobs look new: every source is then
 # re-seeded silently once instead of flooding you with alerts for jobs that were already open.
-FILTER_VERSION = "2"
+FILTER_VERSION = "3"   # bump to re-seed every source silently (e.g. after a job-key change)
 
 ENTRY_RE_DEFAULT = (
     r"new[\s-]*(college[\s-]*)?grad|university[\s-]*grad|college[\s-]*grad|recent[\s-]*grad|\bncg\b|"
@@ -123,6 +123,9 @@ def make_ct(company: str, title: str) -> str:
     return norm_company(company) + "|" + " ".join(t.split())
 
 
+TRACKING_PARAM_RE = re.compile(r"(utm_|gh_src$|ref$|src$|source$|lever-|trk|mode$|board$|tracking|campaign|fbclid|gclid)", re.I)
+
+
 def canonical_url(url: str) -> str:
     """Normalise a posting URL so the same job from two sources compares equal."""
     try:
@@ -135,11 +138,19 @@ def canonical_url(url: str) -> str:
     if m:
         return f"amazon.jobs/job/{m.group(1)}"
     path = re.sub(r"/(apply|application)$", "", path)
-    if host.endswith("greenhouse.io"):
-        m = re.search(r"/jobs/(\d+)", path)
-        if m:
-            return f"greenhouse.io/job/{m.group(1)}"
-    return f"{host}{path}".lower()
+    query = urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+    # Greenhouse job id: in the path on greenhouse.io, or ?gh_jid= / ?token= on a company's own careers page
+    m = re.search(r"/jobs/(\d+)", path) if host.endswith("greenhouse.io") else None
+    gh = m.group(1) if m else next(
+        (v for k, v in query if k == "gh_jid" or (k == "token" and host.endswith("greenhouse.io"))), "")
+    if gh.isdigit():
+        return f"greenhouse.io/job/{gh}"
+    # Many careers pages keep the job id in the query (?id=123) or the fragment (#.../job/123), and short
+    # links are case-sensitive, so keep those parts and drop only tracking parameters.
+    keep = sorted({(k, v) for k, v in query if not TRACKING_PARAM_RE.match(k)})
+    q = "?" + urllib.parse.urlencode(keep) if keep else ""
+    frag = "#" + p.fragment if "/" in p.fragment else ""
+    return f"{host}{path}{q}{frag}"
 
 
 # --------------------------------------------------------------------------- time helpers

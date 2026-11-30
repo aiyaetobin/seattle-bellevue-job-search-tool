@@ -90,7 +90,21 @@ class Parsers(unittest.TestCase):
     def test_canonical_url(self):
         self.assertEqual(jw.canonical_url("https://www.amazon.jobs/en/jobs/3177934/slug?x=1"),
                          jw.canonical_url("https://amazon.jobs/jobs/3177934"))
-        self.assertEqual(jw.canonical_url("https://A.com/p/?utm=1#f"), "a.com/p")
+        self.assertEqual(jw.canonical_url("https://A.com/p/?utm_source=x&ref=y#f"), "a.com/p")
+
+    def test_canonical_url_keeps_job_ids(self):
+        c = jw.canonical_url
+        # ids in ?gh_jid= on a company careers page must not collapse into one key
+        self.assertNotEqual(c("https://stripe.com/jobs/search?gh_jid=5416444"),
+                            c("https://stripe.com/jobs/search?gh_jid=5601879"))
+        self.assertEqual(c("https://stripe.com/jobs/search?gh_jid=5416444"),
+                         c("https://boards.greenhouse.io/stripe/jobs/5416444"))
+        self.assertNotEqual(c("https://boards.greenhouse.io/embed/job_app?token=1"),
+                            c("https://boards.greenhouse.io/embed/job_app?token=2"))
+        self.assertNotEqual(c("https://careers.oracle.com/jobs/#en/sites/jobsearch/job/346357"),
+                            c("https://careers.oracle.com/jobs/#en/sites/jobsearch/job/347942"))
+        self.assertNotEqual(c("https://go.vansh.nyc/Ig"), c("https://go.vansh.nyc/iG"))
+        self.assertEqual(c("https://x.com/job?id=7&utm_source=a"), c("https://x.com/job?utm_campaign=b&id=7"))
 
 
 class NewTitles(unittest.TestCase):
