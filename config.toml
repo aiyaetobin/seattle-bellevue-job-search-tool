@@ -45,6 +45,7 @@ queries = ["software development engineer", "early career", "new grad", "front-e
 locations = ["Seattle, WA", "Bellevue, WA", "Redmond, WA"]
 
 [[sources]]
+enabled = false
 type = "microsoft"
 name = "redmond"
 queries = ["software engineer", "university graduate", "early career"]
