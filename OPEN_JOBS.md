@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_787 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_786 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -542,7 +542,6 @@ _787 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
 |  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
 |  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
-|  | SpaceX | Data Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002) |
 |  | Aurelian | Forward Deployed Engineer | Seattle | 2026-11-02 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | F5 | Security Engineer - Incident response | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Security-Engineer---Incident-response_RP1038431) |
