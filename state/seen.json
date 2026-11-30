@@ -156,6 +156,30 @@
    "title": "Software Development Engineer - Amazon Leo",
    "url": "https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026"
   },
+  "amazon.jobs/job/10513112": {
+   "company": "Amazon",
+   "ct": "amazon|executive assistant aws ai platforms",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1787238311.2731073,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Executive Assistant - AWS AI Platforms",
+   "url": "https://www.amazon.jobs/jobs/10513112/apply"
+  },
+  "amazon.jobs/job/10513820": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer i fire tv",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1786460711.2742574,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Data Engineer I - Fire TV",
+   "url": "https://www.amazon.jobs/jobs/10513820/apply"
+  },
   "amazon.jobs/job/10515062": {
    "company": "Amazon",
    "ct": "amazon|front end engineer, aws agentic ai automated reasoning (ar)",
@@ -228,6 +252,18 @@
    "title": "Front End Engineer II, Amazon Leo",
    "url": "https://www.amazon.jobs/en/jobs/10532697/front-end-engineer-ii-amazon-leo"
   },
+  "amazon.jobs/job/10536326": {
+   "company": "Amazon",
+   "ct": "amazon|research scientist cloudtune",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1787929511.2727451,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - CloudTune",
+   "url": "https://www.amazon.jobs/jobs/10536326/apply"
+  },
   "amazon.jobs/job/10538147": {
    "company": "Amazon",
    "ct": "amazon|software privacy engineer - multiple teams",
@@ -263,6 +299,18 @@
    "source": "amazon:seattle-area",
    "title": "Security Engineer Internship \u2013 2027 (US)",
    "url": "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us"
+  },
+  "amazon.jobs/job/10557661": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer decision intelligence technology",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1790262311.2721071,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Data Engineer - Decision Intelligence Technology",
+   "url": "https://www.amazon.jobs/jobs/10557661/apply"
   },
   "amazon.jobs/job/10558915": {
    "company": "Amazon",
@@ -407,6 +455,18 @@
    "source": "amazon:seattle-area",
    "title": "ASIC Engineer Early Career - 2027, Project Leo",
    "url": "https://www.amazon.jobs/en/jobs/10576621/asic-engineer-early-career-2027-project-leo"
+  },
+  "amazon.jobs/job/10579596": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer robotics delivery and packaging innovation",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1791558311.26054,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Data Engineer - Robotics Delivery and Packaging Innovation",
+   "url": "https://www.amazon.jobs/jobs/10579596/apply"
   },
   "amazon.jobs/job/10582075": {
    "company": "Amazon",
@@ -576,6 +636,30 @@
    "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
    "url": "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027"
   },
+  "amazon.jobs/job/10593802": {
+   "company": "Amazon.com",
+   "ct": "amazon com|security engineer security for employee and legal systems seals",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793250000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Security Engineer, Security for Employee and Legal Systems (SEALS)",
+   "url": "https://www.amazon.jobs/jobs/10593802/security-engineer-security-for-employee-and-legal-systems-seals?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10593878": {
+   "company": "Amazon.com",
+   "ct": "amazon com|business intelligence engineer advertising finance",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793250000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Business Intelligence Engineer, Advertising Finance",
+   "url": "https://www.amazon.jobs/jobs/10593878/business-intelligence-engineer-advertising-finance?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10593902": {
    "company": "Amazon",
    "ct": "amazon|software development engineer - database",
@@ -587,6 +671,30 @@
    "source": "simplify:newgrad",
    "title": "Software Development Engineer - Database",
    "url": "https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us"
+  },
+  "amazon.jobs/job/10593946": {
+   "company": "Amazon.com",
+   "ct": "amazon com|ssl production lab engineer space simulation lab",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793250000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "SSL Production Lab Engineer, Space Simulation Lab",
+   "url": "https://www.amazon.jobs/jobs/10593946/ssl-production-lab-engineer-space-simulation-lab?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10593947": {
+   "company": "Amazon.com",
+   "ct": "amazon com|ssl lab engineer 2nd shift space simulation lab",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793336400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "SSL Lab Engineer 2nd shift, Space Simulation Lab",
+   "url": "https://www.amazon.jobs/jobs/10593947/ssl-lab-engineer-nd-shift-space-simulation-lab?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10594584": {
    "company": "Amazon",
@@ -611,6 +719,30 @@
    "source": "amazon:seattle-area",
    "title": "Front End Development Engineer, DASH",
    "url": "https://www.amazon.jobs/en/jobs/10594886/front-end-development-engineer-dash"
+  },
+  "amazon.jobs/job/10595040": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer ww stores fintech",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793250000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, WW Stores FinTech",
+   "url": "https://www.amazon.jobs/jobs/10595040/software-development-engineer-ww-stores-fintech?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10595778": {
+   "company": "Amazon.com",
+   "ct": "amazon com|system development engineer leo network services",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793336400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "System Development Engineer, Leo Network Services",
+   "url": "https://www.amazon.jobs/jobs/10595778/system-development-engineer-leo-network-services?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10595839": {
    "company": "Amazon",
@@ -671,6 +803,18 @@
    "source": "amazon:seattle-area",
    "title": "Front End Engineer II, Amazon Connect - Contact Control Panel",
    "url": "https://www.amazon.jobs/en/jobs/10596640/front-end-engineer-ii-amazon-connect-contact-control-panel"
+  },
+  "amazon.jobs/job/10596649": {
+   "company": "Amazon.com",
+   "ct": "amazon com|network development engineer amazon customer service",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793250000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Network Development Engineer, Amazon Customer Service",
+   "url": "https://www.amazon.jobs/jobs/10596649/network-development-engineer-amazon-customer-service-?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10597112": {
    "company": "Amazon",
@@ -756,6 +900,18 @@
    "title": "Salesforce Developer & Administrator - Ads Services",
    "url": "https://www.amazon.jobs/jobs/10598403/apply"
   },
+  "amazon.jobs/job/10599505": {
+   "company": "Amazon.com",
+   "ct": "amazon com|network support engineer oisl",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793250000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Network Support Engineer, OISL",
+   "url": "https://www.amazon.jobs/jobs/10599505/network-support-engineer-oisl?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10600216": {
    "company": "Amazon",
    "ct": "amazon|software dev eng ii amz001658",
@@ -804,6 +960,30 @@
    "title": "System Development Engineer, AWS Data Center Procurement Governance (DCPG)",
    "url": "https://www.amazon.jobs/en/jobs/10600808/system-development-engineer-aws-data-center-procurement-governance-dcpg"
   },
+  "amazon.jobs/job/10601186": {
+   "company": "Amazon",
+   "ct": "amazon|research scientist special projects",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794063911.2592092,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - Special Projects",
+   "url": "https://www.amazon.jobs/jobs/10601186/apply"
+  },
+  "amazon.jobs/job/10601368": {
+   "company": "Amazon",
+   "ct": "amazon|research scientist techops",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794409511.259079,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - TechOps",
+   "url": "https://www.amazon.jobs/jobs/10601368/apply"
+  },
   "amazon.jobs/job/10601546": {
    "company": "Amazon",
    "ct": "amazon|system development engineer, aft - platform engineering & services",
@@ -839,6 +1019,18 @@
    "source": "simplify:newgrad",
    "title": "Software Development Engineer Early Career - Amazon Dedicated Cloud",
    "url": "https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc"
+  },
+  "amazon.jobs/job/10601961": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer customer experience and business trends",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793250000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Customer Experience and Business Trends",
+   "url": "https://www.amazon.jobs/jobs/10601961/software-development-engineer-customer-experience-and-business-trends?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10602007": {
    "company": "Amazon",
@@ -935,6 +1127,18 @@
    "source": "markdown:speedyapply-2027",
    "title": "Software Dev Engineer II - AMZ10563957",
    "url": "https://www.amazon.jobs/jobs/10603765/apply"
+  },
+  "amazon.jobs/job/10603824": {
+   "company": "Amazon.com",
+   "ct": "amazon com|lab engineer leo plexus lab",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793250000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Lab Engineer, LEO - Plexus Lab",
+   "url": "https://www.amazon.jobs/jobs/10603824/lab-engineer-leo--plexus-lab?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10605456": {
    "company": "Amazon",
@@ -1128,6 +1332,42 @@
    "title": "Front-End Engineer Internship \u2013 2027 (US)",
    "url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us"
   },
+  "amazon.jobs/job/10610226": {
+   "company": "Amazon",
+   "ct": "amazon|research scientist special projects",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795100711.2579472,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - Special Projects",
+   "url": "https://www.amazon.jobs/jobs/10610226/apply"
+  },
+  "amazon.jobs/job/10610227": {
+   "company": "Amazon",
+   "ct": "amazon|research scientist special projects",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795100711.2580223,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - Special Projects",
+   "url": "https://www.amazon.jobs/jobs/10610227/apply"
+  },
+  "amazon.jobs/job/10610327": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer i",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1794495911.2589278,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Data Engineer I",
+   "url": "https://www.amazon.jobs/jobs/10610327/apply"
+  },
   "amazon.jobs/job/10610551": {
    "company": "Amazon",
    "ct": "amazon|software dev engineer, antenna calibration, amazon leo",
@@ -1307,6 +1547,18 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer II, AWS Invoicing",
    "url": "https://www.amazon.jobs/en/jobs/10612239/software-development-engineer-ii-aws-invoicing"
+  },
+  "amazon.jobs/job/10612772": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer flex analytics",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1794582311.2588537,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Data Engineer - Flex Analytics",
+   "url": "https://www.amazon.jobs/jobs/10612772/apply"
   },
   "amazon.jobs/job/10612828": {
    "company": "Amazon",
@@ -1500,6 +1752,30 @@
    "title": "Antenna & RF Front-End Engineer, Amazon Leo  ",
    "url": "https://www.amazon.jobs/en/jobs/3138361/antenna-rf-front-end-engineer-amazon-leo"
   },
+  "amazon.jobs/job/3141336": {
+   "company": "Amazon",
+   "ct": "amazon|software engineer 1",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1785110400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer 1",
+   "url": "https://amazon.jobs/en/jobs/3141336/software-engineer-i"
+  },
+  "amazon.jobs/job/3177934": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1784505600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/3177934/software-development-engineer-2026-us"
+  },
   "amazon.jobs/job/3179205": {
    "company": "Amazon",
    "ct": "amazon|software development engineer - military veterans",
@@ -1523,6 +1799,18 @@
    "source": "simplify:newgrad",
    "title": "Software Engineer",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557025694"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557027390?domain=microsoft.com": {
+   "company": "Microsoft",
+   "ct": "microsoft|data scientist coreai",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1794503460.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Data Scientist, CoreAI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027390?domain=microsoft.com"
   },
   "apply.workable.com/serko-ltd/j/2BD3D4F4DE": {
    "company": "Serko",
@@ -1560,6 +1848,66 @@
    "title": "Software Engineer 1",
    "url": "https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply"
   },
+  "atlassian.com/company/careers/details/25813": {
+   "company": "Atlassian",
+   "ct": "atlassian|software engineer graduate u s",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1789430400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer, 2027 Graduate U.S.",
+   "url": "https://www.atlassian.com/company/careers/details/25813"
+  },
+  "atlassian.com/company/careers/details/25997": {
+   "company": "Atlassian",
+   "ct": "atlassian|security engineer graduate u s",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle - United States -   Seattle, Washington  United States",
+   "posted": 1792528560.0,
+   "source": "atlassian:Atlassian",
+   "title": "Security Engineer, 2027 Graduate U.S.",
+   "url": "https://www.atlassian.com/company/careers/details/25997"
+  },
+  "atlassian.com/company/careers/details/25998": {
+   "company": "Atlassian",
+   "ct": "atlassian|data engineer graduate u s",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle - United States -   Seattle, Washington  United States",
+   "posted": 1792699200.0,
+   "source": "atlassian:Atlassian",
+   "title": "Data Engineer, 2027 Graduate U.S",
+   "url": "https://www.atlassian.com/company/careers/details/25998"
+  },
+  "atlassian.com/company/careers/details/25999": {
+   "company": "Atlassian",
+   "ct": "atlassian|machine learning engineer graduate u s",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle - United States -   Seattle, Washington  United States",
+   "posted": 1792700280.0,
+   "source": "atlassian:Atlassian",
+   "title": "Machine Learning Engineer, 2027 Graduate U.S.",
+   "url": "https://www.atlassian.com/company/careers/details/25999"
+  },
+  "atlassian.com/company/careers/details/26000": {
+   "company": "Atlassian",
+   "ct": "atlassian|data scientist graduate u s",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle - United States -   Seattle, Washington  United States",
+   "posted": 1792700400.0,
+   "source": "atlassian:Atlassian",
+   "title": "Data Scientist, 2027 Graduate U.S.",
+   "url": "https://www.atlassian.com/company/careers/details/26000"
+  },
   "ats.rippling.com/citylogix/jobs/9cddf245-08bd-4da4-8a10-d177f4445cf7": {
    "company": "Citylogix",
    "ct": "citylogix|field data collection technician",
@@ -1571,6 +1919,186 @@
    "source": "simplify:newgrad",
    "title": "Field Data Collection Technician",
    "url": "https://ats.rippling.com/citylogix/jobs/9cddf245-08bd-4da4-8a10-d177f4445cf7"
+  },
+  "ats.rippling.com/golden/jobs/c01266d3-10bf-4495-bc0c-ba6ac5c01514": {
+   "company": "Golden Analytics",
+   "ct": "golden analytics|full stack engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": null,
+   "source": "rippling:Golden Analytics",
+   "title": "Full Stack Engineer",
+   "url": "https://ats.rippling.com/golden/jobs/c01266d3-10bf-4495-bc0c-ba6ac5c01514"
+  },
+  "ats.rippling.com/overland-ai/jobs/0015fe24-f719-42e4-98a0-1d5b7a3c726a": {
+   "company": "Overland AI",
+   "ct": "overland ai|software engineer machine learning all levels",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Software Engineer - Machine Learning (All Levels)",
+   "url": "https://ats.rippling.com/overland-ai/jobs/0015fe24-f719-42e4-98a0-1d5b7a3c726a"
+  },
+  "ats.rippling.com/overland-ai/jobs/0671f36d-d379-4ca0-8260-f825f8dd742d": {
+   "company": "Overland AI",
+   "ct": "overland ai|software engineer c2 interfaces integrations",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Software Engineer - C2 Interfaces & Integrations",
+   "url": "https://ats.rippling.com/overland-ai/jobs/0671f36d-d379-4ca0-8260-f825f8dd742d"
+  },
+  "ats.rippling.com/overland-ai/jobs/08b096a8-62a0-4275-8a82-29fe6d4b1418": {
+   "company": "Overland AI",
+   "ct": "overland ai|software engineer platforms",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Software Engineer - Platforms",
+   "url": "https://ats.rippling.com/overland-ai/jobs/08b096a8-62a0-4275-8a82-29fe6d4b1418"
+  },
+  "ats.rippling.com/overland-ai/jobs/13900e35-58c8-4631-af72-e4f0e8595de2": {
+   "company": "Overland AI",
+   "ct": "overland ai|system safety engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "System Safety Engineer",
+   "url": "https://ats.rippling.com/overland-ai/jobs/13900e35-58c8-4631-af72-e4f0e8595de2"
+  },
+  "ats.rippling.com/overland-ai/jobs/3c7eb5e9-3441-4592-8f41-ef420cc8299c": {
+   "company": "Overland AI",
+   "ct": "overland ai|systems engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Systems Engineer",
+   "url": "https://ats.rippling.com/overland-ai/jobs/3c7eb5e9-3441-4592-8f41-ef420cc8299c"
+  },
+  "ats.rippling.com/overland-ai/jobs/3dc84190-da5b-46ba-822f-61a52a34c09c": {
+   "company": "Overland AI",
+   "ct": "overland ai|software engineer behaviors planning",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Software Engineer - Behaviors & Planning",
+   "url": "https://ats.rippling.com/overland-ai/jobs/3dc84190-da5b-46ba-822f-61a52a34c09c"
+  },
+  "ats.rippling.com/overland-ai/jobs/5bdb8197-65ff-4fdd-802d-144f8bf5425d": {
+   "company": "Overland AI",
+   "ct": "overland ai|software safety engineer software",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Software Safety Engineer (Software)",
+   "url": "https://ats.rippling.com/overland-ai/jobs/5bdb8197-65ff-4fdd-802d-144f8bf5425d"
+  },
+  "ats.rippling.com/overland-ai/jobs/90b27138-5c1c-4191-938f-ac4dfec3c6b0": {
+   "company": "Overland AI",
+   "ct": "overland ai|infrastructure software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Infrastructure Software Engineer",
+   "url": "https://ats.rippling.com/overland-ai/jobs/90b27138-5c1c-4191-938f-ac4dfec3c6b0"
+  },
+  "ats.rippling.com/overland-ai/jobs/9bef59bf-63aa-4f4f-aed3-c3e1d27c055d": {
+   "company": "Overland AI",
+   "ct": "overland ai|product security engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Product Security Engineer",
+   "url": "https://ats.rippling.com/overland-ai/jobs/9bef59bf-63aa-4f4f-aed3-c3e1d27c055d"
+  },
+  "ats.rippling.com/overland-ai/jobs/be1d98b3-8696-4c1f-aab4-70b63d02ae6c": {
+   "company": "Overland AI",
+   "ct": "overland ai|embedded engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Embedded Engineer",
+   "url": "https://ats.rippling.com/overland-ai/jobs/be1d98b3-8696-4c1f-aab4-70b63d02ae6c"
+  },
+  "ats.rippling.com/overland-ai/jobs/c38879e1-1b60-4afc-a3dd-f53b1f7a27ad": {
+   "company": "Overland AI",
+   "ct": "overland ai|software engineer perception all levels",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Software Engineer - Perception (All Levels)",
+   "url": "https://ats.rippling.com/overland-ai/jobs/c38879e1-1b60-4afc-a3dd-f53b1f7a27ad"
+  },
+  "ats.rippling.com/overland-ai/jobs/d2f72f4c-20a5-49ca-bd14-a5cc71c724df": {
+   "company": "Overland AI",
+   "ct": "overland ai|infrastructure engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Infrastructure Engineer",
+   "url": "https://ats.rippling.com/overland-ai/jobs/d2f72f4c-20a5-49ca-bd14-a5cc71c724df"
+  },
+  "ats.rippling.com/overland-ai/jobs/df544bf7-479d-44eb-9805-683581c579e8": {
+   "company": "Overland AI",
+   "ct": "overland ai|forward deployed software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Forward Deployed Software Engineer",
+   "url": "https://ats.rippling.com/overland-ai/jobs/df544bf7-479d-44eb-9805-683581c579e8"
+  },
+  "ats.rippling.com/overland-ai/jobs/fef22d1b-2d0b-4b4a-a5f0-0f3ef5718fa2": {
+   "company": "Overland AI",
+   "ct": "overland ai|field infrastructure engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": null,
+   "source": "rippling:Overland AI",
+   "title": "Field Infrastructure Engineer ",
+   "url": "https://ats.rippling.com/overland-ai/jobs/fef22d1b-2d0b-4b4a-a5f0-0f3ef5718fa2"
   },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Reliability-Engineer--Spacecraft_R75634": {
    "company": "Blue Origin",
@@ -1679,6 +2207,18 @@
    "source": "simplify:newgrad",
    "title": "Robotics Engineer 1",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Robotics-Engineer-I_R73861"
+  },
+  "blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2026-Starts-_R70051": {
+   "company": "Blue Origin",
+   "ct": "blue origin|software development engineer i early career",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1786320000.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Development Engineer I - Early Career",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2026-Starts-_R70051?utm_source=aprameyak"
   },
   "blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2027-Starts-_R71326": {
    "company": "Blue Origin",
@@ -1835,6 +2375,18 @@
    "source": "workday:Blue Origin",
    "title": "Space Systems Security Engineer",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Space-Coast-FL/Space-Systems-Security-Engineer_R75956"
+  },
+  "blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Huntsville-AL/Engineer---Quality-I--Machine-Shops----Early-Career--2027-Starts---Evergreen-_R75095-1": {
+   "company": "Blue Origin",
+   "ct": "blue origin|engineer quality i machine shops early career starts evergreen",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Greater Seattle Area",
+   "posted": 1793232960.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Engineer - Quality I (Machine Shops) - Early Career (2027 Starts) (Evergreen)",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Huntsville-AL/Engineer---Quality-I--Machine-Shops----Early-Career--2027-Starts---Evergreen-_R75095-1"
   },
   "blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2027-Starts-_R71324": {
    "company": "Blue Origin",
@@ -2316,6 +2868,42 @@
    "title": "Wire Installation Engineer",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Wire-Installation-Engineer_JR2026500059-1"
   },
+  "boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240-1": {
+   "company": "Boeing",
+   "ct": "boeing|associate software test engineer p 8 mission systems",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, WA",
+   "posted": 1794268800.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Associate Software Test Engineer (P-8 Mission Systems)",
+   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240-1?utm_source=aprameyak"
+  },
+  "boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240": {
+   "company": "The Boeing Company",
+   "ct": "boeing|associate software test engineer p 8 mission systems",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, WA",
+   "posted": 1794268800.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Associate Software Test Engineer (P-8 Mission Systems)",
+   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240?utm_source=aprameyak"
+  },
+  "boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1": {
+   "company": "The Boeing Company",
+   "ct": "boeing|software engineer associate or experienced",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, WA",
+   "posted": 1794441600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer (Associate or Experienced)",
+   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1?utm_source=aprameyak"
+  },
   "boeing.wd1.myworkdayjobs.com/external_careers/job/usa---kent-wa/associate-software-engineer-embedded_jr2026519147-2": {
    "company": "Boeing",
    "ct": "boeing|associate software engineer\u2013embedded",
@@ -2496,6 +3084,54 @@
    "title": "Data Scientist Graduate",
    "url": "https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job"
   },
+  "careers-amd.icims.com/jobs/91074/login": {
+   "company": "AMD",
+   "ct": "amd|cloud customer solutions engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1787961600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Cloud & Customer Solutions Engineer -...",
+   "url": "https://careers-amd.icims.com/jobs/91074/login?utm_source=aprameyak"
+  },
+  "careers.dat.com/jobs/6091895004": {
+   "company": "DAT Freight & Analytics",
+   "ct": "dat freight analytics|software engineer 1",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1784764800.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer 1",
+   "url": "https://careers.dat.com/jobs/6091895004"
+  },
+  "careers.docusign.com/jobs/30602": {
+   "company": "DocuSign",
+   "ct": "docusign|cloud ops engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, Washington",
+   "posted": 1793124720.0,
+   "source": "jibe:DocuSign",
+   "title": "Cloud Ops Engineer",
+   "url": "https://careers.docusign.com/jobs/30602"
+  },
+  "careers.tiktokusds.com/usds/position/7692944776280443141/detail": {
+   "company": "TikTok USDS JV",
+   "ct": "tiktok usds jv|software engineer graduate search",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793685600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer Graduate (Search) - 2027 Start",
+   "url": "https://careers.tiktokusds.com/usds/position/7692944776280443141/detail"
+  },
   "careers.withwaymo.com/jobs": {
    "company": "Waymo",
    "ct": "waymo|research scientist rl for autonomous planning world modeling",
@@ -2531,6 +3167,18 @@
    "source": "markdown:speedyapply-2027",
    "title": "Software Engineer I",
    "url": "https://chewy.wd5.myworkdayjobs.com/en-US/external/job/Bellevue-WA/Software-Engineer-I_R30985-1"
+  },
+  "chewy.wd5.myworkdayjobs.com/external/job/Bellevue-WA/Software-Engineer-I_R30985-1": {
+   "company": "Chewy",
+   "ct": "chewy|software engineer i",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1795046400.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Software Engineer I",
+   "url": "https://chewy.wd5.myworkdayjobs.com/external/job/Bellevue-WA/Software-Engineer-I_R30985-1"
   },
   "cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018": {
    "company": "Cisco",
@@ -2603,6 +3251,18 @@
    "source": "greenhouse:Databricks",
    "title": "Software Engineering Intern (2027)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002"
+  },
+  "edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/16722": {
+   "company": "Sinclair",
+   "ct": "sinclair|contract associate engineer software development",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793404800.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Contract Associate Engineer, Software Development",
+   "url": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/16722?utm_source=aprameyak"
   },
   "emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98898": {
    "company": "WSP",
@@ -2819,6 +3479,30 @@
    "source": "workday:F5",
    "title": "Site Reliability Engineer",
    "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Site-Reliability-Engineer_RP1038966"
+  },
+  "generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939": {
+   "company": "General Motors",
+   "ct": "general motors|software systems engineer data labeling engineering early career",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, Washington, United States; Greater Seattle Area",
+   "posted": 1793750400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Systems Engineer, Data Labeling Engineering - Early Career",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939"
+  },
+  "generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418": {
+   "company": "General Motors",
+   "ct": "general motors|software engineer early careers",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1789776000.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer - Early Careers",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418?utm_source=aprameyak"
   },
   "go.vansh.nyc/11i": {
    "company": "Amazon",
@@ -4356,6 +5040,30 @@
    "title": "Software Engineer 2 \u2013 Early Career",
    "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318"
   },
+  "google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career": {
+   "company": "Google",
+   "ct": "google|software engineer ii early career",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kirkland, WA; Seattle, WA",
+   "posted": 1793577600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer II, Early Career",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career"
+  },
+  "google.com/about/careers/applications/jobs/results/112836257989436102": {
+   "company": "Google",
+   "ct": "google|research scientist ai safety and alignment deepmind",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794668711.258685,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - AI Safety and Alignment - DeepMind",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/112836257989436102"
+  },
   "google.com/about/careers/applications/jobs/results/118661277319865030": {
    "company": "Google",
    "ct": "google|engineering analyst trust and safety payments",
@@ -4440,6 +5148,42 @@
    "title": "Performance Engineer",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/4020350008"
   },
+  "greenhouse.io/job/4194957009": {
+   "company": "TerraPower",
+   "ct": "terrapower|quality assurance engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Everett, WA",
+   "posted": 1774638622.0,
+   "source": "greenhouse:TerraPower",
+   "title": "Quality Assurance Engineer",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4194957009"
+  },
+  "greenhouse.io/job/4247783009": {
+   "company": "TerraPower",
+   "ct": "terrapower|reactor dfma engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, Washington, United States",
+   "posted": 1778702720.0,
+   "source": "greenhouse:TerraPower",
+   "title": "Reactor DFMA Engineer",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4247783009"
+  },
+  "greenhouse.io/job/4251061009": {
+   "company": "Nintendo",
+   "ct": "nintendo|contract associate software engineer audio ntd",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1795392000.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "CONTRACT - Associate Software Engineer, Audio (NTD)",
+   "url": "https://careers.nintendo.com/?gh_jid=4251061009"
+  },
   "greenhouse.io/job/4263030007": {
    "company": "Anduril",
    "ct": "anduril|forward deployed software engineer connected warfare active clearance",
@@ -4451,6 +5195,18 @@
    "source": "greenhouse:Anduril",
    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007"
+  },
+  "greenhouse.io/job/4277592009": {
+   "company": "Nuance Labs",
+   "ct": "nuance labs|member of technical staff model optimization and inference experienced",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, Washington",
+   "posted": 1780695215.0,
+   "source": "greenhouse:Nuance Labs",
+   "title": "Member of Technical Staff \u2014 Model Optimization and Inference (Experienced)",
+   "url": "https://job-boards.greenhouse.io/nuancelabs/jobs/4277592009"
   },
   "greenhouse.io/job/4283935009": {
    "company": "Nuance Labs",
@@ -4464,6 +5220,78 @@
    "title": "Member of Technical Staff New Grad - Model Optimization and Inference",
    "url": "https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009"
   },
+  "greenhouse.io/job/4314772009": {
+   "company": "Nintendo of America",
+   "ct": "nintendo of america|contract engineer kubernetes ntd",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1783971240.0,
+   "source": "greenhouse:Nintendo of America",
+   "title": "CONTRACT - Engineer, Kubernetes (NTD)",
+   "url": "https://careers.nintendo.com/?gh_jid=4314772009"
+  },
+  "greenhouse.io/job/4315217009": {
+   "company": "Nintendo of America",
+   "ct": "nintendo of america|contract engineer networking sdet ntd",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1783986045.0,
+   "source": "greenhouse:Nintendo of America",
+   "title": "CONTRACT - Engineer, Networking SDET (NTD)",
+   "url": "https://careers.nintendo.com/?gh_jid=4315217009"
+  },
+  "greenhouse.io/job/4341082009": {
+   "company": "Nintendo of America",
+   "ct": "nintendo of america|contract gameplay software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1785531777.0,
+   "source": "greenhouse:Nintendo of America",
+   "title": "CONTRACT - Gameplay Software Engineer ",
+   "url": "https://careers.nintendo.com/?gh_jid=4341082009"
+  },
+  "greenhouse.io/job/4470870009": {
+   "company": "Nuance Labs",
+   "ct": "nuance labs|member of technical staff product engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, Washington",
+   "posted": 1793208371.0,
+   "source": "greenhouse:Nuance Labs",
+   "title": "Member of Technical Staff \u2014 Product Engineer",
+   "url": "https://job-boards.greenhouse.io/nuancelabs/jobs/4470870009"
+  },
+  "greenhouse.io/job/4475136009": {
+   "company": "Nintendo of America",
+   "ct": "nintendo of america|application security engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1794248360.0,
+   "source": "greenhouse:Nintendo of America",
+   "title": "Application Security Engineer",
+   "url": "https://careers.nintendo.com/?gh_jid=4475136009"
+  },
+  "greenhouse.io/job/4487552009": {
+   "company": "TerraPower",
+   "ct": "terrapower|system engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Everett, WA",
+   "posted": 1794524512.0,
+   "source": "greenhouse:TerraPower",
+   "title": "System Engineer",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4487552009"
+  },
   "greenhouse.io/job/4502314009": {
    "company": "Avante",
    "ct": "avante|product engineer agent experience",
@@ -4476,6 +5304,18 @@
    "title": "Product Engineer - Agent Experience",
    "url": "https://job-boards.greenhouse.io/avante/jobs/4502314009"
   },
+  "greenhouse.io/job/4511546009": {
+   "company": "Yoodli",
+   "ct": "yoodli|ai professional services consultant",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794952678.0,
+   "source": "greenhouse:Yoodli",
+   "title": "AI Professional Services Consultant",
+   "url": "https://job-boards.greenhouse.io/yoodliinc/jobs/4511546009"
+  },
   "greenhouse.io/job/4528009005": {
    "company": "Scale AI",
    "ct": "scale ai|machine learning research scientist post training",
@@ -4487,6 +5327,18 @@
    "source": "greenhouse:Scale AI",
    "title": "Machine Learning Research Scientist, Post-Training",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4528009005"
+  },
+  "greenhouse.io/job/4533894007": {
+   "company": "xAI",
+   "ct": "xai|software engineer training inference c",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1728087253.0,
+   "source": "greenhouse:xAI",
+   "title": "Software Engineer, Training/Inference (C++)",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/4533894007"
   },
   "greenhouse.io/job/4534631005": {
    "company": "Scale AI",
@@ -4632,6 +5484,18 @@
    "title": "Operations Engineer, Fleet Reliability",
    "url": "https://coreweave.com/careers/job?4721740006&board=coreweave&gh_jid=4721740006"
   },
+  "greenhouse.io/job/4722216006": {
+   "company": "PitchBook",
+   "ct": "pitchbook|machine learning engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, Washington, United States",
+   "posted": 1792065326.0,
+   "source": "greenhouse:PitchBook",
+   "title": "Machine Learning Engineer",
+   "url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4722216006"
+  },
   "greenhouse.io/job/4728014005": {
    "company": "Scale AI",
    "ct": "scale ai|machine learning research scientist evaluations",
@@ -4643,6 +5507,18 @@
    "source": "greenhouse:Scale AI",
    "title": "Machine Learning Research Scientist, Evaluations",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4728014005"
+  },
+  "greenhouse.io/job/4730402006": {
+   "company": "PitchBook",
+   "ct": "pitchbook|ai enablement specialist",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795619111.3002243,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "AI Enablement Specialist",
+   "url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006"
   },
   "greenhouse.io/job/4730432006": {
    "company": "CoreWeave",
@@ -4667,6 +5543,18 @@
    "source": "greenhouse:Stackline",
    "title": "Security Automation Engineer",
    "url": "https://job-boards.greenhouse.io/stackline/jobs/4730525005"
+  },
+  "greenhouse.io/job/4802146007": {
+   "company": "Anduril",
+   "ct": "anduril|early career software engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1783382400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "2026 Early Career Software Engineer",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4802146007?gh_jid=4802146007&utm_source=aprameyak"
   },
   "greenhouse.io/job/4847890101": {
    "company": "Neptune North",
@@ -4703,6 +5591,18 @@
    "source": "greenhouse:Anthropic",
    "title": "Research Engineer, RL Engineering",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/4952051008"
+  },
+  "greenhouse.io/job/4963182004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|structures design engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, Washington",
+   "posted": 1693237298.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Structures Design Engineer ",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/4963182004"
   },
   "greenhouse.io/job/4981828008": {
    "company": "Anthropic",
@@ -4764,6 +5664,18 @@
    "title": "Site Reliability Engineer - Deployed, Connected Warfare",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5050317007?gh_jid=5050317007"
   },
+  "greenhouse.io/job/5052040007": {
+   "company": "xAI",
+   "ct": "xai|software engineer kernels cuda c",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1772839644.0,
+   "source": "greenhouse:xAI",
+   "title": "Software Engineer, Kernels/CUDA (C++)",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5052040007"
+  },
   "greenhouse.io/job/5074217008": {
    "company": "Anthropic",
    "ct": "anthropic|research engineer visual knowledge work",
@@ -4775,6 +5687,30 @@
    "source": "greenhouse:Anthropic",
    "title": "Research Engineer, Visual Knowledge Work",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074217008"
+  },
+  "greenhouse.io/job/5090998007": {
+   "company": "xAI",
+   "ct": "xai|infrastructure security engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1774550613.0,
+   "source": "greenhouse:xAI",
+   "title": "Infrastructure Security Engineer",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5090998007"
+  },
+  "greenhouse.io/job/5156238007": {
+   "company": "Xaira Therapeutics",
+   "ct": "xaira therapeutics|ai in residence computational protein design",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, Washington, United States",
+   "posted": 1787269452.0,
+   "source": "greenhouse:Xaira Therapeutics",
+   "title": "AI in Residence, Computational Protein Design",
+   "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5156238007"
   },
   "greenhouse.io/job/5161402008": {
    "company": "Anthropic",
@@ -4799,6 +5735,18 @@
    "source": "simplify:newgrad",
    "title": "Software Engineer",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007"
+  },
+  "greenhouse.io/job/5179367007": {
+   "company": "xAI",
+   "ct": "xai|software engineer network c",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1783023713.0,
+   "source": "greenhouse:xAI",
+   "title": "Software Engineer, Network (C++)",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5179367007"
   },
   "greenhouse.io/job/5182605008": {
    "company": "Anthropic",
@@ -4835,6 +5783,18 @@
    "source": "greenhouse:Anthropic",
    "title": "Research Engineer, Post-Training Model Evaluations",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008"
+  },
+  "greenhouse.io/job/5202187007": {
+   "company": "xAI",
+   "ct": "xai|software engineer linux kernel",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1785788845.0,
+   "source": "greenhouse:xAI",
+   "title": "Software Engineer, Linux Kernel",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5202187007"
   },
   "greenhouse.io/job/5209196008": {
    "company": "Anthropic",
@@ -4932,6 +5892,18 @@
    "title": "Channel Solutions Engineer",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5271745007"
   },
+  "greenhouse.io/job/5295932007": {
+   "company": "xAI",
+   "ct": "xai|software engineer super intelligence",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794802513.0,
+   "source": "greenhouse:xAI",
+   "title": "Software Engineer, Super Intelligence",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5295932007"
+  },
   "greenhouse.io/job/5311159008": {
    "company": "Anthropic",
    "ct": "anthropic|safeguards enforcement analyst cyber harm",
@@ -4967,6 +5939,30 @@
    "source": "simplify:newgrad",
    "title": "Ground Software Engineer",
    "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5373554008"
+  },
+  "greenhouse.io/job/5373556008": {
+   "company": "K2 Space",
+   "ct": "k2 space|flight software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1786375882.0,
+   "source": "greenhouse:K2 Space",
+   "title": "Flight Software Engineer",
+   "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5373556008"
+  },
+  "greenhouse.io/job/5383028008": {
+   "company": "Armada",
+   "ct": "armada|ai engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue Office, Sunset Corporate Campus",
+   "posted": 1786376306.0,
+   "source": "greenhouse:Armada",
+   "title": "AI Engineer",
+   "url": "https://job-boards.greenhouse.io/armada/jobs/5383028008"
   },
   "greenhouse.io/job/5386949008": {
    "company": "Anthropic",
@@ -5172,6 +6168,30 @@
    "title": "Security Engineer / Research Engineer, RL Security",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458420008"
   },
+  "greenhouse.io/job/5462957008": {
+   "company": "K2 Space",
+   "ct": "k2 space|photonic ic design engineer chip to system integration",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792798111.0,
+   "source": "greenhouse:K2 Space",
+   "title": "Photonic IC Design Engineer, Chip-to-System Integration",
+   "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5462957008"
+  },
+  "greenhouse.io/job/5462961008": {
+   "company": "K2 Space",
+   "ct": "k2 space|photonic ic design engineer design automation modeling",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792798396.0,
+   "source": "greenhouse:K2 Space",
+   "title": "Photonic IC Design Engineer, Design Automation & Modeling",
+   "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5462961008"
+  },
   "greenhouse.io/job/5468947008": {
    "company": "Anthropic",
    "ct": "anthropic|research engineer scientist pre training",
@@ -5208,6 +6228,42 @@
    "title": "Research Engineer, Finetuning",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008"
   },
+  "greenhouse.io/job/5555819004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|information security systems engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, Washington",
+   "posted": 1748918694.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Information Security  Systems Engineer",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/5555819004"
+  },
+  "greenhouse.io/job/5628898004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|turbomachinery engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, Washington",
+   "posted": 1755815769.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Turbomachinery Engineer",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/5628898004"
+  },
+  "greenhouse.io/job/5833628004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|software integration engineer hil",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, Washington",
+   "posted": 1774046571.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Software Integration Engineer - HIL  ",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/5833628004"
+  },
   "greenhouse.io/job/5985543004": {
    "company": "Turing",
    "ct": "turing|field engineer ai labs",
@@ -5220,6 +6276,18 @@
    "title": "Field Engineer, AI Labs",
    "url": "https://job-boards.greenhouse.io/turing/jobs/5985543004"
   },
+  "greenhouse.io/job/6005590003": {
+   "company": "MORSE Corp",
+   "ct": "morse|python software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Cambridge, MA, Arlington, VA, Seattle, WA",
+   "posted": 1718639562.0,
+   "source": "greenhouse:MORSE Corp",
+   "title": "Python Software Engineer",
+   "url": "https://boards.greenhouse.io/morsecorp/jobs/6005590003?gh_jid=6005590003"
+  },
   "greenhouse.io/job/6042172": {
    "company": "Stripe",
    "ct": "stripe|backend engineer core technology",
@@ -5231,6 +6299,30 @@
    "source": "greenhouse:Stripe",
    "title": "Backend Engineer, Core Technology",
    "url": "https://stripe.com/jobs/search?gh_jid=6042172"
+  },
+  "greenhouse.io/job/6042651003": {
+   "company": "MORSE Corp",
+   "ct": "morse|cloud software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Cambridge, MA, Arlington, VA, Seattle, WA",
+   "posted": 1719856613.0,
+   "source": "greenhouse:MORSE Corp",
+   "title": "Cloud Software Engineer",
+   "url": "https://boards.greenhouse.io/morsecorp/jobs/6042651003?gh_jid=6042651003"
+  },
+  "greenhouse.io/job/6119816004": {
+   "company": "extrahop-networks",
+   "ct": "extrahop networks|software engineer i cloud",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA, 500 Seattle Corporate; Seattle, WA",
+   "posted": 1793232000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer I | Cloud",
+   "url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6119816004"
   },
   "greenhouse.io/job/6121450": {
    "company": "Pinterest",
@@ -5268,6 +6360,54 @@
    "title": "Data & Analytics Consultant",
    "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6167522004"
   },
+  "greenhouse.io/job/6176777004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|vehicle software engineer rust controls",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, Washington",
+   "posted": 1788275936.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Vehicle Software Engineer \u2013 Rust Controls",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176777004"
+  },
+  "greenhouse.io/job/6182863004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|design reliability engineer system safety",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, Washington",
+   "posted": 1788539062.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Design Reliability Engineer - System Safety",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6182863004"
+  },
+  "greenhouse.io/job/6215921004": {
+   "company": "ExtraHop",
+   "ct": "extrahop|support engineer i seattle wa",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790966649.0,
+   "source": "greenhouse:ExtraHop",
+   "title": "Support Engineer I | Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6215921004"
+  },
+  "greenhouse.io/job/6223190004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|mechanisms engineer separation systems",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, Washington",
+   "posted": 1791908910.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Mechanisms Engineer - Separation Systems",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6223190004"
+  },
   "greenhouse.io/job/6230578004": {
    "company": "Storable",
    "ct": "storable|software development engineer",
@@ -5279,6 +6419,18 @@
    "source": "simplify:newgrad",
    "title": "Software Development Engineer",
    "url": "https://www.storable.com/about-us/culture/careers/?gh_jid=6230578004"
+  },
+  "greenhouse.io/job/6233629004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|flight system safety responsible engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, Washington",
+   "posted": 1792782189.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Flight System Safety Responsible Engineer",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6233629004"
   },
   "greenhouse.io/job/6240727004": {
    "company": "Truveta",
@@ -5303,6 +6455,42 @@
    "source": "greenhouse:Truveta",
    "title": "Real World Data Analyst",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6268596004"
+  },
+  "greenhouse.io/job/6620672003": {
+   "company": "MORSE Corp",
+   "ct": "morse|full stack software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Cambridge, MA, Arlington, VA, Seattle, WA",
+   "posted": 1750987403.0,
+   "source": "greenhouse:MORSE Corp",
+   "title": "Full Stack Software Engineer",
+   "url": "https://boards.greenhouse.io/morsecorp/jobs/6620672003?gh_jid=6620672003"
+  },
+  "greenhouse.io/job/6865698002": {
+   "company": "Databricks",
+   "ct": "databricks|software engineer new grad",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793059200.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer - New Grad (2027 Start)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002"
+  },
+  "greenhouse.io/job/6865704002": {
+   "company": "Databricks",
+   "ct": "databricks|software engineer new grad distributed data systems",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793059200.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer - New Grad, Distributed Data Systems (2027 Start)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002"
   },
   "greenhouse.io/job/7103874": {
    "company": "Okta",
@@ -5375,6 +6563,42 @@
    "source": "simplify:newgrad",
    "title": "Product Manager New Grad",
    "url": "https://stripe.com/jobs/search?gh_jid=7737124"
+  },
+  "greenhouse.io/job/7750711003": {
+   "company": "MORSE Corp",
+   "ct": "morse|systems engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Cambridge, MA, Arlington, VA, Seattle, WA",
+   "posted": 1779937284.0,
+   "source": "greenhouse:MORSE Corp",
+   "title": "Systems Engineer ",
+   "url": "https://boards.greenhouse.io/morsecorp/jobs/7750711003?gh_jid=7750711003"
+  },
+  "greenhouse.io/job/7822454003": {
+   "company": "MORSE Corp",
+   "ct": "morse|aerospace algorithms engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Cambridge, MA, Arlington, VA, Seattle, WA",
+   "posted": 1785457356.0,
+   "source": "greenhouse:MORSE Corp",
+   "title": "Aerospace Algorithms Engineer ",
+   "url": "https://boards.greenhouse.io/morsecorp/jobs/7822454003?gh_jid=7822454003"
+  },
+  "greenhouse.io/job/7834009003": {
+   "company": "MORSE Corp",
+   "ct": "morse|machine learning engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Cambridge, MA, Arlington, VA, Seattle, WA",
+   "posted": 1786070368.0,
+   "source": "greenhouse:MORSE Corp",
+   "title": "Machine Learning Engineer",
+   "url": "https://boards.greenhouse.io/morsecorp/jobs/7834009003?gh_jid=7834009003"
   },
   "greenhouse.io/job/7848623": {
    "company": "Allen Institute for AI",
@@ -5519,6 +6743,18 @@
    "source": "greenhouse:Appian",
    "title": "Solution Engineer (Third Shift)",
    "url": "https://job-boards.greenhouse.io/appian/jobs/8108575"
+  },
+  "greenhouse.io/job/8113513": {
+   "company": "Pure Storage",
+   "ct": "pure storage|forward deployed engineering portworx",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, Washington",
+   "posted": 1787085718.0,
+   "source": "greenhouse:Pure Storage",
+   "title": "Forward Deployed Engineering, Portworx",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8113513"
   },
   "greenhouse.io/job/8128744": {
    "company": "Stripe",
@@ -5712,6 +6948,30 @@
    "title": "Software Engineer, Code Quality",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8202736"
   },
+  "greenhouse.io/job/8207116": {
+   "company": "Coupang",
+   "ct": "coupang|security automation engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, USA",
+   "posted": 1789670531.0,
+   "source": "greenhouse:Coupang",
+   "title": "Security Automation Engineer",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8207116"
+  },
+  "greenhouse.io/job/8207239003": {
+   "company": "MORSE Corp",
+   "ct": "morse|cloud engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Cambridge, MA, Arlington, VA, Seattle, WA",
+   "posted": 1794931429.0,
+   "source": "greenhouse:MORSE Corp",
+   "title": "Cloud Engineer",
+   "url": "https://boards.greenhouse.io/morsecorp/jobs/8207239003?gh_jid=8207239003"
+  },
   "greenhouse.io/job/8207877": {
    "company": "DoorDash",
    "ct": "doordash|software engineer full stack developer insights",
@@ -5736,6 +6996,18 @@
    "title": "IT Specialist",
    "url": "https://job-boards.greenhouse.io/weee/jobs/8208908003"
   },
+  "greenhouse.io/job/8212508": {
+   "company": "Stripe",
+   "ct": "stripe|software engineer early career immediate",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1789776000.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer - Early Career - Immediate Start",
+   "url": "https://stripe.com/jobs/search?gh_jid=8212508"
+  },
   "greenhouse.io/job/8212984": {
    "company": "DoorDash",
    "ct": "doordash|software engineer visualization tools doordash labs",
@@ -5759,6 +7031,18 @@
    "source": "greenhouse:Waymo",
    "title": "System Safety Engineer, Strategic Programs & Integration",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8213774"
+  },
+  "greenhouse.io/job/8222236": {
+   "company": "Nintex",
+   "ct": "nintex|salesforce developer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA, United States",
+   "posted": 1795540705.0,
+   "source": "greenhouse:Nintex",
+   "title": "Salesforce Developer",
+   "url": "https://www.nintex.com/careers/jobs/?gh_jid=8222236"
   },
   "greenhouse.io/job/8227563": {
    "company": "Stripe",
@@ -5903,6 +7187,18 @@
    "source": "greenhouse:Okta",
    "title": "Solutions Engineer, Okta (Enterprise West)",
    "url": "https://www.okta.com/company/careers/opportunity/8312752?gh_jid=8312752"
+  },
+  "greenhouse.io/job/8315115": {
+   "company": "Blueprint Technologies",
+   "ct": "blueprint|junior azure devops engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793404800.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Junior Azure DevOps Engineer",
+   "url": "https://job-boards.greenhouse.io/bpcs/jobs/8315115?utm_source=aprameyak"
   },
   "greenhouse.io/job/8357323": {
    "company": "Allen Institute for AI",
@@ -6359,6 +7655,18 @@
    "source": "greenhouse:SpaceX",
    "title": "Global Operations Engineer (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8687316002?gh_jid=8687316002"
+  },
+  "greenhouse.io/job/8687930002": {
+   "company": "Atoms",
+   "ct": "atoms|software engineer new grad",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1787961600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer New Grad",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8687930002?utm_source=aprameyak"
   },
   "greenhouse.io/job/8692260002": {
    "company": "SpaceX",
@@ -7116,6 +8424,18 @@
    "title": "Software Engineer, Low Latency Computing (Starlink)   ",
    "url": "https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002"
   },
+  "grnh.se/fy86eafu9us": {
+   "company": "Karman Space & Defense",
+   "ct": "karman space defense|systems engineer i",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794376800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Systems Engineer I",
+   "url": "https://grnh.se/fy86eafu9us"
+  },
   "h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer": {
    "company": "H2O.ai",
    "ct": "h2o ai|software engineer",
@@ -7139,6 +8459,18 @@
    "source": "simplify:newgrad",
    "title": "Software Engineer",
    "url": "https://h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer"
+  },
+  "isw.changeworknow.co.uk/network_rail_consulting/vms/e/careers/positions/aqlnZOTX1dz7bqnteca6OG": {
+   "company": "Network Rail Consulting",
+   "ct": "network rail consulting|data analyst rail transit",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793419140.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Data Analyst Rail/Transit",
+   "url": "https://isw.changeworknow.co.uk/network_rail_consulting/vms/e/careers/positions/aqlnZOTX1dz7bqnteca6OG"
   },
   "job-boards.greenhouse.io/anthropic/jobs/4017331008": {
    "company": "Anthropic",
@@ -8004,6 +9336,18 @@
    "title": "Quality Assurance Engineer, Prime Video Ads",
    "url": "https://jobright.ai/jobs/info/6aad9aa7de327d3e210d3717?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6ab26a531508734c15309d15": {
+   "company": "SystImmune",
+   "ct": "systimmune|statistical programmer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bothell, WA, United States",
+   "posted": 1795564800.0,
+   "source": "markdown:jobright-data",
+   "title": "Statistical Programmer",
+   "url": "https://jobright.ai/jobs/info/6ab26a531508734c15309d15?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6ab40c510e0ae54eeea46484": {
    "company": "Qumulo",
    "ct": "qumulo|software development engineer new grad entry level",
@@ -8220,6 +9564,18 @@
    "title": "Software Engineer 1",
    "url": "https://jobright.ai/jobs/info/6b05239713646880439e7064?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b052abd2d88b678f117b618": {
+   "company": "SystImmune",
+   "ct": "systimmune|statistical programmer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bothell, WA, United States",
+   "posted": 1795392000.0,
+   "source": "markdown:jobright-data",
+   "title": "Statistical Programmer",
+   "url": "https://jobright.ai/jobs/info/6b052abd2d88b678f117b618?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6b060baa45a65b5da366dc2a": {
    "company": "Amazon",
    "ct": "amazon|front end engineer",
@@ -8243,6 +9599,18 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer I (entry level)",
    "url": "https://jobright.ai/jobs/info/6b067de508cc74812e5e90bd?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b074aa520135524ca72b98f": {
+   "company": "Atlassian",
+   "ct": "atlassian|data scientist graduate u s",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA, United States",
+   "posted": 1795564800.0,
+   "source": "markdown:jobright-data",
+   "title": "Data Scientist, 2027 Graduate U.S.",
+   "url": "https://jobright.ai/jobs/info/6b074aa520135524ca72b98f?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   "jobright.ai/jobs/info/6b077c04fbcb892eea5e36c0": {
    "company": "SpaceX",
@@ -8604,6 +9972,18 @@
    "title": "Security Site Reliability Engineer - Apple Service Engineering",
    "url": "https://jobs.apple.com/en-us/details/200695546/security-site-reliability-engineer-apple-service-engineering"
   },
+  "jobs.apple.com/en-us/details/200695825-3337": {
+   "company": "Apple",
+   "ct": "apple|aiml llm inference quality engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795187111.2576985,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "AIML - LLM Inference Quality Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200695825-3337"
+  },
   "jobs.apple.com/en-us/details/200695825/aiml-llm-inference-quality-engineer": {
    "company": "Apple",
    "ct": "apple|aiml llm inference quality engineer",
@@ -8639,6 +10019,18 @@
    "source": "apple:seattle",
    "title": "Engineer, Evolve - an Apple Services Rotation Program | Engineering New Grads",
    "url": "https://jobs.apple.com/en-us/details/200695965/engineer-evolve-an-apple-services-rotation-program-engineering-new-grads"
+  },
+  "jobs.apple.com/en-us/details/200696418-3337": {
+   "company": "Apple",
+   "ct": "apple|cv ml systems integration engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795619111.2573297,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "CV/ML Systems Integration Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200696418-3337"
   },
   "jobs.apple.com/en-us/details/200696418/cv-ml-systems-integration-engineer": {
    "company": "Apple",
@@ -8784,6 +10176,18 @@
    "title": "People Research Scientist",
    "url": "https://jobs.ashbyhq.com/Crusoe/2601c3ec-318b-42f8-ab43-793bb7c4d2ba"
   },
+  "jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97": {
+   "company": "Lambda",
+   "ct": "lambda|software engineer data center tooling",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue Office",
+   "posted": 1794680690.172,
+   "source": "ashby:Lambda",
+   "title": "Software Engineer - Data Center Tooling",
+   "url": "https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97"
+  },
   "jobs.ashbyhq.com/Perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941": {
    "company": "Perplexity",
    "ct": "perplexity|member of technical staff software engineer enterprise ai products",
@@ -8904,6 +10308,234 @@
    "title": "Member of Technical Staff New Grad - Machine Learning Capabilities",
    "url": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application"
   },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/02c04fe5-783c-4011-b730-96d53db6f863": {
+   "company": "Superhuman",
+   "ct": "superhuman|product security engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1793836372.462,
+   "source": "ashby:Superhuman",
+   "title": "Product Security Engineer",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/02c04fe5-783c-4011-b730-96d53db6f863"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/05d1a089-1b49-40ba-a261-4eb157209838": {
+   "company": "Superhuman",
+   "ct": "superhuman|data scientist mail",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1792600767.83,
+   "source": "ashby:Superhuman",
+   "title": "Data Scientist, Mail",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/05d1a089-1b49-40ba-a261-4eb157209838"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/08d1b5f5-69e9-443a-a8df-56a9012739fb": {
+   "company": "Superhuman",
+   "ct": "superhuman|data scientist growth",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1795145594.373,
+   "source": "ashby:Superhuman",
+   "title": "Data Scientist, Growth",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/08d1b5f5-69e9-443a-a8df-56a9012739fb"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0": {
+   "company": "Superhuman",
+   "ct": "superhuman|data engineer foundations",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1789149135.672,
+   "source": "ashby:Superhuman",
+   "title": "Data Engineer, Foundations",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1eb01ef7-8fef-4a7c-ae90-adfdaa46b9b0": {
+   "company": "Superhuman",
+   "ct": "superhuman|data engineer foundations",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1794598625.679,
+   "source": "ashby:Superhuman",
+   "title": "Data Engineer, Foundations ",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1eb01ef7-8fef-4a7c-ae90-adfdaa46b9b0"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4c9e87f9-6fa1-4969-90bf-1cab630a0275": {
+   "company": "Superhuman",
+   "ct": "superhuman|data engineer finance",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1789759552.42,
+   "source": "ashby:Superhuman",
+   "title": "Data Engineer, Finance",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4c9e87f9-6fa1-4969-90bf-1cab630a0275"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525": {
+   "company": "Superhuman",
+   "ct": "superhuman|data engineer business units go",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1792695568.769,
+   "source": "ashby:Superhuman",
+   "title": "Data Engineer, Business Units - Go",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/bf252b78-44d8-4725-b8f2-7c44d145eb7d": {
+   "company": "Superhuman",
+   "ct": "superhuman|software engineer full stack",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1779832084.227,
+   "source": "ashby:Superhuman",
+   "title": "Software Engineer, Full-Stack",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/bf252b78-44d8-4725-b8f2-7c44d145eb7d"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/c1cde35b-2551-47e7-a42d-ed22c2de3be4": {
+   "company": "Superhuman",
+   "ct": "superhuman|software engineer data governance",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1787780362.246,
+   "source": "ashby:Superhuman",
+   "title": "Software Engineer, Data Governance",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/c1cde35b-2551-47e7-a42d-ed22c2de3be4"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/da5e147c-f957-4ba1-9712-1b2dde377cb0?embed=true": {
+   "company": "Superhuman",
+   "ct": "superhuman|software engineer early career",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1789776000.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer - Early Career",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/da5e147c-f957-4ba1-9712-1b2dde377cb0/application?embed=true&utm_source=aprameyak"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/e12c78e7-e9c5-4c2a-8573-d6ff88d933e8": {
+   "company": "Superhuman",
+   "ct": "superhuman|software engineer front end seattle",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1779831706.028,
+   "source": "ashby:Superhuman",
+   "title": "Software Engineer, Front-End (Seattle)",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/e12c78e7-e9c5-4c2a-8573-d6ff88d933e8"
+  },
+  "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fadab17c-adc4-4451-9c44-b5a1db695706": {
+   "company": "Superhuman",
+   "ct": "superhuman|data scientist acquisition",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Hub - Seattle",
+   "posted": 1793137829.011,
+   "source": "ashby:Superhuman",
+   "title": "Data Scientist, Acquisition",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fadab17c-adc4-4451-9c44-b5a1db695706"
+  },
+  "jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1": {
+   "company": "Writer",
+   "ct": "writer|software engineer generative ai",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793749821.799,
+   "source": "ashby:Writer",
+   "title": "Software engineer, generative AI",
+   "url": "https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1"
+  },
+  "jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2": {
+   "company": "Writer",
+   "ct": "writer|infrastructure engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793749112.003,
+   "source": "ashby:Writer",
+   "title": "Infrastructure engineer",
+   "url": "https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2"
+  },
+  "jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db": {
+   "company": "Writer",
+   "ct": "writer|design engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793748913.588,
+   "source": "ashby:Writer",
+   "title": "Design engineer (US)",
+   "url": "https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db"
+  },
+  "jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6": {
+   "company": "Writer",
+   "ct": "writer|software engineer agents",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793749250.564,
+   "source": "ashby:Writer",
+   "title": "Software engineer, agents",
+   "url": "https://jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6"
+  },
+  "jobs.ashbyhq.com/WRITER/dcf1819e-6890-434f-8b72-8493bc35a7d2": {
+   "company": "Writer",
+   "ct": "writer|ai deployment engineer west",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793749966.131,
+   "source": "ashby:Writer",
+   "title": "AI deployment engineer (West)",
+   "url": "https://jobs.ashbyhq.com/WRITER/dcf1819e-6890-434f-8b72-8493bc35a7d2"
+  },
+  "jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b": {
+   "company": "Writer",
+   "ct": "writer|security engineer detection and response",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793748393.286,
+   "source": "ashby:Writer",
+   "title": "Security engineer, detection and response",
+   "url": "https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b"
+  },
+  "jobs.ashbyhq.com/airwallex/5031c6ab-8fd3-4b2f-8c1d-4271e85075b0": {
+   "company": "Airwallex",
+   "ct": "airwallex|software engineer infrastructure ai",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "US - Seattle",
+   "posted": 1792709717.078,
+   "source": "ashby:Airwallex",
+   "title": "Software Engineer, Infrastructure AI",
+   "url": "https://jobs.ashbyhq.com/airwallex/5031c6ab-8fd3-4b2f-8c1d-4271e85075b0"
+  },
   "jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20": {
    "company": "Aurelian",
    "ct": "aurelian|forward deployed engineer",
@@ -8951,6 +10583,30 @@
    "source": "simplify:newgrad",
    "title": "Software Engineer New Grad",
    "url": "https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e/application?embed=true"
+  },
+  "jobs.ashbyhq.com/aurora-operations-inc/71b6dbbd-0512-4b27-a8ef-21756989555e": {
+   "company": "Aurora Innovation",
+   "ct": "aurora innovation|software engineer maps infra",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1785862464.255,
+   "source": "ashby:Aurora Innovation",
+   "title": "Software Engineer, Maps Infra",
+   "url": "https://jobs.ashbyhq.com/aurora-operations-inc/71b6dbbd-0512-4b27-a8ef-21756989555e"
+  },
+  "jobs.ashbyhq.com/aurora-operations-inc/b557e5a3-73b1-4b4b-98a2-651efc8be2d0": {
+   "company": "Aurora Innovation",
+   "ct": "aurora innovation|software engineer geometric generation",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1791303461.609,
+   "source": "ashby:Aurora Innovation",
+   "title": "Software Engineer, Geometric Generation ",
+   "url": "https://jobs.ashbyhq.com/aurora-operations-inc/b557e5a3-73b1-4b4b-98a2-651efc8be2d0"
   },
   "jobs.ashbyhq.com/aurora-operations-inc/eb7ed3f2-a8f5-416d-b880-4ed7c930f9c3": {
    "company": "Aurora Innovation",
@@ -9360,6 +11016,66 @@
    "title": "GRC Engineer",
    "url": "https://jobs.ashbyhq.com/Braintrust/fe7f5626-265f-4f95-a190-4a774d4b275e"
   },
+  "jobs.ashbyhq.com/brinc/50adadb5-35ef-40b8-b485-b34be2a6d1b6": {
+   "company": "Brinc Drones",
+   "ct": "brinc drones|autonomy engineer navigation",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1764798783.809,
+   "source": "ashby:Brinc Drones",
+   "title": "Autonomy Engineer, Navigation",
+   "url": "https://jobs.ashbyhq.com/brinc/50adadb5-35ef-40b8-b485-b34be2a6d1b6"
+  },
+  "jobs.ashbyhq.com/brinc/c581ceaf-2ffd-4b3c-9e19-1c96d842679a": {
+   "company": "Brinc Drones",
+   "ct": "brinc drones|fullstack software engineer liveops",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790720639.947,
+   "source": "ashby:Brinc Drones",
+   "title": "Fullstack Software Engineer, LiveOps",
+   "url": "https://jobs.ashbyhq.com/brinc/c581ceaf-2ffd-4b3c-9e19-1c96d842679a"
+  },
+  "jobs.ashbyhq.com/brinc/d4beac4b-fafd-49bc-91f2-8bae09634afb": {
+   "company": "Brinc Drones",
+   "ct": "brinc drones|forward deployed engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1785196714.262,
+   "source": "ashby:Brinc Drones",
+   "title": "Forward Deployed Engineer",
+   "url": "https://jobs.ashbyhq.com/brinc/d4beac4b-fafd-49bc-91f2-8bae09634afb"
+  },
+  "jobs.ashbyhq.com/brinc/e8303c5c-6c08-48c8-b17c-6c44552f2ee7": {
+   "company": "Brinc Drones",
+   "ct": "brinc drones|autonomy engineer state estimation control",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1783028617.583,
+   "source": "ashby:Brinc Drones",
+   "title": "Autonomy Engineer, State Estimation & Control",
+   "url": "https://jobs.ashbyhq.com/brinc/e8303c5c-6c08-48c8-b17c-6c44552f2ee7"
+  },
+  "jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a": {
+   "company": "ClickHouse",
+   "ct": "clickhouse|full stack software engineer support operations",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle",
+   "posted": 1792679713.389,
+   "source": "ashby:ClickHouse",
+   "title": "Full Stack Software Engineer, Support Operations",
+   "url": "https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a"
+  },
   "jobs.ashbyhq.com/cobot/2a56c4c6-1bad-4715-a11c-119bdcda839c": {
    "company": "Collaborative Robotics",
    "ct": "collaborative robotics|ai research engineer",
@@ -9468,6 +11184,30 @@
    "title": "Product Security Engineer, North Security",
    "url": "https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2"
   },
+  "jobs.ashbyhq.com/constellationspace/4b79bd50-b782-4e9b-83e1-78b28fd657e5": {
+   "company": "Constellation Space",
+   "ct": "constellation space|research scientist phd",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle",
+   "posted": 1782848951.961,
+   "source": "ashby:Constellation Space",
+   "title": "Research Scientist (PhD)",
+   "url": "https://jobs.ashbyhq.com/constellationspace/4b79bd50-b782-4e9b-83e1-78b28fd657e5"
+  },
+  "jobs.ashbyhq.com/constellationspace/c32309ae-2956-454a-807e-adb6966f08e0": {
+   "company": "Constellation Space",
+   "ct": "constellation space|founding engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle",
+   "posted": 1777075149.455,
+   "source": "ashby:Constellation Space",
+   "title": "Founding Engineer",
+   "url": "https://jobs.ashbyhq.com/constellationspace/c32309ae-2956-454a-807e-adb6966f08e0"
+  },
   "jobs.ashbyhq.com/crusoe/2601c3ec-318b-42f8-ab43-793bb7c4d2ba": {
    "company": "Crusoe",
    "ct": "crusoe|people research scientist",
@@ -9479,6 +11219,102 @@
    "source": "ashby:Crusoe",
    "title": "People Research Scientist",
    "url": "https://jobs.ashbyhq.com/Crusoe/2601c3ec-318b-42f8-ab43-793bb7c4d2ba"
+  },
+  "jobs.ashbyhq.com/fireworks/82b41f4a-a945-4aee-a1fd-1ef9ab513e58": {
+   "company": "Fireworks AI",
+   "ct": "fireworks ai|member of technical staff research phd new grad seattle",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793404800.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Member of Technical Staff, Research (2026 PhD New Grad) - Seattle",
+   "url": "https://jobs.ashbyhq.com/fireworks/82b41f4a-a945-4aee-a1fd-1ef9ab513e58/application?utm_source=aprameyak"
+  },
+  "jobs.ashbyhq.com/fluidstack/172c522b-b085-401b-8bd6-c7e98c1da318": {
+   "company": "Fluidstack",
+   "ct": "fluidstack|network engineer connectivity strategy",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793275080.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Network Engineer, Connectivity & Strategy",
+   "url": "https://jobs.ashbyhq.com/fluidstack/172c522b-b085-401b-8bd6-c7e98c1da318"
+  },
+  "jobs.ashbyhq.com/helion/010f7d80-9850-4b65-a23a-b5bbd71370db": {
+   "company": "Helion Energy",
+   "ct": "helion energy|machine maintenance and integration engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Everett, WA",
+   "posted": 1793847223.641,
+   "source": "ashby:Helion Energy",
+   "title": "Machine Maintenance and Integration Engineer",
+   "url": "https://jobs.ashbyhq.com/helion/010f7d80-9850-4b65-a23a-b5bbd71370db"
+  },
+  "jobs.ashbyhq.com/helion/e22479a1-1707-47c3-9dad-c07db50de815": {
+   "company": "Helion Energy",
+   "ct": "helion energy|experimental scientist",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Everett, WA",
+   "posted": 1782326722.612,
+   "source": "ashby:Helion Energy",
+   "title": "Experimental Scientist",
+   "url": "https://jobs.ashbyhq.com/helion/e22479a1-1707-47c3-9dad-c07db50de815"
+  },
+  "jobs.ashbyhq.com/helion/effd4629-086f-438f-be32-ffec634e8030": {
+   "company": "Helion Energy",
+   "ct": "helion energy|r d test engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Everett, WA",
+   "posted": 1790808159.368,
+   "source": "ashby:Helion Energy",
+   "title": "R&D Test Engineer",
+   "url": "https://jobs.ashbyhq.com/helion/effd4629-086f-438f-be32-ffec634e8030"
+  },
+  "jobs.ashbyhq.com/integrate/3400bdbc-6be2-4ef9-9256-4c7fd1e89d00": {
+   "company": "Integrate",
+   "ct": "integrate|full stack software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792040455.686,
+   "source": "ashby:Integrate",
+   "title": "Full Stack Software Engineer",
+   "url": "https://jobs.ashbyhq.com/integrate/3400bdbc-6be2-4ef9-9256-4c7fd1e89d00"
+  },
+  "jobs.ashbyhq.com/integrate/4cfdbdb6-76c2-42e3-a77e-722b5a353516": {
+   "company": "Integrate",
+   "ct": "integrate|backend engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792609713.555,
+   "source": "ashby:Integrate",
+   "title": "Backend Engineer",
+   "url": "https://jobs.ashbyhq.com/integrate/4cfdbdb6-76c2-42e3-a77e-722b5a353516"
+  },
+  "jobs.ashbyhq.com/integrate/f8619b55-6580-4788-80a5-4139ad006932": {
+   "company": "Integrate",
+   "ct": "integrate|agentic operations engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792040455.686,
+   "source": "ashby:Integrate",
+   "title": "Agentic Operations Engineer",
+   "url": "https://jobs.ashbyhq.com/integrate/f8619b55-6580-4788-80a5-4139ad006932"
   },
   "jobs.ashbyhq.com/langchain/60d3bd4f-e80f-45fb-9801-725d8b681d54": {
    "company": "LangChain",
@@ -10068,6 +11904,18 @@
    "title": "Software Engineer, Data Infrastructure",
    "url": "https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156"
   },
+  "jobs.ashbyhq.com/pariveda/cc4fc0be-c414-4aba-a15d-64daa03476a0": {
+   "company": "Pariveda Solutions",
+   "ct": "pariveda solutions|entry level software engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1786147200.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Entry Level Software Engineer",
+   "url": "https://jobs.ashbyhq.com/pariveda/cc4fc0be-c414-4aba-a15d-64daa03476a0?utm_source=aprameyak"
+  },
   "jobs.ashbyhq.com/perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941": {
    "company": "Perplexity",
    "ct": "perplexity|member of technical staff software engineer enterprise ai products",
@@ -10176,6 +12024,90 @@
    "title": "Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)",
    "url": "https://jobs.ashbyhq.com/Perplexity/f3814af2-55a3-49a5-b0cb-67199a2a45fb"
   },
+  "jobs.ashbyhq.com/plaid/664df3be-6be0-432f-8a35-ec7af986fd0d": {
+   "company": "Plaid",
+   "ct": "plaid|software engineer backend",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle Office",
+   "posted": 1788279400.756,
+   "source": "ashby:Plaid",
+   "title": "Software Engineer, Backend",
+   "url": "https://jobs.ashbyhq.com/plaid/664df3be-6be0-432f-8a35-ec7af986fd0d"
+  },
+  "jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea": {
+   "company": "Plaid",
+   "ct": "plaid|software engineer full stack",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle Office",
+   "posted": 1788279593.357,
+   "source": "ashby:Plaid",
+   "title": "Software Engineer, Full Stack ",
+   "url": "https://jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea"
+  },
+  "jobs.ashbyhq.com/plaid/9de91efe-7adc-4288-87fb-7bd04af36b3b": {
+   "company": "Plaid",
+   "ct": "plaid|technical support engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle Office",
+   "posted": 1791248064.988,
+   "source": "ashby:Plaid",
+   "title": "Technical Support Engineer",
+   "url": "https://jobs.ashbyhq.com/plaid/9de91efe-7adc-4288-87fb-7bd04af36b3b"
+  },
+  "jobs.ashbyhq.com/plaid/ab1d1a90-c615-4b5b-94de-0b7a6d5a364a": {
+   "company": "Plaid",
+   "ct": "plaid|corporate engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle Office",
+   "posted": 1791231264.731,
+   "source": "ashby:Plaid",
+   "title": "Corporate Engineer",
+   "url": "https://jobs.ashbyhq.com/plaid/ab1d1a90-c615-4b5b-94de-0b7a6d5a364a"
+  },
+  "jobs.ashbyhq.com/plaid/bc64da24-0699-4611-8e62-49ffafe2a3e9": {
+   "company": "Plaid",
+   "ct": "plaid|ai security engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle Office",
+   "posted": 1789776557.53,
+   "source": "ashby:Plaid",
+   "title": "AI Security Engineer",
+   "url": "https://jobs.ashbyhq.com/plaid/bc64da24-0699-4611-8e62-49ffafe2a3e9"
+  },
+  "jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2": {
+   "company": "Plaid",
+   "ct": "plaid|software engineer security engineering",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle Office",
+   "posted": 1792543066.534,
+   "source": "ashby:Plaid",
+   "title": "Software Engineer - Security Engineering",
+   "url": "https://jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2"
+  },
+  "jobs.ashbyhq.com/plaid/f3d63f67-d689-469b-b6fc-e88301496ee3": {
+   "company": "Plaid",
+   "ct": "plaid|integrations operations engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle Office",
+   "posted": 1787940410.053,
+   "source": "ashby:Plaid",
+   "title": "Integrations Operations Engineer",
+   "url": "https://jobs.ashbyhq.com/plaid/f3d63f67-d689-469b-b6fc-e88301496ee3"
+  },
   "jobs.ashbyhq.com/preference-model/44642065-e592-44ba-810d-a019703463b6": {
    "company": "Preference Model",
    "ct": "preference model|member of technical staff new grad machine learning capabilities",
@@ -10247,6 +12179,126 @@
    "source": "simplify:newgrad",
    "title": "Software Development Engineer New Grad",
    "url": "https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc/application?embed=true"
+  },
+  "jobs.ashbyhq.com/read-ai/6ea57d82-e8d4-4325-90b6-73886553f604": {
+   "company": "Read AI",
+   "ct": "read ai|software engineer fullstack",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Read AI - Seattle HQ",
+   "posted": 1792191585.362,
+   "source": "ashby:Read AI",
+   "title": "Software Engineer - Fullstack",
+   "url": "https://jobs.ashbyhq.com/read-ai/6ea57d82-e8d4-4325-90b6-73886553f604"
+  },
+  "jobs.ashbyhq.com/read-ai/afe75ea2-4657-46e7-9f9f-43c348dbc796": {
+   "company": "Read AI",
+   "ct": "read ai|software engineer backend core",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Read AI - Seattle HQ",
+   "posted": 1795040207.333,
+   "source": "ashby:Read AI",
+   "title": "Software Engineer - Backend (Core)",
+   "url": "https://jobs.ashbyhq.com/read-ai/afe75ea2-4657-46e7-9f9f-43c348dbc796"
+  },
+  "jobs.ashbyhq.com/rivet/001345f4-a044-41dd-bc8c-91d09b4969c5": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|software engineer linux kernel android",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1787110603.238,
+   "source": "ashby:Rivet Industries",
+   "title": "Software Engineer, Linux Kernel / Android",
+   "url": "https://jobs.ashbyhq.com/rivet/001345f4-a044-41dd-bc8c-91d09b4969c5"
+  },
+  "jobs.ashbyhq.com/rivet/1952ddd8-7a00-48ee-a1bb-5a7a97df8183": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|software engineer location motion inertial navigation gnss",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1790184791.071,
+   "source": "ashby:Rivet Industries",
+   "title": "Software Engineer, Location & Motion (Inertial Navigation / GNSS)",
+   "url": "https://jobs.ashbyhq.com/rivet/1952ddd8-7a00-48ee-a1bb-5a7a97df8183"
+  },
+  "jobs.ashbyhq.com/rivet/2fbe4713-3474-4b1e-87e9-1a84c9c49cb0": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|software engineer sensor fusion",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1782948654.368,
+   "source": "ashby:Rivet Industries",
+   "title": "Software Engineer, Sensor Fusion",
+   "url": "https://jobs.ashbyhq.com/rivet/2fbe4713-3474-4b1e-87e9-1a84c9c49cb0"
+  },
+  "jobs.ashbyhq.com/rivet/ad4422a9-729d-462e-97fb-567c3695a714": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|ml researcher",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1782945752.485,
+   "source": "ashby:Rivet Industries",
+   "title": "ML Researcher",
+   "url": "https://jobs.ashbyhq.com/rivet/ad4422a9-729d-462e-97fb-567c3695a714"
+  },
+  "jobs.ashbyhq.com/rivet/b66b23f2-3ba1-4003-957d-4a537e7edb97": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|software engineer graphics camera pipeline",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1782948394.858,
+   "source": "ashby:Rivet Industries",
+   "title": "Software Engineer, Graphics & Camera Pipeline",
+   "url": "https://jobs.ashbyhq.com/rivet/b66b23f2-3ba1-4003-957d-4a537e7edb97"
+  },
+  "jobs.ashbyhq.com/rivet/b8170f55-6900-417b-9534-8c37f6346279": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|software engineer embedded systems firmware",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1794931585.962,
+   "source": "ashby:Rivet Industries",
+   "title": "Software Engineer, Embedded Systems/ Firmware",
+   "url": "https://jobs.ashbyhq.com/rivet/b8170f55-6900-417b-9534-8c37f6346279"
+  },
+  "jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|software engineer xr team",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1795992600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer, XR Team",
+   "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df"
+  },
+  "jobs.ashbyhq.com/sesame/fe29b210-c799-4542-b83a-69939def908f": {
+   "company": "Sesame",
+   "ct": "sesame|hardware test automation engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA; Bellevue",
+   "posted": 1793273760.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Hardware Test Automation Engineer",
+   "url": "https://jobs.ashbyhq.com/sesame/fe29b210-c799-4542-b83a-69939def908f"
   },
   "jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0": {
    "company": "Shield AI",
@@ -10548,6 +12600,18 @@
    "title": "Software Engineer - Database Engineering",
    "url": "https://jobs.ashbyhq.com/snowflake/db1375f0-ea5d-404a-b640-259f94dbc995"
   },
+  "jobs.ashbyhq.com/snowflake/dd0b29a3-6bc8-4d6c-8fa6-79da445c70bd": {
+   "company": "Snowflake",
+   "ct": "snowflake|prinicpal software engineer transfo",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1787961600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Prinicpal Software Engineer - Transfo...",
+   "url": "https://jobs.ashbyhq.com/snowflake/dd0b29a3-6bc8-4d6c-8fa6-79da445c70bd?utm_source=aprameyak"
+  },
   "jobs.ashbyhq.com/snowflake/e56587dc-dc46-43e5-a93e-94d479fdb754": {
    "company": "Snowflake",
    "ct": "snowflake|software engineer",
@@ -10571,6 +12635,18 @@
    "source": "ashby:Snowflake",
    "title": "IT Auditor",
    "url": "https://jobs.ashbyhq.com/snowflake/e5806abe-d416-4dae-b086-88a519a4bc62"
+  },
+  "jobs.ashbyhq.com/starfish-space-inc/b9e696b4-6306-4730-a9c5-d827e89ef2bd": {
+   "company": "Starfish Space",
+   "ct": "starfish space|embedded software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Tukwila, Washington",
+   "posted": 1793049198.81,
+   "source": "ashby:Starfish Space",
+   "title": "Embedded Software Engineer",
+   "url": "https://jobs.ashbyhq.com/starfish-space-inc/b9e696b4-6306-4730-a9c5-d827e89ef2bd"
   },
   "jobs.ashbyhq.com/whatnot/29bad846-de60-4be7-a222-69b97e044930": {
    "company": "WhatNot",
@@ -10920,6 +12996,18 @@
    "title": "Graduate Software Engineer - AI Compute",
    "url": "https://jobs.bytedance.com/en/position/7686732729746950405/detail"
   },
+  "jobs.gsk.com/gb/en/job/450418": {
+   "company": "GSK",
+   "ct": "gsk|ai ml engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793229360.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI/ML Engineer",
+   "url": "https://jobs.gsk.com/gb/en/job/450418"
+  },
   "jobs.lever.co/artera-2/66019d50-3ae7-490e-9d64-6d4ad7e60ad4": {
    "company": "Artera",
    "ct": "artera|ai builder",
@@ -10956,6 +13044,30 @@
    "title": "Associate AI Builder",
    "url": "https://jobs.lever.co/artera-2/eae88c70-fbf5-4525-890c-d3f9377418b0/apply"
   },
+  "jobs.lever.co/fehrandpeers/1b7f95a5-a277-4537-9db3-0dddbdd3c7b7": {
+   "company": "fehr-&-peers",
+   "ct": "fehr peers|entry level transportation engineer planner",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, Washington",
+   "posted": 1793336400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Entry-level Transportation Engineer/Planner",
+   "url": "https://jobs.lever.co/fehrandpeers/1b7f95a5-a277-4537-9db3-0dddbdd3c7b7"
+  },
+  "jobs.lever.co/hive/048a7a1a-b9c2-4d81-8b09-bb3a799588a6": {
+   "company": "Hive",
+   "ct": "hive|software engineer backend",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle",
+   "posted": 1792100007.119,
+   "source": "lever:Hive",
+   "title": "Software Engineer - Backend",
+   "url": "https://jobs.lever.co/hive/048a7a1a-b9c2-4d81-8b09-bb3a799588a6"
+  },
   "jobs.lever.co/hive/818e2024-c973-4cf7-84fd-7b14bd3a24f8": {
    "company": "Hive",
    "ct": "hive|software engineer frontend",
@@ -10967,6 +13079,30 @@
    "source": "markdown:speedyapply-2027",
    "title": "Software Engineer - Frontend",
    "url": "https://jobs.lever.co/hive/818e2024-c973-4cf7-84fd-7b14bd3a24f8"
+  },
+  "jobs.lever.co/hive/8977b31f-787d-4b17-ab00-5825764774fe": {
+   "company": "Hive",
+   "ct": "hive|machine learning engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792249511.3366454,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Machine Learning Engineer",
+   "url": "https://jobs.lever.co/hive/8977b31f-787d-4b17-ab00-5825764774fe"
+  },
+  "jobs.lever.co/hive/9ca2a28c-5d59-4f71-a5b6-4f767da0017e": {
+   "company": "Hive",
+   "ct": "hive|security engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle",
+   "posted": 1792095599.245,
+   "source": "lever:Hive",
+   "title": "Security Engineer",
+   "url": "https://jobs.lever.co/hive/9ca2a28c-5d59-4f71-a5b6-4f767da0017e"
   },
   "jobs.lever.co/lumotive/1e497d72-4507-4cef-952a-40627df652e0": {
    "company": "Lumotive",
@@ -11064,6 +13200,54 @@
    "title": "Software Engineer - Apollo Systems",
    "url": "https://jobs.lever.co/palantir/e47d4410-2542-47d8-b558-b5295fc28821"
   },
+  "jobs.lever.co/rover/303b3b2f-9679-4a77-8908-456e29240486": {
+   "company": "Rover",
+   "ct": "rover|entry level software engineer recommendations",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Entry Level Software Engineer, Recommendations",
+   "url": "https://jobs.lever.co/rover/303b3b2f-9679-4a77-8908-456e29240486?utm_source=aprameyak"
+  },
+  "jobs.lever.co/rover/a81ab324-969a-44f1-89b4-e7ff7487a735": {
+   "company": "Rover",
+   "ct": "rover|software engineer price experience",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1787961600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer, Price Experience",
+   "url": "https://jobs.lever.co/rover/a81ab324-969a-44f1-89b4-e7ff7487a735?utm_source=aprameyak"
+  },
+  "jobs.lever.co/shieldai/633a3038-574c-45ff-babb-7e1b8b7c6196": {
+   "company": "Shield AI",
+   "ct": "shield ai|software engineer i new grad r6052",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792713600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Software Engineer I - New Grad (R6052)",
+   "url": "https://jobs.lever.co/shieldai/633a3038-574c-45ff-babb-7e1b8b7c6196?utm_source=aprameyak"
+  },
+  "jobs.lever.co/shieldai/fe7531e1-c25e-4e4a-9661-19e3a2ab8e69": {
+   "company": "Shield AI",
+   "ct": "shield ai|ground system software engineer r4787",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1787961600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Ground System Software Engineer (R4787)",
+   "url": "https://jobs.lever.co/shieldai/fe7531e1-c25e-4e4a-9661-19e3a2ab8e69?utm_source=aprameyak"
+  },
   "jobs.lever.co/worldscape-technology/599859f7-02f1-45f8-ae01-ff9a412d5743": {
    "company": "Worldscape Technology",
    "ct": "worldscape technology|game engine engineer platform",
@@ -11087,6 +13271,18 @@
    "source": "simplify:newgrad",
    "title": "Game Engine Engineer - Platform",
    "url": "https://jobs.lever.co/worldscape-technology/599859f7-02f1-45f8-ae01-ff9a412d5743/apply"
+  },
+  "jobs.lever.co/worldscape-technology/a50f83c7-63d7-4df9-b5da-a6944d933e58": {
+   "company": "Worldscape Technology",
+   "ct": "worldscape technology|software engineer full stack backend",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, Washington",
+   "posted": 1771383446.895,
+   "source": "lever:Worldscape Technology",
+   "title": "Software Engineer - Full Stack/Backend",
+   "url": "https://jobs.lever.co/worldscape-technology/a50f83c7-63d7-4df9-b5da-a6944d933e58"
   },
   "jobs.lever.co/zoox/06f146c2-25f6-40fd-8393-4f92ce518929": {
    "company": "Zoox",
@@ -11136,6 +13332,186 @@
    "title": "Machine Learning Engineer, 3D Simulation",
    "url": "https://jobs.lever.co/zoox/2d73563c-8039-4d1b-844c-3953259ba6b1"
   },
+  "jobs.pse.com/job/Kent-Engineer-In-Training-Customer-and-System-Projects-WA-98032/1447076200?feedId=291300": {
+   "company": "Puget Sound Energy",
+   "ct": "puget sound energy|engineer in training customer and system projects",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Kent, WA",
+   "posted": 1793599200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Engineer In Training - Customer and System Projects",
+   "url": "https://jobs.pse.com/job/Kent-Engineer-In-Training-Customer-and-System-Projects-WA-98032/1447076200/?feedId=291300"
+  },
+  "jobs.smartrecruiters.com/AccorHotel/744000158588201-building-engineer-i": {
+   "company": "Accorhotel",
+   "ct": "accorhotel|building engineer i",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, Washington, United States",
+   "posted": 1793299971.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Building Engineer I",
+   "url": "https://jobs.smartrecruiters.com/AccorHotel/744000158588201-building-engineer-i"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/101351633": {
+   "company": "KRG Technologies",
+   "ct": "krg|junior software engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1784764800.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Junior Software Engineer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/101351633?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/102983118": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/102983118?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/103051089": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/103051089?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/110710579": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/110710579?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/112591699": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/112591699?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/113889279": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/113889279?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/743999650837245": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/743999650837245?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/743999651135795": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/743999651135795?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/743999656567836": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/743999656567836?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/743999656602051": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/743999656602051?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/743999658816443": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/743999658816443?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/743999658997556": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/743999658997556?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/KrgTechnologyInc/99444776": {
+   "company": "KRG Technologies",
+   "ct": "krg|net developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1789862400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": ".Net Developer",
+   "url": "https://jobs.smartrecruiters.com/KrgTechnologyInc/99444776?utm_source=aprameyak"
+  },
   "jobs.smartrecruiters.com/QANALYSTSLLC2/743999803292342": {
    "company": "QualityAI",
    "ct": "qualityai|project support coordinator",
@@ -11160,6 +13536,42 @@
    "title": "Entry Level Moderator - Data Collection",
    "url": "https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249"
   },
+  "jobs.smartrecruiters.com/Zen31/743999664946288": {
+   "company": "Zen3",
+   "ct": "zen3|game designer developer c java c skills",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793923200.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Game Designer/Developer (C#/Java, C++ Skills)",
+   "url": "https://jobs.smartrecruiters.com/Zen31/743999664946288?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/Zen31/743999666191222": {
+   "company": "Zen3",
+   "ct": "zen3|spo sharepoint online developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Renton, WA",
+   "posted": 1793923200.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "SPO Sharepoint Online Developer",
+   "url": "https://jobs.smartrecruiters.com/Zen31/743999666191222?utm_source=aprameyak"
+  },
+  "jobs.smartrecruiters.com/Zen31/743999677887765": {
+   "company": "Zen3",
+   "ct": "zen3|reactjs ui developer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793923200.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "ReactJS UI Developer",
+   "url": "https://jobs.smartrecruiters.com/Zen31/743999677887765?utm_source=aprameyak"
+  },
   "jobs.smartrecruiters.com/qanalystsllc2/743999803292342": {
    "company": "QualityAI",
    "ct": "qualityai|project support coordinator",
@@ -11183,6 +13595,66 @@
    "source": "simplify:newgrad",
    "title": "Entry Level Moderator - Data Collection",
    "url": "https://jobs.smartrecruiters.com/QANALYSTSLLC2/743999836324249"
+  },
+  "jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd": {
+   "company": "Serko Ltd",
+   "ct": "serko|software engineer 1",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795478400.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Software Engineer 1",
+   "url": "https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd"
+  },
+  "joinbytedance.com/search/7535903852755814674": {
+   "company": "ByteDance",
+   "ct": "bytedance|site reliability engineer data infrastructure",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1784851200.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Site Reliability Engineer (Data Infrastructure)",
+   "url": "https://joinbytedance.com/search/7535903852755814674"
+  },
+  "joinbytedance.com/search/7542674819873081608": {
+   "company": "ByteDance",
+   "ct": "bytedance|machine learning engineer graduate ecommerce user growth",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1784505600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Machine Learning Engineer Graduate - eCommerce User Growth",
+   "url": "https://joinbytedance.com/search/7542674819873081608"
+  },
+  "joinbytedance.com/search/7667304540048787765": {
+   "company": "ByteDance",
+   "ct": "bytedance|research engineer graduate ai infra",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1787961600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Research Engineer Graduate (AI Infra ...",
+   "url": "https://joinbytedance.com/search/7667304540048787765"
+  },
+  "jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794467": {
+   "company": "JPMorgan Chase",
+   "ct": "jpmorgan chase|assessments exercises cybersecurity solutions engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA, United States",
+   "posted": 1793145600.0,
+   "source": "oracle:JPMorgan Chase",
+   "title": "Assessments & Exercises - Cybersecurity Solutions Engineer",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794467"
   },
   "leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Graduate-Test-Software-Engineer_R0034203-1": {
    "company": "Leonardo",
@@ -12252,6 +14724,606 @@
    "title": "Research Scientist Graduate",
    "url": "https://lifeattiktok.com/search/7695929967028750645"
   },
+  "linkedin.com/jobs/view/4299905975": {
+   "company": "TikTok",
+   "ct": "tiktok|machine learning engineer graduate global e commerce recommendation search phd",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794477120.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Machine Learning Engineer Graduate - Global E-commerce Recommendation/Search - 2026 Start (PhD)",
+   "url": "https://www.linkedin.com/jobs/view/4299905975/"
+  },
+  "linkedin.com/jobs/view/4434210024": {
+   "company": "Sinclair Inc.",
+   "ct": "sinclair|contract associate engineer software development",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793621520.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Contract Associate Engineer, Software Development",
+   "url": "https://www.linkedin.com/jobs/view/4434210024/"
+  },
+  "linkedin.com/jobs/view/4458268407": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|bim global librarian aws data center engineering",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793280360.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "BIM Global Librarian, AWS Data Center Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4458268407/"
+  },
+  "linkedin.com/jobs/view/4458731726": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|software dev engineer software controller clos fabric engineering aws",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793288580.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Dev Engineer, Software Controller, CLOS Fabric Engineering, AWS",
+   "url": "https://www.linkedin.com/jobs/view/4458731726/"
+  },
+  "linkedin.com/jobs/view/4459169760": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist special projects",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793410920.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Special Projects",
+   "url": "https://www.linkedin.com/jobs/view/4459169760/"
+  },
+  "linkedin.com/jobs/view/4464166851": {
+   "company": "ByLabs",
+   "ct": "bylabs|ai blockchain security engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793836740.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI Blockchain Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4464166851/"
+  },
+  "linkedin.com/jobs/view/4465583627": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer leo commerce data platform",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793288340.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Leo Commerce Data Platform",
+   "url": "https://www.linkedin.com/jobs/view/4465583627/"
+  },
+  "linkedin.com/jobs/view/4467721514": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer catalog system services spcl",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793291640.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Catalog System Services - SPCL",
+   "url": "https://www.linkedin.com/jobs/view/4467721514/"
+  },
+  "linkedin.com/jobs/view/4467725470": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer robotics development and packaging innovation",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793290680.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Robotics Development and Packaging Innovation",
+   "url": "https://www.linkedin.com/jobs/view/4467725470/"
+  },
+  "linkedin.com/jobs/view/4467731422": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|applied scientist artificial general intelligence frontier ai",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793281380.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Artificial General Intelligence, Frontier AI",
+   "url": "https://www.linkedin.com/jobs/view/4467731422/"
+  },
+  "linkedin.com/jobs/view/4467733417": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist modeling and optimization",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793291340.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Modeling and Optimization",
+   "url": "https://www.linkedin.com/jobs/view/4467733417/"
+  },
+  "linkedin.com/jobs/view/4467838112": {
+   "company": "Ardurra",
+   "ct": "ardurra|entry level engineer transportation",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Everett, WA",
+   "posted": 1793360160.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Entry-Level Engineer \u2013 Transportation",
+   "url": "https://www.linkedin.com/jobs/view/4467838112/"
+  },
+  "linkedin.com/jobs/view/4467911984": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|software development engineer aws iam identity center jamesg team",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793291340.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, AWS IAM Identity Center, jamesg Team",
+   "url": "https://www.linkedin.com/jobs/view/4467911984/"
+  },
+  "linkedin.com/jobs/view/4467917163": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|ux designer aws applied ai solutions",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793232000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "UX Designer, AWS Applied AI Solutions",
+   "url": "https://www.linkedin.com/jobs/view/4467917163/"
+  },
+  "linkedin.com/jobs/view/4467925069": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|software dev engineer aws billing",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793280540.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Dev Engineer, AWS Billing",
+   "url": "https://www.linkedin.com/jobs/view/4467925069/"
+  },
+  "linkedin.com/jobs/view/4467931059": {
+   "company": "Amazon",
+   "ct": "amazon|network development engineer wireless and access networks network access technologies",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793290680.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Network Development Engineer , Wireless and Access Networks, Network Access Technologies",
+   "url": "https://www.linkedin.com/jobs/view/4467931059/"
+  },
+  "linkedin.com/jobs/view/4468260161": {
+   "company": "Mott MacDonald",
+   "ct": "mott macdonald|graduate bridge engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793284020.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Graduate Bridge Engineer - 2027",
+   "url": "https://www.linkedin.com/jobs/view/4468260161/"
+  },
+  "linkedin.com/jobs/view/4468269147": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist perfect order experience poe",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793318400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Perfect Order Experience (POE)",
+   "url": "https://www.linkedin.com/jobs/view/4468269147/"
+  },
+  "linkedin.com/jobs/view/4468271292": {
+   "company": "Transwestern",
+   "ct": "transwestern|assistant engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793271000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Assistant Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4468271292/"
+  },
+  "linkedin.com/jobs/view/4469367181": {
+   "company": "Blue Origin",
+   "ct": "blue origin|gse tooling engineer i early career",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Greater Seattle Area",
+   "posted": 1793211900.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "GSE & Tooling Engineer I - Early Career",
+   "url": "https://www.linkedin.com/jobs/view/4469367181/"
+  },
+  "linkedin.com/jobs/view/4474554282": {
+   "company": "ByteDance",
+   "ct": "bytedance|multi cloud cdn data platform engineer graduate cdn platform",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794649860.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start",
+   "url": "https://www.linkedin.com/jobs/view/4474554282/"
+  },
+  "linkedin.com/jobs/view/4474555210": {
+   "company": "ByteDance",
+   "ct": "bytedance|rdma network software development engineer graduate high speed network phd",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794656580.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "RDMA Network Software Development Engineer Graduate (High Speed Network) - 2026 Start (PhD)",
+   "url": "https://www.linkedin.com/jobs/view/4474555210/"
+  },
+  "linkedin.com/jobs/view/4474559119": {
+   "company": "ByteDance",
+   "ct": "bytedance|software development engineer ai llm network global frontier tech research program phd",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794564300.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer-AI/LLM Network-Global Frontier Tech Research Program-2027 Start (PhD)",
+   "url": "https://www.linkedin.com/jobs/view/4474559119/"
+  },
+  "linkedin.com/jobs/view/4475061179": {
+   "company": "ByteDance",
+   "ct": "bytedance|software development engineer graduate sdn traffic intelligence control phd",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794656580.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer Graduate (SDN Traffic Intelligence & Control) - 2026 Start (PhD)",
+   "url": "https://www.linkedin.com/jobs/view/4475061179/"
+  },
+  "linkedin.com/jobs/view/4476353361": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer fees tech",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793210700.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Fees Tech",
+   "url": "https://www.linkedin.com/jobs/view/4476353361/"
+  },
+  "linkedin.com/jobs/view/4476792577": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist llm buy for me",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793283000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist-LLM, Buy For Me",
+   "url": "https://www.linkedin.com/jobs/view/4476792577/"
+  },
+  "linkedin.com/jobs/view/4476795042": {
+   "company": "F5",
+   "ct": "f5|site reliability engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Greater Seattle Area",
+   "posted": 1793232000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Site Reliability Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4476795042/"
+  },
+  "linkedin.com/jobs/view/4476903239": {
+   "company": "Amazon",
+   "ct": "amazon|security engineer appsec stores security",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793279520.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Security Engineer, AppSec, Stores Security",
+   "url": "https://www.linkedin.com/jobs/view/4476903239/"
+  },
+  "linkedin.com/jobs/view/4476907038": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|software development engineer amazon dedicated cloud adc networking",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793291580.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Dedicated Cloud (ADC) Networking",
+   "url": "https://www.linkedin.com/jobs/view/4476907038/"
+  },
+  "linkedin.com/jobs/view/4476972332": {
+   "company": "Luma",
+   "ct": "luma|research scientist engineer performance optimization",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793290680.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Research Scientist / Engineer \u2013 Performance Optimization",
+   "url": "https://www.linkedin.com/jobs/view/4476972332/"
+  },
+  "linkedin.com/jobs/view/4483436538": {
+   "company": "Amazon Science",
+   "ct": "amazon science|applied scientist north america sort centers amazon transportation services north america sort centers amazon transportation services",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793356440.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, North America Sort Centers, Amazon Transportation Services, North America Sort Centers, Amazon Transportation Services",
+   "url": "https://www.linkedin.com/jobs/view/4483436538/"
+  },
+  "linkedin.com/jobs/view/4483671711": {
+   "company": "Evlo AI",
+   "ct": "evlo ai|technical support engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793247840.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Technical Support Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4483671711/"
+  },
+  "linkedin.com/jobs/view/4484588380": {
+   "company": "JeffreyM Consulting",
+   "ct": "jeffreym consulting|forward deployed engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793319780.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4484588380/"
+  },
+  "linkedin.com/jobs/view/4484747194": {
+   "company": "ExtraHop",
+   "ct": "extrahop|software engineer i cloud",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793225760.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer I | Cloud",
+   "url": "https://www.linkedin.com/jobs/view/4484747194/"
+  },
+  "linkedin.com/jobs/view/4484951573": {
+   "company": "Amazon",
+   "ct": "amazon|hardware development engineer i relay fleet yard devices",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793277480.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Hardware Development Engineer I, Relay Fleet & Yard Devices",
+   "url": "https://www.linkedin.com/jobs/view/4484951573/"
+  },
+  "linkedin.com/jobs/view/4484971756": {
+   "company": "Salesforce",
+   "ct": "salesforce|technical support engineer agentforce data 360",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA; Seattle, WA",
+   "posted": 1793289900.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Technical Support Engineer - Agentforce & Data 360",
+   "url": "https://www.linkedin.com/jobs/view/4484971756/"
+  },
+  "linkedin.com/jobs/view/4484974880": {
+   "company": "Nscale",
+   "ct": "nscale|gtm engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793291160.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "GTM Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4484974880/"
+  },
+  "linkedin.com/jobs/view/4484976160": {
+   "company": "BCforward",
+   "ct": "bcforward|audio render tuning engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1793284980.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Audio Render Tuning Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4484976160/"
+  },
+  "linkedin.com/jobs/view/4485215615": {
+   "company": "Amazon",
+   "ct": "amazon|systems engineer leo core infrastructure development",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793314200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Systems Engineer, Leo Core Infrastructure Development",
+   "url": "https://www.linkedin.com/jobs/view/4485215615/"
+  },
+  "linkedin.com/jobs/view/4485216027": {
+   "company": "Acumenz Consulting",
+   "ct": "acumenz consulting|full stack engineer with amazon",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793296320.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Full Stack Engineer with Amazon",
+   "url": "https://www.linkedin.com/jobs/view/4485216027/"
+  },
+  "linkedin.com/jobs/view/4485252908": {
+   "company": "Zoom",
+   "ct": "zoom|ai engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793320500.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4485252908/"
+  },
+  "linkedin.com/jobs/view/4485278260": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|software development engineer aws opensearch opensearch dashboards",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793322840.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer - AWS OpenSearch, OpenSearch Dashboards",
+   "url": "https://www.linkedin.com/jobs/view/4485278260/"
+  },
+  "linkedin.com/jobs/view/4485295219": {
+   "company": "Actalent",
+   "ct": "actalent|embedded firmware engineer usb c pd",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793334840.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Embedded Firmware Engineer (USB-C, PD)",
+   "url": "https://www.linkedin.com/jobs/view/4485295219/"
+  },
+  "linkedin.com/jobs/view/4485848861": {
+   "company": "Visionary Innovative Technology Solutions LLC",
+   "ct": "visionary innovative technology solutions|data engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1793908740.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4485848861/"
+  },
+  "linkedin.com/jobs/view/4486319198": {
+   "company": "ATR International",
+   "ct": "atr international|entry level data analyst",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793747640.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Entry Level Data Analyst",
+   "url": "https://www.linkedin.com/jobs/view/4486319198/"
+  },
+  "linkedin.com/jobs/view/4491032010": {
+   "company": "PwC",
+   "ct": "pwc|cybersecurity consulting associate winter",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794617040.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Cybersecurity Consulting Associate - Winter 2027",
+   "url": "https://www.linkedin.com/jobs/view/4491032010/"
+  },
+  "linkedin.com/jobs/view/4493121059": {
+   "company": "SLAS (Society for Laboratory Automation and Screening)",
+   "ct": "slas society for laboratory automation and screening|ai research scientist new grad agents reinforcement learning",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1795305840.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI Research Scientist, New Grad \u2013 Agents & Reinforcement Learning",
+   "url": "https://www.linkedin.com/jobs/view/4493121059/"
+  },
+  "linkedin.com/jobs/view/4493287261": {
+   "company": "Amazon",
+   "ct": "amazon|research scientist cloudtune",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795265580.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Research Scientist, CloudTune",
+   "url": "https://www.linkedin.com/jobs/view/4493287261/"
+  },
+  "metacareers.com/jobs/1468691051611430": {
+   "company": "Meta",
+   "ct": "meta|data engineer university grad product analytics",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1786060800.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Data Engineer \u2013 University Grad - Product Analytics",
+   "url": "https://www.metacareers.com/jobs/1468691051611430"
+  },
+  "metacareers.com/jobs/609052015548260": {
+   "company": "Meta",
+   "ct": "meta|new grad product security engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1784851200.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "New Grad 2026: Product Security Engineer",
+   "url": "https://www.metacareers.com/jobs/609052015548260"
+  },
   "nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-1---HYBRID_R-900375": {
    "company": "Nordstrom",
    "ct": "nordstrom|identity security engineer 1",
@@ -12287,6 +15359,30 @@
    "source": "simplify:newgrad",
    "title": "Research Scientist New Grad - Robotics Research",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473"
+  },
+  "nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1786406400.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Research Scientist, Robotics Research - PhD New College Grad",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473?utm_source=aprameyak"
+  },
+  "nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459111.2598267,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - Robotics Research - PhD New College Grad 2026",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473"
   },
   "nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-wa-seattle/research-scientist--robotics-research----phd-new-college-grad-2026_jr2011473": {
    "company": "NVIDIA",
@@ -12455,6 +15551,18 @@
    "source": "simplify:newgrad",
    "title": "Quantitative Performance Analyst",
    "url": "https://russell.wd5.myworkdayjobs.com/russellinvestments/job/Seattle/Quantitative-Performance-Analyst_R-04179"
+  },
+  "ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1": {
+   "company": "Ryan",
+   "ct": "ryan|full stack ai engineer may grads",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Washington",
+   "posted": 1795478400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Full Stack AI Engineer - May 2027 Grads",
+   "url": "https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1"
   },
   "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316": {
    "company": "Salesforce",
@@ -12816,6 +15924,18 @@
    "title": "Software Engineer New Grad",
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047"
   },
+  "seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Engineer---Research_R264876": {
+   "company": "Seattle Children's",
+   "ct": "seattle children s|engineer research",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795014319.7542758,
+   "source": "workday:Seattle Children's",
+   "title": "Engineer - Research",
+   "url": "https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Engineer---Research_R264876"
+  },
   "sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912": {
    "company": "Sonos",
    "ct": "sonos|junior software development engineer web",
@@ -12996,6 +16116,66 @@
    "title": "Systems Reliability Engineer",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2"
   },
+  "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138108": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer 1",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792508711.336545,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist/Engineer 1",
+   "url": "https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138108"
+  },
+  "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138842": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer 1",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795187111.3157535,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist/Engineer 1",
+   "url": "https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138842"
+  },
+  "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer assistant",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790867111.3400705,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist/Engineer Assistant",
+   "url": "https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1"
+  },
+  "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer assistant",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1792681511.3357308,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist/Engineer Assistant",
+   "url": "https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232"
+  },
+  "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138517": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer assistant",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794582311.318318,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist/Engineer Assistant",
+   "url": "https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138517"
+  },
   "walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1": {
    "company": "Walmart",
    "ct": "walmart|software engineer 3",
@@ -13019,6 +16199,30 @@
    "source": "simplify:newgrad",
    "title": "Software Engineer 3",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1"
+  },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935": {
+   "company": "Snap",
+   "ct": "snap|research scientist research",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "posted": 1794323122.898347,
+   "source": "workday:Snap",
+   "title": "Research Scientist, Research",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935"
+  },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6": {
+   "company": "Snap",
+   "ct": "snap|security engineer level 5 detection response",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "posted": 1795446320.8994484,
+   "source": "workday:Snap",
+   "title": "Security Engineer, Level 5, Detection & Response",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6"
   },
   "wd1.myworkdaysite.com/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935": {
    "company": "Snap",
@@ -13068,6 +16272,270 @@
    "title": "Security Engineer, Level 5, Detection & Response",
    "url": "https://wd1.myworkdaysite.com/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6"
   },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics_REQ-0000138240-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|medical laboratory scientist trainee 1 division of infectious disease diagnostics",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Renton, WA",
+   "posted": 1793459119.8499978,
+   "source": "workday:University of Washington",
+   "title": "Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics_REQ-0000138240-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Renton-Central-Lab--Immunology--_REQ-0000138775-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|medical laboratory scientist trainee 1 renton central lab immunology",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Renton, WA",
+   "posted": 1795187128.0185258,
+   "source": "workday:University of Washington",
+   "title": "Medical Laboratory Scientist Trainee/1, Renton Central Lab: Immunology\u00a0\u00a0",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Renton-Central-Lab--Immunology--_REQ-0000138775-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Renton-Central-Lab--Microbiology_REQ-0000138283-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|medical laboratory scientist trainee 1 renton central lab microbiology",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Renton, WA",
+   "posted": 1793459119.272315,
+   "source": "workday:University of Washington",
+   "title": "Medical Laboratory Scientist Trainee/1, Renton Central Lab: Microbiology",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Renton-Central-Lab--Microbiology_REQ-0000138283-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Agent-Builder_REQ-0000139193": {
+   "company": "University of Washington",
+   "ct": "university of washington|ai agent builder",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795446318.6705215,
+   "source": "workday:University of Washington",
+   "title": "AI Agent Builder",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Agent-Builder_REQ-0000139193"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Research-Engineer_REQ-0000138440": {
+   "company": "University of Washington",
+   "ct": "university of washington|ai research engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795014318.6705468,
+   "source": "workday:University of Washington",
+   "title": "AI Research Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Research-Engineer_REQ-0000138440"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000135281": {
+   "company": "University of Washington",
+   "ct": "university of washington|ai security engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459120.5889995,
+   "source": "workday:University of Washington",
+   "title": "AI Security Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000135281"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Application-Developer_REQ-0000138758": {
+   "company": "University of Washington",
+   "ct": "university of washington|application developer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795014318.6705518,
+   "source": "workday:University of Washington",
+   "title": "Application Developer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Application-Developer_REQ-0000138758"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/ERC-Intelligent-Automation-Analyst_REQ-0000136936": {
+   "company": "University of Washington",
+   "ct": "university of washington|erc citizen developer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459119.2722871,
+   "source": "workday:University of Washington",
+   "title": "ERC Citizen Developer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/ERC-Intelligent-Automation-Analyst_REQ-0000136936"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Full-Stack-Developer_REQ-0000138749": {
+   "company": "University of Washington",
+   "ct": "university of washington|full stack software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794927918.6705625,
+   "source": "workday:University of Washington",
+   "title": "Full Stack Software Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Full-Stack-Developer_REQ-0000138749"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/HPC-SYSTEMS-ENGINEER_REQ-0000137087": {
+   "company": "University of Washington",
+   "ct": "university of washington|hpc systems engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459119.8500416,
+   "source": "workday:University of Washington",
+   "title": "HPC SYSTEMS ENGINEER",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/HPC-SYSTEMS-ENGINEER_REQ-0000137087"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics--DIDD-_REQ-0000138141-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|medical laboratory scientist trainee 1 division of infectious disease diagnostics didd",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793891130.169011,
+   "source": "workday:University of Washington",
+   "title": "Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics (DIDD)",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics--DIDD-_REQ-0000138141-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000138392-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|medical laboratory scientist trainee 1 uwmc montlake transfusion services",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1794495919.2722452,
+   "source": "workday:University of Washington",
+   "title": "Medical Laboratory Scientist Trainee/1, UWMC \u2013 Montlake Transfusion Services",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000138392-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511": {
+   "company": "University of Washington",
+   "ct": "university of washington|network operations engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459119.8500302,
+   "source": "workday:University of Washington",
+   "title": "Network Operations Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138108": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer 1",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459123.3812346,
+   "source": "workday:University of Washington",
+   "title": "Research Scientist/Engineer 1",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138108"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138842": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer 1",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795100722.5512042,
+   "source": "workday:University of Washington",
+   "title": "Research Scientist/Engineer 1",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138842"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer assistant",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459124.0498412,
+   "source": "workday:University of Washington",
+   "title": "Research Scientist/Engineer Assistant",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer assistant",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459123.3812258,
+   "source": "workday:University of Washington",
+   "title": "Research Scientist/Engineer Assistant",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|software engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459119.8500261,
+   "source": "workday:University of Washington",
+   "title": "Software Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Analyst---GHX_REQ-0000138395-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|systems analyst ghx",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459123.3812075,
+   "source": "workday:University of Washington",
+   "title": "Systems Analyst - GHX",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Analyst---GHX_REQ-0000138395-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Engineer---School-of-Medicine-Dean-s-Office_REQ-0000137273": {
+   "company": "University of Washington",
+   "ct": "university of washington|systems engineer school of medicine dean s office",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459124.04982,
+   "source": "workday:University of Washington",
+   "title": "Systems Engineer - School of Medicine Dean's Office",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Engineer---School-of-Medicine-Dean-s-Office_REQ-0000137273"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Finance-Engineer_REQ-0000129735": {
+   "company": "University of Washington",
+   "ct": "university of washington|workday finance engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459120.589003,
+   "source": "workday:University of Washington",
+   "title": "Workday Finance Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Finance-Engineer_REQ-0000129735"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Integration-Engineer_REQ-0000137078": {
+   "company": "University of Washington",
+   "ct": "university of washington|workday integration engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1793459124.049832,
+   "source": "workday:University of Washington",
+   "title": "Workday Integration Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Integration-Engineer_REQ-0000137078"
+  },
   "westmonroe.com/careers/job-details-students": {
    "company": "West Monroe",
    "ct": "west monroe|data & analytics consultant",
@@ -13115,6 +16583,258 @@
    "source": "markdown:speedyapply-2027",
    "title": "Software Tester",
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&jobId=585422"
+  },
+  "ycombinator.com/companies/aurelian/jobs/iyUFNiC-forward-deployed-engineer": {
+   "company": "Aurelian",
+   "ct": "aurelian|forward deployed engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA, US",
+   "posted": 1793459111.7915168,
+   "source": "yc:seattle",
+   "title": "Forward Deployed Engineer",
+   "url": "https://www.ycombinator.com/companies/aurelian/jobs/iyUFNiC-forward-deployed-engineer"
+  },
+  "ycombinator.com/companies/aurelian/jobs/yGDonoZ-software-engineer-new-grad": {
+   "company": "Aurelian",
+   "ct": "aurelian|software engineer new grad",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA, US",
+   "posted": 1793459111.7915204,
+   "source": "yc:seattle",
+   "title": "Software Engineer (New Grad)",
+   "url": "https://www.ycombinator.com/companies/aurelian/jobs/yGDonoZ-software-engineer-new-grad"
+  },
+  "ycombinator.com/companies/bolto/jobs/EqbaElZ-design-engineer": {
+   "company": "Bolto",
+   "ct": "bolto|design engineer",
+   "entry": false,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA, US",
+   "posted": 1790867111.791529,
+   "source": "yc:seattle",
+   "title": "Design Engineer",
+   "url": "https://www.ycombinator.com/companies/bolto/jobs/EqbaElZ-design-engineer"
+  },
+  "ycombinator.com/companies/quindar/jobs/Ws7hNg4-cleared-forward-deployed-engineer": {
+   "company": "Quindar",
+   "ct": "quindar|cleared forward deployed engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795187111.79147,
+   "source": "yc:seattle",
+   "title": "Cleared Forward Deployed Engineer",
+   "url": "https://www.ycombinator.com/companies/quindar/jobs/Ws7hNg4-cleared-forward-deployed-engineer"
+  },
+  "ycombinator.com/companies/quindar/jobs/sVU8ZbT-platform-engineer": {
+   "company": "Quindar",
+   "ct": "quindar|platform engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795100711.791479,
+   "source": "yc:seattle",
+   "title": "Platform Engineer ",
+   "url": "https://www.ycombinator.com/companies/quindar/jobs/sVU8ZbT-platform-engineer"
+  },
+  "ycombinator.com/companies/whatnot/jobs/0hr76hr-software-engineer-2027-new-grad": {
+   "company": "Whatnot",
+   "ct": "whatnot|software engineer new grad",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790867111.7915576,
+   "source": "yc:seattle",
+   "title": "Software Engineer, 2027 New Grad",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/0hr76hr-software-engineer-2027-new-grad"
+  },
+  "ycombinator.com/companies/whatnot/jobs/5MiQakb-threat-detection-and-response-engineer": {
+   "company": "Whatnot",
+   "ct": "whatnot|threat detection and response engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795273511.7914524,
+   "source": "yc:seattle",
+   "title": "Threat Detection and Response Engineer",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/5MiQakb-threat-detection-and-response-engineer"
+  },
+  "ycombinator.com/companies/whatnot/jobs/TTSIua2-software-engineer-safety-experience": {
+   "company": "Whatnot",
+   "ct": "whatnot|software engineer safety experience",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790867111.7915459,
+   "source": "yc:seattle",
+   "title": "Software Engineer, Safety Experience",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/TTSIua2-software-engineer-safety-experience"
+  },
+  "ycombinator.com/companies/whatnot/jobs/g26Ltld-security-engineer-grc": {
+   "company": "Whatnot",
+   "ct": "whatnot|security engineer grc",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790867111.791562,
+   "source": "yc:seattle",
+   "title": "Security Engineer (GRC)",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/g26Ltld-security-engineer-grc"
+  },
+  "ycombinator.com/companies/whatnot/jobs/niF7oVu-data-scientist-seller-merchant": {
+   "company": "Whatnot",
+   "ct": "whatnot|data scientist seller merchant",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790867111.7915244,
+   "source": "yc:seattle",
+   "title": "Data Scientist, Seller Merchant",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/niF7oVu-data-scientist-seller-merchant"
+  },
+  "ycombinator.com/companies/whatnot/jobs/qqW5amq-software-engineer-data-developer-platform": {
+   "company": "Whatnot",
+   "ct": "whatnot|software engineer data developer platform",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790867111.7915535,
+   "source": "yc:seattle",
+   "title": "Software Engineer, Data Developer Platform",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/qqW5amq-software-engineer-data-developer-platform"
+  },
+  "ycombinator.com/companies/whatnot/jobs/rQ9Bdof-machine-learning-engineer-applied-research": {
+   "company": "Whatnot",
+   "ct": "whatnot|machine learning engineer applied research",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790867111.7915413,
+   "source": "yc:seattle",
+   "title": "Machine Learning Engineer, Applied Research",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/rQ9Bdof-machine-learning-engineer-applied-research"
+  },
+  "ycombinator.com/companies/whatnot/jobs/zG7UlQq-machine-learning-platform-engineer": {
+   "company": "Whatnot",
+   "ct": "whatnot|machine learning platform engineer",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1790867111.7915776,
+   "source": "yc:seattle",
+   "title": "Machine Learning Platform Engineer",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/zG7UlQq-machine-learning-platform-engineer"
+  },
+  "zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "Amazon.com Services LLC",
+   "ct": "amazon com services|data engineer i",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1795446311.470536,
+   "source": "markdown:zapply-data-2027",
+   "title": "Data Engineer I",
+   "url": "https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-data-science-jobs-2027"
+  },
+  "zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-jobs-2027": {
+   "company": "Amazon.com Services LLC",
+   "ct": "amazon com services|data engineer i",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Bellevue, WA",
+   "posted": 1795446311.4231088,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Data Engineer I",
+   "url": "https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-jobs-2027"
+  },
+  "zapply.jobs/l/d/amazon-69339374-aade-4d6f-aa6c-a6cbe6ae8547?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "Amazon.com Services LLC",
+   "ct": "amazon com services|data engineer i spiv data engineering",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795878311.470255,
+   "source": "markdown:zapply-data-2027",
+   "title": "Data Engineer I, SPIV Data Engineering",
+   "url": "https://zapply.jobs/l/d/amazon-69339374-aade-4d6f-aa6c-a6cbe6ae8547?s=gh-new-grad-data-science-jobs-2027"
+  },
+  "zapply.jobs/l/d/amazon-69339374-aade-4d6f-aa6c-a6cbe6ae8547?s=gh-new-grad-jobs-2027": {
+   "company": "Amazon.com Services LLC",
+   "ct": "amazon com services|data engineer i spiv data engineering",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA",
+   "posted": 1795878311.40919,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Data Engineer I, SPIV Data Engineering",
+   "url": "https://zapply.jobs/l/d/amazon-69339374-aade-4d6f-aa6c-a6cbe6ae8547?s=gh-new-grad-jobs-2027"
+  },
+  "zapply.jobs/l/d/greenhouse-spacex-8927107002?s=gh-new-grad-it-jobs-2027": {
+   "company": "SpaceX",
+   "ct": "spacex|network engineer starlink maritime",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1794236711.3985727,
+   "source": "markdown:zapply-it-2027",
+   "title": "Network Engineer (Starlink Maritime)",
+   "url": "https://zapply.jobs/l/d/greenhouse-spacex-8927107002?s=gh-new-grad-it-jobs-2027"
+  },
+  "zapply.jobs/l/d/greenhouse-spacex-8943806002?s=gh-new-grad-it-jobs-2027": {
+   "company": "SpaceX",
+   "ct": "spacex|network engineer enterprise product development",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Redmond, WA",
+   "posted": 1795446311.3984308,
+   "source": "markdown:zapply-it-2027",
+   "title": "Network Engineer (Enterprise Product Development)",
+   "url": "https://zapply.jobs/l/d/greenhouse-spacex-8943806002?s=gh-new-grad-it-jobs-2027"
+  },
+  "zapply.jobs/l/d/oracle-jpmorgan-chase-210800132?s=gh-new-grad-jobs-2027": {
+   "company": "JPMorgan Chase",
+   "ct": "jpmorgan chase|software engineer i",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "Seattle, WA, United States",
+   "posted": 1795532711.4066944,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Engineer I",
+   "url": "https://zapply.jobs/l/d/oracle-jpmorgan-chase-210800132?s=gh-new-grad-jobs-2027"
+  },
+  "zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1796051111,
+   "last_seen": 1796051111,
+   "loc": "US, WA, Seattle",
+   "posted": 1795619111.4520833,
+   "source": "markdown:zapply-data-2027",
+   "title": "Research Scientist, Robotics Research - PhD New College Grad 2026",
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027"
   },
   "zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1": {
    "company": "Zillow",
@@ -13249,397 +16969,772 @@
   "ashby:Baseten",
   "ashby:Braintrust",
   "ashby:LangChain",
-  "ashby:Reflection AI"
+  "ashby:Reflection AI",
+  "markdown:jobright-data",
+  "markdown:speedyapply-ai-2027",
+  "markdown:zapply-swe-2027",
+  "markdown:zapply-data-2027",
+  "markdown:zapply-it-2027",
+  "jsonfeed:applyguy-2027",
+  "jsonfeed:aprameyak-2027",
+  "jsonfeed:kevin-2027",
+  "yc:seattle",
+  "greenhouse:Nintendo of America",
+  "greenhouse:Hasbro / Wizards of the Coast",
+  "greenhouse:TerraPower",
+  "greenhouse:Echodyne",
+  "greenhouse:Stoke Space",
+  "greenhouse:BlackSky",
+  "greenhouse:K2 Space",
+  "greenhouse:DigitalOcean",
+  "greenhouse:DAT Freight & Analytics",
+  "greenhouse:Coupang",
+  "greenhouse:Metropolis",
+  "greenhouse:Storable",
+  "greenhouse:Yoodli",
+  "greenhouse:IonQ",
+  "greenhouse:ExtraHop",
+  "greenhouse:MORSE Corp",
+  "greenhouse:Amperity",
+  "greenhouse:impact.com",
+  "greenhouse:Nuance Labs",
+  "greenhouse:Armada",
+  "greenhouse:iSpot.tv",
+  "greenhouse:NexHealth",
+  "greenhouse:Xaira Therapeutics",
+  "greenhouse:Nintex",
+  "greenhouse:Pure Storage",
+  "greenhouse:Typeface",
+  "greenhouse:Network Bio",
+  "greenhouse:xAI",
+  "greenhouse:PitchBook",
+  "ashby:Helion Energy",
+  "ashby:Plaid",
+  "ashby:Lambda",
+  "ashby:Headway",
+  "ashby:Airwallex",
+  "ashby:Brinc Drones",
+  "ashby:Writer",
+  "ashby:Read AI",
+  "ashby:Aurora Innovation",
+  "ashby:Rivet Industries",
+  "ashby:ClickHouse",
+  "ashby:Superhuman",
+  "ashby:Docker",
+  "ashby:Integrate",
+  "ashby:Starfish Space",
+  "ashby:Constellation Space",
+  "ashby:Nooks",
+  "ashby:Hiya",
+  "lever:Worldscape Technology",
+  "lever:Hive",
+  "smartrecruiters:Acumatica",
+  "rippling:Overland AI",
+  "rippling:Rippling",
+  "rippling:Golden Analytics",
+  "atlassian:Atlassian",
+  "eightfold:Starbucks",
+  "eightfold:Netflix",
+  "jibe:DocuSign",
+  "oracle:JPMorgan Chase",
+  "workday:University of Washington",
+  "workday:Chewy",
+  "workday:Seattle Children's"
  ],
  "sources": {
   "amazon:seattle-area": {
    "alerted": false,
    "fail": 0,
-   "sig": "4db09230a271"
+   "sig": "12d3c7ab37c8"
   },
   "apple:seattle": {
    "alerted": false,
    "fail": 0,
-   "sig": "3bfcc5849148"
+   "sig": "37cc55a4ae72"
+  },
+  "ashby:Airwallex": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "ce1173bac26e"
   },
   "ashby:Aurelian": {
    "alerted": false,
    "fail": 0,
-   "sig": "9cf9423bd3ff"
+   "sig": "d390a6cf1d35"
+  },
+  "ashby:Aurora Innovation": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "0a615e2b4ef2"
   },
   "ashby:Baseten": {
    "alerted": false,
    "fail": 0,
-   "sig": "0228cb0cc482"
+   "sig": "d31861695690"
   },
   "ashby:Braintrust": {
    "alerted": false,
    "fail": 0,
-   "sig": "bc0630620975"
+   "sig": "806782e52c5c"
+  },
+  "ashby:Brinc Drones": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "dd641f396f5d"
+  },
+  "ashby:ClickHouse": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "c84682fc56a0"
   },
   "ashby:Cohere": {
    "alerted": false,
    "fail": 0,
-   "sig": "ec131096326d"
+   "sig": "b9b2a5849e9b"
   },
   "ashby:Collaborative Robotics": {
    "alerted": false,
    "fail": 0,
-   "sig": "fa0e3b180e87"
+   "sig": "dd497bc0ea2a"
+  },
+  "ashby:Constellation Space": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "61d7f1711b19"
   },
   "ashby:Crusoe": {
    "alerted": false,
    "fail": 0,
-   "sig": "a343cf65e425"
+   "sig": "65366c7bc587"
+  },
+  "ashby:Docker": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "c556344b4134"
   },
   "ashby:Handshake": {
    "alerted": false,
    "fail": 0,
-   "sig": "17f25dbcd995"
+   "sig": "5a439cc6bf5d"
+  },
+  "ashby:Headway": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "9c2081300006"
+  },
+  "ashby:Helion Energy": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "a388cf267933"
+  },
+  "ashby:Hiya": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "29770eae4e63"
+  },
+  "ashby:Integrate": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "28c877b67c95"
+  },
+  "ashby:Lambda": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "2082b1d3923f"
   },
   "ashby:LangChain": {
    "alerted": false,
    "fail": 0,
-   "sig": "2598d4a0d672"
+   "sig": "ce8e75eb6515"
+  },
+  "ashby:Nooks": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "79bd21d7dfc3"
   },
   "ashby:OpenAI": {
    "alerted": false,
    "fail": 0,
-   "sig": "63b80d6e3f52"
+   "sig": "32de37e361a7"
   },
   "ashby:Perplexity": {
    "alerted": false,
    "fail": 0,
-   "sig": "83507b932876"
+   "sig": "456b46b156b9"
+  },
+  "ashby:Plaid": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "8fecfea0c57d"
   },
   "ashby:Preference Model": {
    "alerted": false,
    "fail": 0,
-   "sig": "7796c7e28b32"
+   "sig": "d58210e98dc2"
   },
   "ashby:Qumulo": {
    "alerted": false,
    "fail": 0,
-   "sig": "895fc9e30831"
+   "sig": "0215e1615a57"
+  },
+  "ashby:Read AI": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "10a835d46f49"
   },
   "ashby:Reflection AI": {
    "alerted": false,
    "fail": 0,
-   "sig": "378e01bb4c7c"
+   "sig": "dd86eca7895b"
+  },
+  "ashby:Rivet Industries": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "b74f73a4c16f"
   },
   "ashby:Shield AI": {
    "alerted": false,
    "fail": 0,
-   "sig": "c0b1374a5391"
+   "sig": "df116414bfdc"
   },
   "ashby:Snowflake": {
    "alerted": false,
    "fail": 0,
-   "sig": "401ad392b996"
+   "sig": "d92bd29b06d4"
+  },
+  "ashby:Starfish Space": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "f1b39989d777"
+  },
+  "ashby:Superhuman": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "6ddc9b39970e"
   },
   "ashby:Temporal": {
    "alerted": false,
    "fail": 0,
-   "sig": "775aa2f00352"
+   "sig": "7b7d0184aa29"
   },
   "ashby:UiPath": {
    "alerted": false,
    "fail": 0,
-   "sig": "2ac27f00382f"
+   "sig": "df57692a5c13"
+  },
+  "ashby:Writer": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "8473e0997938"
+  },
+  "atlassian:Atlassian": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "ffd1444df805"
+  },
+  "eightfold:Netflix": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "233aef5eb801"
+  },
+  "eightfold:Starbucks": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "ab6e5d4967cd"
   },
   "google:early-career": {
    "alerted": false,
    "fail": 0,
-   "sig": "f5c042a82284"
+   "sig": "10b78fc4b1db"
   },
   "greenhouse:2K": {
    "alerted": false,
    "fail": 0,
-   "sig": "c0030404b190"
+   "sig": "5660c79684b9"
   },
   "greenhouse:Airbnb": {
    "alerted": false,
    "fail": 0,
-   "sig": "56b60de29cfe"
+   "sig": "b1d680bbc1be"
   },
   "greenhouse:Allen Institute for AI": {
    "alerted": false,
    "fail": 0,
-   "sig": "a945f2a0529b"
+   "sig": "6b6ff2e14287"
+  },
+  "greenhouse:Amperity": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "c8483b5ed666"
   },
   "greenhouse:Anduril": {
    "alerted": false,
    "fail": 0,
-   "sig": "e084ae74c6ac"
+   "sig": "91f784677a50"
   },
   "greenhouse:Anthropic": {
    "alerted": false,
    "fail": 0,
-   "sig": "d1ef96fffe52"
+   "sig": "da0d18501356"
   },
   "greenhouse:Appian": {
    "alerted": false,
    "fail": 0,
-   "sig": "3d6678017560"
+   "sig": "ec81924e956f"
+  },
+  "greenhouse:Armada": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "d9663fe84585"
   },
   "greenhouse:Axon": {
    "alerted": false,
    "fail": 0,
-   "sig": "9b2c851e6d61"
+   "sig": "ad58ee1c721e"
+  },
+  "greenhouse:BlackSky": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "27a3c4df9581"
   },
   "greenhouse:Brex": {
    "alerted": false,
    "fail": 0,
-   "sig": "79c05dd7db89"
+   "sig": "945f30a55087"
   },
   "greenhouse:Carta": {
    "alerted": false,
    "fail": 0,
-   "sig": "deb71f2b90f5"
+   "sig": "b970fea63c08"
   },
   "greenhouse:Carvana": {
    "alerted": false,
    "fail": 0,
-   "sig": "9aafefe5a3be"
+   "sig": "83088c9c3508"
   },
   "greenhouse:CoreWeave": {
    "alerted": false,
    "fail": 0,
-   "sig": "b9eeeb3bbed8"
+   "sig": "81927ec4ddbd"
+  },
+  "greenhouse:Coupang": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "9eea3868de14"
+  },
+  "greenhouse:DAT Freight & Analytics": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "52dabc21a4de"
   },
   "greenhouse:Databricks": {
    "alerted": false,
    "fail": 0,
-   "sig": "2e2be01612b7"
+   "sig": "aa3001965c02"
+  },
+  "greenhouse:DigitalOcean": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "92e25174bc3d"
   },
   "greenhouse:DoorDash": {
    "alerted": false,
    "fail": 0,
-   "sig": "0b7c9127e599"
+   "sig": "a0328e00d48e"
   },
   "greenhouse:Dropbox": {
    "alerted": false,
    "fail": 0
   },
+  "greenhouse:Echodyne": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "af3d9fbcc321"
+  },
   "greenhouse:Elastic": {
    "alerted": false,
    "fail": 0,
-   "sig": "85d1181e70dd"
+   "sig": "d69ca6e9b13c"
   },
   "greenhouse:Epic Games": {
    "alerted": false,
    "fail": 0,
-   "sig": "5db197715341"
+   "sig": "d2a8b85423d3"
+  },
+  "greenhouse:ExtraHop": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "0ceb353cf763"
   },
   "greenhouse:Flexe": {
    "alerted": false,
    "fail": 0,
-   "sig": "fcd02517a3b6"
+   "sig": "c8360c87defb"
   },
   "greenhouse:Flexport": {
    "alerted": false,
    "fail": 0,
-   "sig": "d2bd1cecb3a0"
+   "sig": "100d95ea42c8"
   },
   "greenhouse:Gusto": {
    "alerted": false,
    "fail": 0,
-   "sig": "51bc30c0ac83"
+   "sig": "76ab860baa86"
+  },
+  "greenhouse:Hasbro / Wizards of the Coast": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "21f00b986573"
+  },
+  "greenhouse:IonQ": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "d7551bfb13f0"
+  },
+  "greenhouse:K2 Space": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "b0e3655c6ba9"
   },
   "greenhouse:Lyft": {
    "alerted": false,
    "fail": 0,
-   "sig": "5fb6bb2f6233"
+   "sig": "3a11c0d84b87"
+  },
+  "greenhouse:MORSE Corp": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "d5c7bacc3f9d"
+  },
+  "greenhouse:Metropolis": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "31b2bdf4826c"
   },
   "greenhouse:MongoDB": {
    "alerted": false,
    "fail": 0,
-   "sig": "ce6d137b6a11"
+   "sig": "6fdd9da63b37"
   },
   "greenhouse:Motive": {
    "alerted": false,
    "fail": 0,
-   "sig": "773a15c2c295"
+   "sig": "44943b9f2894"
+  },
+  "greenhouse:Network Bio": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "f3c630de1a46"
   },
   "greenhouse:New Relic": {
    "alerted": false,
    "fail": 0,
-   "sig": "a170461a61de"
+   "sig": "82ae367022bf"
+  },
+  "greenhouse:NexHealth": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "03c7ad2eb27f"
+  },
+  "greenhouse:Nintendo of America": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "9f60dcde7330"
+  },
+  "greenhouse:Nintex": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "3f1d72aa379c"
+  },
+  "greenhouse:Nuance Labs": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "982a737fbb27"
   },
   "greenhouse:OfferUp": {
    "alerted": false,
    "fail": 0,
-   "sig": "ac0276c5a0fd"
+   "sig": "dc1f563a0314"
   },
   "greenhouse:Okta": {
    "alerted": false,
    "fail": 0,
-   "sig": "fc4d9793ef8c"
+   "sig": "ac201554cc51"
   },
   "greenhouse:Pinterest": {
    "alerted": false,
    "fail": 0,
-   "sig": "0d05ef3029a6"
+   "sig": "627d4a748260"
+  },
+  "greenhouse:PitchBook": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "21f344cae78a"
+  },
+  "greenhouse:Pure Storage": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "708eba877d5a"
   },
   "greenhouse:Qualtrics": {
    "alerted": false,
    "fail": 0,
-   "sig": "4b0d93e58582"
+   "sig": "88733d7a600a"
   },
   "greenhouse:Riot Games": {
    "alerted": false,
    "fail": 0,
-   "sig": "6d3df145276e"
+   "sig": "8605b260cf55"
   },
   "greenhouse:Robinhood": {
    "alerted": false,
    "fail": 0,
-   "sig": "0a73ee23c2b5"
+   "sig": "72c2b2b5be56"
   },
   "greenhouse:Rubrik": {
    "alerted": false,
    "fail": 0,
-   "sig": "5eb40e7e9826"
+   "sig": "48b8a183dbc7"
   },
   "greenhouse:Samsara": {
    "alerted": false,
    "fail": 0,
-   "sig": "8d6b947c5202"
+   "sig": "1e8d1ff9ea32"
   },
   "greenhouse:Scale AI": {
    "alerted": false,
    "fail": 0,
-   "sig": "4966c8952dd7"
+   "sig": "1d2c7383521b"
   },
   "greenhouse:Scopely": {
    "alerted": false,
    "fail": 0,
-   "sig": "946f7cf76bf0"
+   "sig": "d0f1b729ef2c"
   },
   "greenhouse:SeekOut": {
    "alerted": false,
    "fail": 0,
-   "sig": "2b603f01a10d"
+   "sig": "a39f1616dca6"
   },
   "greenhouse:Smartsheet": {
    "alerted": false,
    "fail": 0,
-   "sig": "7464eb2347a8"
+   "sig": "fab1fefa05ea"
   },
   "greenhouse:SoFi": {
    "alerted": false,
    "fail": 0,
-   "sig": "3f0ad6dadb01"
+   "sig": "cbfeab7a02d3"
   },
   "greenhouse:SpaceX": {
    "alerted": false,
    "fail": 0,
-   "sig": "48ad78aba5cf"
+   "sig": "c77cccd49d35"
   },
   "greenhouse:Stackline": {
    "alerted": false,
    "fail": 0,
-   "sig": "35c3c12a672e"
+   "sig": "b0645c50beeb"
+  },
+  "greenhouse:Stoke Space": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "ac7382a13beb"
+  },
+  "greenhouse:Storable": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "27c8e361c5de"
   },
   "greenhouse:Stripe": {
    "alerted": false,
    "fail": 0,
-   "sig": "095611fe6e32"
+   "sig": "330ceb97f28d"
   },
   "greenhouse:Tanium": {
    "alerted": false,
    "fail": 0,
-   "sig": "12c5dbf57aed"
+   "sig": "add14b632f47"
+  },
+  "greenhouse:TerraPower": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "5adfb0ddf038"
   },
   "greenhouse:The Pokemon Company": {
    "alerted": false,
    "fail": 0,
-   "sig": "56f9a3c96107"
+   "sig": "12d78ece4aa0"
   },
   "greenhouse:The Trade Desk": {
    "alerted": false,
    "fail": 0,
-   "sig": "e75190aa3a1c"
+   "sig": "044f90d30983"
   },
   "greenhouse:Truveta": {
    "alerted": false,
    "fail": 0,
-   "sig": "f416fc32fc71"
+   "sig": "f46b6e4bd191"
   },
   "greenhouse:Turing": {
    "alerted": false,
    "fail": 0,
-   "sig": "7f48aa0b7db2"
+   "sig": "0ee025774d1c"
   },
   "greenhouse:Twitch": {
    "alerted": false,
    "fail": 0,
-   "sig": "dffe437de92f"
+   "sig": "f89333de1981"
+  },
+  "greenhouse:Typeface": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "2b3066a29b01"
   },
   "greenhouse:USAFacts": {
    "alerted": false,
    "fail": 0,
-   "sig": "693b6dcce64d"
+   "sig": "0a4f5adf38c9"
   },
   "greenhouse:Verkada": {
    "alerted": false,
    "fail": 0,
-   "sig": "50b7d7fcf275"
+   "sig": "e0fcf7499774"
   },
   "greenhouse:Waymo": {
    "alerted": false,
    "fail": 0,
-   "sig": "54b1f4ee5df6"
+   "sig": "00330dd3c910"
   },
   "greenhouse:Weee!": {
    "alerted": false,
    "fail": 0,
-   "sig": "01a2aae817bf"
+   "sig": "145fbd5375d6"
+  },
+  "greenhouse:Xaira Therapeutics": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "cbfc564591fb"
+  },
+  "greenhouse:Yoodli": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "df467d4cb77a"
   },
   "greenhouse:Zscaler": {
    "alerted": false,
    "fail": 0,
-   "sig": "0adfe80bce3f"
+   "sig": "cd674d2cc5f3"
+  },
+  "greenhouse:iSpot.tv": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "6937a733b391"
+  },
+  "greenhouse:impact.com": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "744a303f2f81"
+  },
+  "greenhouse:xAI": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "368e3923fd5f"
+  },
+  "jibe:DocuSign": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "7b1ee245f760"
+  },
+  "jsonfeed:applyguy-2027": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "6175f86b9879"
+  },
+  "jsonfeed:aprameyak-2027": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "fd6dd6356267"
+  },
+  "jsonfeed:kevin-2027": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "fec7e83a9804"
   },
   "lever:Artera": {
    "alerted": false,
    "fail": 0,
-   "sig": "9302368d264d"
+   "sig": "930d24f6b9c5"
+  },
+  "lever:Hive": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "a34c9c9c3bf7"
   },
   "lever:Lumotive": {
    "alerted": false,
    "fail": 0,
-   "sig": "784bea15ed41"
+   "sig": "34862cfc6b04"
   },
   "lever:Outreach": {
    "alerted": false,
    "fail": 0,
-   "sig": "d987b415eb41"
+   "sig": "ce4e3f7379d7"
   },
   "lever:Palantir": {
    "alerted": false,
    "fail": 0,
-   "sig": "5dd77615714a"
+   "sig": "ae3609bc3051"
   },
   "lever:Rover": {
    "alerted": false,
    "fail": 0,
-   "sig": "eb564a81bed6"
+   "sig": "4760c62d9fb4"
+  },
+  "lever:Worldscape Technology": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "f990e17257cb"
   },
   "lever:Zoox": {
    "alerted": false,
    "fail": 0,
-   "sig": "8ca85b41243f"
+   "sig": "1909a30940d3"
+  },
+  "markdown:jobright-data": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "5889a5dd9624"
   },
   "markdown:jobright-newgrad": {
    "alerted": false,
    "fail": 0,
-   "sig": "7bfabd496c3f"
+   "sig": "8880cffb2224"
   },
   "markdown:speedyapply-2027": {
    "alerted": false,
    "fail": 0,
-   "sig": "a915cc537608"
+   "sig": "af9483d64e63"
+  },
+  "markdown:speedyapply-ai-2027": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "d7ae04944873"
+  },
+  "markdown:zapply-data-2027": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "c228c75d0134"
+  },
+  "markdown:zapply-it-2027": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "0d4c7eeaf85c"
+  },
+  "markdown:zapply-swe-2027": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "370dc88f9b70"
   },
   "microsoft:redmond": {
    "alerted": false,
@@ -13648,152 +17743,197 @@
   "neogov:City of Bellevue": {
    "alerted": false,
    "fail": 0,
-   "sig": "1fb0ff5f3bf2"
+   "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
    "fail": 0,
-   "sig": "c32cfb665972"
+   "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
    "fail": 0,
-   "sig": "126e955518fe"
+   "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
    "fail": 0,
-   "sig": "177fd99c9b5f"
+   "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
    "fail": 0,
-   "sig": "6da81615c6ae"
+   "sig": "e89f1f93e09c"
+  },
+  "oracle:JPMorgan Chase": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "8a504440b77e"
   },
   "oracle:Oracle": {
    "alerted": false,
    "fail": 0,
-   "sig": "a56c9a2518a8"
+   "sig": "cc619fce64d2"
+  },
+  "rippling:Golden Analytics": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "f589661d2133"
+  },
+  "rippling:Overland AI": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "54ca86634961"
+  },
+  "rippling:Rippling": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "9092297e46db"
   },
   "simplify:newgrad": {
    "alerted": false,
    "fail": 0,
-   "sig": "081cf70eb2b2"
+   "sig": "fc6684272f8a"
   },
   "simplify:vanshb03-2027": {
    "alerted": false,
    "fail": 0,
-   "sig": "ded3b78ab726"
+   "sig": "d08d28a7175a"
+  },
+  "smartrecruiters:Acumatica": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "bca98175707d"
   },
   "smartrecruiters:ServiceNow": {
    "alerted": false,
    "fail": 0,
-   "sig": "40ed5c3a0735"
+   "sig": "ef7b62c4e5ee"
   },
   "tiktok:seattle": {
    "alerted": false,
    "fail": 0,
-   "sig": "9403c416676e"
+   "sig": "39ac43e9c030"
   },
   "workday:Adobe": {
    "alerted": false,
    "fail": 0,
-   "sig": "caa02f895e4c"
+   "sig": "ba3ec2f1ff8c"
   },
   "workday:Blue Origin": {
    "alerted": false,
    "fail": 0,
-   "sig": "89738c373462"
+   "sig": "40ebb8f4124e"
   },
   "workday:Boeing": {
    "alerted": false,
    "fail": 0,
-   "sig": "911b54c03e43"
+   "sig": "bb2c89d05df4"
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": false,
    "fail": 0,
-   "sig": "68e15060ef57"
+   "sig": "457dc05039f6"
+  },
+  "workday:Chewy": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "e4c91fd7fc2a"
   },
   "workday:Cisco": {
    "alerted": false,
    "fail": 0,
-   "sig": "369b318f7887"
+   "sig": "67dc85a0f9fe"
   },
   "workday:CrowdStrike": {
    "alerted": false,
    "fail": 0,
-   "sig": "5390be082144"
+   "sig": "fc43041dcd00"
   },
   "workday:Expedia": {
    "alerted": false,
    "fail": 0,
-   "sig": "e68b30b9a405"
+   "sig": "7ee7ca66e0b7"
   },
   "workday:F5": {
    "alerted": false,
    "fail": 0,
-   "sig": "770a3db28937"
+   "sig": "c4bbe33ae91e"
   },
   "workday:HPE": {
    "alerted": false,
    "fail": 0,
-   "sig": "b721ce3a4e1f"
+   "sig": "dbfae44b21b8"
   },
   "workday:NVIDIA": {
    "alerted": false,
    "fail": 0,
-   "sig": "17b1326e3cb4"
+   "sig": "26867c331e5b"
   },
   "workday:Nordstrom": {
    "alerted": false,
    "fail": 0,
-   "sig": "870b36845384"
+   "sig": "6341da23e9d0"
   },
   "workday:Remitly": {
    "alerted": false,
    "fail": 0,
-   "sig": "51c09b088c5c"
+   "sig": "576e111c84fc"
   },
   "workday:Salesforce": {
    "alerted": false,
    "fail": 0,
-   "sig": "cd7e6f1e2c8b"
+   "sig": "64eb50edee77"
   },
   "workday:Salesforce (new grad)": {
    "alerted": false,
    "fail": 0,
-   "sig": "d7f692ac890c"
+   "sig": "b5fe505f7945"
+  },
+  "workday:Seattle Children's": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "7404273c2cd3"
   },
   "workday:Snap": {
    "alerted": false,
    "fail": 0,
-   "sig": "be28b7911914"
+   "sig": "4a9b4f11d7cf"
   },
   "workday:Sonos": {
    "alerted": false,
    "fail": 0,
-   "sig": "e059ffff23ea"
+   "sig": "048625641452"
   },
   "workday:T-Mobile": {
    "alerted": false,
    "fail": 0,
-   "sig": "adb1484acdc8"
+   "sig": "eef37dd60188"
+  },
+  "workday:University of Washington": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "47093578b262"
   },
   "workday:Visa": {
    "alerted": false,
    "fail": 0,
-   "sig": "cb1df79cacef"
+   "sig": "1fc4dcd03131"
   },
   "workday:Workday": {
    "alerted": false,
    "fail": 0,
-   "sig": "a1715fcfe4c1"
+   "sig": "938009a5c311"
   },
   "workday:Zillow": {
    "alerted": false,
    "fail": 0,
-   "sig": "469f4d2436e8"
+   "sig": "8d77ba580a0b"
+  },
+  "yc:seattle": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "1ab5bbdcd493"
   }
  },
  "version": 1
