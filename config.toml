@@ -102,7 +102,7 @@ queries = ["software engineer", "university graduate", "early career"]
 locations = ["Redmond, Washington, United States"]
 
 # =============================================================================
-# 3) COMPANY JOB BOARDS (Greenhouse / Lever / Ashby / SmartRecruiters), all verified to
+# 3) COMPANY JOB BOARDS (Greenhouse / Lever / Ashby / SmartRecruiters / Workable), all verified to
 #    have Seattle-area openings. One request each, so they're cheap to add.
 # =============================================================================
 [[sources]]
@@ -369,6 +369,111 @@ token = "handshake"
 type = "smartrecruiters"
 company = "ServiceNow"
 token = "ServiceNow"
+
+
+# Added from the open-jobs-data dataset (github.com/ConorsCode/open-jobs-data): employers it
+# showed with Seattle-area openings that weren't covered above.
+[[sources]]
+type = "greenhouse"
+company = "CoreWeave"
+token = "coreweave"
+
+[[sources]]
+type = "greenhouse"
+company = "Verkada"
+token = "verkada"
+
+[[sources]]
+type = "greenhouse"
+company = "Turing"
+token = "turing"
+
+[[sources]]
+type = "greenhouse"
+company = "Appian"
+token = "appian"
+
+[[sources]]
+type = "greenhouse"
+company = "Weee!"
+token = "weee"
+
+[[sources]]
+type = "greenhouse"
+company = "Riot Games"
+token = "riotgames"
+
+[[sources]]
+type = "greenhouse"
+company = "Zscaler"
+token = "zscaler"
+
+[[sources]]
+type = "greenhouse"
+company = "SoFi"
+token = "sofi"
+
+[[sources]]
+type = "greenhouse"
+company = "Carta"
+token = "carta"
+
+[[sources]]
+type = "greenhouse"
+company = "Rubrik"
+token = "rubrik"
+
+[[sources]]
+type = "greenhouse"
+company = "Motive"
+token = "gomotive"
+
+[[sources]]
+type = "greenhouse"
+company = "Carvana"
+token = "carvana"
+
+[[sources]]
+type = "greenhouse"
+company = "SeekOut"
+token = "seekout"
+
+[[sources]]
+type = "greenhouse"
+company = "Flexe"
+token = "flexe"
+
+[[sources]]
+type = "greenhouse"
+company = "New Relic"
+token = "newrelic"
+
+[[sources]]
+type = "lever"
+company = "Outreach"
+token = "outreach"
+
+[[sources]]
+type = "ashby"
+company = "Baseten"
+token = "baseten"
+
+[[sources]]
+type = "ashby"
+company = "Braintrust"
+token = "braintrust"
+
+[[sources]]
+type = "ashby"
+company = "LangChain"
+token = "langchain"
+
+[[sources]]
+type = "ashby"
+company = "Reflection AI"
+token = "reflectionai"
+
+# Workable boards: type = "workable", token = the slug in apply.workable.com/<token>
 
 # =============================================================================
 # 4) WORKDAY SITES. jobwatch finds each site's Seattle-area location filter automatically,

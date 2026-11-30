@@ -183,6 +183,16 @@ class NewParsers(unittest.TestCase):
         self.assertEqual(out[0].posted, 1e9 - 8 * 86400)
         self.assertEqual(out[2].locations, ["Bellevue, WA", "Austin, TX"])
 
+    def test_workable(self):
+        d = {"jobs": [{"title": " SWE ", "city": "Seattle", "state": "Washington", "country": "United States",
+                       "url": "https://apply.workable.com/j/387315218A", "published_on": "2026-11-24"},
+                      {"title": "FDE", "city": "Washington", "state": "District of Columbia", "country": "United States",
+                       "url": "https://apply.workable.com/j/0E0"}]}
+        out = jw.parse_workable(d, {"name": "w", "company": "E", "token": "e"})
+        f = jw.Filters({})
+        self.assertEqual(out[0].title, "SWE"); self.assertTrue(f.loc_ok(out[0].locations[0]))
+        self.assertFalse(f.matching_locations(out[1]))  # Washington, DC is not Washington state
+
     def test_neogov(self):
         page = ('<li class="list-item" data-job-id="5521070"><h3><a class="item-details-link" '
                 'href="/careers/kingcounty/jobs/5521070/it-app-dev">IT Application Developer &amp; Analyst</a></h3>'

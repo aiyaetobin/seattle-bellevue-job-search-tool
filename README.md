@@ -35,13 +35,13 @@ python jobwatch.py --test-notify    # send a test alert
 python jobwatch.py --loop 300       # check every 5 minutes, forever
 ```
 
-## What it watches (~90 sources, every 5 minutes)
+## What it watches (~110 sources, every 5 minutes)
 
 | Group | Sources | Why |
 |---|---|---|
 | New-grad trackers | SimplifyJobs New-Grad-Positions, vanshb03 New-Grad-2027, speedyapply 2027-SWE-College-Jobs, jobright New-Grad | Hand-curated new-grad lists. The only route for employers with no public feed (**Meta, Microsoft, ByteDance, Uber, Atlassian**). Four lists means whichever adds a job first triggers the alert. |
 | Big employers, direct | Amazon, Google (its "Early career" filter), Apple, TikTok, Oracle | Read live from the company's own site, so usually faster than the trackers. |
-| Company job boards | ~55 Greenhouse / Lever / Ashby / SmartRecruiters boards (Stripe, SpaceX/Starlink, OpenAI, Anthropic, Snowflake, Databricks, DoorDash, Pinterest, Palantir, AI2, Shield AI, Okta, Twitch, Zoox ...) | Every board was checked to have Seattle-area openings. |
+| Company job boards | ~75 Greenhouse / Lever / Ashby / SmartRecruiters boards (Stripe, SpaceX/Starlink, OpenAI, Anthropic, Snowflake, Databricks, DoorDash, Pinterest, Palantir, AI2, Shield AI, Okta, Twitch, Zoox, Baseten, CoreWeave ...) | Every board was checked to have Seattle-area openings. Extra employers were found by cross-checking the [open-jobs-data](https://github.com/ConorsCode/open-jobs-data) dataset. |
 | Workday sites | T-Mobile, Boeing, Blue Origin, NVIDIA, Salesforce (+ new-grad site), Adobe, Expedia, Zillow, Nordstrom, F5, Remitly, Visa, Sonos, Snap, Cisco, CrowdStrike, Workday, HPE | jobwatch finds each site's Seattle-area location filter automatically, so "3 Locations" postings aren't skipped. |
 | Government | WA State, King County, City of Seattle, City of Bellevue, Snohomish County (governmentjobs.com), USAJOBS (optional, needs a free key) | Public-sector IT. Federal roles include Pathways Recent Graduates. |
 
@@ -63,7 +63,7 @@ and testing each employer's job board, rather than guessing.
 * **Add a company:** find its job board address.
   `boards.greenhouse.io/<token>` or `job-boards.greenhouse.io/<token>` → `type = "greenhouse"`;
   `jobs.lever.co/<token>` → `lever`; `jobs.ashbyhq.com/<token>` → `ashby`;
-  `jobs.smartrecruiters.com/<token>` → `smartrecruiters`;
+  `jobs.smartrecruiters.com/<token>` → `smartrecruiters`; `apply.workable.com/<token>` → `workable`;
   `<tenant>.wd<N>.myworkdayjobs.com/<site>` → `workday`; `governmentjobs.com/careers/<agency>` → `neogov`.
   Copy an existing block and change the values, then run `python jobwatch.py --check --only <name>`.
 * Editing a source or the filters **re-seeds it silently** on the next run: jobs already open aren't alerted.

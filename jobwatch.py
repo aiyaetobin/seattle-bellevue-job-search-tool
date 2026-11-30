@@ -383,6 +383,19 @@ def parse_smartrecruiters(data, src):
     return out
 
 
+def parse_workable(data, src):
+    out = []
+    for j in data.get("jobs") or []:
+        loc = ", ".join(x for x in (j.get("city"), j.get("state"), j.get("country")) if x)
+        locs = [loc] + [", ".join(x for x in (l.get("city"), l.get("region"), l.get("country")) if x)
+                        for l in j.get("locations") or [] if isinstance(l, dict)]
+        url = j.get("url") or j.get("application_url") or             f"https://apply.workable.com/{src['token']}/j/{j.get('shortcode', '')}"
+        out.append(Job(src["name"], src["company"], (j.get("title") or "?").strip(),
+                       [l for l in dict.fromkeys(locs) if l], re.sub(r"/apply/?$", "", url),
+                       ts_fmt(j.get("published_on"), "%Y-%m-%d")))
+    return out
+
+
 def parse_neogov(page, src):
     """HTML fragment from governmentjobs.com (NEOGOV), used by WA State, King County, Seattle, ..."""
     out = []
@@ -486,6 +499,10 @@ def fetch_lever(src):
 
 def fetch_ashby(src):
     return parse_ashby(http_json(f"https://api.ashbyhq.com/posting-api/job-board/{src['token']}"), src)
+
+
+def fetch_workable(src):
+    return parse_workable(http_json(f"https://apply.workable.com/api/v1/widget/accounts/{src['token']}"), src)
 
 
 def fetch_amazon(src):
@@ -647,7 +664,7 @@ FETCHERS = {"simplify": fetch_simplify, "markdown": fetch_markdown, "greenhouse"
             "lever": fetch_lever, "ashby": fetch_ashby, "amazon": fetch_amazon, "microsoft": fetch_microsoft,
             "workday": fetch_workday, "google": fetch_google, "apple": fetch_apple, "tiktok": fetch_tiktok,
             "oracle": fetch_oracle, "smartrecruiters": fetch_smartrecruiters, "neogov": fetch_neogov,
-            "usajobs": fetch_usajobs}
+            "usajobs": fetch_usajobs, "workable": fetch_workable}
 
 
 def normalize_sources(cfg, quiet=False):
