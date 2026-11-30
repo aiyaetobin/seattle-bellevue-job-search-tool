@@ -35,7 +35,7 @@ HERE = Path(__file__).resolve().parent
 UA = "jobwatch/2.0 (personal job alert script)"
 # Bump when filtering logic changes in a way that would make old jobs look new: every source is then
 # re-seeded silently once instead of flooding you with alerts for jobs that were already open.
-FILTER_VERSION = "3"   # bump to re-seed every source silently (e.g. after a job-key change)
+FILTER_VERSION = "4"   # bump to re-seed every source silently (e.g. after a job-key change)
 
 ENTRY_RE_DEFAULT = (
     r"new[\s-]*(college[\s-]*)?grad|university[\s-]*grad|college[\s-]*grad|recent[\s-]*grad|\bncg\b|"
@@ -49,7 +49,7 @@ ENTRY_STRONG_RE = r"new[\s-]*(college[\s-]*)?grad|university[\s-]*grad|early[\s-
 SENIOR_RE_DEFAULT = (
     r"\bsenior\b|\bsr\.?\b|(?<!technical )\bstaff\b|\bprincipal\b|\blead\b|\bmanager\b|\bdirector\b|"
     r"\bhead of\b|\bvp\b|\bvice president\b|\barchitect\b|\bdistinguished\b|\bfellow\b|\bexpert\b|"
-    r"\b(iii|iv|vi)\b|\bii\b|\b(2|3|4|5|v)\b$|\b(engineer|developer|scientist)\s*(2|3|4|5)\b|"
+    r"\b(iii|iv|vi)\b|\bii\b|\b(2|3|4|5|v)\b$|\b(engineer|developer|scientist)\s*(2|3|4|5|6|7)\b|\(l[4-9]\)|"
     r"\b[slp]mts\b|\bmgr\b|\bsvp\b|\bchief\b|technical leader|\bsupervisor\b"
 )
 TITLE_RE_DEFAULT = (
@@ -73,7 +73,7 @@ NONCS_RE_DEFAULT = (
 )
 INTERN_RE_DEFAULT = (
     r"\bintern(s|ship|ships)?\b|\bco-?op\b|\bpost-?doc(toral)?\b|\bstudent (worker|researcher)\b|"
-    r"\bwork[\s-]study\b"
+    r"\bwork[\s-]study\b|\bsummer (associate|analyst)\b|\bapprentice(ship)?\b"
 )
 
 
@@ -88,7 +88,7 @@ US_OTHER_NAMES = [n.lower() for n in (
     "north carolina", "south carolina", "north dakota", "south dakota", "rhode island", "west virginia"]
 FOREIGN_TOKENS = ("canada", "quebec", "ontario", "british columbia", "united kingdom", "england", "india",
                   "ireland", "israel", "germany", "australia", "scotland")
-CURATED_TYPES = {"simplify", "markdown"}  # hand-curated new-grad lists: no title filters, all entry-level
+CURATED_TYPES = {"simplify", "markdown", "jsonfeed"}  # hand-curated new-grad lists: no title filters, all entry-level
 
 
 # --------------------------------------------------------------------------- model
@@ -253,6 +253,61 @@ def parse_simplify(data, src):
     return out
 
 
+def _dig(obj, path):
+    for part in (path or "").split("."):
+        if not part:
+            continue
+        obj = obj.get(part) if isinstance(obj, dict) else None
+    return obj
+
+
+def parse_jsonfeed(data, src):
+    """A JSON job list from a GitHub tracker or similar. Field names come from the source config:
+    list = "jobs" (dotted path to the array, empty if the file is the array), company/title/location/posted =
+    field names, url = list of field names tried in order, and optional only = {field = [allowed values]}."""
+    out = []
+    only = src.get("only") or {}
+    urls = src.get("url_fields") or ["url"]
+    items = _dig(data, src.get("list", "")) if src.get("list") else data
+    for x in items or []:
+        if not isinstance(x, dict):
+            continue
+        if any(str(x.get(k)) not in [str(v) for v in vals] for k, vals in only.items()):
+            continue
+        if src.get("active_field") and not x.get(src["active_field"]):
+            continue
+        locs = x.get(src.get("location_field", "location"))
+        locs = [str(l) for l in locs] if isinstance(locs, list) else ([str(locs)] if locs else [])
+        url = next((x[k] for k in urls if x.get(k)), "")
+        posted = x.get(src.get("posted_field", "posted"))
+        posted = posted / (1000 if posted > 1e11 else 1) if isinstance(posted, (int, float)) else ts_iso(posted)
+        out.append(Job(src["name"], str(x.get(src.get("company_field", "company")) or "?"),
+                       str(x.get(src.get("title_field", "title")) or "?"), locs, url, posted,
+                       entry=src.get("all_entry", True) or None))
+    return out
+
+
+YC_ENTRY_EXPERIENCE = {"any (new grads ok)", "1+ years"}
+
+
+def parse_yc(text, src, now=None):
+    """ycombinator.com/jobs/location/<city>: the job list is JSON in the page's data-page attribute."""
+    m = re.search(r'data-page="([^"]+)"', text)
+    if not m:
+        raise ValueError("YC jobs page: data-page payload not found (layout changed?)")
+    posts = json.loads(htmllib.unescape(m.group(1))).get("props", {}).get("jobPostings") or []
+    out = []
+    for x in posts:
+        exp = (x.get("minExperience") or "").strip().lower()
+        if exp not in YC_ENTRY_EXPERIENCE or x.get("type", "Full-time") != "Full-time":
+            continue
+        locs = [l.strip() for l in (x.get("location") or "").split("/") if l.strip()]
+        out.append(Job(src["name"], x.get("companyName") or "?", x.get("title") or "?", locs,
+                       "https://www.ycombinator.com" + x["url"] if str(x.get("url", "")).startswith("/") else x.get("url", ""),
+                       ts_relative(x.get("createdAt"), now), entry=True if exp.startswith("any") else None))
+    return out
+
+
 def parse_greenhouse(data, src):
     out = []
     for j in data.get("jobs", []):
@@ -312,6 +367,14 @@ def parse_microsoft(data, src):
     return out
 
 
+def workday_public_base(src):
+    """Human-facing board URL. myworkdaysite.com boards live under /recruiting/<tenant>/<site>."""
+    base = src["base"].rstrip("/")
+    if "myworkdaysite.com" in base:
+        return f"{base}/recruiting/{src['tenant']}/{src['site']}"
+    return f"{base}/{src['site']}"
+
+
 def parse_workday(data, src, area_label=None, now=None):
     """area_label: set when results were already restricted to Seattle-area locations by a Workday
     location facet; a vague '3 Locations' is then known to include one of them."""
@@ -322,7 +385,7 @@ def parse_workday(data, src, area_label=None, now=None):
         if area_label and (not loc or re.fullmatch(r"\d+\s+locations?", loc.strip(), re.I)):
             loc = f"{loc} incl. {area_label}".strip()
         out.append(Job(src["name"], src["company"], j.get("title", "?"), [loc] if loc else [],
-                       base + "/" + src["site"] + j.get("externalPath", ""),
+                       workday_public_base(src) + j.get("externalPath", ""),
                        ts_relative(j.get("postedOn"), now)))
     return out
 
@@ -496,6 +559,86 @@ def fetch_simplify(src):
     return parse_simplify(http_json(src["url"], timeout=90), src)
 
 
+def fetch_jsonfeed(src):
+    return parse_jsonfeed(http_json(src["url"], timeout=90), src)
+
+
+def fetch_yc(src):
+    return parse_yc(http_text(src.get("url", "https://www.ycombinator.com/jobs/location/seattle"),
+                              accept="text/html"), src)
+
+
+def fetch_eightfold(src):
+    """Eightfold career sites. api = "pcsx" (newer tenants, e.g. Starbucks) or "v2" (e.g. Netflix)."""
+    base, jobs, seen = src["base"].rstrip("/"), [], set()
+    for loc in src.get("locations", ["Seattle, WA"]):
+        for q in src.get("queries", [""]):
+            for page in range(src.get("max_pages", 3)):
+                qs = {"domain": src["domain"], "query": q, "location": loc, "start": page * 10}
+                if src.get("api", "pcsx") == "pcsx":
+                    data = http_json(f"{base}/api/pcsx/search?" + urllib.parse.urlencode(qs))
+                    posts = (data.get("data") or {}).get("positions") or []
+                else:
+                    qs["num"] = 10
+                    data = http_json(f"{base}/api/apply/v2/jobs?" + urllib.parse.urlencode(qs))
+                    posts = data.get("positions") or []
+                for p in posts:
+                    if p.get("id") in seen:
+                        continue
+                    seen.add(p.get("id"))
+                    locs = p.get("standardizedLocations") or p.get("locations") or [p.get("location", "")]
+                    url = p.get("canonicalPositionUrl") or (base + p["positionUrl"] if p.get("positionUrl")
+                                                            else f"{base}/careers/job/{p.get('id')}")
+                    jobs.append(Job(src["name"], src["company"], p.get("name") or p.get("posting_name") or "?",
+                                    [str(l) for l in locs if l], url,
+                                    p.get("postedTs") or p.get("t_create") or None))
+                if len(posts) < 10:
+                    break
+    return jobs
+
+
+def fetch_jibe(src):
+    """Jibe (Google Cloud Talent) career sites: <base>/api/jobs?location=...  (DocuSign, PNNL, ...)."""
+    base, jobs = src["base"].rstrip("/"), []
+    for q in src.get("queries", [""]):
+        for page in range(1, src.get("max_pages", 3) + 1):
+            qs = {"location": src.get("location", "Seattle, WA"), "stretch": src.get("radius_miles", 30),
+                  "stretchUnit": "MILES", "page": page, "limit": 100}
+            if q:
+                qs["keywords"] = q
+            data = http_json(f"{base}/api/jobs?" + urllib.parse.urlencode(qs))
+            got = data.get("jobs") or []
+            for x in got:
+                d = x.get("data") or {}
+                loc = ", ".join(v for v in (d.get("city"), d.get("state")) if v) or d.get("full_location") or ""
+                jobs.append(Job(src["name"], src["company"], d.get("title") or "?", [loc],
+                                f"{base}/jobs/{d.get('slug') or d.get('req_id')}",
+                                ts_iso(str(d.get("posted_date") or "").replace("+0000", "+00:00"))))
+            if len(got) < 100:
+                break
+    return jobs
+
+
+def fetch_atlassian(src):
+    """Atlassian publishes every opening in one JSON list."""
+    jobs = []
+    for x in http_json("https://www.atlassian.com/endpoint/careers/listings"):
+        post = x.get("portalJobPost") or {}
+        jobs.append(Job(src["name"], "Atlassian", x.get("title") or "?", list(x.get("locations") or []),
+                        f"https://www.atlassian.com/company/careers/details/{x.get('id')}",
+                        ts_fmt(post.get("updatedDate"), "%Y-%m-%d %I:%M %p")))
+    return jobs
+
+
+def fetch_rippling(src):
+    """Rippling ATS public board."""
+    jobs = []
+    for x in http_json(f"https://api.rippling.com/platform/api/ats/v1/board/{src['token']}/jobs"):
+        loc = (x.get("workLocation") or {}).get("label") or ""
+        jobs.append(Job(src["name"], src["company"], x.get("name") or "?", [loc] if loc else [], x.get("url") or ""))
+    return jobs
+
+
 def fetch_markdown(src):
     return parse_markdown(http_text(src["url"], timeout=60, accept="text/plain"), src)
 
@@ -630,6 +773,8 @@ def fetch_oracle(src):
     for q in src.get("queries", ["software"]):
         finder = (f"findReqs;siteNumber={src['site']},keyword={q},sortBy=POSTING_DATES_DESC,"
                   f"limit={src.get('limit', 50)}")
+        if src.get("location_id"):  # some tenants ignore free-text location; filter by their location id
+            finder += f",locationId={src['location_id']}"
         url = (f"{src['base'].rstrip('/')}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?"
                f"onlyData=true&expand=requisitionList.secondaryLocations&finder={urllib.parse.quote(finder, safe='=;,')}")
         jobs += parse_oracle(http_json(url), src)
@@ -675,7 +820,8 @@ FETCHERS = {"simplify": fetch_simplify, "markdown": fetch_markdown, "greenhouse"
             "lever": fetch_lever, "ashby": fetch_ashby, "amazon": fetch_amazon, "microsoft": fetch_microsoft,
             "workday": fetch_workday, "google": fetch_google, "apple": fetch_apple, "tiktok": fetch_tiktok,
             "oracle": fetch_oracle, "smartrecruiters": fetch_smartrecruiters, "neogov": fetch_neogov,
-            "usajobs": fetch_usajobs, "workable": fetch_workable}
+            "usajobs": fetch_usajobs, "workable": fetch_workable, "jsonfeed": fetch_jsonfeed, "yc": fetch_yc,
+            "eightfold": fetch_eightfold, "jibe": fetch_jibe, "atlassian": fetch_atlassian, "rippling": fetch_rippling}
 
 
 def normalize_sources(cfg, quiet=False):
@@ -779,6 +925,8 @@ class Filters:
         if self.intern_re and self.intern_re.search(job.title):
             return False
         if any(r.search(job.title) for r in self.extra_exclude):
+            return False
+        if src.get("exclude_company_regex") and re.search(src["exclude_company_regex"], job.company or "", re.I):
             return False
         if src.get("apply_title_filters", src.get("type") not in CURATED_TYPES):
             title_re = self._per_source(src, "title_regex") or self.title_re

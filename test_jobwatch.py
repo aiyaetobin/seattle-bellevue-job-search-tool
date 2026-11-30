@@ -333,5 +333,54 @@ class Flow(unittest.TestCase):
         self.assertTrue((self.tmp / "s.json").exists())
 
 
+class MoreSources(unittest.TestCase):
+    def test_jsonfeed_mapping(self):
+        data = {"listings": [
+            {"company": "A", "title": "SWE", "locations": ["Seattle, WA"], "applyUrl": "https://a/1", "url": "https://x/1",
+             "postedAt": "2026-11-30T13:46:00.000Z", "level": "newgrad"},
+            {"company": "B", "title": "SWE", "locations": ["Seattle, WA"], "url": "https://x/2", "level": "experienced"}]}
+        src = {"name": "jsonfeed:t", "list": "listings", "location_field": "locations", "posted_field": "postedAt",
+               "url_fields": ["applyUrl", "url"], "only": {"level": ["newgrad"]}}
+        jobs = jw.parse_jsonfeed(data, src)
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual((jobs[0].company, jobs[0].url, jobs[0].locations), ("A", "https://a/1", ["Seattle, WA"]))
+        self.assertIsNotNone(jobs[0].posted)
+        # top-level array, string location, epoch-millis date
+        jobs = jw.parse_jsonfeed([{"company": "C", "role": "SDE", "location": "Bellevue, WA", "url": "u",
+                                   "date_added": 1796000000000}], {"name": "j", "title_field": "role",
+                                                                   "posted_field": "date_added"})
+        self.assertEqual((jobs[0].title, jobs[0].locations, jobs[0].posted), ("SDE", ["Bellevue, WA"], 1796000000))
+
+    def test_yc_page(self):
+        import html, json as js
+        posts = [{"title": "Software Engineer (New Grad)", "url": "/companies/a/jobs/1", "location": "Seattle, WA, US / Remote",
+                  "minExperience": "Any (new grads ok)", "type": "Full-time", "companyName": "Aurelian", "createdAt": "9 days"},
+                 {"title": "Staff Engineer", "url": "/companies/b/jobs/2", "location": "Seattle, WA",
+                  "minExperience": "8+ years", "type": "Full-time", "companyName": "B", "createdAt": "1 day"}]
+        page = '<div data-page="' + html.escape(js.dumps({"props": {"jobPostings": posts}})) + '"></div>'
+        jobs = jw.parse_yc(page, {"name": "yc:seattle"}, now=1800000000)
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0].locations, ["Seattle, WA, US", "Remote"])
+        self.assertTrue(jobs[0].entry)
+        self.assertEqual(jobs[0].url, "https://www.ycombinator.com/companies/a/jobs/1")
+        self.assertEqual(jobs[0].posted, 1800000000 - 9 * 86400)
+
+    def test_workday_myworkdaysite_link(self):
+        src = {"name": "w", "company": "UW", "base": "https://wd5.myworkdaysite.com", "tenant": "uw", "site": "UWHires"}
+        jobs = jw.parse_workday({"jobPostings": [{"title": "Dev", "locationsText": "Seattle, WA",
+                                                   "externalPath": "/job/Seattle-WA/Dev_R1"}]}, src)
+        self.assertEqual(jobs[0].url, "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Dev_R1")
+
+    def test_level_and_summer_filters(self):
+        f = jw.Filters({})
+        src = {"name": "greenhouse:x", "type": "greenhouse"}
+        mk = lambda t: jw.Job("s", "c", t, ["Seattle, WA"], "u")
+        self.assertFalse(f.passes(mk("Distributed Systems Engineer 6 - Ads"), src))
+        self.assertFalse(f.passes(mk("Distributed Systems Engineer (L5) - Traffic"), src))
+        self.assertFalse(f.passes(mk("2027 Machine Learning (NLP) - Summer Associate"), src))
+        self.assertTrue(f.passes(mk("Software Engineer I"), src))
+        self.assertFalse(f.passes(mk("Software Engineer"), dict(src, exclude_company_regex="^c$")))
+
+
 if __name__ == "__main__":
     unittest.main()

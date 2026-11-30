@@ -1,6 +1,6 @@
 # jobwatch
 
-Checks ~90 job sources every ~5 minutes and sends a push notification to your phone the first time a new
+Checks ~180 job sources every ~5 minutes and sends a push notification to your phone the first time a new
 Seattle/Bellevue-area posting appears. Free to run on GitHub Actions. No dependencies beyond Python 3.11+.
 
 ## Setup (about 10 minutes)
@@ -35,18 +35,19 @@ python jobwatch.py --test-notify    # send a test alert
 python jobwatch.py --loop 300       # check every 5 minutes, forever
 ```
 
-## What it watches (~110 sources, every 5 minutes)
+## What it watches (~180 sources, every 5 minutes)
 
 | Group | Sources | Why |
 |---|---|---|
-| New-grad trackers | SimplifyJobs New-Grad-Positions, vanshb03 New-Grad-2027, speedyapply 2027-SWE-College-Jobs, jobright New-Grad | Hand-curated new-grad lists. The only route for employers with no public feed (**Meta, Microsoft, ByteDance, Uber, Atlassian**). Four lists means whichever adds a job first triggers the alert. |
-| Big employers, direct | Amazon, Google (its "Early career" filter), Apple, TikTok, Oracle | Read live from the company's own site, so usually faster than the trackers. |
-| Company job boards | ~75 Greenhouse / Lever / Ashby / SmartRecruiters boards (Stripe, SpaceX/Starlink, OpenAI, Anthropic, Snowflake, Databricks, DoorDash, Pinterest, Palantir, AI2, Shield AI, Okta, Twitch, Zoox, Baseten, CoreWeave ...) | Every board was checked to have Seattle-area openings. Extra employers were found by cross-checking the [open-jobs-data](https://github.com/ConorsCode/open-jobs-data) dataset. |
-| Workday sites | T-Mobile, Boeing, Blue Origin, NVIDIA, Salesforce (+ new-grad site), Adobe, Expedia, Zillow, Nordstrom, F5, Remitly, Visa, Sonos, Snap, Cisco, CrowdStrike, Workday, HPE | jobwatch finds each site's Seattle-area location filter automatically, so "3 Locations" postings aren't skipped. |
+| New-grad trackers (12) | SimplifyJobs, vanshb03, speedyapply (SWE + AI), jobright (SWE + Data), zapply (SWE, Data, IT), ApplyGuy, aprameyak, kevin-2023-code | Hand-curated or scraped new-grad lists. The only route for employers with no public feed (**Meta, Microsoft, ByteDance, Uber**). kevin-2023-code includes **LinkedIn-sourced** postings. Whichever list adds a job first triggers the alert. |
+| Startups | Y Combinator jobs board, Seattle (only roles marked "new grads ok" / "1+ years") | YC startups rarely appear in the trackers. |
+| Big employers, direct | Amazon, Google ("Early career" filter), Apple, TikTok, Oracle, Atlassian, Netflix, Starbucks, DocuSign, JPMorgan Chase | Read live from the company's own site, so usually faster than the trackers. |
+| Company job boards | ~125 Greenhouse / Lever / Ashby / SmartRecruiters / Rippling boards (Stripe, SpaceX, OpenAI, Anthropic, Snowflake, Databricks, Plaid, Nintendo, xAI, Superhuman, Rivet, Overland AI, MORSE, Stoke Space, ...) | Every board was checked to have Seattle-area openings. |
+| Workday sites | T-Mobile, Boeing, Blue Origin, NVIDIA, Salesforce, Adobe, Expedia, Zillow, Nordstrom, F5, Remitly, Visa, Sonos, Snap, Cisco, CrowdStrike, Workday, HPE, Chewy, University of Washington, Seattle Children's | jobwatch finds each site's Seattle-area location filter automatically, so "3 Locations" postings aren't skipped. |
 | Government | WA State, King County, City of Seattle, City of Bellevue, Snohomish County (governmentjobs.com), USAJOBS (optional, needs a free key) | Public-sector IT. Federal roles include Pathways Recent Graduates. |
 
-Most of the extra employers were found by mining every Seattle-area posting in Simplify's data (current and closed)
-and testing each employer's job board, rather than guessing.
+Employers were found by mining Simplify's and open-jobs-data's Seattle postings, sniffing careers pages for their job-board
+links, and testing each board, rather than guessing.
 
 ## Customising `config.toml`
 
@@ -64,21 +65,33 @@ and testing each employer's job board, rather than guessing.
   `boards.greenhouse.io/<token>` or `job-boards.greenhouse.io/<token>` → `type = "greenhouse"`;
   `jobs.lever.co/<token>` → `lever`; `jobs.ashbyhq.com/<token>` → `ashby`;
   `jobs.smartrecruiters.com/<token>` → `smartrecruiters`; `apply.workable.com/<token>` → `workable`;
-  `<tenant>.wd<N>.myworkdayjobs.com/<site>` → `workday`; `governmentjobs.com/careers/<agency>` → `neogov`.
+  `<tenant>.wd<N>.myworkdayjobs.com/<site>` → `workday`; `governmentjobs.com/careers/<agency>` → `neogov`;
+  `ats.rippling.com/<token>` → `rippling`. Eightfold (`type = "eightfold"`), Jibe (`jibe`) and Oracle sites need a
+  `base` URL; copy the Starbucks / DocuSign / JPMorgan blocks. Any tracker that publishes a JSON list can be added with
+  `type = "jsonfeed"` and field names (see the ApplyGuy and kevin-2027 blocks).
   Copy an existing block and change the values, then run `python jobwatch.py --check --only <name>`.
 * Editing a source or the filters **re-seeds it silently** on the next run: jobs already open aren't alerted.
 
 ## Known limits (read this)
 
 * The **tracker feeds** are updated by maintainers and scrapers, so they can lag the company's own page by hours.
-  Direct sources (everything in groups 2–5 above) are checked live every run.
+  Direct sources (everything except the trackers) are checked live every run.
 * **Meta and Microsoft** come only through the trackers. Meta has no public job feed. Microsoft's new careers site
   rate-limits scripts (`microsoft` source left disabled). For those two, also create the company's own job alert
   (metacareers.com, jobs.careers.microsoft.com → "Get job alerts").
 * **Google** is read from its public results page and **Apple** from its search page. If either changes its page
   layout, the source fails and you get one "source failing" alert after 6 failed runs.
-* **Not automatable** (login or no feed): LinkedIn, Handshake, Built In Seattle, Dice, Robert Half, Insight Global.
-  Turn on their own email/app alerts. LinkedIn and Handshake are worth it: some employers only post there.
+* **Not automatable** (login, no feed, or their terms forbid scripts): LinkedIn, Handshake, Indeed, Glassdoor,
+  ZipRecruiter, Dice, Wellfound, Built In Seattle, hiring.cafe, WorkSource WA. Turn on their own alerts:
+  * **LinkedIn**: search "software engineer", Seattle area, Experience = Entry level, Date posted = Past 24 hours →
+    *Set alert*, frequency **Daily or instant**. Often the first place smaller companies post.
+  * **Handshake**: saved search for Seattle full-time jobs, with alerts. Some employers recruit new grads only there.
+  * **Built In Seattle** and **hiring.cafe**: create an email alert for entry-level engineering in Seattle.
+  * **Microsoft** (careers.microsoft.com → job alerts) and **Meta** (metacareers.com → job alerts): their sites block
+    scripts, so the trackers above are the only automatic route.
+* **Checked and not worth adding**: Hacker News "Who is hiring" (almost no Seattle new-grad posts), The Muse API
+  (shut down), Indeed RSS (shut down), paid job APIs (SerpApi, JSearch, Adzuna: lag a day behind the ATS boards
+  polled here). Costco, Alaska Airlines, PACCAR, Expeditors, Valve, Redfin and Avalara have no public job feed.
 * GitHub's scheduler often runs late, especially at busy hours (a "5 minute" schedule is often 10–20 minutes).
   For the fastest alerts, run `python jobwatch.py --loop 120` on a computer that stays on, **instead of** the
   GitHub workflow. Running both, each with its own state, sends every alert twice.

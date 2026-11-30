@@ -58,6 +58,69 @@ type = "markdown"
 name = "jobright-newgrad"
 url = "https://raw.githubusercontent.com/jobright-ai/2026-Software-Engineer-New-Grad/master/README.md"
 
+[[sources]]
+type = "markdown"
+name = "jobright-data"
+url = "https://raw.githubusercontent.com/jobright-ai/2026-Data-Analysis-New-Grad/master/README.md"
+apply_title_filters = true   # also lists non-technical analyst roles
+
+[[sources]]
+type = "markdown"
+name = "speedyapply-ai-2027"
+url = "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md"
+apply_title_filters = true   # includes "Research Scientist II/III" levels
+
+[[sources]]
+type = "markdown"            # zapply.jobs scrapers, ~100 commits/day
+name = "zapply-swe-2027"
+url = "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Jobs-2027/main/README.md"
+apply_title_filters = true
+
+[[sources]]
+type = "markdown"
+name = "zapply-data-2027"
+url = "https://raw.githubusercontent.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027/main/README.md"
+apply_title_filters = true
+
+[[sources]]
+type = "markdown"
+name = "zapply-it-2027"
+url = "https://raw.githubusercontent.com/zapplyjobs/New-Grad-IT-Jobs-2027/main/README.md"
+apply_title_filters = true
+
+[[sources]]
+type = "jsonfeed"            # small, updated many times an hour; links straight to the employer's page
+name = "applyguy-2027"
+url = "https://raw.githubusercontent.com/ApplyGuy/2027-New-Grad-Jobs/main/data/new-grad-jobs.json"
+list = "jobs"
+url_fields = ["listingUrl", "url"]
+
+[[sources]]
+type = "jsonfeed"            # scrapes Workday/Greenhouse/Ashby boards directly; ~5 MB
+name = "aprameyak-2027"
+url = "https://raw.githubusercontent.com/aprameyak/2027-tech-jobs/main/listings.json"
+title_field = "role"
+posted_field = "date_added"
+only = { type = ["newgrad"] }
+apply_title_filters = true
+
+[[sources]]
+type = "jsonfeed"            # includes LinkedIn-sourced postings (the only LinkedIn coverage here)
+name = "kevin-2027"
+url = "https://raw.githubusercontent.com/kevin-2023-code/New-Grad-2027-Tech-Jobs/main/.github/scripts/listings.json"
+list = "listings"
+location_field = "locations"
+posted_field = "postedAt"
+url_fields = ["applyUrl", "url"]
+only = { level = ["newgrad"] }
+apply_title_filters = true
+exclude_company_regex = "fortune jobs|jobs ai$|staffing|recruit"
+
+[[sources]]
+type = "yc"                  # Y Combinator startups hiring in Seattle; only "new grads ok" / "1+ years" roles
+name = "seattle"
+url = "https://www.ycombinator.com/jobs/location/seattle"
+
 # =============================================================================
 # 2) BIG EMPLOYERS, checked directly on their own career sites (fastest)
 # =============================================================================
@@ -473,6 +536,309 @@ type = "ashby"
 company = "Reflection AI"
 token = "reflectionai"
 
+# Added Nov 30 2026 from web research: Seattle-area employers checked to have Seattle openings.
+
+[[sources]]
+type = "greenhouse"
+company = "Nintendo of America"
+token = "nintendo"
+
+[[sources]]
+type = "greenhouse"
+company = "Hasbro / Wizards of the Coast"
+token = "hasbro"
+
+[[sources]]
+type = "greenhouse"
+company = "TerraPower"
+token = "terrapowerllc"
+
+[[sources]]
+type = "greenhouse"
+company = "Echodyne"
+token = "echodynecorp"
+
+[[sources]]
+type = "greenhouse"
+company = "Stoke Space"
+token = "stokespacetechnologies"
+
+[[sources]]
+type = "greenhouse"
+company = "BlackSky"
+token = "blacksky"
+
+[[sources]]
+type = "greenhouse"
+company = "K2 Space"
+token = "k2spacecorporation"
+
+[[sources]]
+type = "greenhouse"
+company = "DigitalOcean"
+token = "digitalocean98"
+
+[[sources]]
+type = "greenhouse"
+company = "DAT Freight & Analytics"
+token = "datsolutions"
+
+[[sources]]
+type = "greenhouse"
+company = "Coupang"
+token = "coupang"
+
+[[sources]]
+type = "greenhouse"
+company = "Metropolis"
+token = "metropolis"
+
+[[sources]]
+type = "greenhouse"
+company = "Storable"
+token = "storable"
+
+[[sources]]
+type = "greenhouse"
+company = "Yoodli"
+token = "yoodliinc"
+
+[[sources]]
+type = "greenhouse"
+company = "IonQ"
+token = "ionq"
+
+[[sources]]
+type = "greenhouse"
+company = "ExtraHop"
+token = "extrahopnetworks"
+
+[[sources]]
+type = "greenhouse"
+company = "MORSE Corp"
+token = "morsecorp"
+
+[[sources]]
+type = "greenhouse"
+company = "Amperity"
+token = "amperity"
+
+[[sources]]
+type = "greenhouse"
+company = "impact.com"
+token = "impact"
+
+[[sources]]
+type = "greenhouse"
+company = "Nuance Labs"
+token = "nuancelabs"
+
+[[sources]]
+type = "greenhouse"
+company = "Armada"
+token = "armada"
+
+[[sources]]
+type = "greenhouse"
+company = "iSpot.tv"
+token = "ispottv"
+
+[[sources]]
+type = "greenhouse"
+company = "NexHealth"
+token = "nexhealth"
+
+[[sources]]
+type = "greenhouse"
+company = "Xaira Therapeutics"
+token = "xairatherapeutics"
+
+[[sources]]
+type = "greenhouse"
+company = "Nintex"
+token = "nintex"
+
+[[sources]]
+type = "greenhouse"
+company = "Pure Storage"
+token = "purestorage"
+
+[[sources]]
+type = "greenhouse"
+company = "Typeface"
+token = "typeface"
+
+[[sources]]
+type = "greenhouse"
+company = "Network Bio"
+token = "networkbio"
+
+[[sources]]
+type = "greenhouse"
+company = "xAI"
+token = "xai"
+
+[[sources]]
+type = "greenhouse"
+company = "PitchBook"
+token = "pitchbookdata"
+
+[[sources]]
+type = "ashby"
+company = "Helion Energy"
+token = "helion"
+
+[[sources]]
+type = "ashby"
+company = "Plaid"
+token = "plaid"
+
+[[sources]]
+type = "ashby"
+company = "Lambda"
+token = "lambda"
+
+[[sources]]
+type = "ashby"
+company = "Headway"
+token = "headway"
+
+[[sources]]
+type = "ashby"
+company = "Airwallex"
+token = "airwallex"
+
+[[sources]]
+type = "ashby"
+company = "Brinc Drones"
+token = "brinc"
+
+[[sources]]
+type = "ashby"
+company = "Writer"
+token = "writer"
+
+[[sources]]
+type = "ashby"
+company = "Read AI"
+token = "read-ai"
+
+[[sources]]
+type = "ashby"
+company = "Aurora Innovation"
+token = "aurora-operations-inc"
+
+[[sources]]
+type = "ashby"
+company = "Rivet Industries"
+token = "rivet"
+
+[[sources]]
+type = "ashby"
+company = "ClickHouse"
+token = "clickhouse"
+
+[[sources]]
+type = "ashby"
+company = "Superhuman"
+token = "Superhuman%20Platform%20Inc"
+
+[[sources]]
+type = "ashby"
+company = "Docker"
+token = "docker"
+
+[[sources]]
+type = "ashby"
+company = "Integrate"
+token = "integrate"
+
+[[sources]]
+type = "ashby"
+company = "Starfish Space"
+token = "starfish-space-inc"
+
+[[sources]]
+type = "ashby"
+company = "Constellation Space"
+token = "constellationspace"
+
+[[sources]]
+type = "ashby"
+company = "Nooks"
+token = "nooks"
+
+[[sources]]
+type = "ashby"
+company = "Hiya"
+token = "hiya"
+
+[[sources]]
+type = "lever"
+company = "Worldscape Technology"
+token = "worldscape-technology"
+
+[[sources]]
+type = "lever"
+company = "Hive"
+token = "hive"
+
+[[sources]]
+type = "smartrecruiters"
+company = "Acumatica"
+token = "Acumatica"
+
+[[sources]]
+type = "rippling"
+company = "Overland AI"
+token = "overland-ai"
+
+[[sources]]
+type = "rippling"
+company = "Rippling"
+token = "rippling"
+
+[[sources]]
+type = "rippling"
+company = "Golden Analytics"
+token = "golden"
+
+[[sources]]
+type = "atlassian"           # one JSON list of every Atlassian opening (has 2027 Graduate roles in Seattle)
+company = "Atlassian"
+
+[[sources]]
+type = "eightfold"           # Starbucks HQ tech roles
+company = "Starbucks"
+base = "https://starbucks.eightfold.ai"
+domain = "starbucks.com"
+queries = ["software", "engineer", "data"]
+locations = ["Seattle, WA"]
+
+[[sources]]
+type = "eightfold"
+company = "Netflix"
+base = "https://explore.jobs.netflix.net"
+domain = "netflix.com"
+api = "v2"
+queries = [""]
+locations = ["Seattle"]
+max_pages = 10
+
+[[sources]]
+type = "jibe"                # Jibe career site; location filter is loose, jobwatch filters again
+company = "DocuSign"
+base = "https://careers.docusign.com"
+
+[[sources]]
+type = "oracle"
+company = "JPMorgan Chase"
+base = "https://jpmc.fa.oraclecloud.com"
+site = "CX_1001"
+location_id = "300000020691811"   # Seattle
+queries = ["software", "engineer", "data"]
+
+
 # Workable boards: type = "workable", token = the slug in apply.workable.com/<token>
 
 # =============================================================================
@@ -639,6 +1005,31 @@ base = "https://hpe.wd5.myworkdayjobs.com"
 tenant = "hpe"
 site = "Jobsathpe"
 queries = ["software"]
+
+# Added Nov 30 2026
+[[sources]]
+type = "workday"
+company = "University of Washington"
+base = "https://wd5.myworkdaysite.com"
+tenant = "uw"
+site = "UWHires"
+queries = ["software", "engineer", "data"]
+
+[[sources]]
+type = "workday"
+company = "Chewy"
+base = "https://chewy.wd5.myworkdayjobs.com"
+tenant = "chewy"
+site = "external"
+queries = ["software", "engineer", "data"]
+
+[[sources]]
+type = "workday"
+company = "Seattle Children's"
+base = "https://seattlechildrens.wd5.myworkdayjobs.com"
+tenant = "seattlechildrens"
+site = "External"
+queries = ["software", "engineer", "data"]
 
 # =============================================================================
 # 5) GOVERNMENT
