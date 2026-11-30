@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1178 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1180 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -586,6 +586,8 @@ _1178 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Boeing (subsidiaries) | Experienced Product Security Event Detection Engineer | 2 Locations incl. Seattle-area WA | 2026-11-30 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Experienced-Product-Security-Event-Detection-Engineer_JR2026530834) |
+|  | SpaceX | Infrastructure Engineer (Starlink) | Redmond, WA | 2026-11-30 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002) |
 |  | SpaceX | Software Engineer, Kernels/CUDA (C++) | Seattle, WA | 2026-11-30 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002) |
 |  | SpaceX | Software Engineer, Linux Kernel | Seattle, WA | 2026-11-30 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002) |
 |  | SpaceX | Software Engineer, Network (C++) | Seattle, WA | 2026-11-30 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002) |
@@ -802,5 +804,3 @@ _1178 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Shield AI | Flight Sciences Engineer, Aerodynamic Design (R6357) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/643c67ec-f059-4ad9-9fbb-86796a910244) |
 |  | TerraPower | System Engineer | Everett, WA | 2026-11-12 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4487552009) |
 |  | Snowflake | Software Engineer, Identity & Access Management | US-WA-Bellevue | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536) |
-|  | Shield AI | DevOps Engineer (R6610) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/e1026a8d-9433-4798-be19-7d44d9e42825) |
-|  | Shield AI | Cybersecurity Platform Engineer (R5983) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/abea19fb-df2c-4c3b-ae6a-f30db2c33683) |

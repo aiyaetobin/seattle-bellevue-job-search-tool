@@ -3636,6 +3636,19 @@
    "title": "Software Engineer (Associate or Experienced)",
    "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1"
   },
+  "boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Experienced-Product-Security-Event-Detection-Engineer_JR2026530834": {
+   "company": "Boeing (subsidiaries)",
+   "ct": "boeing subsidiaries|experienced product security event detection engineer",
+   "entry": false,
+   "first_seen": 1796077813,
+   "last_seen": 1796077813,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796077816.7154386,
+   "source": "workday:Boeing (subsidiaries)",
+   "title": "Experienced Product Security Event Detection Engineer",
+   "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Experienced-Product-Security-Event-Detection-Engineer_JR2026530834"
+  },
   "boeing.wd1.myworkdayjobs.com/external_subsidiary/job/usa---kent-wa/associate-software-engineer-embedded_jr2026519147-1": {
    "company": "Boeing (subsidiaries)",
    "ct": "boeing subsidiaries|associate software engineer embedded",
@@ -9263,6 +9276,19 @@
    "source": "greenhouse:SpaceX",
    "title": "Wireless Firmware Engineer (Starlink Mobile)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002"
+  },
+  "greenhouse.io/job/8966181002": {
+   "company": "SpaceX",
+   "ct": "spacex|infrastructure engineer starlink",
+   "entry": false,
+   "first_seen": 1796077813,
+   "last_seen": 1796077813,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796077744.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Infrastructure Engineer (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002"
   },
   "grnh.se/fy86eafu9us": {
    "company": "Karman Space & Defense",
@@ -18566,7 +18592,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
