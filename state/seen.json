@@ -3504,6 +3504,19 @@
    "title": "Software Engineer (Associate or Experienced)",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-2"
   },
+  "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Experienced-Product-Security-Event-Detection-Engineer_JR2026530834-1": {
+   "company": "Boeing",
+   "ct": "boeing|experienced product security event detection engineer",
+   "entry": false,
+   "first_seen": 1796078412,
+   "last_seen": 1796078412,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796078417.5431173,
+   "source": "workday:Boeing",
+   "title": "Experienced Product Security Event Detection Engineer",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Experienced-Product-Security-Event-Detection-Engineer_JR2026530834-1"
+  },
   "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Business-Intelligence-Analyst--BI-Analysis-_JR2026528966-1": {
    "company": "Boeing",
    "ct": "boeing|business intelligence analyst bi analysis",
@@ -10549,6 +10562,19 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer, High Performance Computing (Starlink)",
    "url": "https://jobright.ai/jobs/info/6b077c4d6c5083822fdc9dc5?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b0de2bc2899ca384738b417": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer linux kernel",
+   "entry": true,
+   "first_seen": 1796078412,
+   "last_seen": 1796078412,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1795996800.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer, Linux Kernel",
+   "url": "https://jobright.ai/jobs/info/6b0de2bc2899ca384738b417?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
