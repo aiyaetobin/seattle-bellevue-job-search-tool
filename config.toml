@@ -1,0 +1,132 @@
+# jobwatch configuration. Edit freely; run `python jobwatch.py --check` after changes.
+
+[notify]
+max_per_run = 15        # individual alerts per run; the rest are summarised
+fail_alert_after = 6    # alert once if a source fails this many runs in a row
+
+[filters]
+# A job matches if ANY of its locations contains one of these (whole-word, case-insensitive).
+cities = [
+  "seattle", "bellevue", "redmond", "kirkland", "bothell", "renton", "kent", "tukwila",
+  "issaquah", "everett", "lynnwood", "mercer island", "sammamish", "woodinville",
+  "shoreline", "burien", "federal way", "auburn", "snoqualmie", "mountlake terrace",
+]
+include_statewide = true   # also accept a location that is just "Washington" / "WA"
+include_remote = false     # accept "Remote - WA"/"Remote - US" style locations
+max_age_days = 14          # ignore (silently) listings that say they were posted longer ago
+
+# Applied to company job boards (not to the curated Simplify feed):
+# a title must match title_regex and must NOT match exclude_title_regex.
+# Defaults live in jobwatch.py; uncomment to override.
+# title_regex = "software|developer|engineer|data|qa|devops"
+# exclude_title_regex = "senior|staff|principal|lead|manager|director"
+# entry_regex = "new grad|university|early career|junior|associate|engineer i\\b"
+# exclude_extra = ["clearance", "ts/sci"]   # drop titles containing these
+
+# ---------------------------------------------------------------------------
+# SOURCES
+# ---------------------------------------------------------------------------
+
+# 1) Curated new-grad feed from SimplifyJobs (crowd-sourced + scraped, covers hundreds of
+#    employers including Google, Meta, Apple, NVIDIA that have no public API). Tested.
+[[sources]]
+type = "simplify"
+name = "newgrad"
+url = "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
+categories = ["Software", "AI/ML/Data", "Software Engineering", "Data Science, AI & Machine Learning"]
+
+# 2) Direct company feeds. These are faster than the Simplify feed (checked live every run).
+#    Tokens/queries below are from memory: run `python jobwatch.py --check` and set
+#    enabled = false (or fix the token) for anything marked FAIL.
+[[sources]]
+type = "amazon"
+name = "seattle-area"
+queries = ["software development engineer", "early career", "new grad", "front-end engineer", "systems development engineer", "quality assurance engineer"]
+locations = ["Seattle, WA", "Bellevue, WA", "Redmond, WA"]
+
+[[sources]]
+type = "microsoft"
+name = "redmond"
+queries = ["software engineer", "university graduate", "early career"]
+locations = ["Redmond, Washington, United States", "Seattle, Washington, United States", "Bellevue, Washington, United States"]
+
+[[sources]]
+type = "greenhouse"
+company = "Stripe"
+token = "stripe"
+
+[[sources]]
+type = "greenhouse"
+company = "Airbnb"
+token = "airbnb"
+
+[[sources]]
+type = "greenhouse"
+company = "Dropbox"
+token = "dropbox"
+
+[[sources]]
+type = "greenhouse"
+company = "Pinterest"
+token = "pinterest"
+
+[[sources]]
+type = "greenhouse"
+company = "Databricks"
+token = "databricks"
+
+[[sources]]
+type = "greenhouse"
+company = "Anthropic"
+token = "anthropic"
+
+[[sources]]
+type = "greenhouse"
+company = "Anduril"
+token = "andurilindustries"
+
+[[sources]]
+type = "lever"
+company = "Palantir"
+token = "palantir"
+
+[[sources]]
+type = "ashby"
+company = "OpenAI"
+token = "openai"
+
+# Workday sites (Boeing, T-Mobile, NVIDIA, Salesforce, Zillow ...). The address pattern is
+#   base   = https://<tenant>.wd<N>.myworkdayjobs.com
+#   tenant = <tenant>      site = the path segment after the host on the company's careers page
+# These are from memory and may need fixing; use --check, and disable what fails.
+[[sources]]
+type = "workday"
+company = "T-Mobile"
+base = "https://tmobile.wd1.myworkdayjobs.com"
+tenant = "tmobile"
+site = "External"
+queries = ["software", "engineer"]
+
+[[sources]]
+type = "workday"
+company = "Boeing"
+base = "https://boeing.wd1.myworkdayjobs.com"
+tenant = "boeing"
+site = "EXTERNAL_CAREERS"
+queries = ["software"]
+
+[[sources]]
+type = "workday"
+company = "NVIDIA"
+base = "https://nvidia.wd5.myworkdayjobs.com"
+tenant = "nvidia"
+site = "NVIDIAExternalCareerSite"
+queries = ["software", "new college grad"]
+
+[[sources]]
+type = "workday"
+company = "Salesforce"
+base = "https://salesforce.wd12.myworkdayjobs.com"
+tenant = "salesforce"
+site = "External_Career_Site"
+queries = ["software engineer"]
