@@ -17004,6 +17004,18 @@
    "title": "Design Engineer",
    "url": "https://www.ycombinator.com/companies/bolto/jobs/EqbaElZ-design-engineer"
   },
+  "ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai": {
+   "company": "CopyCat AI",
+   "ct": "copycat ai|founding product engineer ai",
+   "entry": false,
+   "first_seen": 1796061615,
+   "last_seen": 1796061615,
+   "loc": "Seattle, WA, US",
+   "posted": 1795888815.7403257,
+   "source": "yc:seattle",
+   "title": "Founding Product Engineer (AI)",
+   "url": "https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai"
+  },
   "ycombinator.com/companies/quindar/jobs/Ws7hNg4-cleared-forward-deployed-engineer": {
    "company": "Quindar",
    "ct": "quindar|cleared forward deployed engineer",
@@ -17630,7 +17642,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
@@ -17665,7 +17677,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "91f784677a50"
   },
   "greenhouse:Anthropic": {
@@ -18034,7 +18046,7 @@
   },
   "greenhouse:xAI": {
    "alerted": false,
-   "fail": 4,
+   "fail": 5,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
@@ -18138,27 +18150,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
