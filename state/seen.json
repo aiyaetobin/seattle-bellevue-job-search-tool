@@ -8532,6 +8532,18 @@
    "title": "Software Engineer I - Commerce",
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8949388002"
   },
+  "greenhouse.io/job/8955825002": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer network c",
+   "entry": false,
+   "first_seen": 1796071513,
+   "last_seen": 1796071513,
+   "loc": "Seattle, WA",
+   "posted": 1796071417.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Software Engineer, Network (C++)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002"
+  },
   "greenhouse.io/job/8955832002": {
    "company": "SpaceX",
    "ct": "spacex|software engineer training inference c",
@@ -17774,12 +17786,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "ab6e5d4967cd"
   },
   "google:early-career": {
@@ -17809,7 +17821,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "91f784677a50"
   },
   "greenhouse:Anthropic": {
