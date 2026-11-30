@@ -16032,6 +16032,18 @@
    "title": "Machine Learning Engineer - MTS",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439"
   },
+  "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384": {
+   "company": "Salesforce",
+   "ct": "salesforce|slack solution engineer consumer business services",
+   "entry": false,
+   "first_seen": 1796062212,
+   "last_seen": 1796062212,
+   "loc": "14 Locations incl. Seattle-area WA",
+   "posted": 1796062218.4014797,
+   "source": "workday:Salesforce",
+   "title": "Slack Solution Engineer - Consumer Business Services",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384"
+  },
   "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1": {
    "company": "Salesforce",
    "ct": "salesforce|software engineering amts new grad",
@@ -18058,7 +18070,7 @@
   },
   "greenhouse:xAI": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
