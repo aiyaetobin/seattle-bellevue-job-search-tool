@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1118 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1119 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -591,6 +591,7 @@ _1118 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | TikTok | Data Scientist - TikTok Ads,  Ads Measurement   | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7099881617283680519) |
 |  | TikTok | Machine Learning Engineer, Ecommerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7083343567582873864) |
 |  | TikTok | Data Scientist - TikTok Ads | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7000975048551729445) |
+|  | City of Bellevue | Transportation Engineer (LTE) | Bellevue, WA |  | 2026-11-30 | [apply](https://www.governmentjobs.com/careers/bellevuewa/jobs/5558253/transportation-engineer-lte) |
 |  | Amazon | Software Development Engineer, VirtSat Team | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team) |
 |  | Amazon | Robotics Software Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612129/robotics-software-engineer-data-center-robotics) |
 |  | Amazon | Front End Engineer II, Amazon Connect - Contact Control Panel | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596640/front-end-engineer-ii-amazon-connect-contact-control-panel) |
@@ -803,4 +804,3 @@ _1118 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Salesforce | Product Vulnerability Engineer | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Product-Vulnerability-Engineer_JR355838) |
 |  | Salesforce | GovCloud Distributed Systems Software Engineer | 4 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/GovCloud-Distributed-Systems-Software-Engineer_JR358776) |
 |  | Zillow | AV Engineer | Seattle-WA-2nd Ave | 2026-10-31 | 2026-11-30 | [apply](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1) |
-|  | F5 | SRE, AI Inference Engineer | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/AI-Inference-Engineer_RP1038660) |
