@@ -18566,7 +18566,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
@@ -19104,7 +19104,7 @@
   },
   "oracle:Oracle": {
    "alerted": false,
-   "fail": 3,
+   "fail": 0,
    "sig": "cc619fce64d2"
   },
   "rippling:Golden Analytics": {
@@ -19268,5 +19268,6 @@
    "sig": "1ab5bbdcd493"
   }
  },
+ "summary_week": "2026-W49",
  "version": 1
 }
