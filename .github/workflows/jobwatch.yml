@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main               # always the latest code + state, even when re-running an old run
 
       - uses: actions/setup-python@v5
         with:
@@ -38,6 +40,12 @@ jobs:
           git add state/seen.json OPEN_JOBS.md
           if ! git diff --cached --quiet; then
             git commit -m "jobwatch: update state"
-            git pull --rebase --autostash
+            # State is only ever written by this workflow (runs are serialised), so a conflict means
+            # this run started from an outdated checkout: drop its state rather than fail the run.
+            if ! git pull --rebase --autostash; then
+              git rebase --abort
+              echo "::warning::state on main changed during this run; not saving this run's state"
+              exit 0
+            fi
             git push
           fi
