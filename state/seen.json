@@ -396,6 +396,18 @@
    "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
    "url": "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa"
   },
+  "amazon.jobs/job/10573857": {
+   "company": "Amazon.com",
+   "ct": "amazon com|systems development engineer adc networking",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1791349200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Systems Development Engineer, ADC Networking",
+   "url": "https://www.amazon.jobs/jobs/10573857/systems-development-engineer-adc-networking?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10573962": {
    "company": "Amazon",
    "ct": "amazon|sde ii oih",
@@ -492,6 +504,54 @@
    "title": "Software Engineer \u2013 Early Career",
    "url": "https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us"
   },
+  "amazon.jobs/job/10583348": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software development engineer amazon connect team",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791954000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Connect Team",
+   "url": "https://www.amazon.jobs/jobs/10583348/software-development-engineer-amazon-connect-team?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10584164": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer aws agentic ai foundations",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792126800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer , AWS Agentic AI Foundations",
+   "url": "https://www.amazon.jobs/jobs/10584164/software-development-engineer--aws-agentic-ai-foundations?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10584176": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software development engineer aws agentic ai",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792126800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, AWS Agentic AI",
+   "url": "https://www.amazon.jobs/jobs/10584176/software-development-engineer-aws-agentic-ai?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10585919": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software development engineer amazon quick",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791954000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Quick",
+   "url": "https://www.amazon.jobs/jobs/10585919/software-development-engineer-amazon-quick?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10586228": {
    "company": "Amazon",
    "ct": "amazon|frontend engineer ai business automation prime video",
@@ -504,6 +564,18 @@
    "title": "Frontend Engineer - AI Business Automation - Prime Video",
    "url": "https://www.amazon.jobs/jobs/10586228/apply"
   },
+  "amazon.jobs/job/10586533": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer core relations",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791954000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, CoRe Relations",
+   "url": "https://www.amazon.jobs/jobs/10586533/software-development-engineer-core-relations?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10587784": {
    "company": "Amazon",
    "ct": "amazon|systems development engineer, adc - rapp (route 53 and perimeter protection)",
@@ -515,6 +587,42 @@
    "source": "amazon:seattle-area",
    "title": "Systems Development Engineer, ADC - RAPP (Route 53 and Perimeter Protection)",
    "url": "https://www.amazon.jobs/en/jobs/10587784/systems-development-engineer-adc-rapp-route-53-and-perimeter-protection"
+  },
+  "amazon.jobs/job/10587873": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|sde verification monitoring aws governance",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792386000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "SDE Verification & Monitoring, AWS Governance",
+   "url": "https://www.amazon.jobs/jobs/10587873/sde-verification--monitoring-aws-governance?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10587925": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer amazon elastic vmware service evs",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792040400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Elastic VMware Service(EVS)",
+   "url": "https://www.amazon.jobs/jobs/10587925/software-development-engineer-amazon-elastic-vmware-serviceevs?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10587983": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer s a fintech amazon fintech standards and automation ww ops finance s a amazon stores finance tech",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792472400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, S&A Fintech, Amazon Fintech Standards and Automation, WW Ops Finance - S&A, Amazon Stores Finance Tech",
+   "url": "https://www.amazon.jobs/jobs/10587983/software-development-engineer-sa-fintech-amazon-fintech-standards-and-automation-ww-ops-finance--sa-amazon-stores-finance-tech?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10587999": {
    "company": "Amazon",
@@ -539,6 +647,54 @@
    "source": "amazon:seattle-area",
    "title": "Systems Dev Engineer, ALM365, Amazon Leo",
    "url": "https://www.amazon.jobs/en/jobs/10588656/systems-dev-engineer-alm365-amazon-leo"
+  },
+  "amazon.jobs/job/10589054": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer trust cx ai innovation and policies",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1791262800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Trust CX AI Innovation and Policies",
+   "url": "https://www.amazon.jobs/jobs/10589054/software-development-engineer-trust-cx-ai-innovation-and-policies?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10589094": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer last mile delivery prdct tech level 5 cortex monitoring projections",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792558800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Last Mile Delivery Prdct&Tech (Level 5), CORTEX - Monitoring & Projections",
+   "url": "https://www.amazon.jobs/jobs/10589094/software-development-engineer-last-mile-delivery-prdcttech-level--cortex--monitoring--projections?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10589129": {
+   "company": "Amazon.com",
+   "ct": "amazon com|systems engineer leo core infrastructure development",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792472400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Systems Engineer, Leo Core Infrastructure Development",
+   "url": "https://www.amazon.jobs/jobs/10589129/systems-engineer-leo-core-infrastructure-development?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10589857": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer aws security communications",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792645200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, AWS Security Communications",
+   "url": "https://www.amazon.jobs/jobs/10589857/software-development-engineer-aws-security-communications?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10590151": {
    "company": "Amazon",
@@ -576,6 +732,54 @@
    "title": "Software Developer Engineer - Product Knowledge Store",
    "url": "https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store"
   },
+  "amazon.jobs/job/10590694": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer checkout applications team",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Checkout Applications Team",
+   "url": "https://www.amazon.jobs/jobs/10590694/software-development-engineer-checkout-applications-team?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10590854": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer amazon leo networking software",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Redmond, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Leo Networking Software",
+   "url": "https://www.amazon.jobs/jobs/10590854/software-development-engineer-amazon-leo-networking-software-?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10590870": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer devices software services",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792645200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Devices Software & Services",
+   "url": "https://www.amazon.jobs/jobs/10590870/software-development-engineer-devices-software--services?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10590952": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|applied scientist neuron arg",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792645200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Neuron ARG",
+   "url": "https://www.amazon.jobs/jobs/10590952/applied-scientist-neuron-arg?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10591156": {
    "company": "Amazon.com",
    "ct": "amazon com|application security engineer asset",
@@ -599,6 +803,90 @@
    "source": "amazon:seattle-area",
    "title": "System Development Engineer, Controls Development Experience",
    "url": "https://www.amazon.jobs/en/jobs/10591354/system-development-engineer-controls-development-experience"
+  },
+  "amazon.jobs/job/10591363": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer amazon private brands",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Private Brands",
+   "url": "https://www.amazon.jobs/jobs/10591363/software-development-engineer-amazon-private-brands?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10591365": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer amazon leo live",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Redmond, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Leo Live",
+   "url": "https://www.amazon.jobs/jobs/10591365/software-development-engineer-amazon-leo-live?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10591543": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer ai foundations amazon leo ai foundations",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Redmond, WA",
+   "posted": 1792990800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, AI Foundations, Amazon Leo AI Foundations",
+   "url": "https://www.amazon.jobs/jobs/10591543/software-development-engineer-ai-foundations-amazon-leo-ai-foundations?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10591735": {
+   "company": "Amazon.com",
+   "ct": "amazon com|hardware development engineer i relay fleet yard devices",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Hardware Development Engineer I, Relay Fleet & Yard Devices",
+   "url": "https://www.amazon.jobs/jobs/10591735/hardware-development-engineer-i-relay-fleet--yard-devices?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10591736": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer onemhs",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792558800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, OneMHS",
+   "url": "https://www.amazon.jobs/jobs/10591736/software-development-engineer-onemhs?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10591860": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer amazon cloud management foundations",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Cloud Management Foundations",
+   "url": "https://www.amazon.jobs/jobs/10591860/software-development-engineer-amazon-cloud-management-foundations?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10591991": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software development engineer agentcore aws agentic ai",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792386000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer - AgentCore, AWS Agentic AI",
+   "url": "https://www.amazon.jobs/jobs/10591991/software-development-engineer--agentcore-aws-agentic-ai?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10592045": {
    "company": "Amazon",
@@ -624,6 +912,30 @@
    "title": "ADC Engineer I - Amazon Dedicated Cloud Engineering - Support Engineering",
    "url": "https://www.amazon.jobs/jobs/10592209/apply"
   },
+  "amazon.jobs/job/10592343": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer selling partner promotions",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792645200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Selling Partner Promotions",
+   "url": "https://www.amazon.jobs/jobs/10592343/software-development-engineer-selling-partner-promotions?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10592411": {
+   "company": "Amazon.com",
+   "ct": "amazon com|hardware development engineer amazon key",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Hardware Development Engineer, Amazon Key",
+   "url": "https://www.amazon.jobs/jobs/10592411/hardware-development-engineer-amazon-key?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10592906": {
    "company": "Amazon",
    "ct": "amazon|applied scientist - north america sort centers - amazon transportation services",
@@ -636,6 +948,18 @@
    "title": "Applied Scientist - North America Sort Centers - Amazon Transportation Services",
    "url": "https://amazon.jobs/en/jobs/10592906/applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services"
   },
+  "amazon.jobs/job/10593119": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer mobile app foundations builderworks",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792386000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Mobile App Foundations, BuilderWorks",
+   "url": "https://www.amazon.jobs/jobs/10593119/software-development-engineer-mobile-app-foundations-builderworks?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10593521": {
    "company": "Amazon",
    "ct": "amazon|software development engineer intern, machine learning/automated reasoning- summer 2027",
@@ -647,6 +971,42 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
    "url": "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027"
+  },
+  "amazon.jobs/job/10593684": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software dev engineer aws devops agent",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792731600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Dev Engineer, AWS DevOps Agent",
+   "url": "https://www.amazon.jobs/jobs/10593684/software-dev-engineer-aws-devops-agent-?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10593778": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer pxt central science",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, PXT Central Science",
+   "url": "https://www.amazon.jobs/jobs/10593778/software-development-engineer-pxt-central-science?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10593798": {
+   "company": "Amazon.com",
+   "ct": "amazon com|research scientist scot first inbound",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792818000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Research Scientist, SCOT First Inbound",
+   "url": "https://www.amazon.jobs/jobs/10593798/research-scientist-scot-first-inbound?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10593802": {
    "company": "Amazon.com",
@@ -708,6 +1068,30 @@
    "title": "SSL Lab Engineer 2nd shift, Space Simulation Lab",
    "url": "https://www.amazon.jobs/jobs/10593947/ssl-lab-engineer-nd-shift-space-simulation-lab?cmpid=DA_INAD200785B"
   },
+  "amazon.jobs/job/10594481": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer autonomous fleet services",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792990800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Autonomous Fleet Services",
+   "url": "https://www.amazon.jobs/jobs/10594481/software-development-engineer-autonomous-fleet-services?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10594512": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer app performance mobile app foundations",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791608400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer - App Performance, Mobile App Foundations",
+   "url": "https://www.amazon.jobs/jobs/10594512/software-development-engineer--app-performance-mobile-app-foundations?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10594584": {
    "company": "Amazon",
    "ct": "amazon|front end engineer, workforce solutions - talent mobility",
@@ -720,6 +1104,18 @@
    "title": "Front End Engineer, Workforce Solutions - Talent Mobility",
    "url": "https://www.amazon.jobs/en/jobs/10594584/front-end-engineer-workforce-solutions-talent-mobility"
   },
+  "amazon.jobs/job/10594618": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer alexa sensitive content intelligence asci",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792472400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Alexa Sensitive Content Intelligence (ASCI)",
+   "url": "https://www.amazon.jobs/jobs/10594618/software-development-engineer-alexa-sensitive-content-intelligence-asci?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10594886": {
    "company": "Amazon",
    "ct": "amazon|front end development engineer, dash",
@@ -731,6 +1127,18 @@
    "source": "amazon:seattle-area",
    "title": "Front End Development Engineer, DASH",
    "url": "https://www.amazon.jobs/en/jobs/10594886/front-end-development-engineer-dash"
+  },
+  "amazon.jobs/job/10595008": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer promotions calculations lifecycle pcl",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792558800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Promotions Calculations Lifecycle (PCL)",
+   "url": "https://www.amazon.jobs/jobs/10595008/software-development-engineer-promotions-calculations-lifecycle-pcl?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10595040": {
    "company": "Amazon.com",
@@ -828,6 +1236,30 @@
    "title": "Network Development Engineer, Amazon Customer Service",
    "url": "https://www.amazon.jobs/jobs/10596649/network-development-engineer-amazon-customer-service-?cmpid=DA_INAD200785B"
   },
+  "amazon.jobs/job/10596654": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software development engineer aws experience analytics",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792990800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, AWS Experience Analytics",
+   "url": "https://www.amazon.jobs/jobs/10596654/software-development-engineer-aws-experience-analytics?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10596657": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer ads analytics insights fixed",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792126800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Ads Analytics & Insights-Fixed",
+   "url": "https://www.amazon.jobs/jobs/10596657/software-development-engineer-ads-analytics--insightsfixed?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10597112": {
    "company": "Amazon",
    "ct": "amazon|software developer engineer 1 - security platform",
@@ -852,6 +1284,18 @@
    "title": "Software Development Engineer - Platform Engineering & Emerging Technology",
    "url": "https://www.amazon.jobs/jobs/10597677/apply"
   },
+  "amazon.jobs/job/10597687": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software development engineer amazon braket amazon braket",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791954000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Braket, Amazon Braket",
+   "url": "https://www.amazon.jobs/jobs/10597687/software-development-engineer-amazon-braket-amazon-braket?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10597783": {
    "company": "Amazon",
    "ct": "amazon|systems development engineer, adc2s - usaco",
@@ -875,6 +1319,18 @@
    "source": "simplify:newgrad",
    "title": "Software Development Engineer \u2013 Early Career",
    "url": "https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us"
+  },
+  "amazon.jobs/job/10597835": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer kinesis data streams",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1793163600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Kinesis Data Streams",
+   "url": "https://www.amazon.jobs/jobs/10597835/software-development-engineer-kinesis-data-streams?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10598021": {
    "company": "Amazon",
@@ -912,6 +1368,18 @@
    "title": "Salesforce Developer & Administrator - Ads Services",
    "url": "https://www.amazon.jobs/jobs/10598403/apply"
   },
+  "amazon.jobs/job/10599299": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer amazon leo embedded platform",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Redmond, WA",
+   "posted": 1792472400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Leo, Embedded Platform",
+   "url": "https://www.amazon.jobs/jobs/10599299/software-development-engineer-amazon-leo-embedded-platform?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10599505": {
    "company": "Amazon.com",
    "ct": "amazon com|network support engineer oisl",
@@ -923,6 +1391,18 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Network Support Engineer, OISL",
    "url": "https://www.amazon.jobs/jobs/10599505/network-support-engineer-oisl?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10599517": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software engineer aws applied ai solutions",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1793163600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer, AWS Applied AI Solutions",
+   "url": "https://www.amazon.jobs/jobs/10599517/software-engineer-aws-applied-ai-solutions?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10600216": {
    "company": "Amazon",
@@ -972,6 +1452,30 @@
    "title": "System Development Engineer, AWS Data Center Procurement Governance (DCPG)",
    "url": "https://www.amazon.jobs/en/jobs/10600808/system-development-engineer-aws-data-center-procurement-governance-dcpg"
   },
+  "amazon.jobs/job/10600836": {
+   "company": "Amazon.com",
+   "ct": "amazon com|embedded software engineer merlin platform",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Redmond, WA",
+   "posted": 1792990800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Embedded Software Engineer, Merlin Platform",
+   "url": "https://www.amazon.jobs/jobs/10600836/embedded-software-engineer-merlin-platform?cmpid=DA_INAD200785B"
+  },
+  "amazon.jobs/job/10601001": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|applied scientist aws identity threat",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, AWS Identity Threat",
+   "url": "https://www.amazon.jobs/jobs/10601001/applied-scientist-aws-identity-threat?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10601186": {
    "company": "Amazon",
    "ct": "amazon|research scientist special projects",
@@ -1007,6 +1511,18 @@
    "source": "amazon:seattle-area",
    "title": "System Development Engineer, AFT - Platform Engineering & Services",
    "url": "https://www.amazon.jobs/en/jobs/10601546/system-development-engineer-aft-platform-engineering-services"
+  },
+  "amazon.jobs/job/10601769": {
+   "company": "Amazon.com",
+   "ct": "amazon com|it application engineer i amazon leo alm365 amazon leo",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792990800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "IT Application Engineer I, Amazon Leo, ALM365, Amazon Leo",
+   "url": "https://www.amazon.jobs/jobs/10601769/it-application-engineer-i-amazon-leo-alm-amazon-leo?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10601883": {
    "company": "Amazon",
@@ -1188,6 +1704,18 @@
    "title": "Software Development Engineer - Amazon Customer Service",
    "url": "https://www.amazon.jobs/jobs/10607027/apply"
   },
+  "amazon.jobs/job/10607210": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer checkout engineering excellence team",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Checkout Engineering Excellence Team",
+   "url": "https://www.amazon.jobs/jobs/10607210/software-development-engineer-checkout-engineering-excellence-team?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10607230": {
    "company": "Amazon",
    "ct": "amazon|software dev engineer ii satellites communications platform scp amazon leo",
@@ -1199,6 +1727,18 @@
    "source": "markdown:speedyapply-2027",
    "title": "Software Dev Engineer II - Satellites Communications Platform - SCP - Amazon LEO",
    "url": "https://www.amazon.jobs/jobs/10607230/apply"
+  },
+  "amazon.jobs/job/10607394": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer emerging markets outbound tech",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1791954000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Emerging Markets Outbound Tech",
+   "url": "https://www.amazon.jobs/jobs/10607394/software-development-engineer-emerging-markets-outbound-tech?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10607758": {
    "company": "Amazon",
@@ -1307,6 +1847,18 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer, Autonomous AI Security",
    "url": "https://www.amazon.jobs/en/jobs/10609661/software-development-engineer-autonomous-ai-security"
+  },
+  "amazon.jobs/job/10609710": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer amazon fulfillment technologies",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792558800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Amazon Fulfillment Technologies",
+   "url": "https://www.amazon.jobs/jobs/10609710/software-development-engineer-amazon-fulfillment-technologies?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10609725": {
    "company": "Amazon",
@@ -1595,6 +2147,18 @@
    "source": "amazon:seattle-area",
    "title": "Network Development Engineer, AWS ADC Networking",
    "url": "https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking"
+  },
+  "amazon.jobs/job/10612825": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer aws amazon dedicated cloud adc networking",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1792645200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer - AWS, Amazon Dedicated Cloud (ADC) Networking",
+   "url": "https://www.amazon.jobs/jobs/10612825/software-development-engineer--aws-amazon-dedicated-cloud-adc-networking?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10612828": {
    "company": "Amazon",
@@ -2159,6 +2723,18 @@
    "source": "rippling:Overland AI",
    "title": "Field Infrastructure Engineer ",
    "url": "https://ats.rippling.com/overland-ai/jobs/fef22d1b-2d0b-4b4a-a5f0-0f3ef5718fa2"
+  },
+  "att.jobs/job/-/ai-native-software-engineer-analyst-full-stack-python/117/102512395136": {
+   "company": "AT&T",
+   "ct": "at t|ai native software engineer analyst full stack python",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bothell, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI-Native Software Engineer Analyst, Full-Stack Python",
+   "url": "https://www.att.jobs/job/-/ai-native-software-engineer-analyst-full-stack-python/117/102512395136"
   },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Computer-Vision-Engineer_R76266": {
    "company": "Blue Origin",
@@ -3347,6 +3923,18 @@
    "source": "workday:Cisco",
    "title": "Software Engineer, Backend \u2013 Webex Signaling",
    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041"
+  },
+  "cleanpower.recruiterbox.com/jobs/fk0zncr?fjb_hash=ezLpq610": {
+   "company": "Clean Power Research",
+   "ct": "clean power research|software engineer powerclerk",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer, PowerClerk",
+   "url": "https://cleanpower.recruiterbox.com/jobs/fk0zncr?fjb_hash=ezLpq610"
   },
   "coreweave.com/careers/job": {
    "company": "CoreWeave",
@@ -5639,6 +6227,18 @@
    "source": "greenhouse:PitchBook",
    "title": "Machine Learning Engineer",
    "url": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4722216006"
+  },
+  "greenhouse.io/job/4722965005": {
+   "company": "Delart",
+   "ct": "delart|engineering program specialist",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Redmond, WA, USA",
+   "posted": 1792662644.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Engineering Program Specialist",
+   "url": "https://boards.greenhouse.io/delartech/jobs/4722965005?gh_jid=4722965005"
   },
   "greenhouse.io/job/4728014005": {
    "company": "Scale AI",
@@ -8700,6 +9300,18 @@
    "title": "Software Engineer",
    "url": "https://h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer"
   },
+  "hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/8994": {
+   "company": "Digital Realty",
+   "ct": "digital realty|site operations engineer i",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA, United States",
+   "posted": 1792627200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Site Operations Engineer I",
+   "url": "https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/8994"
+  },
   "isw.changeworknow.co.uk/network_rail_consulting/vms/e/careers/positions/aqlnZOTX1dz7bqnteca6OG": {
    "company": "Network Rail Consulting",
    "ct": "network rail consulting|data analyst rail transit",
@@ -9924,6 +10536,18 @@
    "title": "Research Scientist/Engineer - Multimodal Agents",
    "url": "https://jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents"
   },
+  "jobs.apple.com/en-us/details/200658504": {
+   "company": "Apple",
+   "ct": "apple|platform engineer privacy preserving ml",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, Washington, United States",
+   "posted": 1792111080.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Platform Engineer, Privacy Preserving ML",
+   "url": "https://jobs.apple.com/en-us/details/200658504"
+  },
   "jobs.apple.com/en-us/details/200662789/ios-analytics-software-engineer-video-applications": {
    "company": "Apple",
    "ct": "apple|ios analytics software engineer video applications",
@@ -9959,6 +10583,66 @@
    "source": "apple:seattle",
    "title": "Software Development Engineer in Test ",
    "url": "https://jobs.apple.com/en-us/details/200677065/software-development-engineer-in-test"
+  },
+  "jobs.apple.com/en-us/details/200685550-3337?board_id=JB001": {
+   "company": "Apple",
+   "ct": "apple|security platform automation engineer",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791867600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Security Platform Automation Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200685550-3337?board_id=JB001"
+  },
+  "jobs.apple.com/en-us/details/200687240-3337?board_id=JB001": {
+   "company": "Apple",
+   "ct": "apple|aiml applied ml research scientist accessibility human centered machine intelligence",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791090000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AIML - Applied ML Research Scientist - Accessibility, Human Centered Machine Intelligence",
+   "url": "https://jobs.apple.com/en-us/details/200687240-3337?board_id=JB001"
+  },
+  "jobs.apple.com/en-us/details/200688626-3337?board_id=JB001": {
+   "company": "Apple",
+   "ct": "apple|software engineer apple streaming platform and solutions",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792040400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer, Apple Streaming Platform and Solutions",
+   "url": "https://jobs.apple.com/en-us/details/200688626-3337?board_id=JB001"
+  },
+  "jobs.apple.com/en-us/details/200689259-3337?board_id=JB001": {
+   "company": "Apple",
+   "ct": "apple|ios software engineer shortcuts actions proactive",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791867600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "iOS Software Engineer, Shortcuts Actions - Proactive",
+   "url": "https://jobs.apple.com/en-us/details/200689259-3337?board_id=JB001"
+  },
+  "jobs.apple.com/en-us/details/200690601-3337?board_id=JB001": {
+   "company": "Apple",
+   "ct": "apple|ai security engineer red team",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792645200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI Security Engineer - Red Team",
+   "url": "https://jobs.apple.com/en-us/details/200690601-3337?board_id=JB001"
   },
   "jobs.apple.com/en-us/details/200690601/ai-security-engineer-red-team": {
    "company": "Apple",
@@ -10776,6 +11460,18 @@
    "title": "Security engineer, detection and response",
    "url": "https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b"
   },
+  "jobs.ashbyhq.com/aim/9d21e0a9-874e-4f48-97c4-007827d1689f": {
+   "company": "Aim",
+   "ct": "aim|embedded software engineer verification",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle",
+   "posted": 1792137817.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Embedded Software Engineer - Verification",
+   "url": "https://jobs.ashbyhq.com/aim/9d21e0a9-874e-4f48-97c4-007827d1689f"
+  },
   "jobs.ashbyhq.com/airwallex/5031c6ab-8fd3-4b2f-8c1d-4271e85075b0": {
    "company": "Airwallex",
    "ct": "airwallex|software engineer infrastructure ai",
@@ -11579,6 +12275,30 @@
    "source": "ashby:LangChain",
    "title": "Deployed Engineer (Seattle)",
    "url": "https://jobs.ashbyhq.com/langchain/60d3bd4f-e80f-45fb-9801-725d8b681d54"
+  },
+  "jobs.ashbyhq.com/lilt-corporate/d4401b79-ddc8-4e03-906f-f83a028f17dd": {
+   "company": "Lilt- Lega Italiana per la Lotta contro i Tumori",
+   "ct": "lilt lega italiana per la lotta contro i tumori|customer support engineer",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1792087253.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Customer Support Engineer",
+   "url": "https://jobs.ashbyhq.com/lilt-corporate/d4401b79-ddc8-4e03-906f-f83a028f17dd"
+  },
+  "jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d": {
+   "company": "Luma AI",
+   "ct": "luma ai|research scientist engineer training infrastructure",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1791470433.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Research Scientist / Engineer \u2013 Training Infrastructure",
+   "url": "https://jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d"
   },
   "jobs.ashbyhq.com/nooks/6cdc7c9c-d782-415c-91c5-12bdcc31a7b0": {
    "company": "Nooks",
@@ -12455,6 +13175,18 @@
    "source": "ashby:Read AI",
    "title": "Software Engineer - Backend (Core)",
    "url": "https://jobs.ashbyhq.com/read-ai/afe75ea2-4657-46e7-9f9f-43c348dbc796"
+  },
+  "jobs.ashbyhq.com/reliable-robotics/ee57defe-9a6f-4518-8b9d-6d74cc787d5f": {
+   "company": "reliable-robotics-corporation",
+   "ct": "reliable robotics|fpga design engineer radar",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Seattle, WA",
+   "posted": 1793077200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "FPGA Design Engineer, Radar",
+   "url": "https://jobs.ashbyhq.com/reliable-robotics/ee57defe-9a6f-4518-8b9d-6d74cc787d5f"
   },
   "jobs.ashbyhq.com/rivet/001345f4-a044-41dd-bc8c-91d09b4969c5": {
    "company": "Rivet Industries",
@@ -15360,6 +16092,18 @@
    "title": "Software Development Engineer Graduate (SDN Traffic Intelligence & Control) - 2026 Start (PhD)",
    "url": "https://www.linkedin.com/jobs/view/4475061179/"
   },
+  "linkedin.com/jobs/view/4476106310": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer i ww ops finance s a",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Bellevue, WA",
+   "posted": 1793145600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Data Engineer I , WW Ops Finance S&A",
+   "url": "https://www.linkedin.com/jobs/view/4476106310/"
+  },
   "linkedin.com/jobs/view/4476353361": {
    "company": "Amazon",
    "ct": "amazon|software development engineer fees tech",
@@ -16151,6 +16895,18 @@
    "source": "workday:Salesforce",
    "title": "Account Solution Engineer - Enterprise Nonprofit Team",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Account-Solution-Engineer---Enterprise-Nonprofit-Team_JR363934"
+  },
+  "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Database-Engineering-Associate_JR358838-2": {
+   "company": "Salesforce",
+   "ct": "salesforce|database engineering associate",
+   "entry": true,
+   "first_seen": 1796073312,
+   "last_seen": 1796073312,
+   "loc": "Washington - Bellevue",
+   "posted": 1791936000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Database Engineering Associate",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Database-Engineering-Associate_JR358838-2"
   },
   "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681": {
    "company": "Salesforce",
@@ -17810,12 +18566,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "ab6e5d4967cd"
   },
   "google:early-career": {
