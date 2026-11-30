@@ -1788,6 +1788,18 @@
    "title": "Software Development Engineer, Enterprise Foundational AI",
    "url": "https://www.amazon.jobs/en/jobs/10617055/software-development-engineer-enterprise-foundational-ai"
   },
+  "amazon.jobs/job/10617136": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer leo intelligence technologies",
+   "entry": false,
+   "first_seen": 1796070614,
+   "last_seen": 1796070614,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "posted": 1795996800.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Leo Intelligence Technologies",
+   "url": "https://www.amazon.jobs/en/jobs/10617136/software-development-engineer-leo-intelligence-technologies"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -8603,6 +8615,18 @@
    "source": "greenhouse:SpaceX",
    "title": "Software Engineer, Low Latency Computing (Starlink)   ",
    "url": "https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002"
+  },
+  "greenhouse.io/job/8965841002": {
+   "company": "SpaceX",
+   "ct": "spacex|wireless firmware engineer starlink mobile",
+   "entry": false,
+   "first_seen": 1796070614,
+   "last_seen": 1796070614,
+   "loc": "Redmond, WA",
+   "posted": 1796070531.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Wireless Firmware Engineer (Starlink Mobile)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002"
   },
   "grnh.se/fy86eafu9us": {
    "company": "Karman Space & Defense",
@@ -17750,7 +17774,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
