@@ -6,7 +6,7 @@ from pathlib import Path
 
 import jobwatch as jw
 
-CFG = {"filters": {}, "notify": {"max_per_run": 15, "fail_alert_after": 3},
+CFG = {"filters": {}, "notify": {"max_per_run": 15, "fail_alert_after": 3, "weekly_summary": False},
        "sources": [{"type": "simplify", "name": "newgrad", "url": "x"},
                    {"type": "greenhouse", "company": "Stripe", "token": "stripe"},
                    {"type": "amazon", "name": "sea"}]}
@@ -380,6 +380,41 @@ class MoreSources(unittest.TestCase):
         self.assertFalse(f.passes(mk("2027 Machine Learning (NLP) - Summer Associate"), src))
         self.assertTrue(f.passes(mk("Software Engineer I"), src))
         self.assertFalse(f.passes(mk("Software Engineer"), dict(src, exclude_company_regex="^c$")))
+
+
+class Trends(unittest.TestCase):
+    def test_classify(self):
+        c = jw.classify_job
+        self.assertEqual(c("Quality Assurance Engineer I"), "QA / test automation")
+        self.assertEqual(c("SDET, New Grad"), "QA / test automation")
+        self.assertEqual(c("Data Engineer I, SPIV"), "Data engineering / analytics")
+        self.assertEqual(c("Software Engineer, Starlink Network"), "Infra / cloud / DevOps / SRE")
+        self.assertEqual(c("New Grad 2027: Front-End Engineer"), "Frontend / mobile / XR")
+        self.assertEqual(c("Software Development Engineer"), "General SWE / SDE")
+        self.assertEqual(c("Statistical Programmer"), "General SWE / SDE")
+
+    def test_week_counts_skip_seeded_undated_and_interns(self):
+        now = 1_800_000_000
+        rec = lambda title, posted=None, new=False, seen=now - 3600: {
+            "company": "A", "title": title, "posted": posted, "new": new, "first_seen": seen,
+            "ct": jw.make_ct("A", title)}
+        jobs = {"1": rec("SWE", posted=now - 86400), "2": rec("SWE", posted=now - 86400),  # same role twice
+                "3": rec("QA Engineer", new=True), "4": rec("Seeded undated"),
+                "5": rec("Old", posted=now - 20 * 86400), "6": rec("SWE Intern", posted=now - 60)}
+        types, comp, total = jw.week_counts(jobs, now - 7 * 86400, now + 1, jw.Filters({}).intern_re)
+        self.assertEqual(total, 2)
+        self.assertEqual(types, {"General SWE / SDE": 1, "QA / test automation": 1})
+        report, cur, prev, total = jw.build_trends(jobs, now, jw.Filters({}).intern_re)
+        self.assertIn("## Last 7 days: 2 roles", report)
+
+    def test_weekly_summary_once_per_week(self):
+        cfg, st = {"notify": {}}, {}
+        mon_early = time.mktime((2026, 11, 30, 10, 0, 0, 0, 0, 0)) - time.timezone  # Mon 10:00 UTC
+        self.assertFalse(jw.weekly_summary_due(cfg, st, mon_early))
+        self.assertTrue(jw.weekly_summary_due(cfg, st, mon_early + 7 * 3600))   # 17:00 UTC
+        self.assertFalse(jw.weekly_summary_due(cfg, st, mon_early + 30 * 3600))  # Tuesday, same week
+        self.assertTrue(jw.weekly_summary_due(cfg, st, mon_early + 7 * 86400 + 7 * 3600))
+        self.assertFalse(jw.weekly_summary_due({"notify": {"weekly_summary": False}}, {}, mon_early + 7 * 3600))
 
 
 if __name__ == "__main__":

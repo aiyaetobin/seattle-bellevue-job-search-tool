@@ -1063,7 +1063,7 @@ def process(cfg, state, results, filters, notifier, now, srcs_by_name):
             too_old = j.posted is not None and now - j.posted > max_age
             rec = {"company": j.company, "title": j.title, "loc": loc, "url": j.url,
                    "source": name, "ct": k2, "entry": entry, "first_seen": int(now),
-                   "last_seen": int(now), "posted": j.posted}
+                   "last_seen": int(now), "posted": j.posted, "new": not first_time}
             jobs[k1] = rec
             ct_index.setdefault(k2, name)
             open_rows.append(rec)
@@ -1125,12 +1125,118 @@ def write_open_jobs(path: Path, rows):
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+# --------------------------------------------------------------------------- trends
+# Rough job-type buckets, matched on the title in this order (first match wins).
+JOB_TYPES = [
+    ("Data engineering / analytics", r"\bdata (engineer|analyst|scien)|analytics|business intelligence|\bbi\b"),
+    ("ML / AI / applied science", r"machine learning|\bml\b|\bai\b|applied scien|research scien|deep learning|"
+                                  r"\bllms?\b|computer vision|perception|\bnlp\b"),
+    ("Security", r"secur|cyber"),
+    ("QA / test automation", r"\bqa\b|quality (assurance|engineer)|\btest(ing)?\b|\bsdet\b|\bverification\b"),
+    ("Embedded / firmware / hardware", r"embedded|firmware|hardware|fpga|asic|electrical|silicon|\brf\b|robotics"),
+    ("Infra / cloud / DevOps / SRE", r"infrastructure|devops|\bsre\b|reliability|cloud|platform|network|"
+                                     r"systems engineer|kubernetes|release|build engineer"),
+    ("Frontend / mobile / XR", r"front[\s-]?end|\bui\b|\bios\b|android|mobile|\bxr\b|\bvr\b|\bweb\b"),
+    ("Solutions / support / sales eng", r"solutions|support|customer|sales|technical account|implementation|consult"),
+    ("General SWE / SDE", r"software|developer|\bsde\b|\bswe\b|programmer|engineer"),
+]
+_JOB_TYPES_RE = [(n, re.compile(rx, re.I)) for n, rx in JOB_TYPES]
+
+
+def classify_job(title: str) -> str:
+    for name, rx in _JOB_TYPES_RE:
+        if rx.search(title or ""):
+            return name
+    return "Other"
+
+
+def week_counts(jobs, start, end, intern_re=None):
+    """Unique roles (by company+title) that appeared in [start, end): a real posting date in the window,
+    or, for sources without dates, first seen in the window as a genuinely new (non-seeded) job."""
+    uniq = {}
+    for r in jobs.values():
+        when = r.get("posted") or (r["first_seen"] if r.get("new") else None)
+        if not when or not start <= when < end:
+            continue
+        if intern_re and intern_re.search(r["title"]):
+            continue
+        uniq.setdefault(r.get("ct") or make_ct(r["company"], r["title"]), r)
+    types, companies = {}, {}
+    for r in uniq.values():
+        t = classify_job(r["title"])
+        types[t] = types.get(t, 0) + 1
+        companies[r["company"]] = companies.get(r["company"], 0) + 1
+    return types, companies, len(uniq)
+
+
+def _rank(d):
+    return sorted(d.items(), key=lambda kv: (-kv[1], kv[0]))
+
+
+def build_trends(jobs, now, intern_re=None, weeks=4):
+    """Markdown report: this week's job-type ranking vs last week, a few weeks of history, top companies."""
+    wk = 7 * 86400
+    hist = [week_counts(jobs, now - (i + 1) * wk, now - i * wk, intern_re) for i in range(weeks)]
+    (cur, comp, total), (prev, _, ptotal) = hist[0], hist[1]
+    lines = ["# Job-type trends", "",
+             f"_Updated {time.strftime('%Y-%m-%d %H:%M', time.gmtime(now))} UTC. Unique full-time roles "
+             "(internships excluded) that were posted, or first appeared, in each 7-day window. Roles from "
+             "sources without posting dates only count once jobwatch has seen them appear as new._", "",
+             f"## Last 7 days: {total} roles (previous 7 days: {ptotal})", "",
+             "| # | Job type | Roles | Share | Prev. week | Change |", "|---|---|---|---|---|---|"]
+    for i, (t, n) in enumerate(_rank(cur), 1):
+        p = prev.get(t, 0)
+        lines.append(f"| {i} | {t} | {n} | {100 * n / max(total, 1):.0f}% | {p} | {n - p:+d} |")
+    gone = [t for t in prev if t not in cur]
+    for t in sorted(gone):
+        lines.append(f"| - | {t} | 0 | 0% | {prev[t]} | {-prev[t]:+d} |")
+    names = [n for n, _ in JOB_TYPES] + ["Other"]
+    lines += ["", f"## Last {weeks} weeks (newest first)", "",
+              "| Job type | " + " | ".join("this wk" if i == 0 else f"{i} wk ago" for i in range(weeks)) + " |",
+              "|---|" + "---|" * weeks]
+    for t in names:
+        row = [h[0].get(t, 0) for h in hist]
+        if any(row):
+            lines.append(f"| {t} | " + " | ".join(map(str, row)) + " |")
+    lines.append("| **Total** | " + " | ".join(str(h[2]) for h in hist) + " |")
+    lines += ["", "## Most active companies, last 7 days", ""]
+    lines += [f"- {c}: {n}" for c, n in _rank(comp)[:10]] or ["- (none yet)"]
+    return "\n".join(lines) + "\n", cur, prev, total
+
+
+def weekly_summary_due(cfg, state, now):
+    """True once per ISO week, at/after the configured weekday + UTC hour (default Monday 16:00 UTC = 8am PT)."""
+    n = cfg.get("notify", {})
+    if not n.get("weekly_summary", True):
+        return False
+    days = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+    day = days.index(str(n.get("weekly_summary_day", "mon"))[:3].lower())
+    t = time.gmtime(now)
+    week = time.strftime("%G-W%V", t)
+    if state.get("summary_week") == week:
+        return False
+    if (t.tm_wday, t.tm_hour) < (day, n.get("weekly_summary_hour_utc", 16)):
+        return False
+    state["summary_week"] = week
+    return True
+
+
+def send_weekly_summary(notifier, cur, prev, total):
+    top = _rank(cur)[:5]
+    if not top:
+        msg = "No new matching roles in the last 7 days."
+    else:
+        msg = "\n".join(f"{i}. {t}: {n} ({n - prev.get(t, 0):+d})" for i, (t, n) in enumerate(top, 1))
+    notifier.send(f"jobwatch weekly: {total} new roles", msg + "\nFull breakdown in TRENDS.md.",
+                  priority=2, tags=["bar_chart"])
+
+
 def fetch_all(sources, workers=16):
     with ThreadPoolExecutor(max_workers=workers) as ex:
         return list(ex.map(fetch_source, sources))
 
 
-def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=None):
+def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=None, trends_path=None):
     now = now if now is not None else time.time()
     sources = normalize_sources(cfg)
     by_name = {s["name"]: s for s in sources}
@@ -1143,9 +1249,13 @@ def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=N
     results = fetcher(sources)
     pending, open_rows, seeded, fails = process(cfg, state, results, filters, notifier, now, by_name)
     send_notifications(cfg, notifier, pending, seeded, fails, now)
+    report, cur, prev, total = build_trends(state["jobs"], now, filters.intern_re)
+    if weekly_summary_due(cfg, state, now):
+        send_weekly_summary(notifier, cur, prev, total)
     if not dry_run:
         save_state(state_path, state)
         write_open_jobs(open_path, open_rows)
+        Path(trends_path or Path(open_path).with_name("TRENDS.md")).write_text(report, encoding="utf-8")
     ok = sum(1 for _, _, e in results if not e)
     print(f"done in {time.time() - t:.0f}s: {ok}/{len(results)} sources ok, {len(pending)} new, "
           f"{sum(seeded.values())} seeded")

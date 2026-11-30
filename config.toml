@@ -8,6 +8,10 @@ fail_alert_after = 6    # alert once if a source fails this many runs in a row
 # 🎓 entry-level-looking titles are sent at priority 4 (high). Other matching titles (e.g. a plain
 # "Software Engineer" that may still take new grads) use this: 3 = normal, 2 = silent, 1 = hidden.
 non_entry_priority = 3
+# Weekly digest: top 5 job types of the last 7 days vs the week before (full table in TRENDS.md).
+weekly_summary = true
+weekly_summary_day = "mon"
+weekly_summary_hour_utc = 16   # 16:00 UTC = 8am Pacific (9am during daylight time)
 
 [filters]
 # A job matches if ANY of its locations contains one of these (whole-word, case-insensitive).

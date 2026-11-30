@@ -18,6 +18,9 @@ Seattle/Bellevue-area posting appears. Free to run on GitHub Actions. No depende
 4. **First run.** Repo → Actions tab → enable workflows → *jobwatch* → *Run workflow*. Open the run log. The
    first run saves everything that is already open **without** sending alerts, then sends one "jobwatch is
    live" notification. Every open role is listed in `OPEN_JOBS.md` in the repo.
+   `TRENDS.md` ranks the job types posted in the last 7 days against previous weeks, and every Monday
+   around 8am Pacific you get one quiet "jobwatch weekly" notification with the top 5 (turn it off or move it with
+   `weekly_summary*` under `[notify]` in `config.toml`).
 5. **Check sources.** In the run log, look for lines starting `[source failed]`. Those sources have a wrong
    token or a changed API: fix or disable them in `config.toml` (`enabled = false`). To test from your own
    computer: `python jobwatch.py --check`.

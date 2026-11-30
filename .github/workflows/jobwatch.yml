@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "jobwatch-bot"
           git config user.email "jobwatch-bot@users.noreply.github.com"
-          git add state/seen.json OPEN_JOBS.md
+          git add state/seen.json OPEN_JOBS.md TRENDS.md
           if ! git diff --cached --quiet; then
             git commit -m "jobwatch: update state"
             # State is only ever written by this workflow (runs are serialised), so a conflict means
