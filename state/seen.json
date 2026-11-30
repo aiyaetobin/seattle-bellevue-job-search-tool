@@ -18571,7 +18571,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "ab6e5d4967cd"
   },
   "google:early-career": {
@@ -18601,7 +18601,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "91f784677a50"
   },
   "greenhouse:Anthropic": {
@@ -19074,27 +19074,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
@@ -19104,7 +19104,7 @@
   },
   "oracle:Oracle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "cc619fce64d2"
   },
   "rippling:Golden Analytics": {
