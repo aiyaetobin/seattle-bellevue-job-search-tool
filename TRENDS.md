@@ -1,12 +1,12 @@
 # Job-type trends
 
-_Updated 2026-11-30 23:00 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-11-30 23:05 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 82 roles (previous 7 days: 71)
+## Last 7 days: 83 roles (previous 7 days: 71)
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 34 | 41% | 34 | +0 |
+| 1 | General SWE / SDE | 35 | 42% | 34 | +1 |
 | 2 | Infra / cloud / DevOps / SRE | 15 | 18% | 7 | +8 |
 | 3 | ML / AI / applied science | 9 | 11% | 11 | -2 |
 | 4 | Embedded / firmware / hardware | 6 | 7% | 1 | +5 |
@@ -29,15 +29,15 @@ _Updated 2026-11-30 23:00 UTC. Unique full-time roles (internships excluded) tha
 | Infra / cloud / DevOps / SRE | 15 | 7 | 12 | 8 |
 | Frontend / mobile / XR | 6 | 0 | 1 | 1 |
 | Solutions / support / sales eng | 1 | 3 | 0 | 0 |
-| General SWE / SDE | 34 | 34 | 25 | 19 |
+| General SWE / SDE | 35 | 34 | 25 | 19 |
 | Other | 0 | 3 | 2 | 3 |
-| **Total** | 82 | 71 | 63 | 51 |
+| **Total** | 83 | 71 | 63 | 51 |
 
 ## Most active companies, last 7 days
 
 - SpaceX: 19
 - Amazon: 15
-- Blue Origin: 6
+- Blue Origin: 7
 - Boeing: 3
 - Boeing (subsidiaries): 2
 - Salesforce: 2
