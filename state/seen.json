@@ -18090,27 +18090,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
