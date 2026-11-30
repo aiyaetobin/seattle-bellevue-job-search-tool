@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1119 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1075 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -252,51 +252,8 @@ _1119 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 | 🎓 | Fluidstack | Network Engineer, Connectivity & Strategy | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/fluidstack/172c522b-b085-401b-8bd6-c7e98c1da318) |
 | 🎓 | Sesame | Hardware Test Automation Engineer | Bellevue, WA; Bellevue | 2026-10-29 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/sesame/fe29b210-c799-4542-b83a-69939def908f) |
 | 🎓 | Transwestern | Assistant Engineer | Bellevue, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4468271292/) |
-| 🎓 | Amazon.com | Business Intelligence Engineer, Advertising Finance | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10593878/business-intelligence-engineer-advertising-finance?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | Lab Engineer, LEO - Plexus Lab | Redmond, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10603824/lab-engineer-leo--plexus-lab?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | Network Development Engineer, Amazon Customer Service | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10596649/network-development-engineer-amazon-customer-service-?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | Network Support Engineer, OISL | Redmond, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10599505/network-support-engineer-oisl?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | Security Engineer, Security for Employee and Legal Systems (SEALS) | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10593802/security-engineer-security-for-employee-and-legal-systems-seals?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | Software Development Engineer, Customer Experience and Business Trends | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10601961/software-development-engineer-customer-experience-and-business-trends?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | Software Development Engineer, WW Stores FinTech | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10595040/software-development-engineer-ww-stores-fintech?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | SSL Production Lab Engineer, Space Simulation Lab | Redmond, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10593946/ssl-production-lab-engineer-space-simulation-lab?cmpid=DA_INAD200785B) |
-| 🎓 | Evlo AI | Technical Support Engineer | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4483671711/) |
-| 🎓 | Blue Origin | Engineer - Quality I (Machine Shops) - Early Career (2027 Starts) (Evergreen) | Greater Seattle Area | 2026-10-29 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Huntsville-AL/Engineer---Quality-I--Machine-Shops----Early-Career--2027-Starts---Evergreen-_R75095-1) |
-| 🎓 | Amazon Web Services (AWS) | UX Designer, AWS Applied AI Solutions | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467917163/) |
-| 🎓 | extrahop-networks | Software Engineer I \| Cloud | Seattle, WA, 500 Seattle Corporate; Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/extrahopnetworks/jobs/6119816004) |
-| 🎓 | F5 | Site Reliability Engineer | Greater Seattle Area | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476795042/) |
-| 🎓 | GSK | AI/ML Engineer | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://jobs.gsk.com/gb/en/job/450418) |
 | 🎓 | Amazon | Software Developer Engineer - Product Knowledge Store | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store) |
-| 🎓 | ExtraHop | Software Engineer I \| Cloud | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484747194/) |
-| 🎓 | Amazon | Embedded Software Engineer, Amazon Leo Satellite Broadband Terminals | Redmond, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484735234/) |
-| 🎓 | Amazon | Application Security Engineer, ASSET | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484728376/) |
-| 🎓 | Blue Origin | GSE & Tooling Engineer I - Early Career | Greater Seattle Area | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4469367181/) |
-| 🎓 | BCforward | Azure DevOps Engineer | Redmond, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484706919/) |
-| 🎓 | Auger | Software Development Engineer in Test | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484722098/) |
 | 🎓 | Amazon | Software Development Engineer, Fees Tech | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476353361/) |
-| 🎓 | Amazon | Software Development Engineer, Piezo | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476513286/) |
-| 🎓 | T-Mobile | Embedded Software Engineer - Broadband CPE | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://careers.t-mobile.com/embedded-software-engineer-broadband-cpe/job/A8C4C0B4771F37B0D2E280962F98F9BF) |
-| 🎓 | Boeing | Systems Engineer – Requirements, Integration & Verification | Tukwila, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4482543365/) |
-| 🎓 | US Tech Solutions | GenAI / Conversational AI Assistant Designer & Content Strategist - #26-27364 | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484104488/) |
-| 🎓 | T-Mobile | Software Engineer- Billing Platform | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484703375/) |
-| 🎓 | PACCAR | Electronic Architecture Engineer | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467439217/) |
-| 🎓 | Robinhood | AI Operations Engineer | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4482536221/) |
-| 🎓 | King County Sheriff's Office | TLT/SDA Data Technical Analyst (PPM I) | Renton, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484488518/) |
-| 🎓 | Amazon | System Dev Engineer - Power , Amazon Leo | Redmond, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476501884/) |
-| 🎓 | Covetus | SAP Data Quality Analyst | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4481790060/) |
-| 🎓 | Annapurna Labs | Applied Scientist, Neuron ARG | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484487232/) |
-| 🎓 | iSoftStone | IT Support Engineer | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4356632296/) |
-| 🎓 | Amazon | Software Development Engineer, Inventory Genealogy | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467401654/) |
-| 🎓 | Amazon Web Services (AWS) | Software Development Engineer, Amazon DynamoDB | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476714428/) |
-| 🎓 | Amazon | Software Development Engineer, Platform Engineering and Services (AFT Labor Insights) | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476355097/) |
-| 🎓 | Amazon | System Development Engineer, Secure Endpoint Connectivity, CS Security | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467413522/) |
-| 🎓 | Amazon Web Services (AWS) | Software Dev Engineer, AWS CX - Cloudscape | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467407590/) |
-| 🎓 | Sophus IT Solutions | Site Reliability Engineer | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4483878509/) |
-| 🎓 | Mott MacDonald | Graduate Rail Systems Engineer - 2027 | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467420163/) |
-| 🎓 | Tata Consultancy Services | Azure Fabric Data Engineer | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4457609522/) |
-| 🎓 | Amazon.com | Application Security Engineer, ASSET | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10591156/application-security-engineer-asset?cmpid=DA_INAD200785B) |
-| 🎓 | AMD | Software Development Engineer - AI Workload Optimization | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://careers.amd.com/jobs/94505/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| 🎓 | King County, WA | Quality Assurance Engineer | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.governmentjobs.com/careers/kingcounty/jobs/5528922/quality-assurance-engineer) |
 | 🎓 | Amazon | ADC Engineer I - Amazon Dedicated Cloud Engineering - Support Engineering | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10592209/apply) |
 | 🎓 | Databricks | Software Engineer - New Grad (2027 Start) | Bellevue, WA | 2026-10-27 | 2026-11-30 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002) |
 | 🎓 | Databricks | Software Engineer - New Grad, Distributed Data Systems (2027 Start) | Bellevue, WA | 2026-10-27 | 2026-11-30 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002) |
@@ -611,7 +568,6 @@ _1119 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Amazon | Software Dev Engineer, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609809/software-dev-engineer-amazon-leo) |
 |  | Amazon | Software Development Engineer,  Leo NOC and Leo Incident Management | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609631/software-development-engineer-leo-noc-and-leo-incident-management) |
 |  | Amazon | Software Development Engineer, Autonomous AI Security | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609661/software-development-engineer-autonomous-ai-security) |
-|  | Amazon | Software Development Engineer, Amazon Leo, Amazon Leo Networking Software | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609629/software-development-engineer-amazon-leo-amazon-leo-networking-software) |
 |  | Amazon | Software Development  Engineer, Aurora Control Plane | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10608779/software-development-engineer-aurora-control-plane) |
 |  | Amazon | Front End Development Engineer, DASH | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10594886/front-end-development-engineer-dash) |
 |  | Amazon | Front End Engineer , Amazon Leo | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10532696/front-end-engineer-amazon-leo) |
@@ -804,3 +760,47 @@ _1119 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Salesforce | Product Vulnerability Engineer | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Product-Vulnerability-Engineer_JR355838) |
 |  | Salesforce | GovCloud Distributed Systems Software Engineer | 4 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/GovCloud-Distributed-Systems-Software-Engineer_JR358776) |
 |  | Zillow | AV Engineer | Seattle-WA-2nd Ave | 2026-10-31 | 2026-11-30 | [apply](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1) |
+|  | F5 | SRE, AI Inference Engineer | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/AI-Inference-Engineer_RP1038660) |
+|  | F5 | Forward Deployed Engineer lll | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Senior-Forward-Deployed-Engineer_RP1038791) |
+|  | F5 | Site Reliability Engineer | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Site-Reliability-Engineer_RP1038966) |
+|  | Remitly | AI Native Software Engineer | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Agentic-Software-Engineer_R_105958) |
+|  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
+|  | Adobe | Research Engineer | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
+|  | Blue Origin | Software Engineer | Greater Seattle Area | 2026-10-31 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Software-Engineer_R73434) |
+|  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
+|  | T-Mobile | Engineer, Software - Core & IP Services Automation | Bellevue, Washington | 2026-10-31 | 2026-11-30 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Engineer--Software---Core---IP-Services-Automation_REQ366778-1) |
+|  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-10-31 | 2026-11-30 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
+|  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
+|  | Snowflake | People Systems Analyst | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/d23bc607-27d8-48a9-8c12-a455b3c6a820) |
+|  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
+|  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
+|  | Apple | Product Design Engineer - Apple Vision Pro | Seattle | 2026-10-30 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200692107/product-design-engineer-apple-vision-pro) |
+|  | Apple | Human Factors Engineer, AIML Data Operations | Seattle | 2026-10-29 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200691851/human-factors-engineer-aiml-data-operations) |
+|  | The Pokemon Company | Software Development Engineer in Test (12-month Fixed Term) | Bellevue, Washington, United States | 2026-10-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pokemoncareers/jobs/8043351003) |
+|  | Shield AI | Ground System Full Stack Software Engineer (R4787) | Seattle, WA, US | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/fe8d16f9-53a0-49f9-9014-73f0c93253e4) |
+|  | Nuance Labs | Member of Technical Staff — Product Engineer | Seattle, Washington | 2026-10-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4470870009) |
+|  | Perplexity | Member of Technical Staff (Site Reliability Engineer, Cloud Infrastructure) | Seattle | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/5fe2b80d-9d59-42bb-90e6-9a0b78d7d403) |
+|  | Perplexity | Member of Technical Staff (Software Engineer, GPU Cluster Infrastructure) | Seattle | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/886f4ab3-e691-45ed-b2db-069edf6f5413) |
+|  | Apple | ML Agent Engineer | Seattle Metro Area | 2026-10-28 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200672464/ml-agent-engineer) |
+|  | JPMorgan Chase | Assessments & Exercises - Cybersecurity Solutions Engineer | Seattle, WA, United States | 2026-10-28 | 2026-11-30 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794467) |
+|  | Zoox | Machine Learning Engineer - Vision Foundation Models | Seattle, WA | 2026-10-27 | 2026-11-30 | [apply](https://jobs.lever.co/zoox/06f146c2-25f6-40fd-8393-4f92ce518929) |
+|  | Superhuman | Data Scientist, Acquisition | Hub - Seattle | 2026-10-27 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fadab17c-adc4-4451-9c44-b5a1db695706) |
+|  | DocuSign | Cloud Ops Engineer | Seattle, Washington | 2026-10-27 | 2026-11-30 | [apply](https://careers.docusign.com/jobs/30602) |
+|  | Starfish Space | Embedded Software Engineer | Tukwila, Washington | 2026-10-26 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/b9e696b4-6306-4730-a9c5-d827e89ef2bd) |
+|  | Stripe | iOS Engineer, Identity | Seattle, WA | 2026-10-26 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8311082) |
+|  | Stripe | Android Engineer, Identity  | Seattle, WA | 2026-10-26 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8311069) |
+|  | Apple | Software Engineer - Developer Productivity Engineering | Seattle | 2026-10-26 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200691740/software-engineer-developer-productivity-engineering) |
+|  | Apple | Software Development Engineer in Test  | Seattle | 2026-10-26 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200677065/software-development-engineer-in-test) |
+|  | Apple | iOS Analytics Software Engineer - Video Applications | Seattle | 2026-10-26 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200662789/ios-analytics-software-engineer-video-applications) |
+|  | Braintrust | Detection and Response Engineer | Seattle | 2026-10-24 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/e32cd249-c23d-4064-8f06-949f91a73a98) |
+|  | K2 Space | Photonic IC Design Engineer, Design Automation & Modeling | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5462961008) |
+|  | K2 Space | Photonic IC Design Engineer, Chip-to-System Integration | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5462957008) |
+|  | Stoke Space | Flight System Safety Responsible Engineer | Kent, Washington | 2026-10-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6233629004) |
+|  | Snowflake | Software Engineer | US-WA-Bellevue | 2026-10-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/e56587dc-dc46-43e5-a93e-94d479fdb754) |
+|  | Apple | AI Security Engineer - Red Team | Seattle | 2026-10-23 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690601/ai-security-engineer-red-team) |
+|  | Airwallex | Software Engineer, Infrastructure AI | US - Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/airwallex/5031c6ab-8fd3-4b2f-8c1d-4271e85075b0) |
+|  | Superhuman | Data Engineer, Business Units - Go | Hub - Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525) |
+|  | Baseten | Product Platform - Backend Engineer | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/26af6cd9-6ef1-4d6b-b5f6-77a581e45dc4) |
+|  | Baseten | Software Engineer - Partner Platform | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/08bededd-d362-453e-b014-384a2003cbf1) |
+|  | Baseten | Software Engineer - Billing & Internal Tooling | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/34fd4416-49f3-4ef7-b9f8-5883f8d0710c) |
+|  | Baseten | Software Engineer - Identity & Authorization | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/86331c05-a6b0-4a9f-991d-b46091b696b5) |
