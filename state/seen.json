@@ -17678,7 +17678,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
