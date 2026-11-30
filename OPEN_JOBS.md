@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_761 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 | 🎓 | Amazon | Data Engineer I, SPIV Data Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-11-28 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10616076/data-engineer-i-spiv-data-engineering) |
 | 🎓 | Amazon | Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US) | Redmond, WA, United States | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aece2983967d67f635a091c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Software Development Engineer, Amazon Leo, Early Career - 2027 (US) | Redmond, WA, United States | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aecc6b63a3fa7f03ea89079?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Leidos | Quality Assurance Engineer | Lynnwood, WA, United States | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6acfa8a5fe7a9bd5a6b99305?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Leidos | Quality Assurance Engineer | Lynnwood, WA, United States | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6acfa8affe7a9bd5a6b99309?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Applied Scientist, Amazon Cryptographic Libraries | Seattle, WA, United States | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a95c390cabc9f6703e19b1a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Scowtt | Fullstack Software Engineer | Seattle | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aecc40dab48a7079381e219?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Blue Origin | Additive Machine Programmer I (Early Career) | Greater Seattle Area | 2026-11-26 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Additive-Machine-Programmer-I--Early-Career-_R74547) |
@@ -462,10 +462,12 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | SpaceX | Software Engineer, High Performance Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) |
 |  | SpaceX | Software Engineer, Beam Planning (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962728002?gh_jid=8962728002) |
 |  | SpaceX | Network Software Integration Engineer (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002) |
+|  | Amazon | Full Stack Software Engineer, AWS Data Center Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-11-26 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering) |
 |  | Cisco | Leader, Software Engineering | 10 Locations incl. Seattle-area WA | 2026-11-25 | 2026-11-30 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018) |
 |  | Blue Origin | Hardware-in-the-Loop Software Engineer - Blue Ring (TS/SCI Desired) | Greater Seattle Area | 2026-11-25 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Software-Emulation-Engineer---Blue-Ring--TS-SCI-Desired-_R66406) |
 |  | Blue Origin | Blue Ring Emulation Engineer - (TS/SCI Desired) | Greater Seattle Area | 2026-11-25 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Blue-Ring-Emulation-Engineer----TS-SCI-Desired-_R70508) |
 |  | Blue Origin | Space Systems Security Engineer | 2 Locations incl. Seattle-area WA | 2026-11-25 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Space-Coast-FL/Space-Systems-Security-Engineer_R75956) |
+|  | Braintrust | GRC Engineer | Seattle | 2026-11-24 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/fe7f5626-265f-4f95-a190-4a774d4b275e) |
 |  | Snap | Security Engineer, Level 5, Detection & Response | 3 Locations incl. Seattle-area WA | 2026-11-24 | 2026-11-30 | [apply](https://wd1.myworkdaysite.com/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6) |
 |  | Truveta | Real World Data Analyst | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6268596004) |
 |  | Snowflake | IT Auditor | US-WA-Bellevue | 2026-11-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/e5806abe-d416-4dae-b086-88a519a4bc62) |
@@ -476,11 +478,13 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | F5 | AI-Driven Salesforce-Marketo Integration Engineer | Seattle | 2026-11-21 | 2026-11-30 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Marketing-Forward-Deployment-Engineer_RP1038606) |
 |  | SpaceX | Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance | Redmond, WA | 2026-11-20 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8947472002?gh_jid=8947472002) |
 |  | SpaceX | Software Engineer, Development Test (Starlink) | Redmond, WA | 2026-11-20 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8943795002?gh_jid=8943795002) |
+|  | Weee! | IT Specialist | Seattle, Washington, United States | 2026-11-20 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/weee/jobs/8208908003) |
 |  | Boeing | Business Intelligence Analyst (BI Analysis) | USA - Tukwila, WA | 2026-11-20 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Business-Intelligence-Analyst--BI-Analysis-_JR2026528966-1) |
 |  | Amazon | Data Engineer, Central InfraOps Analytics Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-20 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610630/data-engineer-central-infraops-analytics-team) |
 |  | Apple | Research Scientist/Engineer - Multimodal Agents | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents) |
 |  | Apple | AIML - LLM Inference Quality Engineer | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695825/aiml-llm-inference-quality-engineer) |
 |  | SpaceX | Software Engineer, Alerts (Starlink) | Redmond, WA | 2026-11-18 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002) |
+|  | CoreWeave | Engineering Program Coordinator | Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA | 2026-11-18 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4730432006&board=coreweave&gh_jid=4730432006) |
 |  | Boeing | Wire Installation Engineer | USA - Tukwila, WA | 2026-11-18 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Wire-Installation-Engineer_JR2026500059-1) |
 |  | Salesforce | Compliance Engineer | 3 Locations incl. Seattle-area WA | 2026-11-18 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Compliance-Engineer_JR368548-1) |
 |  | Apple | Software Engineer - Frameworks - Video Applications | Seattle | 2026-11-18 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695239/software-engineer-frameworks-video-applications) |
@@ -495,6 +499,7 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | Apple | AI Applied Scientist, AI Evaluation Science | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695298/ai-applied-scientist-ai-evaluation-science) |
 |  | Apple | AI Measurement Scientist, AI Evaluation Platform | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695284/ai-measurement-scientist-ai-evaluation-platform) |
 |  | Cisco | Software Engineer, Backend – Webex Signaling | 2 Locations incl. Seattle-area WA | 2026-11-14 | 2026-11-30 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041) |
+|  | Baseten | Software Engineer - Cloud Platform | Seattle | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0) |
 |  | Salesforce | Account Solution Engineer, Higher Education | 11 Locations incl. Seattle-area WA | 2026-11-13 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Remote/Account-Solution-Engineer--Higher-Education_JR359265) |
 |  | Apple | GenAI Research Engineer | Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694136/genai-research-engineer) |
 |  | Shield AI | Flight Sciences Engineer, Aerodynamic Design (R6357) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/643c67ec-f059-4ad9-9fbb-86796a910244) |
@@ -564,11 +569,18 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | Apple | Software Engineer - Developer Productivity Engineering | Seattle | 2026-10-26 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200691740/software-engineer-developer-productivity-engineering) |
 |  | Apple | Software Development Engineer in Test  | Seattle | 2026-10-26 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200677065/software-development-engineer-in-test) |
 |  | Apple | iOS Analytics Software Engineer - Video Applications | Seattle | 2026-10-26 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200662789/ios-analytics-software-engineer-video-applications) |
+|  | Braintrust | Detection and Response Engineer | Seattle | 2026-10-24 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/e32cd249-c23d-4064-8f06-949f91a73a98) |
 |  | Snowflake | Software Engineer | US-WA-Bellevue | 2026-10-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/e56587dc-dc46-43e5-a93e-94d479fdb754) |
 |  | Apple | AI Security Engineer - Red Team | Seattle | 2026-10-23 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690601/ai-security-engineer-red-team) |
+|  | Baseten | Product Platform - Backend Engineer | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/26af6cd9-6ef1-4d6b-b5f6-77a581e45dc4) |
+|  | Baseten | Software Engineer - Partner Platform | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/08bededd-d362-453e-b014-384a2003cbf1) |
+|  | Baseten | Software Engineer - Billing & Internal Tooling | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/34fd4416-49f3-4ef7-b9f8-5883f8d0710c) |
+|  | Baseten | Software Engineer - Identity & Authorization | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/86331c05-a6b0-4a9f-991d-b46091b696b5) |
 |  | SpaceX | Software Engineer, Supercomputer Network (Starlink) | Bellevue, WA | 2026-10-22 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8852123002?gh_jid=8852123002) |
 |  | SpaceX |  Software Engineer, Supercomputer Network (Starlink) | Redmond, WA | 2026-10-22 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8852113002?gh_jid=8852113002) |
 |  | Okta | Solutions Engineer, Okta (Enterprise West) | Bellevue, Washington | 2026-10-22 | 2026-11-30 | [apply](https://www.okta.com/company/careers/opportunity/8312752?gh_jid=8312752) |
+|  | Baseten | Product Platform - Product Engineer | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/7428d7cc-36d7-4d02-b19a-bd558fba6751) |
+|  | Verkada | Channel Solutions Engineer | Seattle, WA United States | 2026-10-21 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/verkada/jobs/5271745007) |
 |  | SpaceX | Data Engineer (Starlink Mobile) | Redmond, WA | 2026-10-21 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8694609002?gh_jid=8694609002) |
 |  | Tanium | AI Research Scientist | Bellevue, WA (Hybrid) | 2026-10-21 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/tanium/jobs/8232146) |
 |  | DoorDash | Software Engineer, Reliability Platform | Seattle, WA | 2026-10-21 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8304878) |
@@ -583,14 +595,18 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | DoorDash | Software Engineer, Data Platform | Seattle, WA | 2026-10-13 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8191886) |
 |  | DoorDash | Software Engineer, iOS | Seattle, WA | 2026-10-13 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8141072) |
 |  | DoorDash | Software Engineering, Android (All Teams) | Seattle, WA | 2026-10-13 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8161616) |
+|  | Braintrust | Software Engineer, Billing | Seattle | 2026-10-13 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/525eda64-5ca0-46c5-bac2-ef8056d3f10c) |
 |  | DoorDash | Software Engineer, Backend (All Teams) | Seattle, WA | 2026-10-13 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8138486) |
 |  | Anthropic | IT Systems Engineer, M&A | Seattle, WA | 2026-10-13 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5450479008) |
 |  | Zoox | Machine Learning Engineer - 3D Sensor Simulation | Seattle, WA | 2026-10-12 | 2026-11-30 | [apply](https://jobs.lever.co/zoox/2347453a-f11f-4dc2-ad14-572bc1f6247f) |
 |  | Anduril | Software Engineer, Strategic Defense | Seattle, Washington, United States | 2026-10-11 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5260733007?gh_jid=5260733007) |
 |  | Anthropic | Data Engineer, Product | Seattle, WA | 2026-10-09 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5448481008) |
+|  | Braintrust | Software Engineer, SDK | Seattle | 2026-10-08 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/2a6c4ee9-063f-45d4-83ba-faf64b1f1a60) |
 |  | DoorDash | Software Engineer, ML Serving Platform | • Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263726) |
 |  | DoorDash | Software Engineer, Machine Learning Platform - Gen AI | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8264542) |
 |  | Anthropic | IT Systems Engineer, Client Platform Engineer, macOS | Seattle, WA | 2026-10-07 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5445625008) |
+|  | Baseten | Software Engineer - Inference Platform | Seattle | 2026-10-05 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/14c4a663-0b1f-4c11-93ff-1359741ee456) |
+|  | Baseten | Software Engineer - Inference Performance | Seattle | 2026-10-05 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/7cb19a05-8e5b-44cf-b3e7-19949e2eff04) |
 |  | Anduril | NX Developer | Bellevue, Washington, United States; Seattle, Washington, United States | 2026-10-04 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5256511007?gh_jid=5256511007) |
 |  | The Pokemon Company | Automated Retail Technical Operations Engineer | Redmond, Washington, United States | 2026-10-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pokemoncareers/jobs/8008570003) |
 |  | SpaceX | Software Engineer, AI Infrastructure (Starshield) | Redmond, WA | 2026-10-01 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8861902002?gh_jid=8861902002) |
@@ -614,6 +630,7 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | Cohere | Product Security Engineer, North Security | Seattle | 2026-09-11 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2) |
 |  | SpaceX | Network Engineer (Starlink) | Redmond, WA | 2026-09-10 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8784089002?gh_jid=8784089002) |
 |  | DoorDash | Software Engineer, Storage - Distributed Caching | Seattle, WA | 2026-09-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8191134) |
+|  | Braintrust | Platform Support Engineer | Seattle | 2026-09-09 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8) |
 |  | Anthropic | Security Engineer, Offensive Security | Seattle, WA | 2026-09-09 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5418977008) |
 |  | Anthropic | Salesforce Developer | Seattle, WA | 2026-09-09 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5413374008) |
 |  | Anthropic | Business Systems Analyst, New Product Introduction | Seattle, WA | 2026-09-08 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5416829008) |
@@ -647,14 +664,19 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | SpaceX | Operations Engineer (Starlink Aviation) | Woodinville, WA | 2026-08-12 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8697065002?gh_jid=8697065002) |
 |  | SpaceX | Signal Integrity Engineer - Serdes, Satellites (Starlink) | Redmond, WA | 2026-08-12 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8698729002?gh_jid=8698729002) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, Design System) | Seattle | 2026-08-11 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/78675022-c4a7-41d2-9259-7c59be4de93c) |
+|  | Baseten | Software Engineer - AI Developer Productivity | Seattle | 2026-08-11 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/e71e97a8-6367-4050-b6a9-42ce62ec78f1) |
+|  | Baseten | Software Engineer - Testing Frameworks | Seattle | 2026-08-11 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/78028a72-2431-4373-aaec-d6e2c9a1cc7d) |
+|  | Baseten | Software Engineer - Continuous Delivery | Seattle | 2026-08-11 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/fb886b59-fdc3-4315-a9b3-c49808bcd2ce) |
 |  | SpaceX | Software Infrastructure Engineer, Flight Software (Starlink) | Redmond, WA | 2026-08-11 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8692270002?gh_jid=8692270002) |
 |  | SpaceX | Platform Engineer, Flight Software (Starlink) | Redmond, WA | 2026-08-11 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8692268002?gh_jid=8692268002) |
 |  | SpaceX | Flight Software Infrastructure Engineer (Starlink) | Redmond, WA | 2026-08-11 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8692260002?gh_jid=8692260002) |
 |  | SpaceX | Application Software Engineer  | Redmond, WA | 2026-08-11 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8696154002?gh_jid=8696154002) |
+|  | Baseten | Software Engineer - Observability | Seattle | 2026-08-10 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/3e925ab1-2089-4a79-989e-50479b546eda) |
 |  | SpaceX | Automation and Test Engineer, Satellites (Starlink) | Redmond, WA | 2026-08-07 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8676210002?gh_jid=8676210002) |
 |  | SpaceX | Automation & Controls Engineer (Starlink) | Redmond, WA | 2026-08-07 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8676957002?gh_jid=8676957002) |
 |  | Anthropic | Finance Systems Analyst, Tax | Seattle, WA | 2026-08-07 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5357947008) |
 |  | SpaceX | Global Operations Engineer (Starlink) | Redmond, WA | 2026-08-06 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8687316002?gh_jid=8687316002) |
+|  | Appian | Solution Engineer (Third Shift) | Seattle, Washington | 2026-08-06 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/appian/jobs/8108575) |
 |  | SpaceX | Software Engineer, C++ Simulations (Starlink)  | Redmond, WA | 2026-08-05 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8682197002?gh_jid=8682197002) |
 |  | SpaceX | Application Software Engineer, Applied AI | Redmond, WA | 2026-07-30 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8658744002?gh_jid=8658744002) |
 |  | Artera | AI Builder | Seattle, Washington | 2026-07-30 | 2026-11-30 | [apply](https://jobs.lever.co/artera-2/66019d50-3ae7-490e-9d64-6d4ad7e60ad4) |
@@ -686,8 +708,10 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | Robinhood | Full Stack Software Engineer, Credit Cards & Banking | Bellevue, WA | 2026-06-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, Enterprise Knowledge Platform) | Seattle | 2026-06-15 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/daafcaba-cc39-487a-b941-d7a407753788) |
 |  | SpaceX | Gateway Site Development Engineer (Starlink) | Redmond, WA | 2026-06-04 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8577167002?gh_jid=8577167002) |
+|  | LangChain | Deployed Engineer (Seattle) | Seattle, WA | 2026-06-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/langchain/60d3bd4f-e80f-45fb-9801-725d8b681d54) |
 |  | SpaceX | Kubernetes Platform Infrastructure Engineer (Starlink) | Redmond, WA | 2026-06-04 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8573281002?gh_jid=8573281002) |
 |  | SpaceX | Software Infrastructure Engineer (Starlink) | Redmond, WA | 2026-06-04 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8573279002?gh_jid=8573279002) |
+|  | Braintrust | Software Engineer, Developer Experience | Seattle | 2026-06-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/b4ea5780-8b8c-4969-a824-416a70de23c2) |
 |  | SpaceX | Software Engineer, DevOps (Starlink) | Redmond, WA | 2026-06-03 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8573204002?gh_jid=8573204002) |
 |  | Anthropic | Data Scientist, Safeguards | Seattle, WA | 2026-06-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5209196008) |
 |  | SpaceX | Network Operations Engineer (Starlink) | Redmond, WA | 2026-06-01 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8571363002?gh_jid=8571363002) |
@@ -697,18 +721,24 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | Anthropic | Performance Engineer, Inference Systems | Seattle, WA | 2026-05-20 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5224564008) |
 |  | Zoox | Software Engineer - Ride and Fleet Services | Seattle, WA | 2026-05-12 | 2026-11-30 | [apply](https://jobs.lever.co/zoox/2783987b-5ab8-4447-a9e4-77745439e7ba) |
 |  | Anthropic | Data Scientist, Product | Seattle, WA | 2026-05-07 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5182605008) |
+|  | Turing | Field Engineer, AI Labs | Seattle, Washington, United States | 2026-04-30 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/turing/jobs/5985543004) |
 |  | Allen Institute for AI | Research Scientist, Robotics | Seattle, WA | 2026-04-29 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/7848623) |
 |  | Allen Institute for AI | Research Engineer, Robotics: Physics Simulation and Sim-to-Real | Seattle, WA | 2026-04-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/7848655) |
 |  | Anthropic | Research Engineer, Post-Training Model Evaluations | Seattle, WA | 2026-04-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5198255008) |
+|  | Baseten | Software Engineer - Voice AI (Inference Runtime) | Seattle | 2026-04-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/6e396eb7-acb3-436a-89ec-05e755c477f2) |
 |  | Anduril | Mission Software Engineer, Vehicle Software, Frontend | Seattle, Washington, United States | 2026-04-15 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/4672911007?gh_jid=4672911007) |
 |  | Anduril | Software Engineer, C++ | Bellevue, Washington, United States | 2026-04-15 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5009240007?gh_jid=5009240007) |
+|  | Baseten | Security Engineer | Seattle | 2026-04-01 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/b85e4b1d-6531-46b5-bc8a-238f3761a50e) |
 |  | Allen Institute for AI | Research Scientist, Asta | Seattle, WA | 2026-04-01 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/7723570) |
 |  | Anthropic | Data Scientist, Growth | Seattle, WA | 2026-03-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5161402008) |
+|  | Baseten | Software Engineer - GPU Networking & Distributed Systems | Seattle | 2026-02-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/1f7d7fda-5540-4205-890b-cdbf774f0814) |
 |  | Anduril | Site Reliability Engineer - Deployed, Connected Warfare | Seattle, Washington, United States | 2026-02-11 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5050317007?gh_jid=5050317007) |
 |  | Snowflake | Software Engineer - Backend | US-WA-Bellevue | 2026-02-06 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/3eb872af-0ab1-4986-8f72-e7321fcd1538) |
 |  | Anthropic | Research Engineer, Visual Knowledge Work | Seattle, WA | 2026-01-16 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5074217008) |
 |  | Robinhood | Offensive Security Engineer | Bellevue, WA | 2026-01-13 | 2026-11-30 | [apply](https://boards.greenhouse.io/robinhood/jobs/7460167?t=gh_src=&gh_jid=7460167) |
 |  | Scale AI | Security Engineer, Infrastructure | Seattle, WA | 2026-01-12 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/scaleai/jobs/4646888005) |
+|  | Braintrust | Solutions Engineer (West Region) | Seattle | 2026-01-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/8f7560d2-cfb1-4e3a-92d1-8e24b532d10c) |
+|  | Baseten | Software Engineer - Model Performance Systems | Seattle | 2026-01-07 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/75d7beac-0298-40fa-b206-2e0c0c08a64f) |
 |  | Scale AI | Security Engineer, Product Security | Seattle, WA | 2025-12-22 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/scaleai/jobs/4643029005) |
 |  | Anthropic | Software Engineer, Labs | Seattle, WA | 2025-12-08 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5017202008) |
 |  | Palantir | Software Engineer - Apollo Systems | Seattle, WA | 2025-11-10 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/e47d4410-2542-47d8-b558-b5295fc28821) |
@@ -717,13 +747,21 @@ _723 roles. 🎓 = looks entry-level / new-grad. Newest first within each group.
 |  | Collaborative Robotics | AI Research Engineer | Seattle | 2025-10-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/cobot/2a56c4c6-1bad-4715-a11c-119bdcda839c) |
 |  | Anthropic | Research Engineer, RL Engineering | Seattle, WA | 2025-10-15 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/4952051008) |
 |  | Anthropic |  Research Engineer / Research Scientist, Tokens | Seattle, WA | 2025-10-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/4951814008) |
+|  | Baseten | Cloud Platform Engineer | Seattle | 2025-10-09 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/916e9d62-492a-4562-971f-3e97e3868392) |
 |  | Okta | Solutions Engineer, Okta | Bellevue, Washington | 2025-07-24 | 2026-11-30 | [apply](https://www.okta.com/company/careers/opportunity/7103874?gh_jid=7103874) |
+|  | Baseten | Software Engineer - GPU Kernels | Seattle | 2025-07-17 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/ddb5bc98-6116-49a2-802e-1c05398663f1) |
 |  | Anthropic | Research Engineer, Production Model Post-Training | Seattle, WA | 2025-04-01 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/4613592008) |
 |  | Scale AI | ML Research Engineer, ML Systems | Seattle, WA | 2025-03-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/scaleai/jobs/4534631005) |
+|  | Baseten | Software Engineer - Infrastructure | Seattle | 2025-03-09 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/ae64d1d4-7b0a-4be4-8d77-7f5ce63849a7) |
 |  | Scale AI | Machine Learning Research Scientist, Post-Training | Seattle, WA | 2025-02-11 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/scaleai/jobs/4528009005) |
+|  | Braintrust | Design Engineer | Seattle | 2024-10-09 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/57487086-68ae-4c81-8c62-c6157c20e4ac) |
 |  | Palantir | Software Engineer - Environment Platform | Seattle, WA | 2024-09-05 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/cd2423c6-da68-430c-8be5-0ae7eea36497) |
+|  | Baseten | Software Engineer - Dedicated Inference | Seattle | 2024-07-09 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/fc6e5f2e-eb2d-4a6c-8a51-8422e8662bde) |
 |  | Zoox | Machine Learning Engineer, 3D Simulation | Seattle, WA | 2024-06-10 | 2026-11-30 | [apply](https://jobs.lever.co/zoox/2d73563c-8039-4d1b-844c-3953259ba6b1) |
 |  | Anthropic | Research Engineer, Knowledge Team | Seattle, WA | 2024-04-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/4017331008) |
 |  | Anthropic | Performance Engineer | Seattle, WA | 2024-04-22 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/4020350008) |
+|  | Braintrust | Software Engineer, Product | Seattle | 2024-03-29 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/7d0a5b62-a554-48f0-b2f7-8cbac0e98ae6) |
+|  | Braintrust | Software Engineer, Systems | Seattle | 2024-03-29 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/8b9cfa26-627f-442c-a358-783b0e4ef930) |
+|  | Baseten | Forward Deployed Engineer | Seattle | 2024-03-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/84c1801c-1a65-49fb-aaaa-beeafd530e7e) |
 |  | Anduril | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Seattle, Washington, United States | 2024-02-22 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007) |
 |  | Palantir | Software Engineer - Apollo Platform | Seattle, WA | 2022-08-10 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/afea07a8-2721-45e6-a9ca-6580f3f9783c) |

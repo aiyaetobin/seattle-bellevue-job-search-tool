@@ -1104,6 +1104,18 @@
    "title": "System Development Engineer II, ISAP SafeGuard",
    "url": "https://www.amazon.jobs/en/jobs/10610555/system-development-engineer-ii-isap-safeguard"
   },
+  "amazon.jobs/job/10610609": {
+   "company": "Amazon",
+   "ct": "amazon|full stack software engineer aws data center engineering",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "posted": 1795651200.0,
+   "source": "amazon:seattle-area",
+   "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+   "url": "https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering"
+  },
   "amazon.jobs/job/10610630": {
    "company": "Amazon",
    "ct": "amazon|data engineer central infraops analytics team",
@@ -2243,6 +2255,18 @@
    "source": "workday:Cisco",
    "title": "Software Engineer, Backend \u2013 Webex Signaling",
    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041"
+  },
+  "coreweave.com/careers/job": {
+   "company": "CoreWeave",
+   "ct": "coreweave|engineering program coordinator",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA",
+   "posted": 1795016700.0,
+   "source": "greenhouse:CoreWeave",
+   "title": "Engineering Program Coordinator",
+   "url": "https://coreweave.com/careers/job?4730432006&board=coreweave&gh_jid=4730432006"
   },
   "databricks.com/company/careers/open-positions/job": {
    "company": "Databricks",
@@ -3756,6 +3780,18 @@
    "title": "2027 Early Career Systems Engineer",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007"
   },
+  "greenhouse.io/job/5271745007": {
+   "company": "Verkada",
+   "ct": "verkada|channel solutions engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle, WA United States",
+   "posted": 1792615979.0,
+   "source": "greenhouse:Verkada",
+   "title": "Channel Solutions Engineer",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5271745007"
+  },
   "greenhouse.io/job/5311159008": {
    "company": "Anthropic",
    "ct": "anthropic|safeguards enforcement analyst cyber harm",
@@ -4032,6 +4068,18 @@
    "title": "Research Engineer, Finetuning",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008"
   },
+  "greenhouse.io/job/5985543004": {
+   "company": "Turing",
+   "ct": "turing|field engineer ai labs",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle, Washington, United States",
+   "posted": 1777589243.0,
+   "source": "greenhouse:Turing",
+   "title": "Field Engineer, AI Labs",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/5985543004"
+  },
   "greenhouse.io/job/6240727004": {
    "company": "Truveta",
    "ct": "truveta|software engineer data fulfillment",
@@ -4188,6 +4236,18 @@
    "title": "Predoctoral Young Investigator - Open Ecosystem",
    "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8054878"
   },
+  "greenhouse.io/job/8108575": {
+   "company": "Appian",
+   "ct": "appian|solution engineer third shift",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle, Washington",
+   "posted": 1786013506.0,
+   "source": "greenhouse:Appian",
+   "title": "Solution Engineer (Third Shift)",
+   "url": "https://job-boards.greenhouse.io/appian/jobs/8108575"
+  },
   "greenhouse.io/job/8138486": {
    "company": "DoorDash",
    "ct": "doordash|software engineer backend all teams",
@@ -4319,6 +4379,18 @@
    "source": "greenhouse:DoorDash",
    "title": "Software Engineer, Full Stack - Developer Insights",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8207877"
+  },
+  "greenhouse.io/job/8208908003": {
+   "company": "Weee!",
+   "ct": "weee|it specialist",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle, Washington, United States",
+   "posted": 1795197130.0,
+   "source": "greenhouse:Weee!",
+   "title": "IT Specialist",
+   "url": "https://job-boards.greenhouse.io/weee/jobs/8208908003"
   },
   "greenhouse.io/job/8212984": {
    "company": "DoorDash",
@@ -6480,6 +6552,18 @@
    "title": "Quality Assurance Engineer",
    "url": "https://jobright.ai/jobs/info/6acfa8a5fe7a9bd5a6b99305?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6acfa8affe7a9bd5a6b99309": {
+   "company": "Leidos",
+   "ct": "leidos|quality assurance engineer",
+   "entry": true,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Lynnwood, WA, United States",
+   "posted": 1795737600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Quality Assurance Engineer",
+   "url": "https://jobright.ai/jobs/info/6acfa8affe7a9bd5a6b99309?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6ad92836950ef68d5184eb4f": {
    "company": "Twitch",
    "ct": "twitch|software engineer i engagement growth",
@@ -7152,6 +7236,378 @@
    "title": "Applied Researcher",
    "url": "https://jobs.ashbyhq.com/aurora-operations-inc/eb7ed3f2-a8f5-416d-b880-4ed7c930f9c3/application?embed=true"
   },
+  "jobs.ashbyhq.com/baseten/08bededd-d362-453e-b014-384a2003cbf1": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer partner platform",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1792691664.939,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Partner Platform",
+   "url": "https://jobs.ashbyhq.com/baseten/08bededd-d362-453e-b014-384a2003cbf1"
+  },
+  "jobs.ashbyhq.com/baseten/14c4a663-0b1f-4c11-93ff-1359741ee456": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer inference platform",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1791243018.959,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Inference Platform",
+   "url": "https://jobs.ashbyhq.com/baseten/14c4a663-0b1f-4c11-93ff-1359741ee456"
+  },
+  "jobs.ashbyhq.com/baseten/1f7d7fda-5540-4205-890b-cdbf774f0814": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer gpu networking distributed systems",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1771878145.126,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - GPU Networking & Distributed Systems",
+   "url": "https://jobs.ashbyhq.com/baseten/1f7d7fda-5540-4205-890b-cdbf774f0814"
+  },
+  "jobs.ashbyhq.com/baseten/26af6cd9-6ef1-4d6b-b5f6-77a581e45dc4": {
+   "company": "Baseten",
+   "ct": "baseten|product platform backend engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1792691989.876,
+   "source": "ashby:Baseten",
+   "title": "Product Platform - Backend Engineer",
+   "url": "https://jobs.ashbyhq.com/baseten/26af6cd9-6ef1-4d6b-b5f6-77a581e45dc4"
+  },
+  "jobs.ashbyhq.com/baseten/34fd4416-49f3-4ef7-b9f8-5883f8d0710c": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer billing internal tooling",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1792691410.803,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Billing & Internal Tooling",
+   "url": "https://jobs.ashbyhq.com/baseten/34fd4416-49f3-4ef7-b9f8-5883f8d0710c"
+  },
+  "jobs.ashbyhq.com/baseten/3e925ab1-2089-4a79-989e-50479b546eda": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer observability",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1786394297.932,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Observability",
+   "url": "https://jobs.ashbyhq.com/baseten/3e925ab1-2089-4a79-989e-50479b546eda"
+  },
+  "jobs.ashbyhq.com/baseten/6e396eb7-acb3-436a-89ec-05e755c477f2": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer voice ai inference runtime",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1776988105.544,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Voice AI (Inference Runtime)",
+   "url": "https://jobs.ashbyhq.com/baseten/6e396eb7-acb3-436a-89ec-05e755c477f2"
+  },
+  "jobs.ashbyhq.com/baseten/7428d7cc-36d7-4d02-b19a-bd558fba6751": {
+   "company": "Baseten",
+   "ct": "baseten|product platform product engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1792628926.028,
+   "source": "ashby:Baseten",
+   "title": "Product Platform - Product Engineer",
+   "url": "https://jobs.ashbyhq.com/baseten/7428d7cc-36d7-4d02-b19a-bd558fba6751"
+  },
+  "jobs.ashbyhq.com/baseten/75d7beac-0298-40fa-b206-2e0c0c08a64f": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer model performance systems",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1767751215.259,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Model Performance Systems",
+   "url": "https://jobs.ashbyhq.com/baseten/75d7beac-0298-40fa-b206-2e0c0c08a64f"
+  },
+  "jobs.ashbyhq.com/baseten/78028a72-2431-4373-aaec-d6e2c9a1cc7d": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer testing frameworks",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1786485478.396,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Testing Frameworks",
+   "url": "https://jobs.ashbyhq.com/baseten/78028a72-2431-4373-aaec-d6e2c9a1cc7d"
+  },
+  "jobs.ashbyhq.com/baseten/7cb19a05-8e5b-44cf-b3e7-19949e2eff04": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer inference performance",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1791242708.828,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Inference Performance",
+   "url": "https://jobs.ashbyhq.com/baseten/7cb19a05-8e5b-44cf-b3e7-19949e2eff04"
+  },
+  "jobs.ashbyhq.com/baseten/84c1801c-1a65-49fb-aaaa-beeafd530e7e": {
+   "company": "Baseten",
+   "ct": "baseten|forward deployed engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1711659655.921,
+   "source": "ashby:Baseten",
+   "title": "Forward Deployed Engineer",
+   "url": "https://jobs.ashbyhq.com/baseten/84c1801c-1a65-49fb-aaaa-beeafd530e7e"
+  },
+  "jobs.ashbyhq.com/baseten/86331c05-a6b0-4a9f-991d-b46091b696b5": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer identity authorization",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1792690653.22,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Identity & Authorization",
+   "url": "https://jobs.ashbyhq.com/baseten/86331c05-a6b0-4a9f-991d-b46091b696b5"
+  },
+  "jobs.ashbyhq.com/baseten/916e9d62-492a-4562-971f-3e97e3868392": {
+   "company": "Baseten",
+   "ct": "baseten|cloud platform engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1760033102.284,
+   "source": "ashby:Baseten",
+   "title": "Cloud Platform Engineer",
+   "url": "https://jobs.ashbyhq.com/baseten/916e9d62-492a-4562-971f-3e97e3868392"
+  },
+  "jobs.ashbyhq.com/baseten/ae64d1d4-7b0a-4be4-8d77-7f5ce63849a7": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer infrastructure",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1741563599.239,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Infrastructure",
+   "url": "https://jobs.ashbyhq.com/baseten/ae64d1d4-7b0a-4be4-8d77-7f5ce63849a7"
+  },
+  "jobs.ashbyhq.com/baseten/b85e4b1d-6531-46b5-bc8a-238f3761a50e": {
+   "company": "Baseten",
+   "ct": "baseten|security engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1775082627.12,
+   "source": "ashby:Baseten",
+   "title": "Security Engineer",
+   "url": "https://jobs.ashbyhq.com/baseten/b85e4b1d-6531-46b5-bc8a-238f3761a50e"
+  },
+  "jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer cloud platform",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1794618810.286,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Cloud Platform",
+   "url": "https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0"
+  },
+  "jobs.ashbyhq.com/baseten/ddb5bc98-6116-49a2-802e-1c05398663f1": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer gpu kernels",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1752792406.595,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - GPU Kernels",
+   "url": "https://jobs.ashbyhq.com/baseten/ddb5bc98-6116-49a2-802e-1c05398663f1"
+  },
+  "jobs.ashbyhq.com/baseten/e71e97a8-6367-4050-b6a9-42ce62ec78f1": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer ai developer productivity",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1786486203.904,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - AI Developer Productivity",
+   "url": "https://jobs.ashbyhq.com/baseten/e71e97a8-6367-4050-b6a9-42ce62ec78f1"
+  },
+  "jobs.ashbyhq.com/baseten/fb886b59-fdc3-4315-a9b3-c49808bcd2ce": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer continuous delivery",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1786485086.319,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Continuous Delivery",
+   "url": "https://jobs.ashbyhq.com/baseten/fb886b59-fdc3-4315-a9b3-c49808bcd2ce"
+  },
+  "jobs.ashbyhq.com/baseten/fc6e5f2e-eb2d-4a6c-8a51-8422e8662bde": {
+   "company": "Baseten",
+   "ct": "baseten|software engineer dedicated inference",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1720545859.832,
+   "source": "ashby:Baseten",
+   "title": "Software Engineer - Dedicated Inference",
+   "url": "https://jobs.ashbyhq.com/baseten/fc6e5f2e-eb2d-4a6c-8a51-8422e8662bde"
+  },
+  "jobs.ashbyhq.com/braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
+   "company": "Braintrust",
+   "ct": "braintrust|platform support engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1788966987.297,
+   "source": "ashby:Braintrust",
+   "title": "Platform Support Engineer",
+   "url": "https://jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8"
+  },
+  "jobs.ashbyhq.com/braintrust/2a6c4ee9-063f-45d4-83ba-faf64b1f1a60": {
+   "company": "Braintrust",
+   "ct": "braintrust|software engineer sdk",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1791470936.022,
+   "source": "ashby:Braintrust",
+   "title": "Software Engineer, SDK",
+   "url": "https://jobs.ashbyhq.com/Braintrust/2a6c4ee9-063f-45d4-83ba-faf64b1f1a60"
+  },
+  "jobs.ashbyhq.com/braintrust/525eda64-5ca0-46c5-bac2-ef8056d3f10c": {
+   "company": "Braintrust",
+   "ct": "braintrust|software engineer billing",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1791913980.793,
+   "source": "ashby:Braintrust",
+   "title": "Software Engineer, Billing",
+   "url": "https://jobs.ashbyhq.com/Braintrust/525eda64-5ca0-46c5-bac2-ef8056d3f10c"
+  },
+  "jobs.ashbyhq.com/braintrust/57487086-68ae-4c81-8c62-c6157c20e4ac": {
+   "company": "Braintrust",
+   "ct": "braintrust|design engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1728507356.052,
+   "source": "ashby:Braintrust",
+   "title": "Design Engineer",
+   "url": "https://jobs.ashbyhq.com/Braintrust/57487086-68ae-4c81-8c62-c6157c20e4ac"
+  },
+  "jobs.ashbyhq.com/braintrust/7d0a5b62-a554-48f0-b2f7-8cbac0e98ae6": {
+   "company": "Braintrust",
+   "ct": "braintrust|software engineer product",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1711735195.951,
+   "source": "ashby:Braintrust",
+   "title": "Software Engineer, Product",
+   "url": "https://jobs.ashbyhq.com/Braintrust/7d0a5b62-a554-48f0-b2f7-8cbac0e98ae6"
+  },
+  "jobs.ashbyhq.com/braintrust/8b9cfa26-627f-442c-a358-783b0e4ef930": {
+   "company": "Braintrust",
+   "ct": "braintrust|software engineer systems",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1711735185.031,
+   "source": "ashby:Braintrust",
+   "title": "Software Engineer, Systems",
+   "url": "https://jobs.ashbyhq.com/Braintrust/8b9cfa26-627f-442c-a358-783b0e4ef930"
+  },
+  "jobs.ashbyhq.com/braintrust/8f7560d2-cfb1-4e3a-92d1-8e24b532d10c": {
+   "company": "Braintrust",
+   "ct": "braintrust|solutions engineer west region",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1768192947.798,
+   "source": "ashby:Braintrust",
+   "title": "Solutions Engineer (West Region)",
+   "url": "https://jobs.ashbyhq.com/Braintrust/8f7560d2-cfb1-4e3a-92d1-8e24b532d10c"
+  },
+  "jobs.ashbyhq.com/braintrust/b4ea5780-8b8c-4969-a824-416a70de23c2": {
+   "company": "Braintrust",
+   "ct": "braintrust|software engineer developer experience",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1780559446.115,
+   "source": "ashby:Braintrust",
+   "title": "Software Engineer, Developer Experience",
+   "url": "https://jobs.ashbyhq.com/Braintrust/b4ea5780-8b8c-4969-a824-416a70de23c2"
+  },
+  "jobs.ashbyhq.com/braintrust/e32cd249-c23d-4064-8f06-949f91a73a98": {
+   "company": "Braintrust",
+   "ct": "braintrust|detection and response engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1792881891.966,
+   "source": "ashby:Braintrust",
+   "title": "Detection and Response Engineer",
+   "url": "https://jobs.ashbyhq.com/Braintrust/e32cd249-c23d-4064-8f06-949f91a73a98"
+  },
+  "jobs.ashbyhq.com/braintrust/fe7f5626-265f-4f95-a190-4a774d4b275e": {
+   "company": "Braintrust",
+   "ct": "braintrust|grc engineer",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle",
+   "posted": 1795541281.884,
+   "source": "ashby:Braintrust",
+   "title": "GRC Engineer",
+   "url": "https://jobs.ashbyhq.com/Braintrust/fe7f5626-265f-4f95-a190-4a774d4b275e"
+  },
   "jobs.ashbyhq.com/cobot/2a56c4c6-1bad-4715-a11c-119bdcda839c": {
    "company": "Collaborative Robotics",
    "ct": "collaborative robotics|ai research engineer",
@@ -7247,6 +7703,18 @@
    "source": "ashby:Crusoe",
    "title": "People Research Scientist",
    "url": "https://jobs.ashbyhq.com/Crusoe/2601c3ec-318b-42f8-ab43-793bb7c4d2ba"
+  },
+  "jobs.ashbyhq.com/langchain/60d3bd4f-e80f-45fb-9801-725d8b681d54": {
+   "company": "LangChain",
+   "ct": "langchain|deployed engineer seattle",
+   "entry": false,
+   "first_seen": 1796007647,
+   "last_seen": 1796007647,
+   "loc": "Seattle, WA",
+   "posted": 1780613121.88,
+   "source": "ashby:LangChain",
+   "title": "Deployed Engineer (Seattle)",
+   "url": "https://jobs.ashbyhq.com/langchain/60d3bd4f-e80f-45fb-9801-725d8b681d54"
   },
   "jobs.ashbyhq.com/nooks/6cdc7c9c-d782-415c-91c5-12bdcc31a7b0": {
    "company": "Nooks",
@@ -10481,7 +10949,27 @@
   "neogov:King County",
   "neogov:City of Seattle",
   "neogov:City of Bellevue",
-  "neogov:Snohomish County"
+  "neogov:Snohomish County",
+  "greenhouse:CoreWeave",
+  "greenhouse:Verkada",
+  "greenhouse:Turing",
+  "greenhouse:Appian",
+  "greenhouse:Weee!",
+  "greenhouse:Riot Games",
+  "greenhouse:Zscaler",
+  "greenhouse:SoFi",
+  "greenhouse:Carta",
+  "greenhouse:Rubrik",
+  "greenhouse:Motive",
+  "greenhouse:Carvana",
+  "greenhouse:SeekOut",
+  "greenhouse:Flexe",
+  "greenhouse:New Relic",
+  "lever:Outreach",
+  "ashby:Baseten",
+  "ashby:Braintrust",
+  "ashby:LangChain",
+  "ashby:Reflection AI"
  ],
  "sources": {
   "amazon:seattle-area": {
@@ -10498,6 +10986,16 @@
    "alerted": false,
    "fail": 0,
    "sig": "7cea35cc6e7d"
+  },
+  "ashby:Baseten": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "d2fff76a6f83"
+  },
+  "ashby:Braintrust": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "531f21776049"
   },
   "ashby:Cohere": {
    "alerted": false,
@@ -10519,6 +11017,11 @@
    "fail": 0,
    "sig": "796261fbcb92"
   },
+  "ashby:LangChain": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "4338b17c7190"
+  },
   "ashby:OpenAI": {
    "alerted": false,
    "fail": 0,
@@ -10538,6 +11041,11 @@
    "alerted": false,
    "fail": 0,
    "sig": "996185382f39"
+  },
+  "ashby:Reflection AI": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "4f5524330d55"
   },
   "ashby:Shield AI": {
    "alerted": false,
@@ -10589,6 +11097,11 @@
    "fail": 0,
    "sig": "b03885dd9ddd"
   },
+  "greenhouse:Appian": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "53ae033215d2"
+  },
   "greenhouse:Axon": {
    "alerted": false,
    "fail": 0,
@@ -10598,6 +11111,21 @@
    "alerted": false,
    "fail": 0,
    "sig": "921f1db272f8"
+  },
+  "greenhouse:Carta": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "3d0bc287633e"
+  },
+  "greenhouse:Carvana": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "f64e0b27f229"
+  },
+  "greenhouse:CoreWeave": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "cec2e7527512"
   },
   "greenhouse:Databricks": {
    "alerted": false,
@@ -10623,6 +11151,11 @@
    "fail": 0,
    "sig": "60ba0c4c4e92"
   },
+  "greenhouse:Flexe": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "9af563f0cd15"
+  },
   "greenhouse:Flexport": {
    "alerted": false,
    "fail": 0,
@@ -10642,6 +11175,16 @@
    "alerted": false,
    "fail": 0,
    "sig": "13c1ac7f6090"
+  },
+  "greenhouse:Motive": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "663092463c4c"
+  },
+  "greenhouse:New Relic": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "b4c626b499bc"
   },
   "greenhouse:OfferUp": {
    "alerted": false,
@@ -10663,10 +11206,20 @@
    "fail": 0,
    "sig": "f0f073ff93fc"
   },
+  "greenhouse:Riot Games": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "81bdcc447483"
+  },
   "greenhouse:Robinhood": {
    "alerted": false,
    "fail": 0,
    "sig": "2a85ae0f7552"
+  },
+  "greenhouse:Rubrik": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "af9d92deea26"
   },
   "greenhouse:Samsara": {
    "alerted": false,
@@ -10683,10 +11236,20 @@
    "fail": 0,
    "sig": "8a1787126097"
   },
+  "greenhouse:SeekOut": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "0727c34d16ab"
+  },
   "greenhouse:Smartsheet": {
    "alerted": false,
    "fail": 0,
    "sig": "a34b3737d13f"
+  },
+  "greenhouse:SoFi": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "8082e377010a"
   },
   "greenhouse:SpaceX": {
    "alerted": false,
@@ -10723,6 +11286,11 @@
    "fail": 0,
    "sig": "93e215e07859"
   },
+  "greenhouse:Turing": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "8342c6f609bc"
+  },
   "greenhouse:Twitch": {
    "alerted": false,
    "fail": 0,
@@ -10733,10 +11301,25 @@
    "fail": 0,
    "sig": "11700b8f667a"
   },
+  "greenhouse:Verkada": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "bfd3e8ef0444"
+  },
   "greenhouse:Waymo": {
    "alerted": false,
    "fail": 0,
    "sig": "5c085db94f18"
+  },
+  "greenhouse:Weee!": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "6e99c47a93cb"
+  },
+  "greenhouse:Zscaler": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "21107e8f22c4"
   },
   "lever:Artera": {
    "alerted": false,
@@ -10747,6 +11330,11 @@
    "alerted": false,
    "fail": 0,
    "sig": "f42ecda19cca"
+  },
+  "lever:Outreach": {
+   "alerted": false,
+   "fail": 0,
+   "sig": "a435623631a0"
   },
   "lever:Palantir": {
    "alerted": false,
@@ -10779,27 +11367,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "7a58e2879f34"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "bb42cabd2a45"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "564b9e48fc60"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "573cdd540e33"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "7bbebe640d51"
   },
   "oracle:Oracle": {
