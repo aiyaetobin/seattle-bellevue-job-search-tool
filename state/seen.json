@@ -13757,7 +13757,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1796071813,
+   "last_seen": 1796158820.5175905,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -13829,7 +13829,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1796072110,
+   "last_seen": 1796158820.5175905,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -27997,7 +27997,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -28037,7 +28037,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
@@ -28296,7 +28296,7 @@
   },
   "greenhouse:SpaceX": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "31c3b68e7a12"
   },
   "greenhouse:Stackline": {
