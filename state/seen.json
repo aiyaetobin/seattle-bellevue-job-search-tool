@@ -10706,6 +10706,19 @@
    "title": "Wireless Software Engineer (Starlink)",
    "url": "https://jobright.ai/jobs/info/6b0e125939539c788e6de987?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b0e551700902d857e8afe0b": {
+   "company": "Leidos",
+   "ct": "leidos|quality assurance engineer",
+   "entry": true,
+   "first_seen": 1796107216,
+   "last_seen": 1796107216,
+   "loc": "Lynnwood, WA, United States",
+   "new": true,
+   "posted": 1795996800.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Quality Assurance Engineer",
+   "url": "https://jobright.ai/jobs/info/6b0e551700902d857e8afe0b?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
    "ct": "apple|research scientist engineer multimodal agents",
@@ -18761,7 +18774,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
@@ -19165,7 +19178,7 @@
   },
   "greenhouse:xAI": {
    "alerted": true,
-   "fail": 66,
+   "fail": 67,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
@@ -19269,27 +19282,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
