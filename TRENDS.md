@@ -1,19 +1,19 @@
 # Job-type trends
 
-_Updated 2026-12-01 02:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-01 02:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 76 roles (previous 7 days: 77)
+## Last 7 days: 76 roles (previous 7 days: 78)
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 29 | 38% | 39 | -10 |
 | 2 | Infra / cloud / DevOps / SRE | 14 | 18% | 8 | +6 |
 | 3 | ML / AI / applied science | 8 | 11% | 12 | -4 |
-| 4 | Security | 7 | 9% | 2 | +5 |
-| 5 | Embedded / firmware / hardware | 6 | 8% | 1 | +5 |
+| 4 | Security | 7 | 9% | 3 | +4 |
+| 5 | Embedded / firmware / hardware | 6 | 8% | 2 | +4 |
 | 6 | Frontend / mobile / XR | 6 | 8% | 0 | +6 |
 | 7 | Data engineering / analytics | 4 | 5% | 5 | -1 |
-| 8 | QA / test automation | 1 | 1% | 4 | -3 |
+| 8 | QA / test automation | 1 | 1% | 3 | -2 |
 | 9 | Solutions / support / sales eng | 1 | 1% | 3 | -2 |
 | - | Other | 0 | 0% | 3 | -3 |
 
@@ -23,15 +23,15 @@ _Updated 2026-12-01 02:25 UTC. Unique full-time roles (internships excluded) tha
 |---|---|---|---|---|
 | Data engineering / analytics | 4 | 5 | 4 | 3 |
 | ML / AI / applied science | 8 | 12 | 9 | 9 |
-| Security | 7 | 2 | 3 | 10 |
-| QA / test automation | 1 | 4 | 1 | 1 |
-| Embedded / firmware / hardware | 6 | 1 | 1 | 3 |
-| Infra / cloud / DevOps / SRE | 14 | 8 | 12 | 8 |
+| Security | 7 | 3 | 3 | 10 |
+| QA / test automation | 1 | 3 | 2 | 1 |
+| Embedded / firmware / hardware | 6 | 2 | 1 | 3 |
+| Infra / cloud / DevOps / SRE | 14 | 8 | 11 | 8 |
 | Frontend / mobile / XR | 6 | 0 | 1 | 1 |
 | Solutions / support / sales eng | 1 | 3 | 0 | 0 |
-| General SWE / SDE | 29 | 39 | 26 | 20 |
+| General SWE / SDE | 29 | 39 | 27 | 20 |
 | Other | 0 | 3 | 2 | 3 |
-| **Total** | 76 | 77 | 59 | 58 |
+| **Total** | 76 | 78 | 60 | 58 |
 
 ## Most active companies, last 7 days
 
