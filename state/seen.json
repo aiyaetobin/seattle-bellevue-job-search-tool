@@ -5261,7 +5261,7 @@
    "ct": "boeing subsidiaries|experienced product security event detection engineer",
    "entry": false,
    "first_seen": 1796077813,
-   "last_seen": 1796077813,
+   "last_seen": 1796164215.6236472,
    "loc": "2 Locations incl. Seattle-area WA",
    "new": true,
    "posted": 1796077816.7154386,
@@ -14020,7 +14020,7 @@
    "ct": "spacex|infrastructure engineer starlink",
    "entry": false,
    "first_seen": 1796077813,
-   "last_seen": 1796077813,
+   "last_seen": 1796164215.6236472,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796077744.0,
@@ -28109,7 +28109,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
