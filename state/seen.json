@@ -19003,7 +19003,7 @@
   },
   "greenhouse:SpaceX": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "c77cccd49d35"
   },
   "greenhouse:Stackline": {
@@ -19113,7 +19113,7 @@
   },
   "greenhouse:xAI": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
