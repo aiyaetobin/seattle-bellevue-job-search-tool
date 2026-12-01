@@ -10654,6 +10654,19 @@
    "title": "Infrastructure Engineer (Starlink)",
    "url": "https://jobright.ai/jobs/info/6b0dfaedc5b0bc48262406f4?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b0e125939539c788e6de987": {
+   "company": "SpaceX",
+   "ct": "spacex|wireless software engineer starlink",
+   "entry": true,
+   "first_seen": 1796089213,
+   "last_seen": 1796089213,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1795996800.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Wireless Software Engineer (Starlink)",
+   "url": "https://jobright.ai/jobs/info/6b0e125939539c788e6de987?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
    "ct": "apple|research scientist engineer multimodal agents",
@@ -19003,7 +19016,7 @@
   },
   "greenhouse:SpaceX": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "c77cccd49d35"
   },
   "greenhouse:Stackline": {
@@ -19113,7 +19126,7 @@
   },
   "greenhouse:xAI": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
