@@ -26586,6 +26586,20 @@
    "title": "Service Engineer Intern",
    "url": "https://zapply.jobs/l/d/oracle-fortive-11064?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/oracle-fortive-11064?s=gh-new-grad-jobs-2027": {
+   "company": "Fortive",
+   "ct": "fortive|service engineer intern",
+   "entry": false,
+   "first_seen": 1796122211,
+   "intern": true,
+   "last_seen": 1796122211,
+   "loc": "Everett, WA, United States",
+   "new": true,
+   "posted": 1796086212.397671,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Service Engineer Intern",
+   "url": "https://zapply.jobs/l/d/oracle-fortive-11064?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/oracle-jpmorgan-chase-210800132?s=gh-new-grad-jobs-2027": {
    "company": "JPMorgan Chase",
    "ct": "jpmorgan chase|software engineer i",
@@ -27297,7 +27311,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
