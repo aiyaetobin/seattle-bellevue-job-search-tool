@@ -2887,6 +2887,20 @@
    "title": "Software Development Engineer Apprentice - Military Veterans",
    "url": "https://www.amazon.jobs/en/jobs/3188438/software-development-engineer-apprentice-military-veterans"
   },
+  "apply.careers.microsoft.com/careers/job/1970393556914839": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineering commercial engineering ai ceai",
+   "entry": true,
+   "first_seen": 1796163313,
+   "intern": false,
+   "last_seen": 1796163313,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Software Engineering - Commercial Engineering & AI (CEAI)",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839"
+  },
   "apply.careers.microsoft.com/careers/job/1970393556922922": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer fullstack product web services intern opportunities for university students",
@@ -28081,7 +28095,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
