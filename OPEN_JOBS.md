@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1189 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1188 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
