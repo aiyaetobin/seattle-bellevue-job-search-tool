@@ -19112,8 +19112,8 @@
    "sig": "744a303f2f81"
   },
   "greenhouse:xAI": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
@@ -19217,27 +19217,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
