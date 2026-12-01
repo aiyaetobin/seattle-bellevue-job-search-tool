@@ -18308,6 +18308,19 @@
    "source": "workday:Zillow",
    "title": "AV Engineer",
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
+  },
+  "zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1": {
+   "company": "Zoom",
+   "ct": "zoom|ai engineer",
+   "entry": true,
+   "first_seen": 1796085310,
+   "last_seen": 1796085310,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1793232000,
+   "source": "simplify:newgrad",
+   "title": "AI Engineer",
+   "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
  "seeded": [
@@ -18683,7 +18696,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
