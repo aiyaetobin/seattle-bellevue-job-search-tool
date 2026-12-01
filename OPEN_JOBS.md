@@ -827,6 +827,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042195?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042196?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
+| 🏫 | Fortive | Service Engineer Intern | Everett, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/oracle-fortive-11064?s=gh-new-grad-jobs-2027) |
 | 🏫 | Fortive | Service Engineer Intern | Everett, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/oracle-fortive-11064?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
@@ -950,7 +951,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Zillow | Applied Scientist (Economics) Intern | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4482024753/) |
 | 🏫 | TRC Companies | GIS Intern | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us) |
 | 🏫 | TikTok | Software Engineer Project Intern (Global E-Commerce Search Infrastructure) - 2026 Start | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4448713024/) |
-| 🏫 | TikTok | Platform Campaign Project Intern | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7706422460086159669) |
 | 🏫 | Meta | Research Intern - Neural Network Training and Hardware-Software Co-Design | Redmond, WA | 2026-11-10 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1560905132724186) |
 | 🏫 | Itron | Intern - Data Analytics and Automation, Finance | WA | 2026-11-10 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | GE Vernova | GE Vernova - Energy Optimization Software Engineer Intern - Summer 2027 | Bellevue, WA | 2026-11-10 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4489422447/) |
