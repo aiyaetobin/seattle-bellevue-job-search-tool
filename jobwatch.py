@@ -54,7 +54,7 @@ SENIOR_RE_DEFAULT = (
 )
 TITLE_RE_DEFAULT = (
     r"software|developer|programmer|\bsde\b|\bswe\b|\bsdet\b|engineer|scientist|"
-    r"\bdata\b.*\b(analyst|engineer|scientist)\b|analytics engineer|machine learning|\bml\b|\bai\b|"
+    r"\bdata\b.*\b(analyst|engineer|scientist|science|analytics)\b|analytics engineer|machine learning|\bml\b|\bai\b|"
     r"\bqa\b|quality assurance|test automation|devops|\bsre\b|full[\s-]?stack|front[\s-]?end|back[\s-]?end|"
     r"\bios\b|android|\bweb\b|\bit\b|information technology|cyber|systems analyst|business intelligence|"
     r"technical staff"
@@ -71,10 +71,12 @@ NONCS_RE_DEFAULT = (
     r"integration (&|and) test|systems safety|solution strategist|product developer|propulsion|"
     r"avionics|payload|cable|fiber amplifier|optics|electronic design|loads|lasers?|splunk)\b"
 )
+# Internship-type titles: labelled 🏫 and kept (exclude_internships = false) or dropped (true).
 INTERN_RE_DEFAULT = (
-    r"\bintern(s|ship|ships)?\b|\bco-?op\b|\bpost-?doc(toral)?\b|\bstudent (worker|researcher)\b|"
+    r"\bintern(s|ship|ships)?\b|\bco-?op\b|\bstudent (worker|researcher|engineer|developer)\b|"
     r"\bwork[\s-]study\b|\bsummer (associate|analyst)\b|\bapprentice(ship)?\b"
 )
+POSTDOC_RE = re.compile(r"\bpost-?doc(toral)?\b", re.I)  # always dropped (needs a PhD)
 
 
 US_OTHER_CODES = set(
@@ -87,7 +89,8 @@ US_OTHER_NAMES = [n.lower() for n in (
     "Vermont Virginia Wisconsin Wyoming").split()] + ["new york", "new jersey", "new mexico", "new hampshire",
     "north carolina", "south carolina", "north dakota", "south dakota", "rhode island", "west virginia"]
 FOREIGN_TOKENS = ("canada", "quebec", "ontario", "british columbia", "united kingdom", "england", "india",
-                  "ireland", "israel", "germany", "australia", "scotland")
+                  "ireland", "israel", "germany", "australia", "scotland", "wales", "upon tyne")
+FOREIGN_CODES = {"UK", "GB"}
 CURATED_TYPES = {"simplify", "markdown", "jsonfeed"}  # hand-curated new-grad lists: no title filters, all entry-level
 
 
@@ -242,10 +245,14 @@ def strip_html(s: str) -> str:
 def parse_simplify(data, src):
     out = []
     cats = set(src.get("categories") or [])
+    skip_terms = {t.lower() for t in src.get("skip_terms") or []}
     for x in data:
         if not x.get("active") or not x.get("is_visible", True):
             continue
         if cats and x.get("category") and x.get("category") not in cats:
+            continue
+        terms = {str(t).lower() for t in x.get("terms") or []}
+        if skip_terms and terms and terms <= skip_terms:  # only for terms that are already over
             continue
         out.append(Job(src["name"], x.get("company_name", "?"), x.get("title", "?"),
                        list(x.get("locations") or []), x.get("url", ""),
@@ -873,8 +880,9 @@ class Filters:
         self.noncs_re = re.compile(f.get("exclude_noncs_regex", NONCS_RE_DEFAULT), re.I)
         self.entry_re = re.compile(f.get("entry_regex", ENTRY_RE_DEFAULT), re.I)
         self.strong_re = re.compile(ENTRY_STRONG_RE, re.I)
-        self.intern_re = re.compile(f.get("intern_regex", INTERN_RE_DEFAULT), re.I) \
-            if f.get("exclude_internships", True) else None
+        self.intern_re = re.compile(f.get("intern_regex", INTERN_RE_DEFAULT), re.I)
+        self.drop_interns = f.get("exclude_internships", True)
+        self.drop_phd_interns = f.get("exclude_phd_internships", True)
         self.extra_exclude = [re.compile(x, re.I) for x in f.get("exclude_extra", [])]
         self._src_re = {}
 
@@ -890,7 +898,7 @@ class Filters:
             if has_wa:
                 return True
             codes = {c for c in re.findall(r"\b([A-Z]{2})\b", text)} - {"US", "WA"}
-            if codes & US_OTHER_CODES or is_dc or any(w in l for w in FOREIGN_TOKENS) \
+            if codes & (US_OTHER_CODES | FOREIGN_CODES) or is_dc or any(w in l for w in FOREIGN_TOKENS) \
                     or any(re.search(r"\b" + n + r"\b", l) for n in US_OTHER_NAMES):
                 return False
             return True
@@ -922,7 +930,14 @@ class Filters:
     def passes(self, job: Job, src: dict) -> bool:
         if not self.matching_locations(job):
             return False
-        if self.intern_re and self.intern_re.search(job.title):
+        if POSTDOC_RE.search(job.title):
+            return False
+        if self.is_intern(job, src):
+            if self.drop_interns or src.get("exclude_internships"):
+                return False
+            if self.drop_phd_interns and re.search(r"\bph\.?d\b|doctoral", job.title, re.I):
+                return False
+        elif src.get("internships_only"):
             return False
         if any(r.search(job.title) for r in self.extra_exclude):
             return False
@@ -943,6 +958,10 @@ class Filters:
             if src.get("entry_only") and not self.is_entry(job):
                 return False
         return True
+
+    def is_intern(self, job: Job, src: dict | None = None) -> bool:
+        """Internship sources (internships = true) mark everything as one; elsewhere decide from the title."""
+        return bool((src or {}).get("internships")) or bool(self.intern_re.search(job.title))
 
     def is_entry(self, job: Job) -> bool:
         return True if job.entry else bool(self.entry_re.search(job.title))
@@ -1051,7 +1070,8 @@ def process(cfg, state, results, filters, notifier, now, srcs_by_name):
             if not j.url:
                 continue
             k1, k2 = j.k_url(), j.k_ct()
-            entry = filters.is_entry(j)
+            intern = filters.is_intern(j, src)
+            entry = filters.is_entry(j) and not intern
             loc = filters.display_loc(j)
             known = jobs.get(k1)
             if known:
@@ -1063,7 +1083,7 @@ def process(cfg, state, results, filters, notifier, now, srcs_by_name):
             too_old = j.posted is not None and now - j.posted > max_age
             rec = {"company": j.company, "title": j.title, "loc": loc, "url": j.url,
                    "source": name, "ct": k2, "entry": entry, "first_seen": int(now),
-                   "last_seen": int(now), "posted": j.posted, "new": not first_time}
+                   "last_seen": int(now), "posted": j.posted, "new": not first_time, "intern": intern}
             jobs[k1] = rec
             ct_index.setdefault(k2, name)
             open_rows.append(rec)
@@ -1088,12 +1108,17 @@ def send_notifications(cfg, notifier, pending, seeded_counts, fail_alerts, now=N
     cap = cfg.get("notify", {}).get("max_per_run", 15)
     other_prio = cfg.get("notify", {}).get("non_entry_priority", 3)
     pending.sort(key=lambda r: (not r["entry"], -(r.get("posted") or r["first_seen"])))
+    intern_prio = cfg.get("notify", {}).get("intern_priority", 4)
     for r in pending[:cap]:
-        star = "🎓 " if r["entry"] else ""
+        if r.get("intern"):
+            star, prio, tag = "🏫 Intern · ", intern_prio, "school"
+        elif r["entry"]:
+            star, prio, tag = "🎓 ", 4, "mortar_board"
+        else:
+            star, prio, tag = "", other_prio, "briefcase"
         extra = "  ·  ".join(x for x in (r["loc"], age_text(r.get("posted"), now),
                                           "via " + r["source"].split(":")[0]) if x)
-        notifier.send(f"{star}{r['company']}: {r['title']}", extra, r["url"],
-                      priority=4 if r["entry"] else other_prio, tags=["mortar_board" if r["entry"] else "briefcase"])
+        notifier.send(f"{star}{r['company']}: {r['title']}", extra, r["url"], priority=prio, tags=[tag])
     if len(pending) > cap:
         notifier.send(f"+{len(pending) - cap} more new jobs", "See OPEN_JOBS.md in your repo for the full list.",
                       priority=3, tags=["inbox_tray"])
@@ -1113,15 +1138,28 @@ def write_open_jobs(path: Path, rows):
         if r["url"] not in seen:
             seen.add(r["url"]); uniq.append(r)
     uniq.sort(key=lambda r: (not r["entry"], -(r.get("posted") or r["first_seen"])))
+    full = [r for r in uniq if not r.get("intern")]
+    interns = [r for r in uniq if r.get("intern")]
     esc = lambda s: str(s).replace("|", "\\|")
+    head = ["| | Company | Title | Location | Posted | First seen (UTC) | Link |", "|---|---|---|---|---|---|---|"]
+
+    def table(rows, mark):
+        out = []
+        for r in rows[:800]:
+            ts = time.strftime("%Y-%m-%d", time.gmtime(r["first_seen"]))
+            posted = time.strftime("%Y-%m-%d", time.gmtime(r["posted"])) if r.get("posted") else ""
+            out.append(f"| {mark(r)} | {esc(r['company'])} | {esc(r['title'])} | "
+                       f"{esc(r['loc'])} | {posted} | {ts} | [apply]({r['url']}) |")
+        return out
+
     lines = ["# Open matching jobs", "",
-             f"_{len(uniq)} roles. 🎓 = looks entry-level / new-grad. Newest first within each group._", "",
-             "| | Company | Title | Location | Posted | First seen (UTC) | Link |", "|---|---|---|---|---|---|---|"]
-    for r in uniq[:800]:
-        ts = time.strftime("%Y-%m-%d", time.gmtime(r["first_seen"]))
-        posted = time.strftime("%Y-%m-%d", time.gmtime(r["posted"])) if r.get("posted") else ""
-        lines.append(f"| {'🎓' if r['entry'] else ''} | {esc(r['company'])} | {esc(r['title'])} | "
-                     f"{esc(r['loc'])} | {posted} | {ts} | [apply]({r['url']}) |")
+             f"_{len(full)} full-time roles and {len(interns)} internships. 🎓 = looks entry-level / new-grad. "
+             "Newest first within each group._", "", "## Full-time", ""]
+    lines += head + table(full, lambda r: "🎓" if r["entry"] else "")
+    lines += ["", "## Internships", "",
+              "_Most want students returning to school; check each posting's eligibility (graduation date, "
+              "enrollment) before applying._", ""]
+    lines += head + table(interns, lambda r: "🏫")
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -1153,20 +1191,22 @@ def classify_job(title: str) -> str:
 def week_counts(jobs, start, end, intern_re=None):
     """Unique roles (by company+title) that appeared in [start, end): a real posting date in the window,
     or, for sources without dates, first seen in the window as a genuinely new (non-seeded) job."""
-    uniq = {}
+    uniq, interns = {}, set()
     for r in jobs.values():
         when = r.get("posted") or (r["first_seen"] if r.get("new") else None)
         if not when or not start <= when < end:
             continue
-        if intern_re and intern_re.search(r["title"]):
+        key = r.get("ct") or make_ct(r["company"], r["title"])
+        if r.get("intern") or (intern_re and intern_re.search(r["title"])):
+            interns.add(key)
             continue
-        uniq.setdefault(r.get("ct") or make_ct(r["company"], r["title"]), r)
+        uniq.setdefault(key, r)
     types, companies = {}, {}
     for r in uniq.values():
         t = classify_job(r["title"])
         types[t] = types.get(t, 0) + 1
         companies[r["company"]] = companies.get(r["company"], 0) + 1
-    return types, companies, len(uniq)
+    return types, companies, len(uniq), len(interns)
 
 
 def _rank(d):
@@ -1177,12 +1217,13 @@ def build_trends(jobs, now, intern_re=None, weeks=4):
     """Markdown report: this week's job-type ranking vs last week, a few weeks of history, top companies."""
     wk = 7 * 86400
     hist = [week_counts(jobs, now - (i + 1) * wk, now - i * wk, intern_re) for i in range(weeks)]
-    (cur, comp, total), (prev, _, ptotal) = hist[0], hist[1]
+    (cur, comp, total, icur), (prev, _, ptotal, iprev) = hist[0], hist[1]
     lines = ["# Job-type trends", "",
              f"_Updated {time.strftime('%Y-%m-%d %H:%M', time.gmtime(now))} UTC. Unique full-time roles "
              "(internships excluded) that were posted, or first appeared, in each 7-day window. Roles from "
              "sources without posting dates only count once jobwatch has seen them appear as new._", "",
              f"## Last 7 days: {total} roles (previous 7 days: {ptotal})", "",
+             f"Plus **{icur} internships** (previous 7 days: {iprev}), listed separately in OPEN_JOBS.md.", "",
              "| # | Job type | Roles | Share | Prev. week | Change |", "|---|---|---|---|---|---|"]
     for i, (t, n) in enumerate(_rank(cur), 1):
         p = prev.get(t, 0)
@@ -1198,10 +1239,11 @@ def build_trends(jobs, now, intern_re=None, weeks=4):
         row = [h[0].get(t, 0) for h in hist]
         if any(row):
             lines.append(f"| {t} | " + " | ".join(map(str, row)) + " |")
-    lines.append("| **Total** | " + " | ".join(str(h[2]) for h in hist) + " |")
+    lines.append("| **Total full-time** | " + " | ".join(str(h[2]) for h in hist) + " |")
+    lines.append("| Internships | " + " | ".join(str(h[3]) for h in hist) + " |")
     lines += ["", "## Most active companies, last 7 days", ""]
     lines += [f"- {c}: {n}" for c, n in _rank(comp)[:10]] or ["- (none yet)"]
-    return "\n".join(lines) + "\n", cur, prev, total
+    return "\n".join(lines) + "\n", cur, prev, total, icur
 
 
 def weekly_summary_due(cfg, state, now):
@@ -1221,13 +1263,14 @@ def weekly_summary_due(cfg, state, now):
     return True
 
 
-def send_weekly_summary(notifier, cur, prev, total):
+def send_weekly_summary(notifier, cur, prev, total, interns=0):
     top = _rank(cur)[:5]
     if not top:
         msg = "No new matching roles in the last 7 days."
     else:
         msg = "\n".join(f"{i}. {t}: {n} ({n - prev.get(t, 0):+d})" for i, (t, n) in enumerate(top, 1))
-    notifier.send(f"jobwatch weekly: {total} new roles", msg + "\nFull breakdown in TRENDS.md.",
+    notifier.send(f"jobwatch weekly: {total} new roles + {interns} internships",
+                  msg + "\nFull breakdown in TRENDS.md.",
                   priority=2, tags=["bar_chart"])
 
 
@@ -1249,9 +1292,9 @@ def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=N
     results = fetcher(sources)
     pending, open_rows, seeded, fails = process(cfg, state, results, filters, notifier, now, by_name)
     send_notifications(cfg, notifier, pending, seeded, fails, now)
-    report, cur, prev, total = build_trends(state["jobs"], now, filters.intern_re)
+    report, cur, prev, total, interns = build_trends(state["jobs"], now, filters.intern_re)
     if weekly_summary_due(cfg, state, now):
-        send_weekly_summary(notifier, cur, prev, total)
+        send_weekly_summary(notifier, cur, prev, total, interns)
     if not dry_run:
         save_state(state_path, state)
         write_open_jobs(open_path, open_rows)
@@ -1277,9 +1320,10 @@ def cmd_check(cfg, only=None):
             print(f"FAIL  {name}: {err}")
             continue
         m = [j for j in jobs if filters.passes(j, by_name[name])]
-        e = sum(1 for j in m if filters.is_entry(j))
+        i = sum(1 for j in m if filters.is_intern(j, by_name[name]))
+        e = sum(1 for j in m if filters.is_entry(j) and not filters.is_intern(j, by_name[name]))
         warn = "   <- 0 fetched: check token/site" if not jobs else ""
-        print(f"OK    {name}: {len(jobs)} fetched, {len(m)} match ({e} entry-level){warn}")
+        print(f"OK    {name}: {len(jobs)} fetched, {len(m)} match ({e} entry-level, {i} internships){warn}")
     print(f"\n{len(sources) - bad}/{len(sources)} sources OK")
 
 
@@ -1292,13 +1336,14 @@ def cmd_list(cfg, only=None):
         if err:
             print(f"# {name} failed: {err}", file=sys.stderr)
             continue
-        rows += [(filters.is_entry(j), j) for j in jobs if filters.passes(j, by_name[name])]
+        rows += [("🏫" if filters.is_intern(j, by_name[name]) else "🎓" if filters.is_entry(j) else "  ", j)
+                 for j in jobs if filters.passes(j, by_name[name])]
     seen = set()
-    for entry, j in sorted(rows, key=lambda x: (not x[0], -(x[1].posted or 0))):
+    for mark, j in sorted(rows, key=lambda x: (x[0] != "🎓", x[0] == "🏫", -(x[1].posted or 0))):
         if j.k_url() in seen:
             continue
         seen.add(j.k_url())
-        print(f"{'🎓' if entry else '  '} {j.company:22.22} {j.title:55.55} "
+        print(f"{mark} {j.company:22.22} {j.title:55.55} "
               f"{filters.display_loc(j)[:28]:28} {j.url}")
 
 

@@ -401,10 +401,10 @@ class Trends(unittest.TestCase):
         jobs = {"1": rec("SWE", posted=now - 86400), "2": rec("SWE", posted=now - 86400),  # same role twice
                 "3": rec("QA Engineer", new=True), "4": rec("Seeded undated"),
                 "5": rec("Old", posted=now - 20 * 86400), "6": rec("SWE Intern", posted=now - 60)}
-        types, comp, total = jw.week_counts(jobs, now - 7 * 86400, now + 1, jw.Filters({}).intern_re)
-        self.assertEqual(total, 2)
+        types, comp, total, interns = jw.week_counts(jobs, now - 7 * 86400, now + 1, jw.Filters({}).intern_re)
+        self.assertEqual((total, interns), (2, 1))
         self.assertEqual(types, {"General SWE / SDE": 1, "QA / test automation": 1})
-        report, cur, prev, total = jw.build_trends(jobs, now, jw.Filters({}).intern_re)
+        report, cur, prev, total, _ = jw.build_trends(jobs, now, jw.Filters({}).intern_re)
         self.assertIn("## Last 7 days: 2 roles", report)
 
     def test_weekly_summary_once_per_week(self):
@@ -415,6 +415,59 @@ class Trends(unittest.TestCase):
         self.assertFalse(jw.weekly_summary_due(cfg, st, mon_early + 30 * 3600))  # Tuesday, same week
         self.assertTrue(jw.weekly_summary_due(cfg, st, mon_early + 7 * 86400 + 7 * 3600))
         self.assertFalse(jw.weekly_summary_due({"notify": {"weekly_summary": False}}, {}, mon_early + 7 * 3600))
+
+
+class Internships(unittest.TestCase):
+    def setUp(self):
+        self.f = jw.Filters({"filters": {"exclude_internships": False}})
+        self.gh = {"name": "greenhouse:x", "type": "greenhouse"}
+        self.mk = lambda t, loc="Seattle, WA": jw.Job("s", "c", t, [loc], "u")
+
+    def test_kept_and_labelled(self):
+        j = self.mk("Software Engineer Intern - Summer 2027")
+        self.assertTrue(self.f.passes(j, self.gh))
+        self.assertTrue(self.f.is_intern(j, self.gh))
+        self.assertFalse(self.f.is_intern(self.mk("Software Engineer I"), self.gh))
+        self.assertTrue(self.f.is_intern(self.mk("Software Engineer"), {"internships": True}))
+        self.assertTrue(self.f.passes(self.mk("Data Science Intern"), self.gh))
+
+    def test_still_dropped(self):
+        self.assertFalse(self.f.passes(self.mk("Research Intern - PhD"), self.gh))
+        self.assertFalse(self.f.passes(self.mk("Postdoctoral Researcher"), self.gh))
+        self.assertFalse(self.f.passes(self.mk("Software Engineer Intern"), dict(self.gh, exclude_internships=True)))
+        self.assertFalse(jw.Filters({}).passes(self.mk("Software Engineer Intern"), self.gh))  # default: drop
+        self.assertFalse(self.f.passes(self.mk("Data Apprentice", "Newcastle upon Tyne, UK"), self.gh))
+        self.assertTrue(self.f.passes(self.mk("Software Engineer", "Bellevue, WA"), self.gh))
+
+    def test_simplify_skip_terms(self):
+        data = [dict(sj("SWE Intern", ["Seattle, WA"], "https://a/1"), terms=["Summer 2026"]),
+                dict(sj("SWE Intern", ["Seattle, WA"], "https://a/2"), terms=["Summer 2026", "Summer 2027"]),
+                dict(sj("SWE Intern", ["Seattle, WA"], "https://a/3"), terms=["Summer 2027"])]
+        got = jw.parse_simplify(data, {"name": "i", "skip_terms": ["Summer 2026"]})
+        self.assertEqual([j.url for j in got], ["https://a/2", "https://a/3"])
+
+    def test_flow_alerts_and_open_jobs_section(self):
+        tmp = Path(tempfile.mkdtemp())
+        sent = []
+        orig = jw.Notifier.send
+        jw.Notifier.send = lambda s, title, message, url=None, priority=3, tags=None: sent.append((title, priority))
+        try:
+            cfg = {"filters": {"exclude_internships": False}, "notify": {"weekly_summary": False},
+                   "sources": [{"type": "greenhouse", "company": "Acme", "token": "acme"}]}
+            J = lambda t, u: jw.Job("greenhouse:Acme", "Acme", t, ["Seattle, WA"], u)
+            run = lambda jobs: jw.run_once(cfg, tmp / "s.json", tmp / "o.md",
+                                           fetcher=lambda s: [("greenhouse:Acme", jobs, None)])
+            base = [J("Software Engineer I", "https://x/1")]
+            run(base)
+            sent.clear()
+            run(base + [J("Software Engineer Intern", "https://x/2")])
+            self.assertEqual(sent, [("🏫 Intern · Acme: Software Engineer Intern", 4)])
+            md = (tmp / "o.md").read_text(encoding="utf-8")
+            self.assertIn("1 full-time roles and 1 internships", md)
+            self.assertLess(md.index("Software Engineer I |"), md.index("## Internships"))
+            self.assertGreater(md.index("Software Engineer Intern"), md.index("## Internships"))
+        finally:
+            jw.Notifier.send = orig
 
 
 if __name__ == "__main__":

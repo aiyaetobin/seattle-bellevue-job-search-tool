@@ -38,10 +38,11 @@ python jobwatch.py --test-notify    # send a test alert
 python jobwatch.py --loop 300       # check every 5 minutes, forever
 ```
 
-## What it watches (~180 sources, every 5 minutes)
+## What it watches (~190 sources, every 5 minutes)
 
 | Group | Sources | Why |
 |---|---|---|
+| Internship trackers (10) | SimplifyJobs Summer 2027 (incl. off-season terms), vanshb03, speedyapply (SWE + AI), jobright (SWE + Data), zapply, ApplyGuy, aprameyak, kevin-2023-code | Same idea as the new-grad trackers, for internships. Plus Google's "Intern & Apprentice" filter, Salesforce's Futureforce internship site, Amazon/Apple intern searches, and intern titles on every company board below. |
 | New-grad trackers (12) | SimplifyJobs, vanshb03, speedyapply (SWE + AI), jobright (SWE + Data), zapply (SWE, Data, IT), ApplyGuy, aprameyak, kevin-2023-code | Hand-curated or scraped new-grad lists. The only route for employers with no public feed (**Meta, Microsoft, ByteDance, Uber**). kevin-2023-code includes **LinkedIn-sourced** postings. Whichever list adds a job first triggers the alert. |
 | Startups | Y Combinator jobs board, Seattle (only roles marked "new grads ok" / "1+ years") | YC startups rarely appear in the trackers. |
 | Big employers, direct | Amazon, Google ("Early career" filter), Apple, TikTok, Oracle, Atlassian, Netflix, Starbucks, DocuSign, JPMorgan Chase | Read live from the company's own site, so usually faster than the trackers. |
@@ -60,7 +61,11 @@ links, and testing each board, rather than guessing.
   (the defaults keep software/data/ML/QA/IT titles and drop senior, staff, lead, manager, "II" and above, and non-CS
   engineering such as mechanical, RF or battery roles). Titles that say new grad / early career / university grad /
   2027 are kept even if they contain a level word ("Software Engineer II, Early Career" is Google's new-grad level).
-  Internships, co-ops and postdocs are dropped everywhere (`exclude_internships`). Any source can set its own
+  Internships, co-ops and apprenticeships are **kept** and labelled 🏫: they alert as "🏫 Intern · Company: Title"
+  (priority `intern_priority` under `[notify]`, default 4 = high) and get their own section at the bottom of
+  `OPEN_JOBS.md`. Most want students who return to school afterwards, so check each posting's eligibility. PhD
+  internships and postdocs are dropped (`exclude_phd_internships`). Set `exclude_internships = true` to drop all
+  internships again. Simplify-format sources can set `skip_terms = ["Summer 2026"]` to ignore past terms. Any source can set its own
   `title_regex`. Set `entry_only = true` on a noisy source to alert only on entry-level titles.
 * **Quieter alerts:** 🎓 titles arrive at high priority. Set `non_entry_priority = 2` under `[notify]` to make the
   plain "Software Engineer" alerts silent (they still reach the phone, without sound).

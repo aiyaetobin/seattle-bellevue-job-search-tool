@@ -24,7 +24,8 @@ cities = [
 include_statewide = true   # also accept a location that is just "Washington" / "WA"
 include_remote = false     # accept "Remote - WA"/"Remote - US" style locations
 max_age_days = 14          # ignore (silently) listings that say they were posted longer ago
-exclude_internships = true # drop intern / co-op / postdoc / student-worker titles everywhere
+exclude_internships = false # true = drop intern / co-op / student-worker titles everywhere.
+                            # false = keep them, labelled as internships (postdocs are always dropped)
 
 # Company job boards (not the curated new-grad trackers) are filtered by title:
 #  - must match title_regex (software/engineer/developer/data/ML/QA/IT ...)
@@ -36,6 +37,89 @@ exclude_internships = true # drop intern / co-op / postdoc / student-worker titl
 # exclude_title_regex = "senior|staff|principal|lead|manager|director"
 # exclude_noncs_regex = "mechanical|civil|sales"
 # exclude_extra = ["clearance", "ts/sci", "phd"]   # drop titles containing these
+
+# =============================================================================
+# 0) INTERNSHIP TRACKERS (curated lists; everything from these is labelled as an internship).
+#    Internship titles from every other source below are kept and labelled too.
+# =============================================================================
+[[sources]]
+type = "simplify"            # the biggest internship list (Summer 2027 + off-season terms)
+name = "internships"
+url = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
+categories = ["Software", "AI/ML/Data", "Software Engineering", "Data Science, AI & Machine Learning", "Quant"]
+skip_terms = ["Summer 2026", "Fall 2026"]   # terms that are already over
+internships = true
+
+[[sources]]
+type = "simplify"
+name = "vanshb03-interns-2027"
+url = "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json"
+skip_terms = ["Summer 2026", "Fall 2026"]
+internships = true
+apply_title_filters = true
+
+[[sources]]
+type = "markdown"
+name = "speedyapply-interns-2027"
+url = "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md"
+internships = true
+
+[[sources]]
+type = "markdown"
+name = "speedyapply-ai-interns-2027"
+url = "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/README.md"
+internships = true
+apply_title_filters = true
+
+[[sources]]
+type = "markdown"
+name = "jobright-interns"
+url = "https://raw.githubusercontent.com/jobright-ai/2026-Software-Engineer-Internship/master/README.md"
+internships = true
+
+[[sources]]
+type = "markdown"
+name = "jobright-data-interns"
+url = "https://raw.githubusercontent.com/jobright-ai/2026-Data-Analysis-Internship/master/README.md"
+internships = true
+apply_title_filters = true
+
+[[sources]]
+type = "markdown"
+name = "zapply-interns-2027"
+url = "https://raw.githubusercontent.com/zapplyjobs/Internships-2027/main/README.md"
+internships = true
+apply_title_filters = true
+
+[[sources]]
+type = "jsonfeed"
+name = "applyguy-interns-2027"
+url = "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
+list = "jobs"
+url_fields = ["listingUrl", "url"]
+internships = true
+apply_title_filters = true
+
+[[sources]]
+type = "jsonfeed"            # scrapes Workday/Greenhouse/Ashby boards directly
+name = "aprameyak-interns-2027"
+url = "https://raw.githubusercontent.com/aprameyak/2027-tech-jobs/main/listings.json"
+title_field = "role"
+posted_field = "date_added"
+only = { type = ["summer", "offcycle"] }
+internships = true
+apply_title_filters = true
+
+[[sources]]
+type = "jsonfeed"            # includes LinkedIn-sourced internships
+name = "kevin-interns-2027"
+url = "https://raw.githubusercontent.com/kevin-2023-code/Summer-2027-Tech-Internships/main/.github/scripts/listings.json"
+list = "listings"
+location_field = "locations"
+posted_field = "postedAt"
+url_fields = ["applyUrl", "url"]
+internships = true
+apply_title_filters = true
 
 # =============================================================================
 # 1) NEW-GRAD TRACKERS (curated lists; every entry is treated as new-grad)
@@ -132,7 +216,8 @@ url = "https://www.ycombinator.com/jobs/location/seattle"
 type = "amazon"
 name = "seattle-area"
 queries = ["software development engineer", "early career", "new grad", "software engineer",
-           "front-end engineer", "systems development engineer", "data engineer", "quality assurance engineer"]
+           "front-end engineer", "systems development engineer", "data engineer", "quality assurance engineer",
+           "intern", "software dev engineer intern", "co-op"]
 locations = ["Seattle, WA", "Bellevue, WA", "Redmond, WA"]
 
 [[sources]]
@@ -142,9 +227,15 @@ locations = ["Seattle, WA, USA", "Kirkland, WA, USA"]
 target_levels = ["EARLY"]
 
 [[sources]]
+type = "google"            # Google internships (Software Engineering Intern, Student Researcher ...)
+name = "internships"
+locations = ["Seattle, WA, USA", "Kirkland, WA, USA"]
+target_levels = ["INTERN_AND_APPRENTICE"]
+
+[[sources]]
 type = "apple"
 name = "seattle"
-queries = ["software", "engineer", "new grad"]
+queries = ["software", "engineer", "new grad", "intern"]
 
 [[sources]]
 type = "tiktok"            # all TikTok jobs in Seattle (ByteDance comes through the trackers)
@@ -678,6 +769,7 @@ company = "Network Bio"
 token = "networkbio"
 
 [[sources]]
+enabled = false              # board removed (404) as of Dec 2026
 type = "greenhouse"
 company = "xAI"
 token = "xai"
@@ -905,6 +997,15 @@ base = "https://salesforce.wd12.myworkdayjobs.com"
 tenant = "salesforce"
 site = "Futureforce_NewGradRoles"
 queries = [""]
+
+[[sources]]
+type = "workday"
+company = "Salesforce (internships)"
+base = "https://salesforce.wd12.myworkdayjobs.com"
+tenant = "salesforce"
+site = "Futureforce_Internships"
+queries = [""]
+internships = true
 
 [[sources]]
 type = "workday"
