@@ -5819,7 +5819,7 @@
    "ct": "cisco|leader software engineering",
    "entry": false,
    "first_seen": 1796056519,
-   "last_seen": 1796056519,
+   "last_seen": 1796143215.2449982,
    "loc": "Seattle, Washington, US",
    "posted": 1796056528.0868409,
    "source": "workday:Cisco",
@@ -14826,7 +14826,7 @@
    "ct": "spacex|new graduate engineer software 26 27 starlink",
    "entry": true,
    "first_seen": 1796056519,
-   "last_seen": 1796056519,
+   "last_seen": 1796143215.2449982,
    "loc": "Redmond, WA, United States",
    "posted": 1795996800.0,
    "source": "markdown:jobright-newgrad",
@@ -27589,7 +27589,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
