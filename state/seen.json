@@ -13766,7 +13766,7 @@
    "ct": "spacex|site reliability engineer observability starlink",
    "entry": false,
    "first_seen": 1796054710,
-   "last_seen": 1796054710,
+   "last_seen": 1796141110.5921838,
    "loc": "Redmond, WA",
    "posted": 1796054458.0,
    "source": "greenhouse:SpaceX",
@@ -18074,6 +18074,20 @@
    "source": "ashby:Plaid",
    "title": "Software Engineer, Backend",
    "url": "https://jobs.ashbyhq.com/plaid/664df3be-6be0-432f-8a35-ec7af986fd0d"
+  },
+  "jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07": {
+   "company": "Plaid",
+   "ct": "plaid|integrations operations engineer",
+   "entry": false,
+   "first_seen": 1796141110,
+   "intern": false,
+   "last_seen": 1796141110,
+   "loc": "Seattle Office",
+   "new": true,
+   "posted": 1796140976.143,
+   "source": "ashby:Plaid",
+   "title": "Integrations Operations Engineer",
+   "url": "https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07"
   },
   "jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea": {
    "company": "Plaid",
@@ -27507,7 +27521,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
