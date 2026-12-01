@@ -19178,7 +19178,7 @@
   },
   "greenhouse:xAI": {
    "alerted": true,
-   "fail": 75,
+   "fail": 76,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
