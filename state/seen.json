@@ -28037,7 +28037,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
@@ -28296,7 +28296,7 @@
   },
   "greenhouse:SpaceX": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "31c3b68e7a12"
   },
   "greenhouse:Stackline": {
