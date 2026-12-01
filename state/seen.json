@@ -9245,6 +9245,19 @@
    "title": "Software Engineer, Training/Inference (C++)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002"
   },
+  "greenhouse.io/job/8956994002": {
+   "company": "SpaceX",
+   "ct": "spacex|infrastructure security engineer bare metal platform",
+   "entry": false,
+   "first_seen": 1796084418,
+   "last_seen": 1796084418,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796084219.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Infrastructure Security Engineer, Bare Metal & Platform",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002"
+  },
   "greenhouse.io/job/8958880002": {
    "company": "SpaceX",
    "ct": "spacex|software engineer ground network starlink",
@@ -18670,7 +18683,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
@@ -19178,27 +19191,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
