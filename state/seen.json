@@ -9342,6 +9342,19 @@
    "title": "Infrastructure Engineer (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002"
   },
+  "greenhouse.io/job/8966313002": {
+   "company": "SpaceX",
+   "ct": "spacex|wireless software engineer starlink",
+   "entry": false,
+   "first_seen": 1796084112,
+   "last_seen": 1796084112,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796083923.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Wireless Software Engineer (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002"
+  },
   "grnh.se/fy86eafu9us": {
    "company": "Karman Space & Defense",
    "ct": "karman space defense|systems engineer i",
@@ -18657,7 +18670,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
