@@ -8,6 +8,7 @@ _1191 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. 
 |---|---|---|---|---|---|---|
 | 🎓 | Amazon Web Services (AWS) | Software Development Engineer, Eva Trust Team | Bellevue, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4497053001/) |
 | 🎓 | Apple | Database Systems SRE, ASE Coordination SRE | Seattle |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-jobs-2027) |
+| 🎓 | Salesforce | Software Engineering MTS- Public Cloud | Washington - Bellevue |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR355528?s=gh-new-grad-jobs-2027) |
 | 🎓 | Peterbilt Motors Company | Data Engineer | Renton, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496769559/) |
 | 🎓 | Unity | Machine Learning Engineer - Attribution | Bellevue, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496635304/) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
@@ -805,7 +806,6 @@ _1191 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. 
 |  | Rivet Industries | Software Engineer, Embedded Systems/ Firmware | Bellevue, WA | 2026-11-17 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/rivet/b8170f55-6900-417b-9534-8c37f6346279) |
 |  | MORSE Corp | Cloud Engineer | Cambridge, MA, Arlington, VA, Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/morsecorp/jobs/8207239003?gh_jid=8207239003) |
 |  | University of Washington | Full Stack Software Engineer | Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Full-Stack-Developer_REQ-0000138749) |
-|  | T-Mobile | Forward Deployment Engineer | 2 Locations incl. Seattle-area WA | 2026-11-17 | 2026-11-30 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Forward-Deployment-Engineer_REQ383003-1) |
 
 ## Internships
 
