@@ -15747,6 +15747,19 @@
    "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
    "url": "https://lifeattiktok.com/search/7674025781001062709"
   },
+  "lifeattiktok.com/search/7675842865566222597": {
+   "company": "TikTok",
+   "ct": "tiktok|machine learning engineer graduate e commerce supply chain logistics llm agent",
+   "entry": true,
+   "first_seen": 1796114413,
+   "last_seen": 1796114413,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1787190346,
+   "source": "simplify:newgrad",
+   "title": "Machine Learning Engineer Graduate - E-Commerce Supply Chain & Logistics - LLM/Agent",
+   "url": "https://lifeattiktok.com/search/7675842865566222597"
+  },
   "lifeattiktok.com/search/7676650760662157621": {
    "company": "TikTok",
    "ct": "tiktok|machine learning engineer graduate - e-commerce knowledge graph - phd",
@@ -19178,7 +19191,7 @@
   },
   "greenhouse:xAI": {
    "alerted": true,
-   "fail": 91,
+   "fail": 92,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
@@ -19282,27 +19295,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
