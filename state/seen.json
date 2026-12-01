@@ -14991,6 +14991,20 @@
    "title": "Software Development Engineer, Platform Engineering & Emerging Technology",
    "url": "https://jobright.ai/jobs/info/6aeec0ba40b5de2d2b30e5e4?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6af2177762fb9f5fcd89391d": {
+   "company": "Nintendo",
+   "ct": "nintendo|assoc digital operations specialist eshop",
+   "entry": true,
+   "first_seen": 1796122510,
+   "intern": false,
+   "last_seen": 1796122510,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Assoc Digital Operations Specialist - eShop",
+   "url": "https://jobright.ai/jobs/info/6af2177762fb9f5fcd89391d?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6af34f4380020ca3a89745ae": {
    "company": "Axon",
    "ct": "axon|unity developer internal tools",
@@ -27311,7 +27325,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
