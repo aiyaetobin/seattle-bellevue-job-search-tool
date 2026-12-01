@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1180 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1179 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false) |
@@ -421,12 +422,10 @@ _1180 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer - Robotics | Seattle, WA; Bellevue, WA | 2026-10-01 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Robotics | Seattle, WA; Bellevue, WA | 2026-10-01 | 2026-11-30 | [apply](https://go.vansh.nyc/HB) |
 | 🎓 | Pinterest | New Grad 2027: Machine Learning Engineer (Master's) | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://go.vansh.nyc/1uk) |
-| 🎓 | Whatnot | Machine Learning Platform Engineer | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/zG7UlQq-machine-learning-platform-engineer) |
 | 🎓 | Whatnot | Security Engineer (GRC) | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/g26Ltld-security-engineer-grc) |
 | 🎓 | Whatnot | Software Engineer, 2027 New Grad | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/0hr76hr-software-engineer-2027-new-grad) |
 | 🎓 | Whatnot | Software Engineer, Data Developer Platform | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/qqW5amq-software-engineer-data-developer-platform) |
 | 🎓 | Whatnot | Software Engineer, Safety Experience | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/TTSIua2-software-engineer-safety-experience) |
-| 🎓 | Whatnot | Machine Learning Engineer, Applied Research | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/rQ9Bdof-machine-learning-engineer-applied-research) |
 | 🎓 | Whatnot | Data Scientist, Seller Merchant | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/niF7oVu-data-scientist-seller-merchant) |
 | 🎓 | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1) |
 | 🎓 | Atlassian | Data Scientist Graduate | Seattle, WA | 2026-09-30 | 2026-11-30 | [apply](https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job) |
@@ -806,6 +805,7 @@ _1180 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, UWMC – Montlake Transfusion Services | Seattle, WA | 2026-11-12 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000138392-1) |
 |  | F5 | Forward Deployed Engineer - AI Security | 6 Locations incl. Seattle-area WA | 2026-11-12 | 2026-11-30 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/Forward-Deployed-Engineer---AI-Security_RP1039456-1) |
 |  | Apple | Software Development Engineer, Vision Products Software | Seattle | 2026-11-12 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694513/software-development-engineer-vision-products-software) |
+|  | Salesforce | Software Engineering MTS | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316) |
 
 ## Internships
 

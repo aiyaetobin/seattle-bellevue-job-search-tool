@@ -26288,6 +26288,20 @@
    "title": "Threat Detection and Response Engineer",
    "url": "https://www.ycombinator.com/companies/whatnot/jobs/5MiQakb-threat-detection-and-response-engineer"
   },
+  "ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai": {
+   "company": "Whatnot",
+   "ct": "whatnot|machine learning engineer applied ai",
+   "entry": true,
+   "first_seen": 1796138412,
+   "intern": false,
+   "last_seen": 1796138412,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": null,
+   "source": "yc:seattle",
+   "title": "Machine Learning Engineer, Applied AI",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai"
+  },
   "ycombinator.com/companies/whatnot/jobs/TTSIua2-software-engineer-safety-experience": {
    "company": "Whatnot",
    "ct": "whatnot|software engineer safety experience",
@@ -27437,7 +27451,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
