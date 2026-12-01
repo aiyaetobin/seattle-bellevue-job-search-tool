@@ -10515,7 +10515,7 @@
    "ct": "anduril|multinational digital infrastructure full stack sw eng",
    "entry": false,
    "first_seen": 1796061911,
-   "last_seen": 1796061911,
+   "last_seen": 1796148313.0250998,
    "loc": "Seattle, Washington, United States",
    "posted": 1778514668.0,
    "source": "greenhouse:Anduril",
@@ -27591,7 +27591,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
