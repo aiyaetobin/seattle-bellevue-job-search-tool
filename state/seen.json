@@ -25181,7 +25181,7 @@
    "ct": "salesforce|software engineering mts",
    "entry": false,
    "first_seen": 1796015145,
-   "last_seen": 1796015145,
+   "last_seen": 1796159415.3358984,
    "loc": "Washington - Bellevue",
    "posted": 1793423150.0582201,
    "source": "workday:Salesforce",
@@ -27997,7 +27997,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
