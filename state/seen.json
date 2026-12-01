@@ -26967,7 +26967,7 @@
    "ct": "nvidia|research scientist robotics research phd new college grad",
    "entry": true,
    "first_seen": 1796051111,
-   "last_seen": 1796051111,
+   "last_seen": 1796145313.4449098,
    "loc": "US, WA, Seattle",
    "posted": 1795619111.4520833,
    "source": "markdown:zapply-data-2027",
@@ -26979,7 +26979,7 @@
    "ct": "nvidia|research scientist robotics research phd new college grad",
    "entry": true,
    "first_seen": 1796056519,
-   "last_seen": 1796056519,
+   "last_seen": 1796145313.4449098,
    "loc": "US, WA, Seattle",
    "posted": 1795624520.2166717,
    "source": "markdown:zapply-swe-2027",
@@ -27013,6 +27013,20 @@
    "source": "markdown:zapply-interns-2027",
    "title": "Intern \u2013 AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027",
    "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-594989?s=gh-internships-2027"
+  },
+  "zapply.jobs/l/d/workday-salesforce-external-career-site-JR355528?s=gh-new-grad-jobs-2027": {
+   "company": "Salesforce",
+   "ct": "salesforce|software engineering mts public cloud",
+   "entry": true,
+   "first_seen": 1796145313,
+   "intern": false,
+   "last_seen": 1796145313,
+   "loc": "Washington - Bellevue",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Engineering MTS- Public Cloud",
+   "url": "https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR355528?s=gh-new-grad-jobs-2027"
   },
   "zapply.jobs/l/d/workday-tencent-tencent-careers-R107720?s=gh-new-grad-it-jobs-2027": {
    "company": "Tencent",
@@ -27577,7 +27591,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
