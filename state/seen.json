@@ -2533,7 +2533,7 @@
    "ct": "amazon|network development engineer aws adc networking",
    "entry": false,
    "first_seen": 1796058310,
-   "last_seen": 1796058310,
+   "last_seen": 1796144712.5622568,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "posted": 1795996800.0,
    "source": "amazon:seattle-area",
@@ -2782,6 +2782,20 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer, Amazon Leo for Government",
    "url": "https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government"
+  },
+  "amazon.jobs/job/10617882": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer eva trust team",
+   "entry": false,
+   "first_seen": 1796144712,
+   "intern": false,
+   "last_seen": 1796144712,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Eva Trust Team",
+   "url": "https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team"
   },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
@@ -27563,7 +27577,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -28116,27 +28130,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
