@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1183 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1182 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -695,7 +695,6 @@ _1183 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Amazon | Systems Development Engineer, ADC - RAPP (Route 53 and Perimeter Protection) | Bellevue, Washington, USA; US, WA, Bellevue |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10587784/systems-development-engineer-adc-rapp-route-53-and-perimeter-protection) |
 |  | Amazon | Systems Development Engineer, OISL Test Automation | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10582075/systems-development-engineer-oisl-test-automation) |
 |  | Amazon | System Development Engineer, Controls Development Experience | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10591354/system-development-engineer-controls-development-experience) |
-|  | Amazon | Systems Dev Engineer, ALM365, Amazon Leo | Bellevue, Washington, USA; US, WA, Bellevue |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10588656/systems-dev-engineer-alm365-amazon-leo) |
 |  | Amazon | Quality Assurance Engineer, Amazon Leo Console | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10609923/quality-assurance-engineer-amazon-leo-console) |
 |  | Amazon | Quality Assurance Engineer, Prime Video Ads | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10553843/quality-assurance-engineer-prime-video-ads) |
 |  | OpenAI | Software Engineer, Data Infrastructure | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156) |
@@ -804,3 +803,4 @@ _1183 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Lambda | Software Engineer - Data Center Tooling | Bellevue Office | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97) |
 |  | Cisco | Software Engineer, Backend – Webex Signaling | 2 Locations incl. Seattle-area WA | 2026-11-14 | 2026-11-30 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041) |
 |  | Baseten | Software Engineer - Cloud Platform | Seattle | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0) |
+|  | Superhuman | Data Engineer, Foundations  | Hub - Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1eb01ef7-8fef-4a7c-ae90-adfdaa46b9b0) |
