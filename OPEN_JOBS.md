@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1193 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1193 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -869,7 +869,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | CrowdStrike | Product Engineering Intern - Threat Detection | 2 Locations incl. Seattle-area WA | 2026-11-23 | 2026-12-01 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Threat-Detection_R30621) |
 | 🏫 | T-Mobile | Summer 2027 Software Engineering Internship | Bellevue, WA +2 | 2026-11-23 | 2026-12-01 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459) |
 | 🏫 | Philips | Intern - AI-Agentic Embedded Software Development - Bothell - WA - Summer 2027 | Bothell, WA | 2026-11-23 | 2026-12-01 | [apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989) |
-| 🏫 | Nintendo | IT Platform Engineer Intern | Redmond, WA | 2026-11-23 | 2026-12-01 | [apply](https://go.vansh.nyc/1GU) |
 | 🏫 | Philips | Intern – AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027 | Bothell, WA | 2026-11-23 | 2026-12-01 | [apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989) |
 | 🏫 | Anduril | 2027 Systems Engineer Intern | Seattle, WA | 2026-11-23 | 2026-12-01 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007&utm_source=aprameyak) |
 | 🏫 | Nintendo | Intern - Business Intelligence | Redmond, WA | 2026-11-23 | 2026-12-01 | [apply](https://careers.nintendo.com/?gh_jid=4421623009) |
@@ -1153,10 +1152,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | The Allen Institute for AI | Research Intern - Robotics | Seattle, WA | 2026-10-19 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641) |
 | 🏫 | The Allen Institute for AI | Research Intern - AI for Science | Seattle, WA | 2026-10-19 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615) |
 | 🏫 | Salesforce | Software Engineer Intern, Security/Government | Bellevue, WA | 2026-10-19 | 2026-12-01 | [apply](https://go.vansh.nyc/bA) |
-| 🏫 | Nintendo | Business Intelligence Intern | Redmond, WA | 2026-10-19 | 2026-12-01 | [apply](https://go.vansh.nyc/1tL) |
 | 🏫 | Salesforce | Software Engineer Intern | Bellevue, WA | 2026-10-19 | 2026-12-01 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911) |
 | 🏫 | Salesforce | Software Engineer Intern | Bellevue, WA | 2026-10-19 | 2026-12-01 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) |
-| 🏫 | Nintendo | IT Software Engineer Intern | Redmond, WA | 2026-10-19 | 2026-12-01 | [apply](https://go.vansh.nyc/1tJ) |
 | 🏫 | Atlassian | Security Engineer Intern | Seattle, WA | 2026-10-18 | 2026-12-01 | [apply](https://go.vansh.nyc/QW) |
 | 🏫 | Microsoft | Research Intern - MSR AI Interaction and Learning | Redmond, WA | 2026-10-16 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557042156) |
 | 🏫 | Meta | Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science | Redmond, WA | 2026-10-16 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1141752241867684) |

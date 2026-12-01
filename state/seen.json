@@ -27283,12 +27283,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
-   "sig": "233aef5eb801"
+   "fail": 0,
+   "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
