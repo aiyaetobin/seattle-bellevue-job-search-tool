@@ -213,9 +213,15 @@ def http_text(url, method="GET", body=None, headers=None, timeout=25, retries=3,
             last = e
             if e.code not in (429, 500, 502, 503, 504):
                 break
+            if e.code == 429 and attempt < retries - 1:
+                # Rate limited: wait as long as the site asks (capped), else back off 5s, 10s ...
+                ra = (e.headers or {}).get("Retry-After", "")
+                time.sleep(min(float(ra), 30) if ra.strip().isdigit() else 5 * (attempt + 1))
+                continue
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             last = e
-        time.sleep(1.5 * (attempt + 1))
+        if attempt < retries - 1:
+            time.sleep(1.5 * (attempt + 1))
     raise RuntimeError(f"{url[:120]} -> {last}")
 
 
@@ -578,9 +584,13 @@ def fetch_yc(src):
 def fetch_eightfold(src):
     """Eightfold career sites. api = "pcsx" (newer tenants, e.g. Starbucks) or "v2" (e.g. Netflix)."""
     base, jobs, seen = src["base"].rstrip("/"), [], set()
+    delay, first = src.get("page_delay", 3.0), True  # Eightfold allows ~1 request / 3s after a short burst
     for loc in src.get("locations", ["Seattle, WA"]):
         for q in src.get("queries", [""]):
             for page in range(src.get("max_pages", 3)):
+                if not first:
+                    time.sleep(delay)
+                first = False
                 qs = {"domain": src["domain"], "query": q, "location": loc, "start": page * 10}
                 if src.get("api", "pcsx") == "pcsx":
                     data = http_json(f"{base}/api/pcsx/search?" + urllib.parse.urlencode(qs))
