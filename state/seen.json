@@ -27094,6 +27094,20 @@
    "title": "2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)...",
    "url": "https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027"
   },
+  "zapply.jobs/l/d/amazon-d6de5e7b-04a1-4904-909f-9bb12b1ca9af?s=gh-new-grad-jobs-2027": {
+   "company": "Amazon.com Services LLC - A57",
+   "ct": "amazon com services a57|security engineer internship",
+   "entry": false,
+   "first_seen": 1796168711,
+   "intern": true,
+   "last_seen": 1796168711,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Security Engineer Internship \u2013 2027 (US)",
+   "url": "https://zapply.jobs/l/d/amazon-d6de5e7b-04a1-4904-909f-9bb12b1ca9af?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Amazon.com Services LLC",
    "ct": "amazon com services|applied science internship reinforcement learning optimization machine learning",
@@ -28207,7 +28221,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -28850,12 +28864,12 @@
   },
   "workday:Blue Origin": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
-   "alerted": true,
-   "fail": 6,
+   "alerted": false,
+   "fail": 0,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
@@ -28865,17 +28879,17 @@
   },
   "workday:Chewy": {
    "alerted": true,
-   "fail": 7,
+   "fail": 8,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
-   "alerted": true,
-   "fail": 6,
+   "alerted": false,
+   "fail": 0,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": true,
-   "fail": 7,
+   "fail": 8,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
@@ -28885,7 +28899,7 @@
   },
   "workday:F5": {
    "alerted": true,
-   "fail": 7,
+   "fail": 8,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
@@ -28895,7 +28909,7 @@
   },
   "workday:NVIDIA": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
@@ -28905,12 +28919,12 @@
   },
   "workday:Remitly": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
    "alerted": true,
-   "fail": 8,
+   "fail": 9,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
@@ -28924,8 +28938,8 @@
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
-   "alerted": true,
-   "fail": 7,
+   "alerted": false,
+   "fail": 0,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
@@ -28935,12 +28949,12 @@
   },
   "workday:Sonos": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
@@ -28950,17 +28964,17 @@
   },
   "workday:Visa": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
-   "alerted": true,
-   "fail": 6,
+   "alerted": false,
+   "fail": 0,
    "sig": "cc71547de5a6"
   },
   "yc:seattle": {
