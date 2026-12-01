@@ -1,19 +1,19 @@
 # Job-type trends
 
-_Updated 2026-12-01 18:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-01 18:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 76 roles (previous 7 days: 79)
+## Last 7 days: 77 roles (previous 7 days: 79)
 
-Plus **20 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md.
+Plus **21 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 29 | 38% | 39 | -10 |
+| 1 | General SWE / SDE | 30 | 39% | 39 | -9 |
 | 2 | Infra / cloud / DevOps / SRE | 14 | 18% | 8 | +6 |
 | 3 | ML / AI / applied science | 11 | 14% | 12 | -1 |
 | 4 | Frontend / mobile / XR | 6 | 8% | 0 | +6 |
-| 5 | Data engineering / analytics | 5 | 7% | 5 | +0 |
-| 6 | Security | 5 | 7% | 3 | +2 |
+| 5 | Data engineering / analytics | 5 | 6% | 5 | +0 |
+| 6 | Security | 5 | 6% | 3 | +2 |
 | 7 | Embedded / firmware / hardware | 4 | 5% | 2 | +2 |
 | 8 | Other | 1 | 1% | 3 | -2 |
 | 9 | QA / test automation | 1 | 1% | 3 | -2 |
@@ -31,16 +31,16 @@ Plus **20 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 14 | 8 | 12 | 8 |
 | Frontend / mobile / XR | 6 | 0 | 1 | 1 |
 | Solutions / support / sales eng | 0 | 4 | 0 | 0 |
-| General SWE / SDE | 29 | 39 | 28 | 18 |
+| General SWE / SDE | 30 | 39 | 28 | 18 |
 | Other | 1 | 3 | 2 | 3 |
-| **Total full-time** | 76 | 79 | 63 | 57 |
-| Internships | 20 | 45 | 32 | 29 |
+| **Total full-time** | 77 | 79 | 63 | 57 |
+| Internships | 21 | 45 | 32 | 29 |
 
 ## Most active companies, last 7 days
 
 - SpaceX: 19
 - Amazon: 17
-- Blue Origin: 7
+- Blue Origin: 8
 - Salesforce: 3
 - Apple: 2
 - Sonos: 2
