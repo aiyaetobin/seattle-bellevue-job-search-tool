@@ -4069,7 +4069,7 @@
    "ct": "blue origin|computer vision engineer lunar permanence",
    "entry": false,
    "first_seen": 1796066710,
-   "last_seen": 1796066710,
+   "last_seen": 1796153111.8748472,
    "loc": "3 Locations incl. Seattle-area WA",
    "posted": 1796066715.928119,
    "source": "workday:Blue Origin",
@@ -12401,7 +12401,7 @@
    "ct": "stripe|backend api engineer radar",
    "entry": false,
    "first_seen": 1796066414,
-   "last_seen": 1796066414,
+   "last_seen": 1796153111.8748472,
    "loc": "San Francisco, Seattle",
    "posted": 1792437339.0,
    "source": "greenhouse:Stripe",
@@ -26715,6 +26715,20 @@
    "source": "markdown:zapply-data-2027",
    "title": "Data Engineer Internship - 2027 (US)",
    "url": "https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027"
+  },
+  "zapply.jobs/l/d/apple-200697078?s=gh-new-grad-jobs-2027": {
+   "company": "Apple",
+   "ct": "apple|database systems sre ase coordination sre",
+   "entry": true,
+   "first_seen": 1796153111,
+   "intern": false,
+   "last_seen": 1796153111,
+   "loc": "Seattle",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Database Systems SRE, ASE Coordination SRE",
+   "url": "https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-jobs-2027"
   },
   "zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7?s=gh-internships-2027": {
    "company": "Shield AI",
