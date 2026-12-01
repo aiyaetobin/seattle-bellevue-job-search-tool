@@ -26628,6 +26628,20 @@
    "title": "Applied Scientist: Internship Opportunities, Turing",
    "url": "https://zapply.jobs/l/d/microsoft-200064446?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|applied scientist internship opportunities turing",
+   "entry": false,
+   "first_seen": 1796139016,
+   "intern": true,
+   "last_seen": 1796139016,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-data-2027",
+   "title": "Applied Scientist: Internship Opportunities, Turing",
+   "url": "https://zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-data-science-jobs-2027"
+  },
   "zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-jobs-2027": {
    "company": "Microsoft",
    "ct": "microsoft|applied scientist internship opportunities turing",
@@ -27479,7 +27493,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
