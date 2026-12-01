@@ -2797,6 +2797,20 @@
    "title": "Software Development Engineer, Eva Trust Team",
    "url": "https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team"
   },
+  "amazon.jobs/job/10618311": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo trust services amazon leo trust services",
+   "entry": false,
+   "first_seen": 1796157622,
+   "intern": false,
+   "last_seen": 1796157622,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
+   "url": "https://www.amazon.jobs/en/jobs/10618311/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -14908,6 +14922,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Infrastructure Engineer (Starlink)",
    "url": "https://jobright.ai/jobs/info/6a52c0efe726ec56126a450c?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86": {
+   "company": "Palantir Technologies",
+   "ct": "palantir|software engineer new grad production infrastructure",
+   "entry": true,
+   "first_seen": 1796157622,
+   "intern": false,
+   "last_seen": 1796157622,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer, New Grad - Production Infrastructure",
+   "url": "https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6a5c6f854da96a42cfd9c8e6": {
    "company": "SpaceX",
@@ -27969,7 +27997,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -28522,27 +28550,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {

@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-01 20:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-01 20:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 88 roles (previous 7 days: 78)
+## Last 7 days: 90 roles (previous 7 days: 78)
 
 Plus **27 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 34 | 39% | 39 | -5 |
-| 2 | Infra / cloud / DevOps / SRE | 16 | 18% | 8 | +8 |
-| 3 | ML / AI / applied science | 12 | 14% | 12 | +0 |
+| 1 | General SWE / SDE | 35 | 39% | 39 | -4 |
+| 2 | Infra / cloud / DevOps / SRE | 17 | 19% | 8 | +9 |
+| 3 | ML / AI / applied science | 12 | 13% | 12 | +0 |
 | 4 | Frontend / mobile / XR | 8 | 9% | 0 | +8 |
 | 5 | Data engineering / analytics | 6 | 7% | 5 | +1 |
 | 6 | Embedded / firmware / hardware | 5 | 6% | 2 | +3 |
@@ -28,18 +28,18 @@ Plus **27 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md
 | Security | 5 | 3 | 3 | 10 |
 | QA / test automation | 1 | 3 | 2 | 1 |
 | Embedded / firmware / hardware | 5 | 2 | 2 | 3 |
-| Infra / cloud / DevOps / SRE | 16 | 8 | 12 | 8 |
+| Infra / cloud / DevOps / SRE | 17 | 8 | 12 | 8 |
 | Frontend / mobile / XR | 8 | 0 | 1 | 1 |
 | Solutions / support / sales eng | 0 | 3 | 1 | 0 |
-| General SWE / SDE | 34 | 39 | 28 | 17 |
+| General SWE / SDE | 35 | 39 | 28 | 17 |
 | Other | 1 | 3 | 2 | 3 |
-| **Total full-time** | 88 | 78 | 64 | 56 |
+| **Total full-time** | 90 | 78 | 64 | 56 |
 | Internships | 27 | 45 | 32 | 27 |
 
 ## Most active companies, last 7 days
 
 - SpaceX: 25
-- Amazon: 17
+- Amazon: 18
 - Blue Origin: 9
 - Apple: 3
 - Salesforce: 3
