@@ -2769,6 +2769,20 @@
    "title": "System Development Engineer, Data Center Availability Team",
    "url": "https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team"
   },
+  "amazon.jobs/job/10617773": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo for government",
+   "entry": false,
+   "first_seen": 1796139612,
+   "intern": false,
+   "last_seen": 1796139612,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo for Government",
+   "url": "https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -27493,7 +27507,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -28076,7 +28090,7 @@
   },
   "oracle:Oracle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "bd2ca2d166d4"
   },
   "rippling:Golden Analytics": {
