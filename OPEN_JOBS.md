@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1189 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1188 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -685,7 +685,6 @@ _1189 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Amazon | Embedded Software Engineer, Amazon Leo Government, ALG Software | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610906/embedded-software-engineer-amazon-leo-government-alg-software) |
 |  | Amazon | Software Development Engineer, ElastiCache | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612878/software-development-engineer-elasticache) |
 |  | Amazon | Embedded Software Engineer, Leo MAC | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610936/embedded-software-engineer-leo-mac) |
-|  | Amazon | Software Development Engineer , Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10613731/software-development-engineer-amazon-leo-e-commerce) |
 |  | Amazon | Software Development  Engineer, Aurora Control Plane | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10608779/software-development-engineer-aurora-control-plane) |
 |  | Amazon | Front End Development Engineer, DASH | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10594886/front-end-development-engineer-dash) |
 |  | Amazon | Front End Engineer , Amazon Leo | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10532696/front-end-engineer-amazon-leo) |
@@ -804,3 +803,4 @@ _1189 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Apple | Software Engineer, Application Developer Experience | Seattle | 2026-11-17 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695237/software-engineer-application-developer-experience) |
 |  | SpaceX | Software Engineer (Platform Team) | Redmond, WA | 2026-11-16 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8940465002?gh_jid=8940465002) |
 |  | SpaceX | Network Engineer (Enterprise Product Development)  | Redmond, WA | 2026-11-16 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8943806002?gh_jid=8943806002) |
+|  | xAI | Software Engineer, Super Intelligence | Seattle, WA | 2026-11-16 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/xai/jobs/5295932007) |
