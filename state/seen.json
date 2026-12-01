@@ -18883,6 +18883,20 @@
    "title": "June 2027 Co-op - Reliability Engineering #5953",
    "url": "https://jobs.ashbyhq.com/shield/0eb4a172-b6b9-4bda-85e5-fe566b342c0e"
   },
+  "jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29": {
+   "company": "Shield AI",
+   "ct": "shield ai|summer intern hardware test software engineering 6342",
+   "entry": false,
+   "first_seen": 1796167513,
+   "intern": true,
+   "last_seen": 1796167513,
+   "loc": "Seattle, WA, US",
+   "new": true,
+   "posted": 1793987247.355,
+   "source": "ashby:Shield AI",
+   "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+   "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29"
+  },
   "jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0": {
    "company": "Shield AI",
    "ct": "shield ai|fpga design engineer r5347",
@@ -28775,87 +28789,87 @@
   },
   "workday:Adobe": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
    "alerted": false,
-   "fail": 4,
+   "fail": 5,
    "sig": "6873d7465b40"
   },
   "workday:F5": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "83211b908f1f"
   },
   "workday:Remitly": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
    "alerted": false,
-   "fail": 4,
+   "fail": 5,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
    "alerted": false,
-   "fail": 4,
+   "fail": 5,
    "sig": "4b241af2587d"
   },
   "workday:Salesforce (new grad)": {
    "alerted": false,
-   "fail": 4,
+   "fail": 5,
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
@@ -28865,12 +28879,12 @@
   },
   "workday:Sonos": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
@@ -28880,17 +28894,17 @@
   },
   "workday:Visa": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "cc71547de5a6"
   },
   "yc:seattle": {
