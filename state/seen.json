@@ -14839,6 +14839,48 @@
    "title": "Software Infrastructure Engineer (Starlink)",
    "url": "https://jobright.ai/jobs/info/6a52c0efe726ec56126a450c?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a5c6f854da96a42cfd9c8e6": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer starlink ux starlink",
+   "entry": true,
+   "first_seen": 1796150412,
+   "intern": false,
+   "last_seen": 1796150412,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer, Starlink UX (Starlink)",
+   "url": "https://jobright.ai/jobs/info/6a5c6f854da96a42cfd9c8e6?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6a5c6f864da96a42cfd9c8e8": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer mobile apps starlink",
+   "entry": true,
+   "first_seen": 1796150412,
+   "intern": false,
+   "last_seen": 1796150412,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer, Mobile Apps (Starlink)",
+   "url": "https://jobright.ai/jobs/info/6a5c6f864da96a42cfd9c8e8?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6a5c6f91856af468ab00f10a": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer design engineering starlink",
+   "entry": true,
+   "first_seen": 1796150412,
+   "intern": false,
+   "last_seen": 1796150412,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer, Design Engineering (Starlink)",
+   "url": "https://jobright.ai/jobs/info/6a5c6f91856af468ab00f10a?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6a6ffdc6160eda5948e8d14c": {
    "company": "TikTok",
    "ct": "tiktok|backend software engineer graduate feed safety",
@@ -15033,6 +15075,20 @@
    "title": "Software Development Engineer (Embedded Systems) Early Career - 2027 (US)",
    "url": "https://jobright.ai/jobs/info/6aea3fbb913589212b1f4fbc?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6aea6206fc85f3a3943333a5": {
+   "company": "SpaceX",
+   "ct": "spacex|embedded software engineer satellite antenna starlink",
+   "entry": true,
+   "first_seen": 1796150412,
+   "intern": false,
+   "last_seen": 1796150412,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Embedded Software Engineer, Satellite Antenna (Starlink)",
+   "url": "https://jobright.ai/jobs/info/6aea6206fc85f3a3943333a5?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6aeab18d913589212b1f8803": {
    "company": "Nooks",
    "ct": "nooks|software engineer",
@@ -15092,6 +15148,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US)",
    "url": "https://jobright.ai/jobs/info/6aece2983967d67f635a091c?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6aed11d9a9ea762a04094b03": {
+   "company": "SpaceX",
+   "ct": "spacex|infrastructure engineer enterprise products",
+   "entry": true,
+   "first_seen": 1796150412,
+   "intern": false,
+   "last_seen": 1796150412,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Infrastructure Engineer (Enterprise Products)",
+   "url": "https://jobright.ai/jobs/info/6aed11d9a9ea762a04094b03?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6aee30d1c7498922fe0c9bcb": {
    "company": "Overland AI",
@@ -27633,7 +27703,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
