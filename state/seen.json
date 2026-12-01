@@ -3821,6 +3821,45 @@
    "title": "Cloud & Customer Solutions Engineer -...",
    "url": "https://careers-amd.icims.com/jobs/91074/login?utm_source=aprameyak"
   },
+  "careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false": {
+   "company": "ITC Federal",
+   "ct": "itc federal|data scientist",
+   "entry": true,
+   "first_seen": 1796092519,
+   "last_seen": 1796092519,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796083200,
+   "source": "simplify:newgrad",
+   "title": "Data Scientist",
+   "url": "https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false"
+  },
+  "careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false": {
+   "company": "ITC Federal",
+   "ct": "itc federal|data scientist",
+   "entry": true,
+   "first_seen": 1796092519,
+   "last_seen": 1796092519,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796083200,
+   "source": "simplify:newgrad",
+   "title": "Data Scientist",
+   "url": "https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false"
+  },
+  "careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false": {
+   "company": "ITC Federal",
+   "ct": "itc federal|data scientist",
+   "entry": true,
+   "first_seen": 1796092519,
+   "last_seen": 1796092519,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796083200,
+   "source": "simplify:newgrad",
+   "title": "Data Scientist",
+   "url": "https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false"
+  },
   "careers.amd.com/jobs/94505/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f": {
    "company": "AMD",
    "ct": "amd|software development engineer ai workload optimization",
@@ -19126,7 +19165,7 @@
   },
   "greenhouse:xAI": {
    "alerted": true,
-   "fail": 17,
+   "fail": 18,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
@@ -19230,27 +19269,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "1271d0e275fe"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "f07439ba39b9"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "58dab731de52"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "deeea61cc7ff"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "e89f1f93e09c"
   },
   "oracle:JPMorgan Chase": {
