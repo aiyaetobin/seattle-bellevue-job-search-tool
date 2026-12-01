@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1186 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1183 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -52,7 +52,6 @@ _1186 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 | 🎓 | SystImmune | Statistical Programmer | Bothell, WA, United States | 2026-11-25 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6ab26a531508734c15309d15?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 🎓 | Amazon | Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | 🎓 | Amazon | New Grad 2027: Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://go.vansh.nyc/1Iv) |
-| 🎓 | JPMorgan Chase | Software Engineer I | Seattle, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210800132?s=gh-new-grad-jobs-2027) |
 | 🎓 | Serko | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
 | 🎓 | Nordstrom | Identity Security Engineer 1 - HYBRID | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-1---HYBRID_R-900375) |
 | 🎓 | Boeing | Associate Software Engineer–Embedded | USA - Kent, WA | 2026-11-24 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026519147-2) |
@@ -574,8 +573,6 @@ _1186 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 | 🎓 | Nuance Labs | Member of Technical Staff New Grad - Model Optimization and Inference | Seattle, WA | 2026-06-11 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009) |
 | 🎓 | ByteDance | Research Scientist in AI Foundation Model Infrastructure - Seed - PhD | Seattle, WA | 2026-06-04 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7623550778255165701/detail) |
 | 🎓 | ByteDance | Research Scientist - Seed AI Foundation Model Infrastructure | Seattle, WA | 2026-06-04 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7623552015124154629/detail) |
-| 🎓 | ByteDance | Software Development Engineer Graduate - SDN Traffic Intelligence & Control | Seattle, WA | 2026-06-03 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7509262736619571474/detail) |
-| 🎓 | ByteDance | AI/LLM Network Software Development Engineer Graduate - High Speed Network - PhD | Seattle, WA | 2026-06-03 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7509248845324273938/detail) |
 | 🎓 | ByteDance | Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global Frontier Tech Recruitment Program - 2027 Start - PhD | Seattle, WA | 2026-06-02 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7629845140207061253/detail) |
 | 🎓 | ByteDance | Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program | Seattle, WA | 2026-06-02 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7629125488116451637/detail) |
 | 🎓 | SpaceX | Software Engineer - Starlink Mobile | Redmond, WA | 2026-05-28 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8568939002) |
@@ -804,3 +801,6 @@ _1186 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | xAI | Software Engineer, Super Intelligence | Seattle, WA | 2026-11-16 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/xai/jobs/5295932007) |
 |  | Apple | AI Applied Scientist, AI Evaluation Science | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695298/ai-applied-scientist-ai-evaluation-science) |
 |  | Apple | AI Measurement Scientist, AI Evaluation Platform | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695284/ai-measurement-scientist-ai-evaluation-platform) |
+|  | Lambda | Software Engineer - Data Center Tooling | Bellevue Office | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97) |
+|  | Cisco | Software Engineer, Backend – Webex Signaling | 2 Locations incl. Seattle-area WA | 2026-11-14 | 2026-11-30 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041) |
+|  | Baseten | Software Engineer - Cloud Platform | Seattle | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0) |
