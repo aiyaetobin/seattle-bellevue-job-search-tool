@@ -1,15 +1,15 @@
 # Job-type trends
 
-_Updated 2026-12-01 18:55 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-01 19:00 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 83 roles (previous 7 days: 79)
+## Last 7 days: 84 roles (previous 7 days: 79)
 
 Plus **22 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 33 | 40% | 39 | -6 |
-| 2 | Infra / cloud / DevOps / SRE | 15 | 18% | 8 | +7 |
+| 1 | General SWE / SDE | 33 | 39% | 39 | -6 |
+| 2 | Infra / cloud / DevOps / SRE | 16 | 19% | 8 | +8 |
 | 3 | ML / AI / applied science | 11 | 13% | 12 | -1 |
 | 4 | Frontend / mobile / XR | 7 | 8% | 0 | +7 |
 | 5 | Data engineering / analytics | 5 | 6% | 5 | +0 |
@@ -28,12 +28,12 @@ Plus **22 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md
 | Security | 5 | 3 | 3 | 10 |
 | QA / test automation | 1 | 3 | 2 | 1 |
 | Embedded / firmware / hardware | 5 | 2 | 2 | 3 |
-| Infra / cloud / DevOps / SRE | 15 | 8 | 12 | 8 |
+| Infra / cloud / DevOps / SRE | 16 | 8 | 12 | 8 |
 | Frontend / mobile / XR | 7 | 0 | 1 | 1 |
 | Solutions / support / sales eng | 0 | 4 | 0 | 0 |
 | General SWE / SDE | 33 | 39 | 28 | 18 |
 | Other | 1 | 3 | 2 | 3 |
-| **Total full-time** | 83 | 79 | 63 | 57 |
+| **Total full-time** | 84 | 79 | 63 | 57 |
 | Internships | 22 | 45 | 32 | 29 |
 
 ## Most active companies, last 7 days
@@ -41,8 +41,8 @@ Plus **22 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md
 - SpaceX: 24
 - Amazon: 17
 - Blue Origin: 8
+- Apple: 3
 - Salesforce: 3
-- Apple: 2
 - Sonos: 2
 - TikTok: 2
 - Amazon.com Services LLC: 1

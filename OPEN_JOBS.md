@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1186 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1187 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Salesforce | Software Engineering MTS- Public Cloud | Washington - Bellevue |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR355528?s=gh-new-grad-jobs-2027) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false) |
@@ -596,6 +597,7 @@ _1186 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Wireless Software Engineer (Starlink) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) |
 |  | Amazon | Software Development Engineer, Amazon Leo for Government | Redmond, Washington, USA; US, WA, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government) |
 |  | Amazon | Software Development Engineer, Eva Trust Team | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team) |
+|  | Apple | Database Systems SRE, ASE Coordination SRE | Seattle | 2026-12-01 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200697078/database-systems-sre-ase-coordination-sre) |
 |  | Apple | Machine Learning Engineer - Data & Evaluation Infrastructure | Seattle | 2026-12-01 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200697177/machine-learning-engineer-data-evaluation-infrastructure) |
 |  | Blue Origin | Software Development Engineer | 3 Locations incl. Seattle-area WA | 2026-11-30 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Software-Development-Engineer_R76003) |
 |  | Boeing | Experienced Product Security Event Detection Engineer | 2 Locations incl. Seattle-area WA | 2026-11-30 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Experienced-Product-Security-Event-Detection-Engineer_JR2026530834-1) |
@@ -804,8 +806,6 @@ _1186 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer (Platform Team) | Redmond, WA | 2026-11-16 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8940465002?gh_jid=8940465002) |
 |  | SpaceX | Network Engineer (Enterprise Product Development)  | Redmond, WA | 2026-11-16 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8943806002?gh_jid=8943806002) |
 |  | Apple | AI Applied Scientist, AI Evaluation Science | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695298/ai-applied-scientist-ai-evaluation-science) |
-|  | Apple | AI Measurement Scientist, AI Evaluation Platform | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695284/ai-measurement-scientist-ai-evaluation-platform) |
-|  | Lambda | Software Engineer - Data Center Tooling | Bellevue Office | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97) |
 
 ## Internships
 
@@ -848,7 +848,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-internships-2027) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-26 | 2026-12-01 | [apply](https://go.vansh.nyc/1K0) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | 2026-11-26 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
-| 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | US, WA, Redmond | 2026-11-25 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-internships-2027) |
 | 🏫 | Microsoft | Research Intern - AI Systems Architecture and Efficient LLM Inference | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557079428) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.workable.com/digital-control/j/AB9A181560/) |
 | 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |

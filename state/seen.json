@@ -16131,6 +16131,20 @@
    "title": "CV/ML Systems Integration Engineer",
    "url": "https://jobs.apple.com/en-us/details/200696418/cv-ml-systems-integration-engineer"
   },
+  "jobs.apple.com/en-us/details/200697078/database-systems-sre-ase-coordination-sre": {
+   "company": "Apple",
+   "ct": "apple|database systems sre ase coordination sre",
+   "entry": false,
+   "first_seen": 1796151618,
+   "intern": false,
+   "last_seen": 1796151618,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "apple:seattle",
+   "title": "Database Systems SRE, ASE Coordination SRE",
+   "url": "https://jobs.apple.com/en-us/details/200697078/database-systems-sre-ase-coordination-sre"
+  },
   "jobs.apple.com/en-us/details/200697177/machine-learning-engineer-data-evaluation-infrastructure": {
    "company": "Apple",
    "ct": "apple|machine learning engineer data evaluation infrastructure",
@@ -27717,7 +27731,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
