@@ -3512,6 +3512,20 @@
    "title": "Research Intern - Quantum Applications",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557078228": {
+   "company": "Microsoft",
+   "ct": "microsoft|ux engineer intern",
+   "entry": false,
+   "first_seen": 1796124911,
+   "intern": true,
+   "last_seen": 1796124911,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796122898,
+   "source": "simplify:internships",
+   "title": "UX Engineer Intern",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557079428": {
    "company": "Microsoft",
    "ct": "microsoft|research intern ai systems architecture and efficient llm inference",
@@ -27358,7 +27372,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
