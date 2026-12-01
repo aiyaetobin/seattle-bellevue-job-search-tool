@@ -4174,6 +4174,20 @@
    "title": "Software Engineer",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Software-Engineer_R73434"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Turbomachinery-Engineer_R64959-1": {
+   "company": "Blue Origin",
+   "ct": "blue origin|turbomachinery engineer",
+   "entry": false,
+   "first_seen": 1796153416,
+   "intern": false,
+   "last_seen": 1796153416,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796153428.074398,
+   "source": "workday:Blue Origin",
+   "title": "Turbomachinery Engineer",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Turbomachinery-Engineer_R64959-1"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447": {
    "company": "Blue Origin",
    "ct": "blue origin|cnc machining and cam automation engineer",
@@ -27196,6 +27210,20 @@
    "title": "Compiler Software Engineering Intern - Summer 2027",
    "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-new-grad-jobs-2027": {
+   "company": "NVIDIA",
+   "ct": "nvidia|compiler software engineering intern summer",
+   "entry": false,
+   "first_seen": 1796153416,
+   "intern": true,
+   "last_seen": 1796153416,
+   "loc": "US, WA, Redmond",
+   "new": true,
+   "posted": 1795635016.9345427,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Compiler Software Engineering Intern - Summer 2027",
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-philips-jobs-and-careers-594989?s=gh-internships-2027": {
    "company": "Philips",
    "ct": "philips|intern ai agentic embedded software development bothell wa summer",
@@ -27787,7 +27815,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
