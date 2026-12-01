@@ -15353,6 +15353,20 @@
    "title": "Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students,",
    "url": "https://jobright.ai/jobs/info/6b0e9cc2ee8438c63c014aed?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b0ed8d8bfbd3c7230fb3c50": {
+   "company": "Aether Field",
+   "ct": "aether field|data analytics and ai intern",
+   "entry": false,
+   "first_seen": 1796141412,
+   "intern": true,
+   "last_seen": 1796141412,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-data-interns",
+   "title": "Data Analytics and AI Intern",
+   "url": "https://jobright.ai/jobs/info/6b0ed8d8bfbd3c7230fb3c50?utm_campaign=1066&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
    "ct": "apple|research scientist engineer multimodal agents",
@@ -27521,12 +27535,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
