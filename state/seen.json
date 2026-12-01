@@ -27074,6 +27074,20 @@
    "title": "Security Software Engineer Intern",
    "url": "https://zapply.jobs/l/d/sr-ServiceNow-744000162827365?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|intern data analytics it programs",
+   "entry": false,
+   "first_seen": 1796151911,
+   "intern": true,
+   "last_seen": 1796151911,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-data-2027",
+   "title": "Intern Data Analytics - IT programs",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027": {
    "company": "Expedia Group",
    "ct": "expedia|security engineering intern seattle",
@@ -27731,7 +27745,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
