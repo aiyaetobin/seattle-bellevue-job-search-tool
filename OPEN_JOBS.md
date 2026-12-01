@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1187 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1187 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -815,8 +815,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 |---|---|---|---|---|---|---|
 | 🏫 | Amazon.com Services LLC | Data Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Business Intelligence Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-77138031-9cd1-4d1c-9c7e-781282d3b2ee?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | UX Engineer: Intern Opportunities for University Students | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068432?s=gh-new-grad-jobs-2027) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042197?s=gh-new-grad-jobs-2027) |
@@ -841,7 +841,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-internships-2027) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-26 | 2026-12-01 | [apply](https://go.vansh.nyc/1K0) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | 2026-11-26 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
-| 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | US, WA, Redmond | 2026-11-25 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-internships-2027) |
 | 🏫 | Microsoft | Research Intern - AI Systems Architecture and Efficient LLM Inference | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557079428) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.workable.com/digital-control/j/AB9A181560/) |
 | 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |
