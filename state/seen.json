@@ -23694,6 +23694,34 @@
    "title": "Research Scientist, CloudTune",
    "url": "https://www.linkedin.com/jobs/view/4493287261/"
   },
+  "linkedin.com/jobs/view/4496635304": {
+   "company": "Unity",
+   "ct": "unity|machine learning engineer attribution",
+   "entry": true,
+   "first_seen": 1796156112,
+   "intern": false,
+   "last_seen": 1796156112,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796144160.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Machine Learning Engineer - Attribution",
+   "url": "https://www.linkedin.com/jobs/view/4496635304/"
+  },
+  "linkedin.com/jobs/view/4496769559": {
+   "company": "Peterbilt Motors Company",
+   "ct": "peterbilt motors|data engineer",
+   "entry": true,
+   "first_seen": 1796156112,
+   "intern": false,
+   "last_seen": 1796156112,
+   "loc": "Renton, WA",
+   "new": true,
+   "posted": 1796144400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496769559/"
+  },
   "metacareers.com/jobs/1023154190171838": {
    "company": "Meta",
    "ct": "meta|research scientist intern meta recommendation systems core ml",
@@ -27815,7 +27843,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -27855,7 +27883,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
