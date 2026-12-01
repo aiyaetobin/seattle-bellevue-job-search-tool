@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1198 full-time roles and 595 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1198 full-time roles and 598 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -815,6 +815,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 |---|---|---|---|---|---|---|
 | 🏫 | Moloco | Machine Learning Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NU) |
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NT) |
+| 🏫 | Moloco | Machine Learning Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
+| 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
 | 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-internships-2027) |
 | 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-jobs-2027) |
 | 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027) |
@@ -836,17 +838,17 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042195?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042196?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
+| 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | 🏫 | Nintendo | Intern - IT Software Engineer | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f1afd8da39f9dd1b960f3?utm_campaign=1079&utm_source=git) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f0ad3ee8438c63c017e58?utm_campaign=1079&utm_source=git) |
-| 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f0ab9bfbd3c7230fb5a68?utm_campaign=1079&utm_source=git) |
 | 🏫 | Microsoft | UX Engineer: Intern Opportunities for University Students | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f0ab9b92357529f92037e?utm_campaign=1079&utm_source=git) |
+| 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f0ab9bfbd3c7230fb5a68?utm_campaign=1079&utm_source=git) |
 | 🏫 | Databricks | Software Engineering Intern (2027) | Bellevue, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6acd0d11002e496d4bef03f5?utm_campaign=1079&utm_source=git) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0e9cc2ee8438c63c014aed?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Business Intelligence | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f1b149494bbeafd9b0869?utm_campaign=1066&utm_source=git) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
-| 🏫 | T-Mobile | Summer 2027 Software Engineering Internship | Bellevue, WA, United States | 2026-11-30 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b04c113b4933fb9f4361259?utm_campaign=1079&utm_source=git) |
 | 🏫 | Crane Company | Intern Data Analytics - IT programs | Lynnwood, WA, United States | 2026-11-30 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f1566ee8438c63c0186f9?utm_campaign=1066&utm_source=git) |
 | 🏫 | Atoms | Software Engineering Intern - 2027 Summer Term | Seattle, WA | 2026-11-27 | 2026-12-01 | [apply](https://grnh.se/bbtj7od12us) |
 | 🏫 | Atoms | Software Engineer Intern | Seattle, WA | 2026-11-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
@@ -1320,6 +1322,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | ByteDance | Research Intern - AI-Native Databases | Seattle, WA | 2026-09-02 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7678451067500529925/detail) |
 | 🏫 | Stoke Space | Software Intern | Kent, WA | 2026-09-01 | 2026-12-01 | [apply](https://stokespace.com/careers/current-openings?gh_jid=6176786004) |
 | 🏫 | Stoke Space | Summer 2027 Internship - Engineering | Kent, Washington | 2026-09-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6175828004) |
+| 🏫 | ZS | Advanced Data Science Associate Intern - University Students | Bellevue, WA | 2026-09-01 | 2026-12-01 | [apply](https://jobs.zs.com/jobs/63368?icims=1) |
 | 🏫 | Stripe | Software Engineer Intern - Summer or Winter | Seattle, WA | 2026-09-01 | 2026-12-01 | [apply](https://stripe.com/jobs/search?gh_jid=8128745) |
 | 🏫 | Clearwater Analytics | Gen AI Intern | Seattle, WA | 2026-09-01 | 2026-12-01 | [apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Seattle/Gen-AI-Intern_R12193) |
 | 🏫 | Blue Origin | Summer 2027 Software Developer Internship - Graduate | Seattle, WA +3 | 2026-09-01 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434) |
