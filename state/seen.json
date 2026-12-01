@@ -26464,6 +26464,20 @@
    "title": "Data Engineer Internship - 2027 (US)",
    "url": "https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027"
   },
+  "zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7?s=gh-internships-2027": {
+   "company": "Shield AI",
+   "ct": "shield ai|june co op engineering intern 6460 6466 6377",
+   "entry": false,
+   "first_seen": 1796126428,
+   "intern": true,
+   "last_seen": 1796126428,
+   "loc": "Seattle, WA, US",
+   "new": true,
+   "posted": 1795521628.6566956,
+   "source": "markdown:zapply-interns-2027",
+   "title": "2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377",
+   "url": "https://zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/greenhouse-spacex-8927107002?s=gh-new-grad-it-jobs-2027": {
    "company": "SpaceX",
    "ct": "spacex|network engineer starlink maritime",
@@ -27409,7 +27423,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -27962,27 +27976,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
