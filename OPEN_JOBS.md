@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1190 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1191 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Amazon Web Services (AWS) | Software Development Engineer, Eva Trust Team | Bellevue, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4497053001/) |
 | 🎓 | Apple | Database Systems SRE, ASE Coordination SRE | Seattle |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-jobs-2027) |
 | 🎓 | Salesforce | Software Engineering MTS- Public Cloud | Washington - Bellevue |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR355528?s=gh-new-grad-jobs-2027) |
 | 🎓 | Peterbilt Motors Company | Data Engineer | Renton, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496769559/) |
@@ -64,7 +65,6 @@ _1190 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Twitch | Software Dev Engineer I - Security Platform | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aebc4cef40efa43f4a1a7df?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok USDS Joint Venture | Software Engineer Graduate (E-Commerce) - 2027 Start | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a798c5bb17cba5690362eeb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Nooks | Software Engineer | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aeab18d913589212b1f8803?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2026 | US, WA, Seattle | 2026-11-25 | 2026-11-30 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | PitchBook | AI Enablement Specialist | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006) |
 | 🎓 | Apple | CV/ML Systems Integration Engineer | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200696418-3337) |
 | 🎓 | SpaceX | Software Engineer - Ground Network - Starlink | Redmond, WA | 2026-11-25 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
@@ -85,6 +85,7 @@ _1190 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Software Engineer (Starlink) | Redmond, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a4323d438fa630841050552?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Identity Digital Inc. | Software Engineer I (entry level) | Bellevue, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b067de508cc74812e5e90bd?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Serko Ltd | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd) |
+| 🎓 | Ryan | Full Stack AI Engineer - May 2027 Grads | Washington | 2026-11-24 | 2026-11-30 | [apply](https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Apple | New Grad 2027: Engineer Evolve Services Rotation Program | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://go.vansh.nyc/1Kc) |
 | 🎓 | Amazon.com Services LLC | Data Engineer I | Bellevue, WA | 2026-11-23 | 2026-11-30 | [apply](https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | Amazon.com Services LLC | Data Engineer I | Bellevue, WA | 2026-11-23 | 2026-11-30 | [apply](https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-jobs-2027) |
@@ -599,9 +600,9 @@ _1190 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. 
 |  | Plaid | Integrations Operations Engineer | Seattle Office | 2026-12-01 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07) |
 |  | SpaceX | Infrastructure Security Engineer, Bare Metal & Platform | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002) |
 |  | SpaceX | Wireless Software Engineer (Starlink) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) |
+|  | Amazon | Software Development Engineer, Eva Trust Team | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team) |
 |  | Amazon | Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10618311/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services) |
 |  | Amazon | Software Development Engineer, Amazon Leo for Government | Redmond, Washington, USA; US, WA, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government) |
-|  | Amazon | Software Development Engineer, Eva Trust Team | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team) |
 |  | Apple | Database Systems SRE, ASE Coordination SRE | Seattle | 2026-12-01 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200697078/database-systems-sre-ase-coordination-sre) |
 |  | Apple | Machine Learning Engineer - Data & Evaluation Infrastructure | Seattle | 2026-12-01 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200697177/machine-learning-engineer-data-evaluation-infrastructure) |
 |  | Blue Origin | Software Development Engineer | 3 Locations incl. Seattle-area WA | 2026-11-30 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Software-Development-Engineer_R76003) |
@@ -805,7 +806,6 @@ _1190 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Full Stack Software Engineer | Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Full-Stack-Developer_REQ-0000138749) |
 |  | T-Mobile | Forward Deployment Engineer | 2 Locations incl. Seattle-area WA | 2026-11-17 | 2026-11-30 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Forward-Deployment-Engineer_REQ383003-1) |
 |  | Apple | Security Site Reliability Engineer - Apple Service Engineering | Seattle | 2026-11-17 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695546/security-site-reliability-engineer-apple-service-engineering) |
-|  | Apple | Software Development Engineer, Vision Products Software | Seattle | 2026-11-17 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695462/software-development-engineer-vision-products-software) |
 
 ## Internships
 
