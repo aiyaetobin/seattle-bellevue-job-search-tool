@@ -28109,7 +28109,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -28767,7 +28767,7 @@
   },
   "workday:Chewy": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
@@ -28777,17 +28777,17 @@
   },
   "workday:CrowdStrike": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "6873d7465b40"
   },
   "workday:F5": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
@@ -28802,7 +28802,7 @@
   },
   "workday:Nordstrom": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "83211b908f1f"
   },
   "workday:Remitly": {
@@ -28812,22 +28812,22 @@
   },
   "workday:Salesforce": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "4b241af2587d"
   },
   "workday:Salesforce (new grad)": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {

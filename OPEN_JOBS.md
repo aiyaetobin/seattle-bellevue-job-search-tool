@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1191 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1192 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -8,7 +8,6 @@ _1191 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. 
 |---|---|---|---|---|---|---|
 | 🎓 | Amazon Web Services (AWS) | Software Development Engineer, Eva Trust Team | Bellevue, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4497053001/) |
 | 🎓 | Apple | Database Systems SRE, ASE Coordination SRE | Seattle |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-jobs-2027) |
-| 🎓 | Salesforce | Software Engineering MTS- Public Cloud | Washington - Bellevue |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR355528?s=gh-new-grad-jobs-2027) |
 | 🎓 | Peterbilt Motors Company | Data Engineer | Renton, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496769559/) |
 | 🎓 | Unity | Machine Learning Engineer - Attribution | Bellevue, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496635304/) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
@@ -65,6 +64,7 @@ _1191 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Twitch | Software Dev Engineer I - Security Platform | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aebc4cef40efa43f4a1a7df?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok USDS Joint Venture | Software Engineer Graduate (E-Commerce) - 2027 Start | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a798c5bb17cba5690362eeb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Nooks | Software Engineer | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aeab18d913589212b1f8803?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2026 | US, WA, Seattle | 2026-11-25 | 2026-11-30 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | PitchBook | AI Enablement Specialist | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006) |
 | 🎓 | Apple | CV/ML Systems Integration Engineer | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200696418-3337) |
 | 🎓 | SpaceX | Software Engineer - Ground Network - Starlink | Redmond, WA | 2026-11-25 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
