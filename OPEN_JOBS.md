@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1188 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1189 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -667,6 +667,7 @@ _1188 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Data Scientist - TikTok Ads,  Ads Measurement   | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7099881617283680519) |
 |  | TikTok | Machine Learning Engineer, Ecommerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7083343567582873864) |
 |  | TikTok | Data Scientist - TikTok Ads | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7000975048551729445) |
+|  | City of Bellevue | Transportation Engineer (LTE) | Bellevue, WA |  | 2026-11-30 | [apply](https://www.governmentjobs.com/careers/bellevuewa/jobs/5558253/transportation-engineer-lte) |
 |  | Amazon | Software Development Engineer, VirtSat Team | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team) |
 |  | Amazon | Robotics Software Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612129/robotics-software-engineer-data-center-robotics) |
 |  | Amazon | Front End Engineer II, Amazon Connect - Contact Control Panel | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596640/front-end-engineer-ii-amazon-connect-contact-control-panel) |
@@ -805,7 +806,6 @@ _1188 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | Cisco | Software Engineer, Backend – Webex Signaling | 2 Locations incl. Seattle-area WA | 2026-11-14 | 2026-11-30 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041) |
 |  | Baseten | Software Engineer - Cloud Platform | Seattle | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0) |
 |  | Superhuman | Data Engineer, Foundations  | Hub - Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1eb01ef7-8fef-4a7c-ae90-adfdaa46b9b0) |
-|  | Apple | GenAI Research Engineer | Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694136/genai-research-engineer) |
 
 ## Internships
 
@@ -828,9 +828,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042196?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Fortive | Service Engineer Intern | Everett, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/oracle-fortive-11064?s=gh-internships-2027) |
-| 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
+| 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
 | 🏫 | CrowdStrike | AI Research Intern - Launch | Redmond, WA | 2026-11-30 | 2026-12-01 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599) |
 | 🏫 | T-Mobile | Summer 2027 Software Engineering Internship | Bellevue, WA, United States | 2026-11-30 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b04c113b4933fb9f4361259?utm_campaign=1079&utm_source=git) |
 | 🏫 | Atlassian | Data Scientist Intern, 2027 Summer U.S. | Seattle, WA, United States | 2026-11-28 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6affc4da1126e09fee09255a?utm_campaign=1066&utm_source=git) |
