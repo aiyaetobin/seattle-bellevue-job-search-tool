@@ -4261,7 +4261,7 @@
    "ct": "blue origin|software development engineer",
    "entry": false,
    "first_seen": 1796079627,
-   "last_seen": 1796079627,
+   "last_seen": 1796166310.2922783,
    "loc": "3 Locations incl. Seattle-area WA",
    "new": true,
    "posted": 1796079632.2858033,
@@ -28109,7 +28109,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -28149,7 +28149,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
@@ -28662,27 +28662,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
@@ -28782,7 +28782,7 @@
   },
   "workday:Expedia": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "6873d7465b40"
   },
   "workday:F5": {
@@ -28802,7 +28802,7 @@
   },
   "workday:Nordstrom": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "83211b908f1f"
   },
   "workday:Remitly": {
@@ -28812,17 +28812,17 @@
   },
   "workday:Salesforce": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "4b241af2587d"
   },
   "workday:Salesforce (new grad)": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
