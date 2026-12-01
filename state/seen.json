@@ -11094,6 +11094,20 @@
    "title": "Security Risk & Compliance, SOX IT ",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477464008"
   },
+  "greenhouse.io/job/5489472008": {
+   "company": "New Relic",
+   "ct": "new relic|software engineer net infra",
+   "entry": false,
+   "first_seen": 1796149511,
+   "intern": false,
+   "last_seen": 1796149511,
+   "loc": "Seattle, Washington, USA",
+   "new": true,
+   "posted": 1796149384.0,
+   "source": "greenhouse:New Relic",
+   "title": "Software Engineer- NET Infra",
+   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5489472008"
+  },
   "greenhouse.io/job/5489567008": {
    "company": "Anthropic",
    "ct": "anthropic|research engineer finetuning",
