@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1189 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1188 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
