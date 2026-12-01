@@ -27074,6 +27074,20 @@
    "title": "Security Software Engineer Intern",
    "url": "https://zapply.jobs/l/d/sr-ServiceNow-744000162827365?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-internships-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|intern data analytics it programs",
+   "entry": false,
+   "first_seen": 1796152222,
+   "intern": true,
+   "last_seen": 1796152222,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Intern Data Analytics - IT programs",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Crane Co.",
    "ct": "crane|intern data analytics it programs",
@@ -27087,6 +27101,20 @@
    "source": "markdown:zapply-data-2027",
    "title": "Intern Data Analytics - IT programs",
    "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027"
+  },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-jobs-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|intern data analytics it programs",
+   "entry": false,
+   "first_seen": 1796152222,
+   "intern": true,
+   "last_seen": 1796152222,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Intern Data Analytics - IT programs",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-jobs-2027"
   },
   "zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027": {
    "company": "Expedia Group",
@@ -28298,27 +28326,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
