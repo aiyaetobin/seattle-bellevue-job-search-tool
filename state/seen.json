@@ -19178,7 +19178,7 @@
   },
   "greenhouse:xAI": {
    "alerted": true,
-   "fail": 77,
+   "fail": 78,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
@@ -19312,7 +19312,7 @@
   },
   "oracle:Oracle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "cc619fce64d2"
   },
   "rippling:Golden Analytics": {
