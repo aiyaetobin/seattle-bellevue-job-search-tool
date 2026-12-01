@@ -7780,6 +7780,34 @@
    "title": "Data Analytics Intern, IT Programs",
    "url": "https://go.vansh.nyc/1NJ"
   },
+  "go.vansh.nyc/1NT": {
+   "company": "Moloco",
+   "ct": "moloco|software engineer intern",
+   "entry": false,
+   "first_seen": 1796156712,
+   "intern": true,
+   "last_seen": 1796156712,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796154123,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Software Engineer Intern",
+   "url": "https://go.vansh.nyc/1NT"
+  },
+  "go.vansh.nyc/1NU": {
+   "company": "Moloco",
+   "ct": "moloco|machine learning engineer intern",
+   "entry": false,
+   "first_seen": 1796156712,
+   "intern": true,
+   "last_seen": 1796156712,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796154183,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Machine Learning Engineer Intern",
+   "url": "https://go.vansh.nyc/1NU"
+  },
   "go.vansh.nyc/1No": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern fullstack product web services",
@@ -13799,7 +13827,7 @@
    "ct": "spacex|software engineer training inference c",
    "entry": false,
    "first_seen": 1796070312,
-   "last_seen": 1796070312,
+   "last_seen": 1796156712.7788773,
    "loc": "Seattle, WA",
    "posted": 1796070136.0,
    "source": "greenhouse:SpaceX",
@@ -27883,7 +27911,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
