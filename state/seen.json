@@ -9560,6 +9560,20 @@
    "title": "Quality Assurance Engineer",
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5528922/quality-assurance-engineer"
   },
+  "greenhouse.io/job/4010025201": {
+   "company": "Appen",
+   "ct": "appen|data collection moderator ai projects",
+   "entry": true,
+   "first_seen": 1796123111,
+   "intern": false,
+   "last_seen": 1796123111,
+   "loc": "Kirkland, WA",
+   "new": true,
+   "posted": 1795666229,
+   "source": "simplify:newgrad",
+   "title": "Data Collection Moderator - AI Projects",
+   "url": "https://job-boards.anz.greenhouse.io/appen/jobs/4010025201"
+  },
   "greenhouse.io/job/4014838003": {
    "company": "Docugami",
    "ct": "docugami|software engineering intern",
@@ -27325,7 +27339,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
