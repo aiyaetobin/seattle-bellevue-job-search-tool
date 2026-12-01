@@ -7752,6 +7752,20 @@
    "title": "New Grad 2027: Engineer Evolve Services Rotation Program",
    "url": "https://go.vansh.nyc/1Kc"
   },
+  "go.vansh.nyc/1NJ": {
+   "company": "Crane Co.",
+   "ct": "crane|data analytics intern it programs",
+   "entry": false,
+   "first_seen": 1796151012,
+   "intern": true,
+   "last_seen": 1796151012,
+   "loc": "Lynnwood, WA",
+   "new": true,
+   "posted": 1796150270,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Data Analytics Intern, IT Programs",
+   "url": "https://go.vansh.nyc/1NJ"
+  },
   "go.vansh.nyc/1No": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern fullstack product web services",
@@ -27703,7 +27717,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -27743,7 +27757,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
