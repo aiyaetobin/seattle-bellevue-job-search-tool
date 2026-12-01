@@ -2737,7 +2737,7 @@
    "ct": "amazon|software development engineer enterprise foundational ai",
    "entry": false,
    "first_seen": 1796068212,
-   "last_seen": 1796068212,
+   "last_seen": 1796154615.5468886,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "posted": 1795996800.0,
    "source": "amazon:seattle-area",
@@ -27815,7 +27815,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -28114,7 +28114,7 @@
   },
   "greenhouse:SpaceX": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "31c3b68e7a12"
   },
   "greenhouse:Stackline": {
