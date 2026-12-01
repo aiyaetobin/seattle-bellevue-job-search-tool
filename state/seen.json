@@ -12656,6 +12656,20 @@
    "title": "Software Engineer, Backend",
    "url": "https://stripe.com/jobs/search?gh_jid=8421091"
   },
+  "greenhouse.io/job/8433897": {
+   "company": "DigitalOcean",
+   "ct": "digitalocean|it internal auditor ai automation",
+   "entry": false,
+   "first_seen": 1796161811,
+   "intern": false,
+   "last_seen": 1796161811,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796161527.0,
+   "source": "greenhouse:DigitalOcean",
+   "title": "IT Internal Auditor, AI & Automation",
+   "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8433897"
+  },
   "greenhouse.io/job/8482086002": {
    "company": "Databricks",
    "ct": "databricks|systems phd software engineer",
@@ -28053,7 +28067,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
