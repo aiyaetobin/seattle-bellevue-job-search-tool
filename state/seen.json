@@ -5074,7 +5074,7 @@
    "ct": "boeing|experienced product security event detection engineer",
    "entry": false,
    "first_seen": 1796078412,
-   "last_seen": 1796078412,
+   "last_seen": 1796164814.5441942,
    "loc": "2 Locations incl. Seattle-area WA",
    "new": true,
    "posted": 1796078417.5431173,
@@ -15558,7 +15558,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": true,
    "first_seen": 1796078412,
-   "last_seen": 1796078412,
+   "last_seen": 1796164814.5441942,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -28109,7 +28109,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
