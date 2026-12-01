@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1191 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1190 roles. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
@@ -738,7 +738,6 @@ _1191 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | OpenAI | AI Systems Engineer, Codex Agents | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588) |
 |  | OpenAI | Software Engineer, API Multicloud | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/4070d52e-0263-4cd5-9107-052b4ecc1209) |
 |  | OpenAI | Forward Deployed Engineer (FDE), Healthcare - Seattle | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/a4332746-163e-4506-b62a-90758fb7a950) |
-|  | OpenAI | Software Engineer, Host Assurance | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/0b9e565a-ae5f-40fc-8350-b59f71f76df1) |
 |  | OpenAI | Machine Learning Engineer, Core Experimentation | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/9d4d2727-27f3-4a63-857c-a96466130645) |
 |  | OpenAI | Forward Deployed Engineer (FDE) - Seattle | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9) |
 |  | OpenAI | Physical Network & Structured Cabling Engineer | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/9eb3a6a6-adff-4e82-83b6-97df514ba9bd) |
@@ -804,3 +803,4 @@ _1191 roles. 🎓 = looks entry-level / new-grad. Newest first within each group
 |  | Apple | Security Site Reliability Engineer - Apple Service Engineering | Seattle | 2026-11-17 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695546/security-site-reliability-engineer-apple-service-engineering) |
 |  | Apple | Software Development Engineer, Vision Products Software | Seattle | 2026-11-17 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695462/software-development-engineer-vision-products-software) |
 |  | Apple | Software Engineer, Application Developer Experience | Seattle | 2026-11-17 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695237/software-engineer-application-developer-experience) |
+|  | SpaceX | Software Engineer (Platform Team) | Redmond, WA | 2026-11-16 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8940465002?gh_jid=8940465002) |
