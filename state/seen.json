@@ -18774,7 +18774,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "233aef5eb801"
   },
   "eightfold:Starbucks": {
@@ -19178,7 +19178,7 @@
   },
   "greenhouse:xAI": {
    "alerted": true,
-   "fail": 84,
+   "fail": 85,
    "sig": "368e3923fd5f"
   },
   "jibe:DocuSign": {
