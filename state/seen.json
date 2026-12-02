@@ -21169,6 +21169,20 @@
    "title": "Advanced Data Science Associate Intern - University Students",
    "url": "https://jobs.zs.com/jobs/63368?icims=1"
   },
+  "jobs.zs.com/jobs/63368?lang=en-us": {
+   "company": "ZS",
+   "ct": "zs|advanced data science associate intern north america university students",
+   "entry": false,
+   "first_seen": 1796193015,
+   "intern": true,
+   "last_seen": 1796193015,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "jsonfeed:aprameyak-interns-2027",
+   "title": "Advanced Data Science Associate - Intern (North America - University\u00a0Students)",
+   "url": "https://jobs.zs.com/jobs/63368?lang=en-us"
+  },
   "joinbytedance.com/search/7535903852755814674": {
    "company": "ByteDance",
    "ct": "bytedance|site reliability engineer data infrastructure",
@@ -28130,8 +28144,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 43,
- "saved_at": 1796192743,
+ "run_n": 44,
+ "saved_at": 1796193043,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29165,7 +29179,7 @@
   },
   "workday:Boeing": {
    "alerted": false,
-   "fail": 9,
+   "fail": 10,
    "fail_since": 1796185217.5016887,
    "sig": "8e90b30cde56"
   },
