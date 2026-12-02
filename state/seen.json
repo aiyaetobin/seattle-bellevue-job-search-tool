@@ -2937,6 +2937,20 @@
    "title": "Embedded C/C++ Engineer, AWS Hardware Engineering",
    "url": "https://www.amazon.jobs/en/jobs/10618982/embedded-c-c-engineer-aws-hardware-engineering"
   },
+  "amazon.jobs/job/10619400": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo network services",
+   "entry": false,
+   "first_seen": 1796238313,
+   "intern": false,
+   "last_seen": 1796238313,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo Network Services",
+   "url": "https://www.amazon.jobs/en/jobs/10619400/software-development-engineer-amazon-leo-network-services"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -28102,7 +28116,7 @@
    "entry": false,
    "first_seen": 1796151911,
    "intern": true,
-   "last_seen": 1796151911,
+   "last_seen": 1796238313.4971163,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -28424,8 +28438,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 194,
- "saved_at": 1796238078,
+ "run_n": 195,
+ "saved_at": 1796238369,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
