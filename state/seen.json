@@ -3638,6 +3638,20 @@
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557109739": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern mind gliders",
+   "entry": false,
+   "first_seen": 1796170212,
+   "intern": true,
+   "last_seen": 1796170212,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796167736,
+   "source": "simplify:internships",
+   "title": "Research Intern - Mind Gliders",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739"
+  },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern cloud distributed backend",
@@ -19051,6 +19065,20 @@
    "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
    "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29"
   },
+  "jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29?embed=true": {
+   "company": "Shield AI",
+   "ct": "shield ai|perception software engineering intern hardware test software engineering",
+   "entry": false,
+   "first_seen": 1796170212,
+   "intern": true,
+   "last_seen": 1796170212,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1793923200,
+   "source": "simplify:internships",
+   "title": "Perception Software Engineering Intern - Hardware Test - Software Engineering",
+   "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true"
+  },
   "jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0": {
    "company": "Shield AI",
    "ct": "shield ai|fpga design engineer r5347",
@@ -24310,6 +24338,20 @@
    "title": "Research Scientist Intern - Photorealistic Telepresence",
    "url": "https://www.metacareers.com/jobs/1358944629494375"
   },
+  "metacareers.com/jobs/1416472113892601": {
+   "company": "Meta",
+   "ct": "meta|research scientist intern applied perception science",
+   "entry": false,
+   "first_seen": 1796170212,
+   "intern": true,
+   "last_seen": 1796170212,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796169028,
+   "source": "simplify:internships",
+   "title": "Research Scientist Intern - Applied Perception Science",
+   "url": "https://www.metacareers.com/jobs/1416472113892601"
+  },
   "metacareers.com/jobs/1428978125312655": {
    "company": "Meta",
    "ct": "meta|research scientist intern multimodal behavioral ai",
@@ -28971,17 +29013,17 @@
   },
   "workday:Adobe": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
    "alerted": true,
-   "fail": 11,
+   "fail": 12,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
@@ -28991,67 +29033,67 @@
   },
   "workday:Chewy": {
    "alerted": true,
-   "fail": 12,
+   "fail": 13,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
    "alerted": false,
-   "fail": 4,
+   "fail": 5,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": true,
-   "fail": 12,
+   "fail": 13,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "6873d7465b40"
   },
   "workday:F5": {
    "alerted": true,
-   "fail": 12,
+   "fail": 13,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
    "alerted": true,
-   "fail": 11,
+   "fail": 12,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
    "alerted": false,
-   "fail": 1,
+   "fail": 0,
    "sig": "83211b908f1f"
   },
   "workday:Remitly": {
    "alerted": true,
-   "fail": 11,
+   "fail": 12,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
    "alerted": true,
-   "fail": 13,
+   "fail": 14,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
    "alerted": false,
-   "fail": 3,
+   "fail": 0,
    "sig": "4b241af2587d"
   },
   "workday:Salesforce (new grad)": {
    "alerted": false,
-   "fail": 3,
+   "fail": 0,
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
@@ -29061,12 +29103,12 @@
   },
   "workday:Sonos": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": true,
-   "fail": 11,
+   "fail": 12,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
@@ -29076,17 +29118,17 @@
   },
   "workday:Visa": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "cc71547de5a6"
   },
   "yc:seattle": {
