@@ -29041,57 +29041,57 @@
   },
   "workday:Adobe": {
    "alerted": true,
-   "fail": 8,
+   "fail": 9,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
    "alerted": true,
-   "fail": 17,
+   "fail": 18,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
    "alerted": true,
-   "fail": 9,
+   "fail": 10,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
    "alerted": true,
-   "fail": 18,
+   "fail": 19,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
    "alerted": true,
-   "fail": 10,
+   "fail": 11,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": true,
-   "fail": 18,
+   "fail": 19,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "6873d7465b40"
   },
   "workday:F5": {
    "alerted": true,
-   "fail": 18,
+   "fail": 19,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
    "alerted": true,
-   "fail": 17,
+   "fail": 18,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
@@ -29101,27 +29101,27 @@
   },
   "workday:Remitly": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
    "alerted": true,
-   "fail": 19,
+   "fail": 20,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
    "alerted": false,
-   "fail": 5,
+   "fail": 0,
    "sig": "4b241af2587d"
   },
   "workday:Salesforce (new grad)": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
    "alerted": true,
-   "fail": 8,
+   "fail": 9,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
@@ -29131,12 +29131,12 @@
   },
   "workday:Sonos": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": true,
-   "fail": 17,
+   "fail": 18,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
@@ -29146,17 +29146,17 @@
   },
   "workday:Visa": {
    "alerted": true,
-   "fail": 8,
+   "fail": 9,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
    "alerted": true,
-   "fail": 8,
+   "fail": 9,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
    "alerted": true,
-   "fail": 8,
+   "fail": 9,
    "sig": "cc71547de5a6"
   },
   "yc:seattle": {
