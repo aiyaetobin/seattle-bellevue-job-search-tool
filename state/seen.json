@@ -28088,8 +28088,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 15,
- "saved_at": 1796184654,
+ "run_n": 16,
+ "saved_at": 1796184950,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29118,7 +29118,8 @@
   },
   "workday:Blue Origin": {
    "alerted": true,
-   "fail": 45,
+   "fail": 46,
+   "fail_since": 1796184912.143484,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
@@ -29209,9 +29210,8 @@
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
-   "alerted": true,
-   "fail": 50,
-   "fail_since": 1796180426.8186674,
+   "alerted": false,
+   "fail": 0,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
