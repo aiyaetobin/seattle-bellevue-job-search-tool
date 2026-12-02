@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1185 full-time roles and 585 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1186 full-time roles and 585 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -588,6 +588,7 @@ _1185 full-time roles and 585 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | SpaceX | Software Security Engineer, Infrastructure (Starlink)  | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002) |
 |  | SpaceX | Software Security Engineer, Identity and Access (Starlink)  | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://boards.greenhouse.io/spacex/jobs/8969430002?gh_jid=8969430002) |
 |  | University of Washington | Database and Software Developer - Temporary | Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Database-and-Software-Developer---Temporary_REQ-0000137336) |
 |  | Salesforce | Software Engineering MTS- Public Cloud | Washington - Bellevue | 2026-12-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528) |
@@ -805,7 +806,6 @@ _1185 full-time roles and 585 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Technical Operations Engineer, Customer Excellence (Starlink) | Redmond, WA | 2026-11-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948776002?gh_jid=8948776002) |
 |  | Rivet Industries | Software Engineer, Embedded Systems/ Firmware | Bellevue, WA | 2026-11-17 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/rivet/b8170f55-6900-417b-9534-8c37f6346279) |
 |  | MORSE Corp | Cloud Engineer | Cambridge, MA, Arlington, VA, Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/morsecorp/jobs/8207239003?gh_jid=8207239003) |
-|  | T-Mobile | Forward Deployment Engineer | 2 Locations incl. Seattle-area WA | 2026-11-17 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Forward-Deployment-Engineer_REQ383003-1) |
 
 ## Internships
 
