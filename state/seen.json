@@ -28158,8 +28158,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 77,
- "saved_at": 1796202958,
+ "run_n": 78,
+ "saved_at": 1796203323,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28550,8 +28550,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796202913.8375232,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -29109,7 +29108,8 @@
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796203215.0618496,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
