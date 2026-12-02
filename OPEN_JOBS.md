@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1191 full-time roles and 601 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1191 full-time roles and 603 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -73,7 +73,6 @@ _1191 full-time roles and 601 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Apple | CV/ML Systems Integration Engineer | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200696418-3337) |
 | 🎓 | SpaceX | Software Engineer - Ground Network - Starlink | Redmond, WA | 2026-11-25 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
 | 🎓 | Sonos | Junior Software Development Engineer - Web | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) |
-| 🎓 | Atlassian | Data Scientist, 2027 Graduate U.S. | Seattle, WA, United States | 2026-11-25 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b074aa520135524ca72b98f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 🎓 | Amazon | Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | 🎓 | Amazon | New Grad 2027: Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://go.vansh.nyc/1Iv) |
 | 🎓 | Serko | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
@@ -87,6 +86,7 @@ _1191 full-time roles and 601 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Ryan | Full Stack AI Engineer - May 2027 Grads | Washington | 2026-11-24 | 2026-11-30 | [apply](https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Apple | New Grad 2027: Engineer Evolve Services Rotation Program | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://go.vansh.nyc/1Kc) |
 | 🎓 | Amazon.com Services LLC | Data Engineer I | Bellevue, WA | 2026-11-23 | 2026-11-30 | [apply](https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-data-science-jobs-2027) |
+| 🎓 | Amazon.com Services LLC | Data Engineer I | Bellevue, WA | 2026-11-23 | 2026-11-30 | [apply](https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-jobs-2027) |
 | 🎓 | SpaceX | Network Engineer (Enterprise Product Development) | Redmond, WA | 2026-11-23 | 2026-11-30 | [apply](https://zapply.jobs/l/d/greenhouse-spacex-8943806002?s=gh-new-grad-it-jobs-2027) |
 | 🎓 | UST | Junior Full Stack Developer (Data CoE) | Bellevue, WA, United States | 2026-11-23 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b00aabfd1fe3bc162e3db6b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Wsrb | Software Engineer I | Washington | 2026-11-23 | 2026-12-02 | [apply](https://wsrb.bamboohr.com/careers/25) |
@@ -1043,7 +1043,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern, Recommendation Global E-Commerce | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18l) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18r) |
 | 🏫 | TikTok | Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18A) |
+| 🏫 | Tencent | IT Operations Intern | Washington-Bellevue | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R107720?s=gh-new-grad-it-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-04fba0c4-1a5d-46d5-a69a-04bc82fec77e?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Expedia Group | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027) |
 | 🏫 | ByteDance | Site Reliability Engineer Intern, Data Infra | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/145) |
 | 🏫 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/147) |
 | 🏫 | ByteDance | Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/149) |
