@@ -10490,6 +10490,20 @@
    "title": "Security Engineer, Infrastructure",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4646888005"
   },
+  "greenhouse.io/job/4665117006": {
+   "company": "Echodyne",
+   "ct": "echodyne|military standards qualification test engineer contractor",
+   "entry": false,
+   "first_seen": 1796182812,
+   "intern": false,
+   "last_seen": 1796182812,
+   "loc": "Kirkland, WA",
+   "new": true,
+   "posted": 1796182612.0,
+   "source": "greenhouse:Echodyne",
+   "title": "Military Standards Qualification Test Engineer (Contractor)",
+   "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4665117006"
+  },
   "greenhouse.io/job/4672911007": {
    "company": "Anduril",
    "ct": "anduril|mission software engineer vehicle software frontend",
@@ -15968,6 +15982,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Video Game Tester",
    "url": "https://jobright.ai/jobs/info/6b0f26201878ab7c82032af4?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b0f7c54a82a4233599bb630": {
+   "company": "Leidos",
+   "ct": "leidos|quality assurance engineer",
+   "entry": true,
+   "first_seen": 1796182812,
+   "intern": false,
+   "last_seen": 1796182812,
+   "loc": "Lynnwood, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Quality Assurance Engineer",
+   "url": "https://jobright.ai/jobs/info/6b0f7c54a82a4233599bb630?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
@@ -28060,8 +28088,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 8,
- "saved_at": 1796182538,
+ "run_n": 9,
+ "saved_at": 1796182861,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29101,7 +29129,7 @@
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1796181012.4432814,
    "sig": "0da020423089"
   },
