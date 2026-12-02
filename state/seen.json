@@ -15806,7 +15806,7 @@
    "ct": "boeing|software engineer associate or experienced",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796092217.6262708,
+   "last_seen": 1796240417.6790833,
    "loc": "Kent, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -15818,7 +15818,7 @@
    "ct": "boeing|software engineer associate or experienced",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796092217.6262708,
+   "last_seen": 1796240417.6790833,
    "loc": "Kent, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -16276,6 +16276,20 @@
    "source": "markdown:jobright-interns",
    "title": "Software Engineer Intern - Observability (Platform)",
    "url": "https://jobright.ai/jobs/info/6b1049202359c0f0a54e9cc3?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b105e9c311724ec505f8cb2": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer",
+   "entry": true,
+   "first_seen": 1796240417,
+   "intern": false,
+   "last_seen": 1796240417,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer",
+   "url": "https://jobright.ai/jobs/info/6b105e9c311724ec505f8cb2?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
@@ -28452,8 +28466,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 201,
- "saved_at": 1796240169,
+ "run_n": 202,
+ "saved_at": 1796240463,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
