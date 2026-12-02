@@ -1036,6 +1036,20 @@
    "title": "Application Developer",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Application-Developer_REQ-0000138758"
   },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Database-and-Software-Developer---Temporary_REQ-0000137336": {
+   "company": "University of Washington",
+   "ct": "university of washington|database and software developer temporary",
+   "entry": false,
+   "first_seen": 1796233909,
+   "intern": false,
+   "last_seen": 1796233909,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796234037.895058,
+   "source": "workday:University of Washington",
+   "title": "Database and Software Developer - Temporary",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Database-and-Software-Developer---Temporary_REQ-0000137336"
+  },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/ERC-Intelligent-Automation-Analyst_REQ-0000136936": {
    "company": "University of Washington",
    "ct": "university of washington|erc citizen developer",
@@ -1247,7 +1261,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796233149,
+ "saved_at": 1796234058,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
