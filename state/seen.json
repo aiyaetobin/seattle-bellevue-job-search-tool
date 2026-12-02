@@ -24310,6 +24310,20 @@
    "title": "Research Scientist, CloudTune",
    "url": "https://www.linkedin.com/jobs/view/4493287261/"
   },
+  "linkedin.com/jobs/view/4495153000": {
+   "company": "Shield",
+   "ct": "shield|summer intern hardware test software engineering 6342",
+   "entry": false,
+   "first_seen": 1796202913,
+   "intern": true,
+   "last_seen": 1796202913,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796197260.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+   "url": "https://www.linkedin.com/jobs/view/4495153000/"
+  },
   "linkedin.com/jobs/view/4496635304": {
    "company": "Unity",
    "ct": "unity|machine learning engineer attribution",
@@ -28144,8 +28158,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 76,
- "saved_at": 1796202657,
+ "run_n": 77,
+ "saved_at": 1796202958,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28536,7 +28550,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796202913.8375232,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
