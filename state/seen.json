@@ -11284,6 +11284,20 @@
    "title": "Safeguards Enforcement Analyst, Cyber Harm ",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008"
   },
+  "greenhouse.io/job/5316565008": {
+   "company": "Anthropic",
+   "ct": "anthropic|offensive hardware security engineer platform security",
+   "entry": false,
+   "first_seen": 1796252109,
+   "intern": false,
+   "last_seen": 1796252109,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1783713847.0,
+   "source": "greenhouse:Anthropic",
+   "title": "Offensive Hardware Security Engineer, Platform Security",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5316565008"
+  },
   "greenhouse.io/job/5357947008": {
    "company": "Anthropic",
    "ct": "anthropic|finance systems analyst tax",
@@ -28676,8 +28690,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 240,
- "saved_at": 1796251869,
+ "run_n": 241,
+ "saved_at": 1796252188,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29063,7 +29077,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796252109.8322356,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
