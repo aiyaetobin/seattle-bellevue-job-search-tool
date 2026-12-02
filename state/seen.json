@@ -5506,7 +5506,7 @@
    "ct": "itc federal|data scientist",
    "entry": true,
    "first_seen": 1796092519,
-   "last_seen": 1796092519,
+   "last_seen": 1796179213.0156324,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796083200,
@@ -5519,7 +5519,7 @@
    "ct": "itc federal|data scientist",
    "entry": true,
    "first_seen": 1796092519,
-   "last_seen": 1796092519,
+   "last_seen": 1796179213.0156324,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796083200,
@@ -5532,7 +5532,7 @@
    "ct": "itc federal|data scientist",
    "entry": true,
    "first_seen": 1796092519,
-   "last_seen": 1796092519,
+   "last_seen": 1796179213.0156324,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796083200,
@@ -15398,7 +15398,7 @@
    "ct": "leidos|quality assurance engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796092217.6262708,
+   "last_seen": 1796179213.0156324,
    "loc": "Lynnwood, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -28417,7 +28417,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -29055,37 +29055,37 @@
   },
   "workday:Adobe": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
    "alerted": true,
-   "fail": 41,
+   "fail": 42,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
    "alerted": true,
-   "fail": 42,
+   "fail": 43,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
    "alerted": true,
-   "fail": 14,
+   "fail": 15,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": true,
-   "fail": 42,
+   "fail": 43,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
@@ -29095,17 +29095,17 @@
   },
   "workday:F5": {
    "alerted": true,
-   "fail": 42,
+   "fail": 43,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
    "alerted": true,
-   "fail": 20,
+   "fail": 21,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
    "alerted": true,
-   "fail": 41,
+   "fail": 42,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
@@ -29115,17 +29115,17 @@
   },
   "workday:Remitly": {
    "alerted": true,
-   "fail": 24,
+   "fail": 25,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
    "alerted": true,
-   "fail": 43,
+   "fail": 44,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "4b241af2587d"
   },
   "workday:Salesforce (new grad)": {
@@ -29135,7 +29135,7 @@
   },
   "workday:Seattle Children's": {
    "alerted": true,
-   "fail": 32,
+   "fail": 33,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
@@ -29145,12 +29145,12 @@
   },
   "workday:Sonos": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": true,
-   "fail": 41,
+   "fail": 42,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
@@ -29160,17 +29160,17 @@
   },
   "workday:Visa": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
    "alerted": true,
-   "fail": 32,
+   "fail": 33,
    "sig": "cc71547de5a6"
   },
   "yc:seattle": {
