@@ -14219,7 +14219,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1796158820.5175905,
+   "last_seen": 1796245513.18187,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -14291,7 +14291,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1796158820.5175905,
+   "last_seen": 1796245513.18187,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -28536,8 +28536,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 218,
- "saved_at": 1796245247,
+ "run_n": 219,
+ "saved_at": 1796245557,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28923,7 +28923,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796245218.633897,
    "sig": "a11139fa2cd9"
   },
