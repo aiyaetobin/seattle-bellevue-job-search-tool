@@ -28102,8 +28102,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 21,
- "saved_at": 1796186454,
+ "run_n": 22,
+ "saved_at": 1796186766,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29131,9 +29131,8 @@
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
-   "alerted": true,
-   "fail": 46,
-   "fail_since": 1796184912.143484,
+   "alerted": false,
+   "fail": 0,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
@@ -29165,12 +29164,12 @@
   },
   "workday:Expedia": {
    "alerted": false,
-   "fail": 3,
+   "fail": 0,
    "sig": "6873d7465b40"
   },
   "workday:F5": {
-   "alerted": true,
-   "fail": 46,
+   "alerted": false,
+   "fail": 0,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
@@ -29206,7 +29205,7 @@
   },
   "workday:Salesforce (new grad)": {
    "alerted": false,
-   "fail": 3,
+   "fail": 0,
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
@@ -29221,13 +29220,13 @@
   },
   "workday:Sonos": {
    "alerted": false,
-   "fail": 5,
+   "fail": 6,
+   "fail_since": 1796186712.1050467,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796185815.0427089,
+   "fail": 0,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
