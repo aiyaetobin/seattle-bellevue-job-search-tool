@@ -15839,6 +15839,20 @@
    "title": "Backend Software Engineer, GNC (Starlink)",
    "url": "https://jobright.ai/jobs/info/6afe4baf8cffea7c97c91eca?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6aff27551c42ea8f6b9fd9fe": {
+   "company": "Kenworth Truck Co.",
+   "ct": "kenworth truck|summer internship it applications jda job details paccar",
+   "entry": false,
+   "first_seen": 1796241013,
+   "intern": true,
+   "last_seen": 1796241013,
+   "loc": "Renton, WA, United States",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Summer Internship - IT Applications (JDA) Job Details / PACCAR",
+   "url": "https://jobright.ai/jobs/info/6aff27551c42ea8f6b9fd9fe?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6affc4da1126e09fee09255a": {
    "company": "Atlassian",
    "ct": "atlassian|data scientist intern summer u s",
@@ -27780,6 +27794,20 @@
    "title": "2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377",
    "url": "https://zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/greenhouse-sonyinteractiveentertainmentglobal-6260713004?s=gh-new-grad-it-jobs-2027": {
+   "company": "Sony Interactive Entertainment",
+   "ct": "sony interactive entertainment|contract it support specialist",
+   "entry": true,
+   "first_seen": 1796241013,
+   "intern": false,
+   "last_seen": 1796241013,
+   "loc": "WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-it-2027",
+   "title": "Contract IT Support Specialist",
+   "url": "https://zapply.jobs/l/d/greenhouse-sonyinteractiveentertainmentglobal-6260713004?s=gh-new-grad-it-jobs-2027"
+  },
   "zapply.jobs/l/d/greenhouse-spacex-8927107002?s=gh-new-grad-it-jobs-2027": {
    "company": "SpaceX",
    "ct": "spacex|network engineer starlink maritime",
@@ -28199,7 +28227,7 @@
    "ct": "nvidia|research scientist robotics research phd new college grad",
    "entry": true,
    "first_seen": 1796051111,
-   "last_seen": 1796145313.4449098,
+   "last_seen": 1796241013.948702,
    "loc": "US, WA, Seattle",
    "posted": 1795619111.4520833,
    "source": "markdown:zapply-data-2027",
@@ -28466,8 +28494,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 203,
- "saved_at": 1796240770,
+ "run_n": 204,
+ "saved_at": 1796241052,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28853,7 +28881,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796240714.6026726,
    "sig": "a11139fa2cd9"
   },
