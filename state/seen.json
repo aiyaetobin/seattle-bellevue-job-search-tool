@@ -2803,7 +2803,7 @@
    "ct": "amazon|system development engineer data center availability team",
    "entry": false,
    "first_seen": 1796079012,
-   "last_seen": 1796165413.0157907,
+   "last_seen": 1796251813.057864,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1795996800.0,
@@ -28676,8 +28676,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 239,
- "saved_at": 1796251546,
+ "run_n": 240,
+ "saved_at": 1796251869,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
