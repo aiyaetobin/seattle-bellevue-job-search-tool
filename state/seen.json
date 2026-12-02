@@ -16095,6 +16095,20 @@
    "title": "Intern - IT Software Engineer",
    "url": "https://jobright.ai/jobs/info/6b0fec464594df9bdec199b2?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b0fec4a2359c0f0a54e78de": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern business intelligence",
+   "entry": false,
+   "first_seen": 1796214912,
+   "intern": true,
+   "last_seen": 1796214912,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "markdown:jobright-data-interns",
+   "title": "Intern - Business Intelligence",
+   "url": "https://jobright.ai/jobs/info/6b0fec4a2359c0f0a54e78de?utm_campaign=1066&utm_source=git"
+  },
   "jobright.ai/jobs/info/6b0fec952359c0f0a54e78ee": {
    "company": "Nintendo",
    "ct": "nintendo|intern localization systems analyst",
@@ -28270,8 +28284,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 116,
- "saved_at": 1796214657,
+ "run_n": 117,
+ "saved_at": 1796214938,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28657,7 +28671,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796214618.4338698,
    "sig": "a11139fa2cd9"
   },
