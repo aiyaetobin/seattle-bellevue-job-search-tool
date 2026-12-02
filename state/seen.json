@@ -5265,7 +5265,7 @@
    "ct": "boeing subsidiaries|associate software engineer embedded",
    "entry": true,
    "first_seen": 1796015145,
-   "last_seen": 1796101820.5624778,
+   "last_seen": 1796191510.750953,
    "loc": "USA - Kent, WA",
    "posted": 1795496747.4704342,
    "source": "workday:Boeing (subsidiaries)",
@@ -5277,7 +5277,7 @@
    "ct": "boeing subsidiaries|software engineer associate or experienced",
    "entry": true,
    "first_seen": 1796015145,
-   "last_seen": 1796101820.5624778,
+   "last_seen": 1796191510.750953,
    "loc": "USA - Kent, WA",
    "posted": 1794546347.8153229,
    "source": "workday:Boeing (subsidiaries)",
@@ -28116,8 +28116,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 38,
- "saved_at": 1796191258,
+ "run_n": 39,
+ "saved_at": 1796191552,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28503,8 +28503,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796191222.2501483,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -29158,8 +29157,7 @@
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": false,
-   "fail": 13,
-   "fail_since": 1796181012.4432814,
+   "fail": 0,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
@@ -29210,7 +29208,8 @@
   },
   "workday:Salesforce": {
    "alerted": true,
-   "fail": 47,
+   "fail": 48,
+   "fail_since": 1796191510.750953,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
