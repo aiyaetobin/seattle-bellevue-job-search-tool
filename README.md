@@ -8,11 +8,12 @@ Seattle/Bellevue-area posting appears. Free to run on GitHub Actions. No depende
 1. **Phone app.** Install **ntfy** (iOS or Android). Pick a random, hard-to-guess topic name, for example:
    `python3 -c "import secrets; print('jobs-' + secrets.token_urlsafe(12))"`
    In the app, tap **+** and subscribe to that topic on the default server (ntfy.sh). Anyone who knows the topic
-   name can read the alerts, so treat it like a password.
+   name can read the alerts, so treat it like a password. See [Notifications (ntfy)](#notifications-ntfy) for
+   testing it and for what each alert means.
 2. **GitHub repo.** Create a new repository and upload everything in this folder, including the hidden
    `.github/workflows/jobwatch.yml`. A **public** repo gets unlimited free Action minutes. A private repo has a
-   monthly free-minute cap: if you use private, change the cron in `jobwatch.yml` to `*/30 * * * *` (check
-   GitHub's current limits).
+   monthly free-minute cap: if you use private, run it every 30 minutes instead (in cron-job.org, step 6, and
+   the cron line in `jobwatch.yml`; check GitHub's current limits).
 3. **Secret.** Repo → Settings → Secrets and variables → Actions → New repository secret →
    name `NTFY_TOPIC`, value = your topic. (Optional: `DISCORD_WEBHOOK_URL` for Discord alerts too.)
 4. **First run.** Repo → Actions tab → enable workflows → *jobwatch* → *Run workflow*. Open the run log. The
@@ -24,9 +25,86 @@ Seattle/Bellevue-area posting appears. Free to run on GitHub Actions. No depende
 5. **Check sources.** In the run log, look for lines starting `[source failed]`. Those sources have a wrong
    token or a changed API: fix or disable them in `config.toml` (`enabled = false`). To test from your own
    computer: `python jobwatch.py --check`.
+6. **Reliable 5-minute schedule.** GitHub's own scheduler is unreliable (runs get delayed by up to an hour or
+   skipped). Set up the free external trigger in [Scheduling with cron-job.org](#scheduling-with-cron-joborg).
 
 From then on you get one notification per new matching job. Entry-level looking titles (🎓) are sent at higher
 priority. Tap a notification to open the application page.
+
+## Notifications (ntfy)
+
+jobwatch sends alerts through [ntfy](https://ntfy.sh), a free push-notification service. No account is needed:
+the topic name is the only key.
+
+* **Connect it:** install the ntfy app, subscribe to your topic (setup step 1), and save the same topic name as
+  the `NTFY_TOPIC` repository secret (setup step 3). Both must match exactly.
+* **Test it** from any terminal. A notification should appear on your phone within seconds:
+  `curl -d "test" https://ntfy.sh/YOUR_TOPIC` (or, with Python and the secret set as an environment variable,
+  `python jobwatch.py --test-notify`).
+* **What you get:**
+
+  | Alert | Meaning | Priority |
+  |---|---|---|
+  | 🎓 Company: Title | New posting that looks new-grad / entry-level | high |
+  | 🏫 Intern · Company: Title | New internship | high (`intern_priority`) |
+  | Company: Title | New matching role without an entry-level keyword | normal (`non_entry_priority`) |
+  | +N more new jobs | More than `max_per_run` (15) new jobs in one run; see `OPEN_JOBS.md` | normal |
+  | jobwatch is live | First run, or a source/filter change was saved silently (no flood of old jobs) | low |
+  | jobwatch weekly | Monday digest of the top job types (`TRENDS.md`) | low |
+  | jobwatch source failing | A source has been broken for a while (see Customising) | normal |
+
+  Tap a job alert to open the application page.
+* **Other ways:** you can also open `https://ntfy.sh/YOUR_TOPIC` in a browser, or set the
+  `DISCORD_WEBHOOK_URL` secret to get the same alerts in a Discord channel. For a self-hosted or protected ntfy
+  server, add `NTFY_SERVER` and `NTFY_TOKEN` to the workflow's `env:` block.
+* **Not getting alerts?** Check the topic matches in the app and the secret (no spaces), that ntfy
+  notifications are allowed in your phone's settings, and that recent runs in the Actions tab are green.
+  Remember that only *new* jobs alert: hours can go by without one.
+
+## Scheduling with cron-job.org
+
+GitHub's built-in `schedule:` trigger often runs late or not at all, especially on new or quiet repos. The fix
+is a free external service that asks GitHub to start the workflow every 5 minutes. The workflow already
+allows this (`workflow_dispatch`), and the `schedule:` line stays as a backup.
+
+1. **Create a GitHub token.** GitHub → your avatar → Settings → Developer settings → Personal access tokens →
+   **Fine-grained tokens** → Generate new token.
+   * Name: `jobwatch trigger`. Expiration: the longest you are comfortable with (up to 1 year).
+   * Repository access: **Only select repositories** → this repo.
+   * Permissions → Repository permissions → **Actions: Read and write**. Nothing else is needed.
+   * Generate, and copy the token (starts with `github_pat_`). You can't see it again.
+2. **Create the cron job.** Sign up at [cron-job.org](https://cron-job.org) (free) → Create cronjob.
+   * URL (replace `OWNER/REPO` with your GitHub username and repository name):
+     `https://api.github.com/repos/OWNER/REPO/actions/workflows/jobwatch.yml/dispatches`
+   * Schedule: every 5 minutes.
+   * Advanced → Request method: **POST**.
+   * Advanced → Headers (header name on the left, value on the right; no colons in the name):
+
+     | Header | Value |
+     |---|---|
+     | `Authorization` | `Bearer github_pat_...` (your token) |
+     | `Accept` | `application/vnd.github+json` |
+     | `Content-Type` | `application/json` |
+     | `X-GitHub-Api-Version` | `2022-11-28` |
+
+   * Advanced → Request body: `{"ref":"main"}`
+   * Optional: turn on cron-job.org's "notify me when the job fails" so you hear about an expired token.
+3. **Test it.** Use **Test run** in cron-job.org. A good response is **HTTP 204** (no content), and a new
+   *jobwatch* run appears in the repo's Actions tab with the event `workflow_dispatch`.
+
+**Good to know**
+* It runs until you turn it off or the token expires. When the token expires, cron-job.org starts showing
+  **401** errors and runs stop. Generate a new token (step 1) and paste it into the `Authorization` header.
+  GitHub emails you a few days before a token expires.
+* If you **rename the repo** or change your username, update the URL. GitHub forwards the old name for a while,
+  but stops if a repo with the old name is ever created.
+* **404** usually means a typo in `OWNER/REPO` or the workflow file name, or that the token was not given access
+  to this repo. **422** means the body is missing or the branch is not `main`.
+* Runs never overlap: if one is still going when the next is triggered, the next one waits (GitHub keeps at
+  most one waiting run and drops any extra, which is harmless).
+* A **private** repo has a monthly cap on free Action minutes. Every-5-minute runs use roughly 9,000 minutes a
+  month, which is more than the free private allowance, so use every 15–30 minutes there (or make the repo
+  public, which has no cap).
 
 ## Running it on your own computer instead
 
