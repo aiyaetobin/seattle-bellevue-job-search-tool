@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-02 22:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-02 22:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 111 roles (previous 7 days: 79)
+## Last 7 days: 112 roles (previous 7 days: 79)
 
 Plus **32 internships** (previous 7 days: 44), listed separately in OPEN_JOBS.md.
 
@@ -10,11 +10,11 @@ Plus **32 internships** (previous 7 days: 44), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 49 | 44% | 32 | +17 |
 | 2 | Infra / cloud / DevOps / SRE | 18 | 16% | 9 | +9 |
-| 3 | ML / AI / applied science | 14 | 13% | 12 | +2 |
+| 3 | ML / AI / applied science | 15 | 13% | 12 | +3 |
 | 4 | Frontend / mobile / XR | 6 | 5% | 5 | +1 |
 | 5 | Security | 6 | 5% | 4 | +2 |
-| 6 | Data engineering / analytics | 5 | 5% | 6 | -1 |
-| 7 | Embedded / firmware / hardware | 5 | 5% | 4 | +1 |
+| 6 | Data engineering / analytics | 5 | 4% | 6 | -1 |
+| 7 | Embedded / firmware / hardware | 5 | 4% | 4 | +1 |
 | 8 | QA / test automation | 4 | 4% | 2 | +2 |
 | 9 | Other | 3 | 3% | 3 | +0 |
 | 10 | Solutions / support / sales eng | 1 | 1% | 2 | -1 |
@@ -24,7 +24,7 @@ Plus **32 internships** (previous 7 days: 44), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 5 | 6 | 5 | 2 |
-| ML / AI / applied science | 14 | 12 | 10 | 7 |
+| ML / AI / applied science | 15 | 12 | 10 | 7 |
 | Security | 6 | 4 | 3 | 8 |
 | QA / test automation | 4 | 2 | 3 | 1 |
 | Embedded / firmware / hardware | 5 | 4 | 1 | 3 |
@@ -33,7 +33,7 @@ Plus **32 internships** (previous 7 days: 44), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 1 | 2 | 2 | 0 |
 | General SWE / SDE | 49 | 32 | 34 | 18 |
 | Other | 3 | 3 | 1 | 3 |
-| **Total full-time** | 111 | 79 | 68 | 54 |
+| **Total full-time** | 112 | 79 | 68 | 54 |
 | Internships | 32 | 44 | 32 | 33 |
 
 ## Most active companies, last 7 days
