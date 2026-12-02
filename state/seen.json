@@ -15424,7 +15424,7 @@
    "ct": "spacex|infrastructure engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796092217.6262708,
+   "last_seen": 1796251513.184551,
    "loc": "Redmond, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -15963,6 +15963,20 @@
    "title": "Software Engineer, Development Test (Starlink)",
    "url": "https://jobright.ai/jobs/info/6b00b2d53a9a0230ab029cf8?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b00b4410f536e0ba72767f2": {
+   "company": "SpaceX",
+   "ct": "spacex|superintelligence si engineer supercomputing special programs top secret clearance",
+   "entry": true,
+   "first_seen": 1796251513,
+   "intern": false,
+   "last_seen": 1796251513,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance",
+   "url": "https://jobright.ai/jobs/info/6b00b4410f536e0ba72767f2?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6b04c113b4933fb9f4361259": {
    "company": "T-Mobile",
    "ct": "t mobile|summer software engineering internship",
@@ -16090,7 +16104,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": true,
    "first_seen": 1796078412,
-   "last_seen": 1796164814.5441942,
+   "last_seen": 1796251513.184551,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -28662,8 +28676,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 238,
- "saved_at": 1796251251,
+ "run_n": 239,
+ "saved_at": 1796251546,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
