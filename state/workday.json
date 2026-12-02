@@ -1134,6 +1134,20 @@
    "title": "Research Scientist/Engineer 1",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138842"
   },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000139011": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer 1",
+   "entry": true,
+   "first_seen": 1796232110,
+   "intern": false,
+   "last_seen": 1796232110,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796232222.8181598,
+   "source": "workday:University of Washington",
+   "title": "Research Scientist/Engineer 1",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000139011"
+  },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1": {
    "company": "University of Washington",
    "ct": "university of washington|research scientist engineer assistant",
@@ -1233,7 +1247,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796231348,
+ "saved_at": 1796232244,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
