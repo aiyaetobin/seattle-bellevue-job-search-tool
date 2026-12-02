@@ -1377,7 +1377,8 @@ def check_helper_stale(cfg, state, notifier, saved, skip_types, now):
     if stale and now - state.get("stale_alert_at", 0) > 86400:
         state["stale_alert_at"] = now
         notifier.send(f"jobwatch: the {'/'.join(sorted(skip_types))} checker has stopped",
-                      f"No update from it for over {hours}h ({', '.join(stale)}). Check the server, or remove "
+                      f"No update from it for over {hours}h ({', '.join(stale)}). Check that the computer running it is on "
+                      "(and logged in), or remove "
                       "the JOBWATCH_SKIP_TYPES repository variable so GitHub checks those sites again.",
                       priority=3, tags=["warning"])
 

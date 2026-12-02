@@ -106,50 +106,45 @@ allows this (`workflow_dispatch`), and the `schedule:` line stays as a backup.
   month, which is more than the free private allowance, so use every 15–30 minutes there (or make the repo
   public, which has no cap).
 
-## Workday checker (free cloud server)
+## Workday checker (your own PC)
 
 Workday hosts the career sites of ~24 watched employers (Boeing, T-Mobile, NVIDIA, Salesforce, Cisco, Visa, ...)
-and refuses requests from GitHub's servers. A small always-on server checks those sites instead, every 15
-minutes, and pushes what it finds to `state/workday.json` in this repo. GitHub's run then skips Workday, lists
-the server's jobs in `OPEN_JOBS.md`, and never alerts twice for the same role. If the server stops updating for
-2 hours, you get one "checker has stopped" notification a day.
+and refuses requests from cloud servers: GitHub's runners and a Google Cloud VM both got "429 Too Many
+Requests" on the very first request. A home internet connection works, so a computer at home checks those sites
+instead, every 15 minutes, and pushes what it finds to `state/workday.json` in this repo. GitHub's run then
+skips Workday, lists the PC's jobs in `OPEN_JOBS.md`, and never alerts twice for the same role.
 
-**1. Create the server (Google Cloud, free tier)**
-1. Sign up at [cloud.google.com/free](https://cloud.google.com/free) (a card is required for identity; the
-   e2-micro below is in the always-free tier). Set a budget alert of $1 under Billing → Budgets & alerts so any
-   accidental charge is emailed to you.
-2. Console → Compute Engine → VM instances → **Create instance** (enable the Compute Engine API if asked):
-   * Region **us-west1 (Oregon)** (or us-central1 / us-east1, the only free-tier regions). Machine type **e2-micro**.
-   * Boot disk → Change → **Debian 12**, disk type **Standard persistent disk** (not "Balanced", which is
-     charged), 10–30 GB.
-   * Leave networking at the default **ephemeral** external IP. Don't reserve a static IP.
-   * Create.
-3. When it's running, click **SSH** next to it. A terminal opens in your browser.
+It only runs while the PC is on and you're logged in; it catches up when the PC wakes. If it hasn't
+updated for 24 hours (`helper_stale_hours`), you get one "checker has stopped" notification a day.
 
-**2. Make a GitHub token for the server**
-GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token: only this repository,
-Repository permissions → **Contents: Read and write**, expiration up to a year. (This is a different permission
-from the cron-job.org token.)
+**Windows setup** (needs Python 3.11+ and git, and git already able to push to this repo):
+1. In PowerShell, from your copy of the repo, run:
+   ```
+   powershell -ExecutionPolicy Bypass -File server\setup_windows.ps1
+   ```
+   It checks that Workday answers your connection, asks for your ntfy topic (saved only in
+   `%LOCALAPPDATA%\jobwatch`), makes a separate copy of the repo in `%USERPROFILE%\jobwatch-workday` (so it never
+   touches the folder you edit in), adds the scheduled task **jobwatch Workday checker**, and does a first run
+   (about 2 minutes; you get one "jobwatch is live" notification).
+2. **Tell GitHub to skip Workday:** repo → Settings → Secrets and variables → Actions → **Variables** tab →
+   New repository variable: name `JOBWATCH_SKIP_TYPES`, value `workday`. To undo, delete the variable.
 
-**3. Run the setup script** in the SSH window (replace `OWNER/REPO`):
+**Good to know**
+* Recent output: `%LOCALAPPDATA%\jobwatch\workday.log`. Run it now: `Start-ScheduledTask "jobwatch Workday checker"`.
+* Stop it for good: `Unregister-ScheduledTask "jobwatch Workday checker"`, then delete the repo variable so
+  GitHub tries Workday again.
+* It runs hidden (no window pops up). A sleeping PC doesn't check; set Windows to not sleep while plugged in
+  if you want it to keep going overnight.
+* Code changes reach it automatically: it does `git pull` before every run.
+* Each run commits `state/workday.json` as **jobwatch-workday-checker**, using your normal git sign-in.
+
+**Other always-on options.** A Raspberry Pi or other Linux machine *at home* can run the same checker with
+`server/setup.sh` (it installs a systemd timer and asks for a fine-grained token with **Contents: Read and
+write** on this repo):
 ```
 curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/server/setup.sh | bash -s OWNER/REPO
 ```
-It first checks that Workday answers this server. If it doesn't, it stops; delete the VM so nothing runs.
-Otherwise it asks for your ntfy topic and the token, installs a 15-minute timer, and does a first run (you get
-one "jobwatch is live" notification).
-
-**4. Tell GitHub to skip Workday:** repo → Settings → Secrets and variables → Actions → **Variables** tab →
-New repository variable: name `JOBWATCH_SKIP_TYPES`, value `workday`. To undo, delete the variable.
-
-**Good to know**
-* Check it from the SSH window: `systemctl list-timers jobwatch-workday.timer` (next run) and
-  `journalctl -u jobwatch-workday -n 50` (recent output). Run it now: `sudo systemctl start jobwatch-workday`.
-* When the token expires, pushes fail and you get the "checker has stopped" alert. Make a new token and run
-  `printf 'https://x-access-token:NEW_TOKEN@github.com\n' > ~/.git-credentials` on the server.
-* Code changes reach the server automatically: it does `git pull` before every run.
-* Google's $300 trial ends after 90 days. The e2-micro stays free only if you then activate a full (paid)
-  billing account; usage within the free tier still costs $0.
+Cloud servers (Google Cloud, AWS, etc.) don't work: Workday blocks them like GitHub.
 
 ## Running it on your own computer instead
 

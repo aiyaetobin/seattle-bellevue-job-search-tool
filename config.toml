@@ -6,6 +6,7 @@
 max_per_run = 15        # individual alerts per run; the rest are summarised
 fail_alert_after = 6    # alert once if a source fails this many runs in a row
 transient_alert_hours = 24  # rate limits / timeouts only alert if they last this long
+helper_stale_hours = 24     # Workday checker on another computer: alert (daily) if it misses this long
 # 🎓 entry-level-looking titles are sent at priority 4 (high). Other matching titles (e.g. a plain
 # "Software Engineer" that may still take new grads) use this: 3 = normal, 2 = silent, 1 = hidden.
 non_entry_priority = 3

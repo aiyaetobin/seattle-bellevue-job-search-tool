@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One-time setup of the jobwatch Workday checker on a Debian/Ubuntu server
-# (for example a free Google Cloud e2-micro VM). See README, "Workday checker".
+# at home, such as a Raspberry Pi (cloud servers are blocked by Workday). See README, "Workday checker".
 #
 # Usage, in the server's SSH window:
 #   curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/server/setup.sh | bash -s OWNER/REPO
@@ -23,7 +23,7 @@ echo "$out"
 if ! grep -q "^OK" <<<"$out"; then
   echo
   echo "Workday is refusing this server too, so it can't help. Nothing was installed beyond git/Python."
-  echo "Delete this VM (to stay within the free tier) and see README 'Workday checker' for other options."
+  echo "See README 'Workday checker' for other options."
   exit 1
 fi
 
