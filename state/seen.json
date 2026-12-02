@@ -19179,6 +19179,20 @@
    "title": "Software Engineer, XR Team",
    "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df"
   },
+  "jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df?embed=true": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|software engineer new grad xr team",
+   "entry": true,
+   "first_seen": 1796209813,
+   "intern": false,
+   "last_seen": 1796209813,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1795910400,
+   "source": "simplify:newgrad",
+   "title": "Software Engineer New Grad - XR Team",
+   "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true"
+  },
   "jobs.ashbyhq.com/sesame/fe29b210-c799-4542-b83a-69939def908f": {
    "company": "Sesame",
    "ct": "sesame|hardware test automation engineer",
@@ -28214,8 +28228,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 99,
- "saved_at": 1796209547,
+ "run_n": 100,
+ "saved_at": 1796209840,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28601,7 +28615,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796209813.2284646,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
