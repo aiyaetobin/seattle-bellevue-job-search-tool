@@ -3047,7 +3047,7 @@
    "entry": true,
    "first_seen": 1796163313,
    "intern": false,
-   "last_seen": 1796163313,
+   "last_seen": 1796250013.7689483,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796083200.0,
@@ -16947,7 +16947,7 @@
    "entry": false,
    "first_seen": 1796163613,
    "intern": false,
-   "last_seen": 1796163613,
+   "last_seen": 1796250013.7689483,
    "loc": "Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -18128,6 +18128,20 @@
    "source": "ashby:Brinc Drones",
    "title": "Autonomy Engineer, State Estimation & Control",
    "url": "https://jobs.ashbyhq.com/brinc/e8303c5c-6c08-48c8-b17c-6c44552f2ee7"
+  },
+  "jobs.ashbyhq.com/clickhouse/11642227-5e2f-493c-8473-865e893d1d84": {
+   "company": "ClickHouse",
+   "ct": "clickhouse|incident response security engineer",
+   "entry": false,
+   "first_seen": 1796250013,
+   "intern": false,
+   "last_seen": 1796250013,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1787658143.562,
+   "source": "ashby:ClickHouse",
+   "title": "Incident Response Security Engineer",
+   "url": "https://jobs.ashbyhq.com/clickhouse/11642227-5e2f-493c-8473-865e893d1d84"
   },
   "jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a": {
    "company": "ClickHouse",
@@ -28648,8 +28662,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 233,
- "saved_at": 1796249764,
+ "run_n": 234,
+ "saved_at": 1796250052,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
