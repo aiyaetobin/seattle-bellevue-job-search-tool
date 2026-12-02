@@ -12868,6 +12868,20 @@
    "title": "Infrastructure Engineer, Workflow Engine",
    "url": "https://stripe.com/jobs/search?gh_jid=8414532"
   },
+  "greenhouse.io/job/8416349": {
+   "company": "Coupang",
+   "ct": "coupang|data governance operations analyst",
+   "entry": false,
+   "first_seen": 1796171110,
+   "intern": false,
+   "last_seen": 1796171110,
+   "loc": "Seattle, USA",
+   "new": true,
+   "posted": 1796170991.0,
+   "source": "greenhouse:Coupang",
+   "title": "Data Governance Operations Analyst",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8416349"
+  },
   "greenhouse.io/job/8421091": {
    "company": "Stripe",
    "ct": "stripe|software engineer backend",
@@ -14105,7 +14119,7 @@
    "ct": "spacex|infrastructure security engineer bare metal platform",
    "entry": false,
    "first_seen": 1796084418,
-   "last_seen": 1796084418,
+   "last_seen": 1796171110.3309486,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796084219.0,
@@ -28389,7 +28403,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -29026,58 +29040,58 @@
    "sig": "7d3200dce747"
   },
   "workday:Adobe": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
    "alerted": true,
-   "fail": 14,
+   "fail": 15,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
    "alerted": true,
-   "fail": 6,
+   "fail": 7,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
    "alerted": true,
-   "fail": 15,
+   "fail": 16,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
    "alerted": true,
-   "fail": 7,
+   "fail": 8,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": true,
-   "fail": 15,
+   "fail": 16,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
    "alerted": false,
-   "fail": 2,
+   "fail": 0,
    "sig": "6873d7465b40"
   },
   "workday:F5": {
    "alerted": true,
-   "fail": 15,
+   "fail": 16,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
    "alerted": true,
-   "fail": 14,
+   "fail": 15,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
@@ -29087,27 +29101,27 @@
   },
   "workday:Remitly": {
    "alerted": true,
-   "fail": 14,
+   "fail": 15,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
    "alerted": true,
-   "fail": 16,
+   "fail": 17,
    "sig": "df9222b85872"
   },
   "workday:Salesforce (internships)": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "sig": "4b241af2587d"
   },
   "workday:Salesforce (new grad)": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
@@ -29117,12 +29131,12 @@
   },
   "workday:Sonos": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": true,
-   "fail": 14,
+   "fail": 15,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
@@ -29131,18 +29145,18 @@
    "sig": "e32e0f3fcee9"
   },
   "workday:Visa": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
-   "alerted": false,
-   "fail": 5,
+   "alerted": true,
+   "fail": 6,
    "sig": "cc71547de5a6"
   },
   "yc:seattle": {
