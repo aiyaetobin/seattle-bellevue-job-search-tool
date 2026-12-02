@@ -15579,6 +15579,20 @@
    "title": "Software Development Engineer, Platform Engineering & Emerging Technology",
    "url": "https://jobright.ai/jobs/info/6aeec0ba40b5de2d2b30e5e4?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6af216cc8cbcfef4a59d7fa0": {
+   "company": "MacDonald-Miller Facility Solutions",
+   "ct": "macdonald miller facility solutions|intern it",
+   "entry": false,
+   "first_seen": 1796185217,
+   "intern": true,
+   "last_seen": 1796185217,
+   "loc": "SeaTac, WA, United States",
+   "new": true,
+   "posted": 1796083200.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - IT",
+   "url": "https://jobright.ai/jobs/info/6af216cc8cbcfef4a59d7fa0?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6af2177762fb9f5fcd89391d": {
    "company": "Nintendo",
    "ct": "nintendo|assoc digital operations specialist eshop",
@@ -28088,8 +28102,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 16,
- "saved_at": 1796184950,
+ "run_n": 17,
+ "saved_at": 1796185298,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29124,7 +29138,8 @@
   },
   "workday:Boeing": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796185217.5016887,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
