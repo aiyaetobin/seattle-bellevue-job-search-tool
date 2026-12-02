@@ -16901,6 +16901,20 @@
    "title": "iOS Software Engineer - Video Applications",
    "url": "https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications"
   },
+  "jobs.apple.com/en-us/details/200697458/ml-engineer-creator-studio": {
+   "company": "Apple",
+   "ct": "apple|ml engineer creator studio",
+   "entry": false,
+   "first_seen": 1796236219,
+   "intern": false,
+   "last_seen": 1796236219,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "apple:seattle",
+   "title": "ML Engineer - Creator Studio",
+   "url": "https://jobs.apple.com/en-us/details/200697458/ml-engineer-creator-studio"
+  },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
    "ct": "braintrust|platform support engineer",
@@ -28382,8 +28396,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 187,
- "saved_at": 1796235958,
+ "run_n": 188,
+ "saved_at": 1796236256,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28769,7 +28783,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796236219.6279533,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
