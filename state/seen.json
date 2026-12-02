@@ -3820,6 +3820,20 @@
    "title": "Research Intern - Mind Gliders",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557113257": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer",
+   "entry": true,
+   "first_seen": 1796254510,
+   "intern": false,
+   "last_seen": 1796254510,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796253465,
+   "source": "simplify:newgrad",
+   "title": "Software Engineer",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113257"
+  },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern cloud distributed backend",
@@ -28732,8 +28746,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 248,
- "saved_at": 1796254240,
+ "run_n": 249,
+ "saved_at": 1796254537,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29119,7 +29133,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796254213.8365772,
    "sig": "a11139fa2cd9"
   },
