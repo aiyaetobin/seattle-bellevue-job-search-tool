@@ -664,6 +664,20 @@
    "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa"
   },
+  "amazon.jobs/job/10569592": {
+   "company": "Amazon",
+   "ct": "amazon|software dev engineer iii amz10430678",
+   "entry": true,
+   "first_seen": 1796208013,
+   "intern": false,
+   "last_seen": 1796208013,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1791024013.4331086,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Dev Engineer III - AMZ10430678",
+   "url": "https://www.amazon.jobs/jobs/10569592/apply"
+  },
   "amazon.jobs/job/10571374": {
    "company": "Amazon",
    "ct": "amazon|software development engineer (embedded systems) intern, amazon leo - summer 2027 (usa)",
@@ -28014,7 +28028,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1796116212,
+   "last_seen": 1796208013.305172,
    "loc": "Washington-Bellevue",
    "new": false,
    "posted": 1793524213.5121646,
@@ -28200,8 +28214,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 93,
- "saved_at": 1796207743,
+ "run_n": 94,
+ "saved_at": 1796208057,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28587,12 +28601,14 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796208013.305172,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796208013.305172,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
