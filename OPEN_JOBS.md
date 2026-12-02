@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1192 full-time roles and 600 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1192 full-time roles and 599 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1075,7 +1075,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Applied Scientist Intern | Redmond, WA | 2026-10-29 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557050150) |
 | 🏫 | Meta | Research Scientist Intern - Multiple Teams | Seattle, WA; Bellevue, WA | 2026-10-29 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1105933535765181) |
 | 🏫 | Nintendo | Software Engineer Intern - Connectivity | Redmond, WA | 2026-10-29 | 2026-12-01 | [apply](https://careers.nintendo.com/?gh_jid=4472147009) |
-| 🏫 | Microsoft | Research Intern - Machine Learning and Optimization - Redmond | Redmond, WA | 2026-10-29 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4484975613/) |
 | 🏫 | Microsoft | Applied Scientist Intern, Turing | Redmond, WA | 2026-10-29 | 2026-12-01 | [apply](https://go.vansh.nyc/Z4) |
 | 🏫 | General Motors | AI/ML Engineer Intern - Autonomous Vehicles | Seattle, WA | 2026-10-29 | 2026-12-01 | [apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439) |
 | 🏫 | NVIDIA | Compiler Software Engineer Intern | Redmond, WA | 2026-10-29 | 2026-12-01 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |
