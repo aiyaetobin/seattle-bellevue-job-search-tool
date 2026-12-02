@@ -1,11 +1,13 @@
 # Open matching jobs
 
-_1196 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1199 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-jobs-2027) |
+| 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) |
 | 🎓 | Boeing (subsidiaries) | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498) |
 | 🎓 | Boeing | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1) |
@@ -595,6 +597,7 @@ _1196 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | CoreWeave | Software Engineer, MetalDev Infrastructure | New York, NY / Sunnyvale, CA / Bellevue, WA | 2026-12-02 | 2026-12-02 | [apply](https://coreweave.com/careers/job?4732095006&board=coreweave&gh_jid=4732095006) |
 |  | SpaceX | Software Security Engineer, Infrastructure (Starlink)  | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002) |
 |  | SpaceX | Software Security Engineer, Identity and Access (Starlink)  | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://boards.greenhouse.io/spacex/jobs/8969430002?gh_jid=8969430002) |
 |  | University of Washington | Database and Software Developer - Temporary | Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Database-and-Software-Developer---Temporary_REQ-0000137336) |
@@ -803,9 +806,6 @@ _1196 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Research Scientist/Engineer - Multimodal Agents | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents) |
 |  | Apple | AIML - LLM Inference Quality Engineer | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695825/aiml-llm-inference-quality-engineer) |
 |  | Read AI | Software Engineer - Backend (Core) | Read AI - Seattle HQ | 2026-11-18 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/read-ai/afe75ea2-4657-46e7-9f9f-43c348dbc796) |
-|  | SpaceX | Software Engineer, Alerts (Starlink) | Redmond, WA | 2026-11-18 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002) |
-|  | CoreWeave | Engineering Program Coordinator | Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA | 2026-11-18 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4730432006&board=coreweave&gh_jid=4730432006) |
-|  | University of Washington | Full Stack Software Engineer | Seattle, WA | 2026-11-18 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Full-Stack-Developer_REQ-0000138749) |
 
 ## Internships
 
