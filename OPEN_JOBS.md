@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1186 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1187 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -598,6 +598,7 @@ _1186 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Amazon Leo Network Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-02 | 2026-12-02 | [apply](https://www.amazon.jobs/en/jobs/10619400/software-development-engineer-amazon-leo-network-services) |
 |  | Amazon | Embedded C/C++ Engineer, AWS Hardware Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-12-02 | 2026-12-02 | [apply](https://www.amazon.jobs/en/jobs/10618982/embedded-c-c-engineer-aws-hardware-engineering) |
 |  | Amazon | Embedded C/C++ Engineer, AWS Hardware Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-12-02 | 2026-12-02 | [apply](https://www.amazon.jobs/en/jobs/10618981/embedded-c-c-engineer-aws-hardware-engineering) |
+|  | Amazon | Software Development Engineer, Networking, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond | 2026-12-02 | 2026-12-02 | [apply](https://www.amazon.jobs/en/jobs/10619541/software-development-engineer-networking-amazon-leo) |
 |  | Apple | iOS Software Engineer - Video Applications | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications) |
 |  | Apple | ML Engineer - Creator Studio | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697458/ml-engineer-creator-studio) |
 |  | SpaceX | Vehicle Engineer, Aviation (Starlink) | Woodinville, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8967528002?gh_jid=8967528002) |
@@ -805,7 +806,6 @@ _1186 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | Yoodli | AI Professional Services Consultant | Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/yoodliinc/jobs/4511546009) |
 |  | SpaceX | Technical Operations Engineer, Customer Excellence (Starlink) | Redmond, WA | 2026-11-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948776002?gh_jid=8948776002) |
 |  | Rivet Industries | Software Engineer, Embedded Systems/ Firmware | Bellevue, WA | 2026-11-17 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/rivet/b8170f55-6900-417b-9534-8c37f6346279) |
-|  | MORSE Corp | Cloud Engineer | Cambridge, MA, Arlington, VA, Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/morsecorp/jobs/8207239003?gh_jid=8207239003) |
 
 ## Internships
 
@@ -823,7 +823,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NT) |
 | 🏫 | Moloco | Machine Learning Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
-| 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-internships-2027) |
 | 🏫 | Crane Co. | Data Analytics Intern, IT Programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NJ) |
 | 🏫 | Microsoft | UX Engineer: Intern Opportunities for University Students | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496761586/) |
 | 🏫 | Microsoft | Applied Scientist: Internship Opportunities, Turing | Redmond, Washington, United States |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-data-science-jobs-2027) |
