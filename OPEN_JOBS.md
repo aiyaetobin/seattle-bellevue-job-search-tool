@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1200 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1204 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -785,6 +785,7 @@ _1200 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 |  | Stripe | Infrastructure Engineer, Workflow Engine | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8414532) |
 |  | Braintrust | GRC Engineer | Seattle | 2026-11-24 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/fe7f5626-265f-4f95-a190-4a774d4b275e) |
 |  | Nintex | Salesforce Developer | Bellevue, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://www.nintex.com/careers/jobs/?gh_jid=8222236) |
+|  | Snap | Security Engineer, Level 5, Detection & Response | 3 Locations incl. Seattle-area WA | 2026-11-24 | 2026-11-30 | [apply](https://wd1.myworkdaysite.com/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6) |
 |  | Truveta | Real World Data Analyst | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6268596004) |
 |  | Snowflake | IT Auditor | US-WA-Bellevue | 2026-11-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/e5806abe-d416-4dae-b086-88a519a4bc62) |
 |  | Snap | Security Engineer, Level 5, Detection & Response | 3 Locations incl. Seattle-area WA | 2026-11-23 | 2026-11-30 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6) |
@@ -805,7 +806,6 @@ _1200 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | AIML - LLM Inference Quality Engineer | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695825/aiml-llm-inference-quality-engineer) |
 |  | Read AI | Software Engineer - Backend (Core) | Read AI - Seattle HQ | 2026-11-18 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/read-ai/afe75ea2-4657-46e7-9f9f-43c348dbc796) |
 |  | SpaceX | Software Engineer, Alerts (Starlink) | Redmond, WA | 2026-11-18 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002) |
-|  | CoreWeave | Engineering Program Coordinator | Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA | 2026-11-18 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4730432006&board=coreweave&gh_jid=4730432006) |
 
 ## Internships
 
