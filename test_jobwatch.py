@@ -525,5 +525,68 @@ class RateLimits(unittest.TestCase):
         self.assertTrue(all(e.startswith("skipped") for _, _, e in res[2:]))
 
 
+class SplitRuns(unittest.TestCase):
+    setUp, tearDown = Flow.setUp, Flow.tearDown
+    CFG = {"filters": {}, "notify": {"weekly_summary": False},
+           "sources": [{"type": "greenhouse", "company": "Acme", "token": "acme"},
+                       {"type": "workday", "company": "Big", "base": "https://b", "tenant": "b", "site": "s"}]}
+
+    def J(self, src, title, url, company="Acme"):
+        return jw.Job(src, company, title, ["Seattle, WA"], url)
+
+    def fetcher(self, results):
+        self.fetched = None
+
+        def f(sources):
+            self.fetched = sorted(s["name"] for s in sources)
+            return [r for r in results if r[0] in self.fetched]
+        return f
+
+    def test_only_and_skip_types(self):
+        res = [("greenhouse:Acme", [], None), ("workday:Big", [], None)]
+        jw.run_once(self.CFG, self.tmp / "a.json", self.tmp / "o.md", fetcher=self.fetcher(res), skip_types={"workday"})
+        self.assertEqual(self.fetched, ["greenhouse:Acme"])
+        jw.run_once(self.CFG, self.tmp / "w.json", self.tmp / "o2.md", fetcher=self.fetcher(res),
+                    only_types={"workday"}, rotate=False, state_only=True)
+        self.assertEqual(self.fetched, ["workday:Big"])
+        self.assertFalse((self.tmp / "o2.md").exists())  # state_only: no reports
+        self.assertTrue((self.tmp / "w.json").exists())
+
+    def test_helper_jobs_dedupe_and_reports(self):
+        main, helper = self.tmp / "seen.json", self.tmp / "workday.json"
+        run_main = lambda res: jw.run_once(self.CFG, main, self.tmp / "o.md", fetcher=self.fetcher(res),
+                                           skip_types={"workday"}, extra_states=[helper])
+        run_helper = lambda res: jw.run_once(self.CFG, helper, self.tmp / "x.md", fetcher=self.fetcher(res),
+                                             only_types={"workday"}, rotate=False, extra_states=[main],
+                                             state_only=True)
+        run_main([("greenhouse:Acme", [], None)])
+        run_helper([("workday:Big", [], None)])
+        self.sent.clear()
+        # the helper finds a job first ...
+        wd = self.J("workday:Big", "Software Engineer I", "https://b/1", "Big")
+        run_helper([("workday:Big", [wd], None)])
+        self.assertEqual(len(self.sent), 1)
+        self.sent.clear()
+        # ... then a tracker lists the same role: no second alert, and the job is in OPEN_JOBS.md
+        tr = self.J("greenhouse:Acme", "Software Engineer I", "https://t/1", "Big")
+        run_main([("greenhouse:Acme", [tr], None)])
+        self.assertEqual(self.sent, [])
+        self.assertIn("https://b/1", (self.tmp / "o.md").read_text(encoding="utf-8"))
+
+    def test_stale_helper_alerts_once_a_day(self):
+        main, helper = self.tmp / "seen.json", self.tmp / "workday.json"
+        t0 = 1_800_000_000
+        jw.save_state(helper, {"jobs": {}, "seeded": [], "sources": {}})
+        h = json.loads(helper.read_text()); h["saved_at"] = t0 - 3 * 3600; helper.write_text(json.dumps(h))
+        run = lambda now: jw.run_once(self.CFG, main, self.tmp / "o.md", now=now,
+                                      fetcher=self.fetcher([("greenhouse:Acme", [], None)]),
+                                      skip_types={"workday"}, extra_states=[helper])
+        run(t0)
+        self.assertTrue(any("checker has stopped" in s[0] for s in self.sent))
+        self.sent.clear()
+        run(t0 + 3600)
+        self.assertFalse(any("checker has stopped" in s[0] for s in self.sent))
+
+
 if __name__ == "__main__":
     unittest.main()

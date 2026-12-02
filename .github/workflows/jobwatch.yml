@@ -31,7 +31,10 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}          # optional, see config.toml
           USAJOBS_USER_AGENT: ${{ secrets.USAJOBS_USER_AGENT }}
-        run: python jobwatch.py
+          # Source types checked elsewhere (e.g. "workday" by the cloud-server checker, see README).
+          # Set as a repository *variable*; leave unset to check everything here.
+          JOBWATCH_SKIP_TYPES: ${{ vars.JOBWATCH_SKIP_TYPES }}
+        run: python jobwatch.py --extra-state state/workday.json
 
       - name: Save state
         run: |

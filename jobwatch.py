@@ -11,6 +11,11 @@ Usage:
   python jobwatch.py --list          # print all currently-open matching jobs
   python jobwatch.py --dry-run       # like a normal run but sends/saves nothing
   python jobwatch.py --test-notify   # send one test notification
+
+Split runs (e.g. Workday checked from a separate server, see README "Workday checker"):
+  python jobwatch.py --skip-types workday --extra-state state/workday.json
+  python jobwatch.py --only-types workday --no-rotate --state state/workday.json
+                     --extra-state state/seen.json --state-only
 """
 from __future__ import annotations
 
@@ -990,6 +995,7 @@ def load_state(path: Path):
 
 
 def save_state(path: Path, state):
+    state["saved_at"] = int(time.time())
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(state, indent=1, sort_keys=True))
@@ -1044,11 +1050,12 @@ def age_text(posted, now):
 
 
 # --------------------------------------------------------------------------- core
-def process(cfg, state, results, filters, notifier, now, srcs_by_name):
-    """Diff fetched results against state. Returns (pending_notifications, open_rows, seeded, fail_alerts)."""
+def process(cfg, state, results, filters, notifier, now, srcs_by_name, extra_jobs=None):
+    """Diff fetched results against state. Returns (pending_notifications, open_rows, seeded, fail_alerts).
+    extra_jobs: records from another jobwatch's state (read-only), so a job it already found isn't re-alerted."""
     jobs = state["jobs"]
     ct_index = {}
-    for k, r in jobs.items():
+    for k, r in list((extra_jobs or {}).items()) + list(jobs.items()):
         ct_index.setdefault(make_ct(r["company"], r["title"]), r["source"])
     pending, open_rows = [], []
     seeded_counts, fail_alerts = {}, []
@@ -1351,29 +1358,70 @@ def rotation_split(sources, cfg, run_n):
     return [src for src in sources if src["name"] not in out], sorted(out)
 
 
-def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=None, trends_path=None):
+def load_extra_jobs(paths):
+    """Jobs and save times from other jobwatch state files (missing files are skipped)."""
+    jobs, saved = {}, {}
+    for p in paths or []:
+        p = Path(p)
+        if p.exists():
+            st = load_state(p)
+            jobs.update(st["jobs"])
+            saved[str(p)] = st.get("saved_at", 0)
+    return jobs, saved
+
+
+def check_helper_stale(cfg, state, notifier, saved, skip_types, now):
+    """When some source types are left to another checker, alert (at most daily) if it stopped saving."""
+    hours = cfg.get("notify", {}).get("helper_stale_hours", 2)
+    stale = [p for p, t in saved.items() if now - t > hours * 3600] if saved else ["(no state file yet)"]
+    if stale and now - state.get("stale_alert_at", 0) > 86400:
+        state["stale_alert_at"] = now
+        notifier.send(f"jobwatch: the {'/'.join(sorted(skip_types))} checker has stopped",
+                      f"No update from it for over {hours}h ({', '.join(stale)}). Check the server, or remove "
+                      "the JOBWATCH_SKIP_TYPES repository variable so GitHub checks those sites again.",
+                      priority=3, tags=["warning"])
+
+
+def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=None, trends_path=None,
+             only_types=None, skip_types=None, rotate=True, extra_states=(), state_only=False):
     now = now if now is not None else time.time()
     sources = normalize_sources(cfg)
+    if only_types:
+        sources = [x for x in sources if x["type"] in only_types]
+    if skip_types:
+        sources = [x for x in sources if x["type"] not in skip_types]
     by_name = {s["name"]: s for s in sources}
     filters = Filters(cfg)
     state = load_state(state_path)
+    extra_jobs, extra_saved = load_extra_jobs(extra_states)
     notifier = Notifier(dry_run=dry_run)
     if not notifier.configured() and not dry_run:
         print("warning: NTFY_TOPIC / DISCORD_WEBHOOK_URL not set; alerts are only printed.", file=sys.stderr)
     t = time.time()
-    run_n = state.get("run_n", 0)
-    state["run_n"] = run_n + 1
-    fetch_now, rotated = rotation_split(sources, cfg, run_n)
+    if rotate:
+        run_n = state.get("run_n", 0)
+        state["run_n"] = run_n + 1
+        fetch_now, rotated = rotation_split(sources, cfg, run_n)
+    else:
+        fetch_now, rotated = sources, []
     results = fetcher(fetch_now) + [(n, None, f"{SKIPPED}: rotated out this run") for n in rotated]
-    pending, open_rows, seeded, fails = process(cfg, state, results, filters, notifier, now, by_name)
+    pending, open_rows, seeded, fails = process(cfg, state, results, filters, notifier, now, by_name, extra_jobs)
     send_notifications(cfg, notifier, pending, seeded, fails, now)
-    report, cur, prev, total, interns = build_trends(state["jobs"], now, filters.intern_re)
-    if weekly_summary_due(cfg, state, now):
-        send_weekly_summary(notifier, cur, prev, total, interns)
+    if skip_types and extra_states:
+        check_helper_stale(cfg, state, notifier, extra_saved, skip_types, now)
+    if not state_only:
+        # Reports cover this run's jobs plus those the other checker found (still open in the last 3 days).
+        own = {r["url"] for r in open_rows}
+        open_rows += [r for r in extra_jobs.values() if now - r["last_seen"] < 3 * 86400 and r["url"] not in own
+                      and r["source"].split(":")[0] in (skip_types or ())]
+        report, cur, prev, total, interns = build_trends({**extra_jobs, **state["jobs"]}, now, filters.intern_re)
+        if weekly_summary_due(cfg, state, now):
+            send_weekly_summary(notifier, cur, prev, total, interns)
     if not dry_run:
         save_state(state_path, state)
-        write_open_jobs(open_path, open_rows)
-        Path(trends_path or Path(open_path).with_name("TRENDS.md")).write_text(report, encoding="utf-8")
+        if not state_only:
+            write_open_jobs(open_path, open_rows)
+            Path(trends_path or Path(open_path).with_name("TRENDS.md")).write_text(report, encoding="utf-8")
     ok = sum(1 for _, _, e in results if not e)
     skipped = sum(1 for _, _, e in results if e and e.startswith(SKIPPED))
     print(f"done in {time.time() - t:.0f}s: {ok}/{len(results) - skipped} sources ok ({skipped} skipped), "
@@ -1438,6 +1486,16 @@ def main(argv=None):
     ap.add_argument("--only", metavar="TEXT", help="with --check/--list: only sources whose name contains TEXT")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test-notify", action="store_true")
+    types = lambda v: {t.strip() for t in v.split(",") if t.strip()}
+    ap.add_argument("--only-types", type=types, metavar="T1,T2", help="only fetch sources of these types")
+    ap.add_argument("--skip-types", type=types, metavar="T1,T2",
+                    default=types(os.environ.get("JOBWATCH_SKIP_TYPES", "")),
+                    help="don't fetch these types (default: $JOBWATCH_SKIP_TYPES), e.g. when a helper checks them")
+    ap.add_argument("--no-rotate", action="store_true", help="ignore [rotate]: fetch every source each run")
+    ap.add_argument("--extra-state", action="append", default=[], metavar="PATH",
+                    help="another jobwatch state file: used to avoid duplicate alerts and in the reports")
+    ap.add_argument("--state-only", action="store_true",
+                    help="save state only: don't write OPEN_JOBS.md / TRENDS.md or send the weekly digest")
     a = ap.parse_args(argv)
     cfg = tomllib.loads(Path(a.config).read_text(encoding="utf-8"))
     if a.test_notify:
@@ -1450,7 +1508,9 @@ def main(argv=None):
         cmd_list(cfg, a.only); return 0
     while True:
         try:
-            run_once(cfg, Path(a.state), Path(a.open_jobs), a.dry_run)
+            run_once(cfg, Path(a.state), Path(a.open_jobs), a.dry_run, only_types=a.only_types,
+                     skip_types=a.skip_types, rotate=not a.no_rotate, extra_states=a.extra_state,
+                     state_only=a.state_only)
         except Exception as e:  # keep a local --loop alive through transient errors
             if not a.loop:
                 raise
