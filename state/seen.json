@@ -3097,6 +3097,20 @@
    "title": "Software Engineer Intern - Data Platform & Analytics",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556922931"
   },
+  "apply.careers.microsoft.com/careers/job/1970393556932425": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer idna",
+   "entry": true,
+   "first_seen": 1796238914,
+   "intern": false,
+   "last_seen": 1796238914,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Software Engineer IDNA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425"
+  },
   "apply.careers.microsoft.com/careers/job/1970393556951950": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern coreai",
@@ -28102,7 +28116,7 @@
    "entry": false,
    "first_seen": 1796152222,
    "intern": true,
-   "last_seen": 1796152222,
+   "last_seen": 1796238914.577237,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -28130,7 +28144,7 @@
    "entry": false,
    "first_seen": 1796152222,
    "intern": true,
-   "last_seen": 1796152222,
+   "last_seen": 1796238914.577237,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -28438,8 +28452,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 196,
- "saved_at": 1796238670,
+ "run_n": 197,
+ "saved_at": 1796238971,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
