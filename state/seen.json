@@ -2094,6 +2094,20 @@
    "title": "Software Development Engineer, Checkout Engineering Excellence Team",
    "url": "https://www.amazon.jobs/jobs/10607210/software-development-engineer-checkout-engineering-excellence-team?cmpid=DA_INAD200785B"
   },
+  "amazon.jobs/job/10607219": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer amazon customer service",
+   "entry": true,
+   "first_seen": 1796207711,
+   "intern": false,
+   "last_seen": 1796207711,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1794825311.9756026,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Data Engineer - Amazon Customer Service",
+   "url": "https://www.amazon.jobs/jobs/10607219/apply"
+  },
   "amazon.jobs/job/10607230": {
    "company": "Amazon",
    "ct": "amazon|software dev engineer ii satellites communications platform scp amazon leo",
@@ -2768,6 +2782,20 @@
    "source": "amazon:seattle-area",
    "title": "System Development Engineer, Data Center Availability Team",
    "url": "https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team"
+  },
+  "amazon.jobs/job/10617439": {
+   "company": "Amazon",
+   "ct": "amazon|research scientist special projects",
+   "entry": true,
+   "first_seen": 1796207711,
+   "intern": false,
+   "last_seen": 1796207711,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1794479711.975878,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - Special Projects",
+   "url": "https://www.amazon.jobs/jobs/10617439/apply"
   },
   "amazon.jobs/job/10617773": {
    "company": "Amazon",
@@ -28144,6 +28172,20 @@
    "title": "AV Engineer",
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   },
+  "zoom.wd5.myworkdayjobs.com/en-US/zoom/job/Seattle-WA/AI-Engineer_R19823-1": {
+   "company": "Zoom",
+   "ct": "zoom|ai engineer",
+   "entry": true,
+   "first_seen": 1796207711,
+   "intern": false,
+   "last_seen": 1796207711,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796034911.9888778,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "AI Engineer",
+   "url": "https://zoom.wd5.myworkdayjobs.com/en-US/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
+  },
   "zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1": {
    "company": "Zoom",
    "ct": "zoom|ai engineer",
@@ -28158,8 +28200,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 92,
- "saved_at": 1796207522,
+ "run_n": 93,
+ "saved_at": 1796207743,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29098,32 +29140,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796207425.0015821,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796207425.0015821,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796207425.0015821,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796207425.0015821,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796207425.0015821,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
