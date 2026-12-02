@@ -16081,6 +16081,34 @@
    "title": "GTM Engineer",
    "url": "https://jobright.ai/jobs/info/6b0f9e2aa4a88ed18814dd0d?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b0fec464594df9bdec199b2": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern it software engineer",
+   "entry": false,
+   "first_seen": 1796214618,
+   "intern": true,
+   "last_seen": 1796214618,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - IT Software Engineer",
+   "url": "https://jobright.ai/jobs/info/6b0fec464594df9bdec199b2?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b0fec952359c0f0a54e78ee": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern localization systems analyst",
+   "entry": false,
+   "first_seen": 1796214618,
+   "intern": true,
+   "last_seen": 1796214618,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Localization Systems Analyst",
+   "url": "https://jobright.ai/jobs/info/6b0fec952359c0f0a54e78ee?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
    "ct": "apple|research scientist engineer multimodal agents",
@@ -28242,8 +28270,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 115,
- "saved_at": 1796214360,
+ "run_n": 116,
+ "saved_at": 1796214657,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28629,7 +28657,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796214618.4338698,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
