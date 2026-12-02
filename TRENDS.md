@@ -1,14 +1,14 @@
 # Job-type trends
 
-_Updated 2026-12-02 17:50 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-02 17:55 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 94 roles (previous 7 days: 81)
+## Last 7 days: 95 roles (previous 7 days: 81)
 
 Plus **32 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 40 | 43% | 34 | +6 |
+| 1 | General SWE / SDE | 41 | 43% | 34 | +7 |
 | 2 | Infra / cloud / DevOps / SRE | 16 | 17% | 9 | +7 |
 | 3 | ML / AI / applied science | 13 | 14% | 12 | +1 |
 | 4 | Frontend / mobile / XR | 6 | 6% | 5 | +1 |
@@ -31,9 +31,9 @@ Plus **32 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 16 | 9 | 9 | 10 |
 | Frontend / mobile / XR | 6 | 5 | 0 | 2 |
 | Solutions / support / sales eng | 0 | 2 | 2 | 0 |
-| General SWE / SDE | 40 | 34 | 31 | 18 |
+| General SWE / SDE | 41 | 34 | 31 | 18 |
 | Other | 3 | 3 | 1 | 3 |
-| **Total full-time** | 94 | 81 | 65 | 54 |
+| **Total full-time** | 95 | 81 | 65 | 54 |
 | Internships | 32 | 45 | 35 | 30 |
 
 ## Most active companies, last 7 days
@@ -47,4 +47,4 @@ Plus **32 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md
 - Rivet Industries: 2
 - Snowflake: 2
 - TikTok: 2
-- Amazon Web Services (AWS): 1
+- University of Washington: 2
