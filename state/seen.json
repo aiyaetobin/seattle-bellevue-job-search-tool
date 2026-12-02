@@ -11958,6 +11958,20 @@
    "title": "Systems Engineer ",
    "url": "https://boards.greenhouse.io/morsecorp/jobs/7750711003?gh_jid=7750711003"
   },
+  "greenhouse.io/job/7810798003": {
+   "company": "Axon",
+   "ct": "axon|ai infrastructure engineer",
+   "entry": false,
+   "first_seen": 1796232310,
+   "intern": false,
+   "last_seen": 1796232310,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1786739142.0,
+   "source": "greenhouse:Axon",
+   "title": "AI Infrastructure Engineer",
+   "url": "https://job-boards.greenhouse.io/axon/jobs/7810798003"
+  },
   "greenhouse.io/job/7822454003": {
    "company": "MORSE Corp",
    "ct": "morse|aerospace algorithms engineer",
@@ -28368,8 +28382,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 174,
- "saved_at": 1796232040,
+ "run_n": 175,
+ "saved_at": 1796232363,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28755,8 +28769,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796232012.6503813,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
