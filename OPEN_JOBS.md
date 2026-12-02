@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1177 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1176 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -748,7 +748,6 @@ _1177 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | OpenAI | Software Engineer, Space Foundations — Real-Time Systems | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) |
 |  | OpenAI | Software Engineer, Space Foundations — Search & Databases | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
 |  | Amazon | Software Development Engineer, Enterprise Foundational AI | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617055/software-development-engineer-enterprise-foundational-ai) |
-|  | Amazon | Software Development Engineer, Leo Intelligence Technologies | Bellevue, Washington, USA; US, WA, Bellevue | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617136/software-development-engineer-leo-intelligence-technologies) |
 |  | Amazon | Network Development Engineer, AWS ADC Networking | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking) |
 |  | Amazon | System Development Engineer, Data Center Availability Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team) |
 |  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
@@ -806,6 +805,7 @@ _1177 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | AI Applied Scientist, AI Evaluation Science | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695298/ai-applied-scientist-ai-evaluation-science) |
 |  | Apple | AI Measurement Scientist, AI Evaluation Platform | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695284/ai-measurement-scientist-ai-evaluation-platform) |
 |  | Lambda | Software Engineer - Data Center Tooling | Bellevue Office | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97) |
+|  | Cisco | Software Engineer, Backend – Webex Signaling | 2 Locations incl. Seattle-area WA | 2026-11-14 | 2026-12-02 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041) |
 
 ## Internships
 
