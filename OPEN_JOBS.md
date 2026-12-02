@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1199 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1200 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -22,6 +22,7 @@ _1199 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Backend Software Engineer, GNC (Starlink) | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6afe4baf8cffea7c97c91eca?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Software Engineer, Development Test (Starlink) | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6b00b2d53a9a0230ab029cf8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Satellite Systems Software Engineer (Starlink) | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6a8f2f09a10ee661e24d6f6c?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Microsoft | Software Engineer IDNA | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556932425) |
 | 🎓 | Apple | Database Systems SRE, ASE Coordination SRE | Seattle |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-jobs-2027) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
 | 🎓 | Confiz | Identity Operations Engineer | Seattle, WA | 2026-12-01 | 2026-12-02 | [apply](https://confiz.simplicant.com/jobs/63167-identity-operations-engineer/detail) |
@@ -805,7 +806,6 @@ _1199 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | AI Research Engineer | Seattle, WA | 2026-11-19 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Research-Engineer_REQ-0000138440) |
 |  | Apple | Research Scientist/Engineer - Multimodal Agents | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents) |
 |  | Apple | AIML - LLM Inference Quality Engineer | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695825/aiml-llm-inference-quality-engineer) |
-|  | Read AI | Software Engineer - Backend (Core) | Read AI - Seattle HQ | 2026-11-18 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/read-ai/afe75ea2-4657-46e7-9f9f-43c348dbc796) |
 
 ## Internships
 
