@@ -1,17 +1,17 @@
 # Job-type trends
 
-_Updated 2026-12-02 17:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-02 17:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 91 roles (previous 7 days: 81)
+## Last 7 days: 93 roles (previous 7 days: 81)
 
 Plus **32 internships** (previous 7 days: 46), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 38 | 42% | 34 | +4 |
-| 2 | Infra / cloud / DevOps / SRE | 16 | 18% | 9 | +7 |
+| 1 | General SWE / SDE | 40 | 43% | 34 | +6 |
+| 2 | Infra / cloud / DevOps / SRE | 16 | 17% | 9 | +7 |
 | 3 | ML / AI / applied science | 12 | 13% | 12 | +0 |
-| 4 | Frontend / mobile / XR | 6 | 7% | 5 | +1 |
+| 4 | Frontend / mobile / XR | 6 | 6% | 5 | +1 |
 | 5 | Data engineering / analytics | 5 | 5% | 6 | -1 |
 | 6 | Embedded / firmware / hardware | 4 | 4% | 4 | +0 |
 | 7 | Security | 4 | 4% | 4 | +0 |
@@ -31,9 +31,9 @@ Plus **32 internships** (previous 7 days: 46), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 16 | 9 | 9 | 10 |
 | Frontend / mobile / XR | 6 | 5 | 0 | 2 |
 | Solutions / support / sales eng | 0 | 2 | 2 | 0 |
-| General SWE / SDE | 38 | 34 | 32 | 16 |
+| General SWE / SDE | 40 | 34 | 33 | 16 |
 | Other | 3 | 3 | 1 | 3 |
-| **Total full-time** | 91 | 81 | 66 | 53 |
+| **Total full-time** | 93 | 81 | 67 | 53 |
 | Internships | 32 | 46 | 34 | 30 |
 
 ## Most active companies, last 7 days

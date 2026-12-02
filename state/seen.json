@@ -2422,6 +2422,20 @@
    "title": "Front-End Engineer",
    "url": "https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us"
   },
+  "amazon.jobs/job/10610875": {
+   "company": "Amazon.com",
+   "ct": "amazon com|lab engineer i last hundred yards",
+   "entry": true,
+   "first_seen": 1796231712,
+   "intern": false,
+   "last_seen": 1796231712,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1794895200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Lab Engineer I, Last Hundred Yards",
+   "url": "https://www.amazon.jobs/jobs/10610875/lab-engineer-i-last-hundred-yards?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10610906": {
    "company": "Amazon",
    "ct": "amazon|embedded software engineer, amazon leo government, alg software",
@@ -2880,6 +2894,20 @@
    "source": "amazon:seattle-area",
    "title": "Quality Assurance Engineer, Summer US 2027",
    "url": "https://www.amazon.jobs/en/jobs/10618475/quality-assurance-engineer-summer-us-2027"
+  },
+  "amazon.jobs/job/10618573": {
+   "company": "Amazon.com",
+   "ct": "amazon com|equipment operations engineer leo machine shop",
+   "entry": true,
+   "first_seen": 1796231712,
+   "intern": false,
+   "last_seen": 1796231712,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1795845600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Equipment Operations Engineer, Leo Machine Shop",
+   "url": "https://www.amazon.jobs/jobs/10618573/equipment-operations-engineer-leo-machine-shop?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10618981": {
    "company": "Amazon",
@@ -6139,6 +6167,20 @@
    "source": "markdown:speedyapply-ai-interns-2027",
    "title": "Gen AI Intern",
    "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Seattle/Gen-AI-Intern_R12193"
+  },
+  "confiz.simplicant.com/jobs/63167-identity-operations-engineer/detail": {
+   "company": "Confiz",
+   "ct": "confiz|identity operations engineer",
+   "entry": true,
+   "first_seen": 1796231712,
+   "intern": false,
+   "last_seen": 1796231712,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796104800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Identity Operations Engineer",
+   "url": "https://confiz.simplicant.com/jobs/63167-identity-operations-engineer/detail"
   },
   "coreweave.com/careers/job": {
    "company": "CoreWeave",
@@ -28326,8 +28368,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 172,
- "saved_at": 1796231449,
+ "run_n": 173,
+ "saved_at": 1796231793,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28753,7 +28795,8 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796231712.750355,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
