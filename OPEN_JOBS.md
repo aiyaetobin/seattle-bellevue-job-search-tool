@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1202 full-time roles and 604 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1201 full-time roles and 604 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -690,7 +690,6 @@ _1202 full-time roles and 604 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Data Scientist - TikTok Ads,  Ads Measurement   | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7099881617283680519) |
 |  | TikTok | Machine Learning Engineer, Ecommerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7083343567582873864) |
 |  | TikTok | Data Scientist - TikTok Ads | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7000975048551729445) |
-|  | City of Bellevue | Transportation Engineer (LTE) | Bellevue, WA |  | 2026-11-30 | [apply](https://www.governmentjobs.com/careers/bellevuewa/jobs/5558253/transportation-engineer-lte) |
 |  | Amazon | Software Development Engineer, VirtSat Team | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team) |
 |  | Amazon | Robotics Software Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612129/robotics-software-engineer-data-center-robotics) |
 |  | Amazon | Front End Engineer II, Amazon Connect - Contact Control Panel | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596640/front-end-engineer-ii-amazon-connect-contact-control-panel) |
@@ -806,6 +805,7 @@ _1202 full-time roles and 604 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer, Alerts (Starlink) | Redmond, WA | 2026-11-18 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002) |
 |  | CoreWeave | Engineering Program Coordinator | Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA | 2026-11-18 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4730432006&board=coreweave&gh_jid=4730432006) |
 |  | Seattle Children's | Engineer - Research | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Engineer---Research_R264876) |
+|  | University of Washington | Application Developer | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Application-Developer_REQ-0000138758) |
 
 ## Internships
 
