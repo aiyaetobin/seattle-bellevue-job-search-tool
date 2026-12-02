@@ -19497,6 +19497,20 @@
    "title": "IT Auditor",
    "url": "https://jobs.ashbyhq.com/snowflake/e5806abe-d416-4dae-b086-88a519a4bc62"
   },
+  "jobs.ashbyhq.com/snowflake/f27b3309-ec2c-4d94-bdcf-f01b12062850": {
+   "company": "Snowflake",
+   "ct": "snowflake|solution engineer expansion",
+   "entry": true,
+   "first_seen": 1796181618,
+   "intern": false,
+   "last_seen": 1796181618,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796132669.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Solution Engineer - Expansion",
+   "url": "https://jobs.ashbyhq.com/snowflake/f27b3309-ec2c-4d94-bdcf-f01b12062850"
+  },
   "jobs.ashbyhq.com/starfish-space-inc/b9e696b4-6306-4730-a9c5-d827e89ef2bd": {
    "company": "Starfish Space",
    "ct": "starfish space|embedded software engineer",
@@ -28046,7 +28060,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4,
+ "run_n": 5,
+ "saved_at": 1796181715,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -28985,27 +29000,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796181618.1289659,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796181618.1289659,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796181618.1289659,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796181618.1289659,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796181618.1289659,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
@@ -29080,7 +29100,7 @@
   },
   "workday:Boeing": {
    "alerted": false,
-   "fail": 5,
+   "fail": 6,
    "fail_since": 1796180711.8069608,
    "sig": "8e90b30cde56"
   },
