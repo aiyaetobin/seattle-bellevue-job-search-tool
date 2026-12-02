@@ -22472,7 +22472,7 @@
    "ct": "tiktok|machine learning engineer graduate e commerce supply chain logistics llm agent",
    "entry": true,
    "first_seen": 1796114413,
-   "last_seen": 1796114413,
+   "last_seen": 1796200814.0309556,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1787190346,
@@ -28144,8 +28144,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 69,
- "saved_at": 1796200541,
+ "run_n": 70,
+ "saved_at": 1796200856,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
