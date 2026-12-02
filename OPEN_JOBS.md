@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1202 full-time roles and 603 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1203 full-time roles and 603 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556972217) |
 | 🎓 | Apple | Database Systems SRE, ASE Coordination SRE | Seattle |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-jobs-2027) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
 | 🎓 | Snowflake | Solution Engineer - Expansion | Bellevue, WA | 2026-12-01 | 2026-12-02 | [apply](https://jobs.ashbyhq.com/snowflake/f27b3309-ec2c-4d94-bdcf-f01b12062850) |
@@ -805,7 +806,6 @@ _1202 full-time roles and 603 internships. 🎓 = looks entry-level / new-grad. 
 |  | Read AI | Software Engineer - Backend (Core) | Read AI - Seattle HQ | 2026-11-18 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/read-ai/afe75ea2-4657-46e7-9f9f-43c348dbc796) |
 |  | SpaceX | Software Engineer, Alerts (Starlink) | Redmond, WA | 2026-11-18 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002) |
 |  | CoreWeave | Engineering Program Coordinator | Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA | 2026-11-18 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4730432006&board=coreweave&gh_jid=4730432006) |
-|  | Seattle Children's | Engineer - Research | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Engineer---Research_R264876) |
 
 ## Internships
 

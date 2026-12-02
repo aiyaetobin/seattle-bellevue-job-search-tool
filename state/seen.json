@@ -3013,6 +3013,20 @@
    "title": "AI Software Engineering Intern",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556962891"
   },
+  "apply.careers.microsoft.com/careers/job/1970393556972217": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer",
+   "entry": true,
+   "first_seen": 1796192710,
+   "intern": false,
+   "last_seen": 1796192710,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Software Engineer",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217"
+  },
   "apply.careers.microsoft.com/careers/job/1970393556979054": {
    "company": "Microsoft",
    "ct": "microsoft|ai software engineering intern edge",
@@ -28116,8 +28130,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 42,
- "saved_at": 1796192447,
+ "run_n": 43,
+ "saved_at": 1796192743,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29241,7 +29255,7 @@
   },
   "workday:T-Mobile": {
    "alerted": false,
-   "fail": 6,
+   "fail": 7,
    "fail_since": 1796187311.7684162,
    "sig": "839032252b99"
   },

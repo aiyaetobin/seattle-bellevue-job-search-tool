@@ -1,18 +1,18 @@
 # Job-type trends
 
-_Updated 2026-12-02 06:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-02 06:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 90 roles (previous 7 days: 83)
+## Last 7 days: 91 roles (previous 7 days: 83)
 
 Plus **30 internships** (previous 7 days: 44), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 37 | 41% | 37 | +0 |
+| 1 | General SWE / SDE | 38 | 42% | 37 | +1 |
 | 2 | Infra / cloud / DevOps / SRE | 16 | 18% | 9 | +7 |
-| 3 | ML / AI / applied science | 14 | 16% | 11 | +3 |
-| 4 | Data engineering / analytics | 5 | 6% | 6 | -1 |
-| 5 | Frontend / mobile / XR | 5 | 6% | 5 | +0 |
+| 3 | ML / AI / applied science | 14 | 15% | 11 | +3 |
+| 4 | Data engineering / analytics | 5 | 5% | 6 | -1 |
+| 5 | Frontend / mobile / XR | 5 | 5% | 5 | +0 |
 | 6 | Security | 4 | 4% | 4 | +0 |
 | 7 | Embedded / firmware / hardware | 3 | 3% | 4 | -1 |
 | 8 | Other | 3 | 3% | 3 | +0 |
@@ -31,9 +31,9 @@ Plus **30 internships** (previous 7 days: 44), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 16 | 9 | 9 | 10 |
 | Frontend / mobile / XR | 5 | 5 | 0 | 2 |
 | Solutions / support / sales eng | 0 | 2 | 2 | 0 |
-| General SWE / SDE | 37 | 37 | 29 | 16 |
+| General SWE / SDE | 38 | 37 | 29 | 16 |
 | Other | 3 | 3 | 1 | 3 |
-| **Total full-time** | 90 | 83 | 61 | 52 |
+| **Total full-time** | 91 | 83 | 61 | 52 |
 | Internships | 30 | 44 | 34 | 30 |
 
 ## Most active companies, last 7 days
@@ -43,8 +43,8 @@ Plus **30 internships** (previous 7 days: 44), listed separately in OPEN_JOBS.md
 - Blue Origin: 6
 - Apple: 5
 - Salesforce: 3
+- Microsoft: 2
 - Snowflake: 2
 - TikTok: 2
 - Amazon Web Services (AWS): 1
 - Amazon.com Services LLC: 1
-- Appen: 1
