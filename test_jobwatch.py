@@ -470,5 +470,60 @@ class Internships(unittest.TestCase):
             jw.Notifier.send = orig
 
 
+class RateLimits(unittest.TestCase):
+    setUp, tearDown, run_with = Flow.setUp, Flow.tearDown, Flow.run_with
+
+    def test_transient_errors_alert_only_after_a_day_and_once_a_week(self):
+        ok = jw.Job("greenhouse:Stripe", "Stripe", "Software Engineer", ["Seattle, WA"], "https://s/1")
+        t0 = 1_800_000_000
+        self.run_with([("greenhouse:Stripe", [ok], None)], now=t0)
+        err = "RuntimeError: https://x -> HTTP Error 429: Too Many Requests"
+        for i in range(1, 12):  # an hour of rate limiting: silent
+            self.run_with([("greenhouse:Stripe", None, err)], now=t0 + i * 300)
+            self.assertEqual(self.sent, [])
+        self.run_with([("greenhouse:Stripe", None, err)], now=t0 + 25 * 3600)
+        self.assertEqual(len(self.sent), 1)
+        # recovers, then fails again for a day: no second alert within the week
+        self.run_with([("greenhouse:Stripe", [ok], None)], now=t0 + 26 * 3600)
+        self.run_with([("greenhouse:Stripe", None, err)], now=t0 + 27 * 3600)
+        self.run_with([("greenhouse:Stripe", None, err)], now=t0 + 52 * 3600)
+        self.assertEqual(self.sent, [])
+
+    def test_skipped_is_not_a_failure_and_keeps_jobs_listed(self):
+        ok = jw.Job("greenhouse:Stripe", "Stripe", "Software Engineer", ["Seattle, WA"], "https://s/1")
+        self.run_with([("greenhouse:Stripe", [ok], None)])
+        for _ in range(10):
+            self.run_with([("greenhouse:Stripe", None, "skipped: rotated out this run")])
+        self.assertEqual(self.sent, [])
+        state = json.loads((self.tmp / "s.json").read_text())
+        self.assertEqual(state["sources"]["greenhouse:Stripe"]["fail"], 0)
+        self.assertIn("https://s/1", (self.tmp / "o.md").read_text(encoding="utf-8"))
+
+    def test_rotation_covers_every_workday_source(self):
+        srcs = [{"name": f"workday:{i}", "type": "workday"} for i in range(7)] + [{"name": "gh", "type": "greenhouse"}]
+        seen = set()
+        for n in range(3):
+            now, out = jw.rotation_split(srcs, {}, n)
+            self.assertIn("gh", [s["name"] for s in now])
+            self.assertTrue(2 <= sum(s["type"] == "workday" for s in now) <= 3)
+            seen |= {s["name"] for s in now}
+        self.assertEqual(len(seen), 8)
+        self.assertEqual(jw.rotation_split(srcs, {"rotate": {"workday": 1}}, 0)[1], [])
+
+    def test_serial_group_stops_after_rate_limit(self):
+        calls = []
+        orig = jw.fetch_source
+        def fake(s):
+            calls.append(s["name"])
+            return (s["name"], None, "HTTP Error 429: Too Many Requests") if s["name"] == "b" else (s["name"], [], None)
+        jw.fetch_source = fake
+        try:
+            res = jw.fetch_serial([{"name": n} for n in "abcd"], gap=0)
+        finally:
+            jw.fetch_source = orig
+        self.assertEqual(calls, ["a", "b"])
+        self.assertTrue(all(e.startswith("skipped") for _, _, e in res[2:]))
+
+
 if __name__ == "__main__":
     unittest.main()

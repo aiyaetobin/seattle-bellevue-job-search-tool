@@ -1054,22 +1054,31 @@ def process(cfg, state, results, filters, notifier, now, srcs_by_name):
     seeded_counts, fail_alerts = {}, []
     notify_cfg = cfg.get("notify", {})
     fail_after = notify_cfg.get("fail_alert_after", 6)
+    transient_hours = notify_cfg.get("transient_alert_hours", 24)
 
     for name, fetched, err in results:
         st = state["sources"].setdefault(name, {"fail": 0, "alerted": False})
         src = srcs_by_name[name]
         if err:
-            st["fail"] += 1
-            print(f"[source failed] {name}: {err}", file=sys.stderr)
-            if st["fail"] >= fail_after and not st["alerted"]:
-                st["alerted"] = True
-                fail_alerts.append((name, err))
+            if not err.startswith(SKIPPED):  # rotated out / throttled this run: not a failure
+                st["fail"] += 1
+                st.setdefault("fail_since", now)
+                print(f"[source failed] {name}: {err}", file=sys.stderr)
+                # Rate limits and timeouts usually clear up by themselves: only alert if one lasts
+                # transient_alert_hours. Other errors (404, changed API) alert after fail_after runs.
+                # Either way, at most one alert per source per week, even if it keeps flapping.
+                due = (now - st["fail_since"] >= transient_hours * 3600) if is_transient(err) \
+                    else st["fail"] >= fail_after
+                if due and not st["alerted"] and now - st.get("alerted_at", 0) > 7 * 86400:
+                    st["alerted"], st["alerted_at"] = True, now
+                    fail_alerts.append((name, err))
             # keep showing last known jobs for this source
             for k, r in jobs.items():
                 if r["source"] == name and now - r["last_seen"] < 3 * 86400:
                     open_rows.append(r)
             continue
         st["fail"], st["alerted"] = 0, False
+        st.pop("fail_since", None)
         sig = source_sig(src, cfg)
         # A new source, or one whose settings/filters changed, is seeded silently: everything it
         # returns right now is recorded as already-open, so you aren't flooded with old jobs.
@@ -1138,8 +1147,12 @@ def send_notifications(cfg, notifier, pending, seeded_counts, fail_alerts, now=N
                       f"Tracking {total_seeded} currently-open matching roles from "
                       f"{len(seeded_counts)} new or changed source(s). You'll be alerted only for new ones. "
                       "Open roles are listed in OPEN_JOBS.md.", priority=2, tags=["white_check_mark"])
-    for name, err in fail_alerts:
+    if len(fail_alerts) == 1:
+        name, err = fail_alerts[0]
         notifier.send(f"jobwatch source failing: {name}", err[:200], priority=3, tags=["warning"])
+    elif fail_alerts:
+        notifier.send(f"jobwatch: {len(fail_alerts)} sources failing",
+                      "\n".join(f"{n}: {e[:90]}" for n, e in fail_alerts[:10]), priority=3, tags=["warning"])
 
 
 def write_open_jobs(path: Path, rows):
@@ -1284,9 +1297,58 @@ def send_weekly_summary(notifier, cur, prev, total, interns=0):
                   priority=2, tags=["bar_chart"])
 
 
+SKIPPED = "skipped"
+SERIAL_TYPES = {"workday"}  # one shared platform: fetch its sites one at a time, not in a burst
+TRANSIENT_RE = re.compile(r"429|too many requests|timed out|timeout|HTTP Error 5\d\d|urlopen error|"
+                          r"temporar|connection (reset|refused|aborted)", re.I)
+
+
+def is_transient(err: str) -> bool:
+    return bool(TRANSIENT_RE.search(err or ""))
+
+
+def fetch_serial(sources, gap=1.0):
+    """Fetch one by one. After a rate-limit answer, skip the rest of the group for this run instead of
+    hammering a platform that has asked us to slow down."""
+    out, throttled = [], False
+    for i, src in enumerate(sources):
+        if throttled:
+            out.append((src["name"], None, f"{SKIPPED}: platform rate-limited earlier in this run"))
+            continue
+        if i:
+            time.sleep(gap)
+        r = fetch_source(src)
+        out.append(r)
+        throttled = bool(r[2] and re.search(r"429|too many requests", r[2], re.I))
+    return out
+
+
 def fetch_all(sources, workers=16):
+    serial, rest = {}, []
+    for src in sources:
+        (serial.setdefault(src["type"], []) if src["type"] in SERIAL_TYPES else rest).append(src)
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        return list(ex.map(fetch_source, sources))
+        futs = [ex.submit(fetch_serial, group) for group in serial.values()]
+        res = list(ex.map(fetch_source, rest))
+        for f in futs:
+            res += f.result()
+    order = {src["name"]: i for i, src in enumerate(sources)}
+    return sorted(res, key=lambda r: order[r[0]])
+
+
+def rotation_split(sources, cfg, run_n):
+    """[rotate] workday = 3 -> each run fetches a third of the Workday sources (so each is still checked
+    every 15 minutes on a 5-minute schedule). Returns (fetch_now, rotated_out_names)."""
+    rot = cfg.get("rotate", {"workday": 3})
+    groups = {}
+    for src in sources:
+        if int(rot.get(src["type"], 1)) > 1:
+            groups.setdefault(src["type"], []).append(src)
+    out = set()
+    for t, group in groups.items():
+        k = int(rot[t])
+        out |= {src["name"] for i, src in enumerate(group) if i % k != run_n % k}
+    return [src for src in sources if src["name"] not in out], sorted(out)
 
 
 def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=None, trends_path=None):
@@ -1299,7 +1361,10 @@ def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=N
     if not notifier.configured() and not dry_run:
         print("warning: NTFY_TOPIC / DISCORD_WEBHOOK_URL not set; alerts are only printed.", file=sys.stderr)
     t = time.time()
-    results = fetcher(sources)
+    run_n = state.get("run_n", 0)
+    state["run_n"] = run_n + 1
+    fetch_now, rotated = rotation_split(sources, cfg, run_n)
+    results = fetcher(fetch_now) + [(n, None, f"{SKIPPED}: rotated out this run") for n in rotated]
     pending, open_rows, seeded, fails = process(cfg, state, results, filters, notifier, now, by_name)
     send_notifications(cfg, notifier, pending, seeded, fails, now)
     report, cur, prev, total, interns = build_trends(state["jobs"], now, filters.intern_re)
@@ -1310,7 +1375,9 @@ def run_once(cfg, state_path, open_path, dry_run=False, fetcher=fetch_all, now=N
         write_open_jobs(open_path, open_rows)
         Path(trends_path or Path(open_path).with_name("TRENDS.md")).write_text(report, encoding="utf-8")
     ok = sum(1 for _, _, e in results if not e)
-    print(f"done in {time.time() - t:.0f}s: {ok}/{len(results)} sources ok, {len(pending)} new, "
+    skipped = sum(1 for _, _, e in results if e and e.startswith(SKIPPED))
+    print(f"done in {time.time() - t:.0f}s: {ok}/{len(results) - skipped} sources ok ({skipped} skipped), "
+          f"{len(pending)} new, "
           f"{sum(seeded.values())} seeded")
     return pending
 

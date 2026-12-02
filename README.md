@@ -67,6 +67,10 @@ links, and testing each board, rather than guessing.
   internships and postdocs are dropped (`exclude_phd_internships`). Set `exclude_internships = true` to drop all
   internships again. Simplify-format sources can set `skip_terms = ["Summer 2026"]` to ignore past terms. Any source can set its own
   `title_regex`. Set `entry_only = true` on a noisy source to alert only on entry-level titles.
+* **Failure alerts:** a source that breaks (404, changed API) alerts after 6 failed runs in a row. Rate limits
+  and timeouts usually clear up on their own, so they only alert if they last 24 hours (`transient_alert_hours`).
+  Each source alerts at most once a week, and one run's failures arrive as a single notification. Workday sites
+  share one rate limit, so each run checks a third of them, one at a time (`[rotate] workday = 3`).
 * **Quieter alerts:** 🎓 titles arrive at high priority. Set `non_entry_priority = 2` under `[notify]` to make the
   plain "Software Engineer" alerts silent (they still reach the phone, without sound).
 * **Add a company:** find its job board address.

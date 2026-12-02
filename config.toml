@@ -5,6 +5,7 @@
 [notify]
 max_per_run = 15        # individual alerts per run; the rest are summarised
 fail_alert_after = 6    # alert once if a source fails this many runs in a row
+transient_alert_hours = 24  # rate limits / timeouts only alert if they last this long
 # 🎓 entry-level-looking titles are sent at priority 4 (high). Other matching titles (e.g. a plain
 # "Software Engineer" that may still take new grads) use this: 3 = normal, 2 = silent, 1 = hidden.
 non_entry_priority = 3
@@ -37,6 +38,12 @@ exclude_internships = false # true = drop intern / co-op / student-worker titles
 # exclude_title_regex = "senior|staff|principal|lead|manager|director"
 # exclude_noncs_regex = "mechanical|civil|sales"
 # exclude_extra = ["clearance", "ts/sci", "phd"]   # drop titles containing these
+
+# Workday hosts ~24 of the sites below on one shared platform that rate-limits GitHub's servers when
+# they are all checked every 5 minutes. Each run checks 1/3 of them (one at a time), so each Workday
+# site is still checked every 15 minutes. Set workday = 1 to check all of them on every run.
+[rotate]
+workday = 3
 
 # =============================================================================
 # 0) INTERNSHIP TRACKERS (curated lists; everything from these is labelled as an internship).
