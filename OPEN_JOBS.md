@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1217 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1218 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -116,7 +116,6 @@ _1217 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Apple | Engineer New Grad - Evolve - An Apple Services Rotation Program | Seattle, WA | 2026-11-20 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695965) |
 | 🎓 | Apple | New Grad 2027: Engineer - Evolve - An Apple Services Rotation Program | Seattle, WA | 2026-11-20 | 2026-11-30 | [apply](https://go.vansh.nyc/1Fm) |
 | 🎓 | Amazon | New Grad 2027: Security Engineer | Seattle, WA | 2026-11-20 | 2026-11-30 | [apply](https://go.vansh.nyc/1F6) |
-| 🎓 | Quindar | Cleared Forward Deployed Engineer | Seattle, WA | 2026-11-20 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/quindar/jobs/Ws7hNg4-cleared-forward-deployed-engineer) |
 | 🎓 | University of Washington | Research Scientist/Engineer 1 | Seattle, WA | 2026-11-20 | 2026-11-30 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138842) |
 | 🎓 | Apple | AIML - LLM Inference Quality Engineer | Seattle, WA | 2026-11-20 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695825-3337) |
 | 🎓 | University of Washington | Research Scientist/Engineer 1 | Seattle, WA | 2026-11-20 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138842) |
@@ -438,6 +437,7 @@ _1217 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer - Robotics | Seattle, WA; Bellevue, WA | 2026-10-01 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Robotics | Seattle, WA; Bellevue, WA | 2026-10-01 | 2026-11-30 | [apply](https://go.vansh.nyc/HB) |
 | 🎓 | Pinterest | New Grad 2027: Machine Learning Engineer (Master's) | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://go.vansh.nyc/1uk) |
+| 🎓 | Whatnot | Machine Learning Platform Engineer | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/zG7UlQq-machine-learning-platform-engineer) |
 | 🎓 | Whatnot | Security Engineer (GRC) | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/g26Ltld-security-engineer-grc) |
 | 🎓 | Whatnot | Software Engineer, 2027 New Grad | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/0hr76hr-software-engineer-2027-new-grad) |
 | 🎓 | Whatnot | Software Engineer, Data Developer Platform | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/qqW5amq-software-engineer-data-developer-platform) |
@@ -481,6 +481,7 @@ _1217 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Atlassian | New Grad 2027: Software Engineer | Seattle, WA | 2026-09-15 | 2026-11-30 | [apply](https://go.vansh.nyc/KE) |
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA | 2026-09-15 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/25813) |
 | 🎓 | Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA | 2026-09-12 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10538147/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
+| 🎓 | Whatnot | Machine Learning Engineer, Growth | Seattle, WA | 2026-09-04 | 2026-12-03 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/jbUKQac-machine-learning-engineer-growth) |
 | 🎓 | DoorDash | Software Engineer 1 - Entry-Level | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) |
 | 🎓 | DoorDash | New Grad 2027: Software Engineer I | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://go.vansh.nyc/Nh) |
 | 🎓 | Stripe | Software Engineer New Grad | Seattle, WA | 2026-09-01 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8128744) |
@@ -805,7 +806,6 @@ _1217 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 |  | Nintex | Salesforce Developer | Bellevue, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://www.nintex.com/careers/jobs/?gh_jid=8222236) |
 |  | University of Washington | AI Agent Builder | Seattle, WA | 2026-11-24 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Agent-Builder_REQ-0000139193) |
 |  | Snap | Security Engineer, Level 5, Detection & Response | 3 Locations incl. Seattle-area WA | 2026-11-24 | 2026-12-02 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6) |
-|  | Truveta | Real World Data Analyst | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6268596004) |
 
 ## Internships
 
@@ -846,8 +846,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | UX Engineer Intern | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1Nr) |
 | 🏫 | Amazon.com Services LLC | Data Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Business Intelligence Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-77138031-9cd1-4d1c-9c7e-781282d3b2ee?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042197?s=gh-new-grad-jobs-2027) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042195?s=gh-new-grad-jobs-2027) |
