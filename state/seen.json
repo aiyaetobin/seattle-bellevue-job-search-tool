@@ -21173,6 +21173,20 @@
    "title": "Contract Student Worker - Data Analyst (20 hrs/wk)",
    "url": "https://jobs.lever.co/zoox/ae2785ae-dfee-484b-8add-3cf32ca2d10e?utm_source=aprameyak"
   },
+  "jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08": {
+   "company": "Zoox",
+   "ct": "zoox|machine learning engineer planning",
+   "entry": false,
+   "first_seen": 1796259012,
+   "intern": false,
+   "last_seen": 1796259012,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796257756.546,
+   "source": "lever:Zoox",
+   "title": "Machine Learning Engineer - Planning",
+   "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08"
+  },
   "jobs.paccar.com/job/Kirkland-Summer-2027-Application-Developer-Intern-%28OH%29-WA-98033/1451927133": {
    "company": "PACCAR",
    "ct": "paccar|summer application developer intern oh",
@@ -28802,8 +28816,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 263,
- "saved_at": 1796258756,
+ "run_n": 264,
+ "saved_at": 1796259039,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
