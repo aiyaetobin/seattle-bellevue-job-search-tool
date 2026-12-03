@@ -8312,6 +8312,20 @@
    "title": "Perception Software Engineering Intern, Hardware Test",
    "url": "https://go.vansh.nyc/1Ou"
   },
+  "go.vansh.nyc/1QB": {
+   "company": "Zoox",
+   "ct": "zoox|firmware engineer intern fw core system services",
+   "entry": false,
+   "first_seen": 1796286013,
+   "intern": true,
+   "last_seen": 1796286013,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1794434011,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Firmware Engineer Intern, FW Core System Services",
+   "url": "https://go.vansh.nyc/1QB"
+  },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -28855,7 +28869,7 @@
    "ct": "nvidia|research scientist robotics research phd new college grad",
    "entry": true,
    "first_seen": 1796056519,
-   "last_seen": 1796145313.4449098,
+   "last_seen": 1796286013.5833647,
    "loc": "US, WA, Seattle",
    "posted": 1795624520.2166717,
    "source": "markdown:zapply-swe-2027",
@@ -29110,8 +29124,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 354,
- "saved_at": 1796285750,
+ "run_n": 355,
+ "saved_at": 1796286040,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
