@@ -3187,7 +3187,7 @@
    "entry": true,
    "first_seen": 1796238914,
    "intern": false,
-   "last_seen": 1796238914,
+   "last_seen": 1796325613.3690696,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796169600.0,
@@ -17755,6 +17755,20 @@
    "title": "Software Engineer - Compute Networking",
    "url": "https://jobs.apple.com/en-us/details/200697708/software-engineer-compute-networking"
   },
+  "jobs.apple.com/en-us/details/200697759/cv-ml-systems-integration-engineer": {
+   "company": "Apple",
+   "ct": "apple|cv ml systems integration engineer",
+   "entry": false,
+   "first_seen": 1796325613,
+   "intern": false,
+   "last_seen": 1796325613,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "apple:seattle",
+   "title": "CV/ML Systems Integration Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697759/cv-ml-systems-integration-engineer"
+  },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
    "ct": "braintrust|platform support engineer",
@@ -29138,7 +29152,7 @@
    "entry": false,
    "first_seen": 1796152222,
    "intern": true,
-   "last_seen": 1796238914.577237,
+   "last_seen": 1796325613.3690696,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -29166,7 +29180,7 @@
    "entry": false,
    "first_seen": 1796152222,
    "intern": true,
-   "last_seen": 1796238914.577237,
+   "last_seen": 1796325613.3690696,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -29488,8 +29502,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 486,
- "saved_at": 1796325372,
+ "run_n": 487,
+ "saved_at": 1796325652,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
