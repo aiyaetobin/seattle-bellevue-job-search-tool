@@ -116,6 +116,20 @@
    "title": "Research Engineer",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886"
   },
+  "adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577": {
+   "company": "Adobe",
+   "ct": "adobe|applied scientist",
+   "entry": true,
+   "first_seen": 1796256613,
+   "intern": false,
+   "last_seen": 1796256613,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796169600,
+   "source": "simplify:newgrad",
+   "title": "Applied Scientist",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577"
+  },
   "adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-university-graduate---machine-learning-engineer_r172085": {
    "company": "Adobe",
    "ct": "adobe|machine learning engineer new grad",
@@ -3812,7 +3826,7 @@
    "entry": false,
    "first_seen": 1796170212,
    "intern": true,
-   "last_seen": 1796170212,
+   "last_seen": 1796256613.853708,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796167736,
@@ -8910,7 +8924,7 @@
    "entry": false,
    "first_seen": 1796169912,
    "intern": true,
-   "last_seen": 1796169912,
+   "last_seen": 1796256613.853708,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1785853275,
@@ -9466,7 +9480,7 @@
    "entry": false,
    "first_seen": 1796169912,
    "intern": true,
-   "last_seen": 1796169912,
+   "last_seen": 1796256613.853708,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1792339604,
@@ -19659,7 +19673,7 @@
    "entry": false,
    "first_seen": 1796170212,
    "intern": true,
-   "last_seen": 1796170212,
+   "last_seen": 1796256613.853708,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793923200,
@@ -25016,7 +25030,7 @@
    "entry": false,
    "first_seen": 1796170212,
    "intern": true,
-   "last_seen": 1796170212,
+   "last_seen": 1796256613.853708,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796169028,
@@ -28746,8 +28760,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 255,
- "saved_at": 1796256344,
+ "run_n": 256,
+ "saved_at": 1796256695,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29133,8 +29147,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796256311.7242734,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -29174,7 +29187,8 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796256613.853708,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
