@@ -343,7 +343,7 @@
    "ct": "amazon|front end engineer ii, amazon leo",
    "entry": false,
    "first_seen": 1796003387,
-   "last_seen": 1796003387,
+   "last_seen": 1796310021.5291624,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "posted": null,
    "source": "amazon:seattle-area",
@@ -14783,6 +14783,20 @@
    "title": "Build Engineer (Enterprise Products)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8969606002?gh_jid=8969606002"
   },
+  "greenhouse.io/job/8970010002": {
+   "company": "SpaceX",
+   "ct": "spacex|rf front end module design engineer rfic engineering",
+   "entry": true,
+   "first_seen": 1796310021,
+   "intern": false,
+   "last_seen": 1796310021,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796310021.760412,
+   "source": "markdown:speedyapply-2027",
+   "title": "RF Front-End Module Design Engineer - RFIC Engineering",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002"
+  },
   "grnh.se/bbtj7od12us": {
    "company": "Atoms",
    "ct": "atoms|software engineering intern summer term",
@@ -25624,6 +25638,20 @@
    "title": "Research Scientist Intern - Machine Learning for Robust 3D Perception",
    "url": "https://www.metacareers.com/jobs/1482835147112669"
   },
+  "metacareers.com/jobs/1515325607094247": {
+   "company": "Meta",
+   "ct": "meta|software engineer systems",
+   "entry": true,
+   "first_seen": 1796310021,
+   "intern": false,
+   "last_seen": 1796310021,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1791644421.7241702,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Engineer - Systems",
+   "url": "https://www.metacareers.com/jobs/1515325607094247"
+  },
   "metacareers.com/jobs/1560905132724186": {
    "company": "Meta",
    "ct": "meta|research intern neural network training and hardware software co design",
@@ -29334,8 +29362,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 434,
- "saved_at": 1796309749,
+ "run_n": 435,
+ "saved_at": 1796310078,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29721,7 +29749,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796310021.5291624,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
