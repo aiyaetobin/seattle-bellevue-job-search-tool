@@ -3215,7 +3215,7 @@
    "entry": true,
    "first_seen": 1796192710,
    "intern": false,
-   "last_seen": 1796192710,
+   "last_seen": 1796279111.900387,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796169600.0,
@@ -6455,6 +6455,34 @@
    "source": "jsonfeed:aprameyak-2027",
    "title": "Contract Associate Engineer, Software Development",
    "url": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/16722?utm_source=aprameyak"
+  },
+  "eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14495": {
+   "company": "Carnival Corporation",
+   "ct": "carnival|intern crew operations bi report developer",
+   "entry": false,
+   "first_seen": 1796279111,
+   "intern": true,
+   "last_seen": 1796279111,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "jsonfeed:aprameyak-interns-2027",
+   "title": "Intern, Crew Operations BI Report Developer",
+   "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14495?utm_source=aprameyak"
+  },
+  "eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14511": {
+   "company": "Carnival Corporation",
+   "ct": "carnival|intern ai powered competitive intelligence revenue analytics",
+   "entry": false,
+   "first_seen": 1796279111,
+   "intern": true,
+   "last_seen": 1796279111,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "jsonfeed:aprameyak-interns-2027",
+   "title": "Intern, AI-Powered Competitive Intelligence & Revenue Analytics",
+   "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14511?utm_source=aprameyak"
   },
   "emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952": {
    "company": "WSP",
@@ -17683,6 +17711,20 @@
    "title": "Member of Technical Staff New Grad - Machine Learning Capabilities",
    "url": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application"
   },
+  "jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06": {
+   "company": "Skyband Systems",
+   "ct": "skyband systems|summer internship software engineering",
+   "entry": false,
+   "first_seen": 1796279111,
+   "intern": true,
+   "last_seen": 1796279111,
+   "loc": "Kirkland, WA",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "jsonfeed:aprameyak-interns-2027",
+   "title": "Summer 2027 Internship: Software Engineering ",
+   "url": "https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06/application?utm_source=aprameyak"
+  },
   "jobs.ashbyhq.com/Superhuman%20Platform%20Inc/02c04fe5-783c-4011-b730-96d53db6f863": {
    "company": "Superhuman",
    "ct": "superhuman|product security engineer",
@@ -25206,6 +25248,20 @@
    "title": "Embedded C/C++ Engineer, AWS Hardware Engineering",
    "url": "https://www.linkedin.com/jobs/view/4497814143/"
   },
+  "linkedin.com/jobs/view/4497895607": {
+   "company": "Constellation Space (YC26)",
+   "ct": "constellation space yc26|machine learning intern winter spring",
+   "entry": false,
+   "first_seen": 1796279111,
+   "intern": true,
+   "last_seen": 1796279111,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796273520.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Machine Learning Intern (Winter/Spring)",
+   "url": "https://www.linkedin.com/jobs/view/4497895607/"
+  },
   "metacareers.com/jobs/1023154190171838": {
    "company": "Meta",
    "ct": "meta|research scientist intern meta recommendation systems core ml",
@@ -29054,8 +29110,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 331,
- "saved_at": 1796278851,
+ "run_n": 332,
+ "saved_at": 1796279142,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
