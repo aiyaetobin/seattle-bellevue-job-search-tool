@@ -16739,6 +16739,34 @@
    "title": "Frontend Software Engineer, Content E-commerce (Multiple Positions)",
    "url": "https://jobright.ai/jobs/info/6b10d740a82eed946e8761db?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b112b72a82eed946e877374": {
+   "company": "ByteDance",
+   "ct": "bytedance|frontend software engineer content e commerce multiple positions",
+   "entry": true,
+   "first_seen": 1796291121,
+   "intern": false,
+   "last_seen": 1796291121,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Frontend Software Engineer, Content E-commerce (Multiple Positions)",
+   "url": "https://jobright.ai/jobs/info/6b112b72a82eed946e877374?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b112b85a82eed946e877389": {
+   "company": "ByteDance",
+   "ct": "bytedance|backend software engineer multiple positions",
+   "entry": true,
+   "first_seen": 1796291121,
+   "intern": false,
+   "last_seen": 1796291121,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Backend Software Engineer (Multiple Positions)",
+   "url": "https://jobright.ai/jobs/info/6b112b85a82eed946e877389?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
    "ct": "apple|research scientist engineer multimodal agents",
@@ -28852,6 +28880,20 @@
    "title": "Intern - Data Analytics and Automation, Finance",
    "url": "https://zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-new-grad-data-science-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-leidos-external-R-00198226?s=gh-new-grad-jobs-2027": {
+   "company": "Leidos",
+   "ct": "leidos|design engineer i",
+   "entry": true,
+   "first_seen": 1796291121,
+   "intern": false,
+   "last_seen": 1796291121,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796273121.573408,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Design Engineer I",
+   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00198226?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027": {
    "company": "NVIDIA",
    "ct": "nvidia|research scientist robotics research phd new college grad",
@@ -29124,8 +29166,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 371,
- "saved_at": 1796290859,
+ "run_n": 372,
+ "saved_at": 1796291219,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29511,7 +29553,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796291121.1940207,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -30064,27 +30107,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796291121.1940207,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796291121.1940207,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796291121.1940207,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796291121.1940207,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796291121.1940207,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
