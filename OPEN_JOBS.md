@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1221 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1222 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Microsoft | Software Engineer - Red Team | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557045558) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
 | 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-jobs-2027) |
 | 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-data-science-jobs-2027) |
@@ -805,7 +806,6 @@ _1221 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. 
 |  | Cisco | Leader, Software Engineering | 10 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018) |
 |  | Blue Origin | Space Systems Security Engineer | 2 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Space-Coast-FL/Space-Systems-Security-Engineer_R75956) |
 |  | Stripe | Infrastructure Engineer, Workflow Engine | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8414532) |
-|  | Braintrust | GRC Engineer | Seattle | 2026-11-24 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/fe7f5626-265f-4f95-a190-4a774d4b275e) |
 
 ## Internships
 

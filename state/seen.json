@@ -3499,6 +3499,20 @@
    "title": "Research Intern",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557045558": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer red team",
+   "entry": true,
+   "first_seen": 1796267413,
+   "intern": false,
+   "last_seen": 1796267413,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796265600,
+   "source": "simplify:newgrad",
+   "title": "Software Engineer - Red Team",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557049981": {
    "company": "Microsoft",
    "ct": "microsoft|research intern machine learning and optimization",
@@ -29012,8 +29026,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 291,
- "saved_at": 1796267139,
+ "run_n": 292,
+ "saved_at": 1796267447,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
