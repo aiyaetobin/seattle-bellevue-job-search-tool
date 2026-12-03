@@ -2929,7 +2929,7 @@
    "entry": true,
    "first_seen": 1796167212,
    "intern": false,
-   "last_seen": 1796253612.8813965,
+   "last_seen": 1796340321.323171,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -29628,8 +29628,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 535,
- "saved_at": 1796340040,
+ "run_n": 536,
+ "saved_at": 1796340418,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30568,27 +30568,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796340321.323171,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796340321.323171,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796340321.323171,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796340321.323171,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796340321.323171,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
