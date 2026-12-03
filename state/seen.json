@@ -14699,6 +14699,20 @@
    "title": "Software Security Engineer, Infrastructure (Starlink) ",
    "url": "https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002"
   },
+  "greenhouse.io/job/8969606002": {
+   "company": "SpaceX",
+   "ct": "spacex|build engineer enterprise products",
+   "entry": false,
+   "first_seen": 1796262311,
+   "intern": false,
+   "last_seen": 1796262311,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796262118.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Build Engineer (Enterprise Products)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8969606002?gh_jid=8969606002"
+  },
   "grnh.se/bbtj7od12us": {
    "company": "Atoms",
    "ct": "atoms|software engineering intern summer term",
@@ -28914,8 +28928,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 274,
- "saved_at": 1796262061,
+ "run_n": 275,
+ "saved_at": 1796262365,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
