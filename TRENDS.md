@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-03 20:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-03 20:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 129 roles (previous 7 days: 85)
+## Last 7 days: 130 roles (previous 7 days: 85)
 
 Plus **41 internships** (previous 7 days: 39), listed separately in OPEN_JOBS.md.
 
@@ -14,7 +14,7 @@ Plus **41 internships** (previous 7 days: 39), listed separately in OPEN_JOBS.md
 | 4 | Frontend / mobile / XR | 7 | 5% | 5 | +2 |
 | 5 | Data engineering / analytics | 6 | 5% | 6 | +0 |
 | 6 | Embedded / firmware / hardware | 6 | 5% | 4 | +2 |
-| 7 | Security | 5 | 4% | 5 | +0 |
+| 7 | Security | 6 | 5% | 5 | +1 |
 | 8 | QA / test automation | 4 | 3% | 2 | +2 |
 | 9 | Other | 3 | 2% | 3 | +0 |
 | 10 | Solutions / support / sales eng | 1 | 1% | 1 | +0 |
@@ -25,7 +25,7 @@ Plus **41 internships** (previous 7 days: 39), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|
 | Data engineering / analytics | 6 | 6 | 3 | 3 |
 | ML / AI / applied science | 18 | 11 | 11 | 8 |
-| Security | 5 | 5 | 2 | 5 |
+| Security | 6 | 5 | 2 | 5 |
 | QA / test automation | 4 | 2 | 3 | 1 |
 | Embedded / firmware / hardware | 6 | 4 | 1 | 3 |
 | Infra / cloud / DevOps / SRE | 25 | 10 | 10 | 11 |
@@ -33,13 +33,13 @@ Plus **41 internships** (previous 7 days: 39), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 1 | 1 | 3 | 0 |
 | General SWE / SDE | 54 | 38 | 36 | 20 |
 | Other | 3 | 3 | 0 | 2 |
-| **Total full-time** | 129 | 85 | 69 | 55 |
+| **Total full-time** | 130 | 85 | 69 | 55 |
 | Internships | 41 | 39 | 30 | 34 |
 
 ## Most active companies, last 7 days
 
 - SpaceX: 32
-- Amazon: 22
+- Amazon: 23
 - Apple: 9
 - Blue Origin: 6
 - Microsoft: 4

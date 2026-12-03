@@ -3035,6 +3035,20 @@
    "title": "Software Development Engineer, Network Operations",
    "url": "https://www.amazon.jobs/en/jobs/10619653/software-development-engineer-network-operations"
   },
+  "amazon.jobs/job/10620444": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer foundational compute security",
+   "entry": false,
+   "first_seen": 1796330414,
+   "intern": false,
+   "last_seen": 1796330414,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Foundational Compute Security",
+   "url": "https://www.amazon.jobs/en/jobs/10620444/software-development-engineer-foundational-compute-security"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -15981,7 +15995,7 @@
    "entry": true,
    "first_seen": 1796244013,
    "intern": false,
-   "last_seen": 1796244013,
+   "last_seen": 1796330414.0866146,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796169600.0,
@@ -16403,7 +16417,7 @@
    "entry": true,
    "first_seen": 1796244013,
    "intern": false,
-   "last_seen": 1796244013,
+   "last_seen": 1796330414.0866146,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796169600.0,
@@ -29530,8 +29544,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 502,
- "saved_at": 1796330139,
+ "run_n": 503,
+ "saved_at": 1796330442,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
