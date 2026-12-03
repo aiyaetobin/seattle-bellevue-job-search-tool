@@ -1,17 +1,17 @@
 # Job-type trends
 
-_Updated 2026-12-03 17:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-03 17:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 126 roles (previous 7 days: 85)
+## Last 7 days: 128 roles (previous 7 days: 85)
 
 Plus **40 internships** (previous 7 days: 39), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 53 | 42% | 38 | +15 |
-| 2 | Infra / cloud / DevOps / SRE | 24 | 19% | 10 | +14 |
+| 1 | General SWE / SDE | 54 | 42% | 38 | +16 |
+| 2 | Infra / cloud / DevOps / SRE | 25 | 20% | 10 | +15 |
 | 3 | ML / AI / applied science | 17 | 13% | 11 | +6 |
-| 4 | Frontend / mobile / XR | 7 | 6% | 5 | +2 |
+| 4 | Frontend / mobile / XR | 7 | 5% | 5 | +2 |
 | 5 | Data engineering / analytics | 6 | 5% | 6 | +0 |
 | 6 | Embedded / firmware / hardware | 6 | 5% | 4 | +2 |
 | 7 | Security | 5 | 4% | 5 | +0 |
@@ -28,18 +28,18 @@ Plus **40 internships** (previous 7 days: 39), listed separately in OPEN_JOBS.md
 | Security | 5 | 5 | 2 | 5 |
 | QA / test automation | 4 | 2 | 3 | 1 |
 | Embedded / firmware / hardware | 6 | 4 | 1 | 3 |
-| Infra / cloud / DevOps / SRE | 24 | 10 | 11 | 10 |
+| Infra / cloud / DevOps / SRE | 25 | 10 | 11 | 10 |
 | Frontend / mobile / XR | 7 | 5 | 0 | 2 |
 | Solutions / support / sales eng | 1 | 1 | 3 | 0 |
-| General SWE / SDE | 53 | 38 | 36 | 21 |
+| General SWE / SDE | 54 | 38 | 36 | 21 |
 | Other | 3 | 3 | 0 | 2 |
-| **Total full-time** | 126 | 85 | 70 | 56 |
+| **Total full-time** | 128 | 85 | 70 | 56 |
 | Internships | 40 | 39 | 30 | 33 |
 
 ## Most active companies, last 7 days
 
 - SpaceX: 32
-- Amazon: 21
+- Amazon: 22
 - Apple: 8
 - Blue Origin: 6
 - Microsoft: 4

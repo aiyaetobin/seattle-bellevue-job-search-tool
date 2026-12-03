@@ -16277,6 +16277,20 @@
    "title": "Unity Developer - Internal Tools",
    "url": "https://jobright.ai/jobs/info/6af34f4380020ca3a89745ae?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6af4afb92278454e18c378ce": {
+   "company": "Amazon",
+   "ct": "amazon|adc engineer i amazon dedicated cloud engineering support engineering",
+   "entry": true,
+   "first_seen": 1796319620,
+   "intern": false,
+   "last_seen": 1796319620,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering",
+   "url": "https://jobright.ai/jobs/info/6af4afb92278454e18c378ce?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6af63621a4a5218a07e8458e": {
    "company": "Boeing",
    "ct": "boeing|software engineer associate or experienced",
@@ -16300,6 +16314,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer (Associate or Experienced)",
    "url": "https://jobright.ai/jobs/info/6af6465c79862a378dcf2a30?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6afcf23894232f5ac42d3821": {
+   "company": "Twitch",
+   "ct": "twitch|software engineer i commerce",
+   "entry": true,
+   "first_seen": 1796319620,
+   "intern": false,
+   "last_seen": 1796319620,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer I, Commerce",
+   "url": "https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6afe4baf8cffea7c97c91eca": {
    "company": "SpaceX",
@@ -28728,6 +28756,20 @@
    "title": "Network Engineer (Enterprise Product Development)",
    "url": "https://zapply.jobs/l/d/greenhouse-spacex-8943806002?s=gh-new-grad-it-jobs-2027"
   },
+  "zapply.jobs/l/d/greenhouse-spacex-8970732002?s=gh-new-grad-it-jobs-2027": {
+   "company": "SpaceX",
+   "ct": "spacex|network operations engineer starlink mobile",
+   "entry": true,
+   "first_seen": 1796319620,
+   "intern": false,
+   "last_seen": 1796319620,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-it-2027",
+   "title": "Network Operations Engineer (Starlink Mobile)",
+   "url": "https://zapply.jobs/l/d/greenhouse-spacex-8970732002?s=gh-new-grad-it-jobs-2027"
+  },
   "zapply.jobs/l/d/microsoft-200042195?s=gh-internships-2027": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer fullstack product web services intern opportunities for university students",
@@ -29432,8 +29474,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 466,
- "saved_at": 1796319393,
+ "run_n": 467,
+ "saved_at": 1796319719,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29859,8 +29901,7 @@
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796319312.7719233,
+   "fail": 0,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
@@ -30119,8 +30160,7 @@
   },
   "greenhouse:SpaceX": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796319312.7719233,
+   "fail": 0,
    "sig": "31c3b68e7a12"
   },
   "greenhouse:Stackline": {
@@ -30374,27 +30414,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796319620.9130445,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796319620.9130445,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796319620.9130445,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796319620.9130445,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796319620.9130445,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
