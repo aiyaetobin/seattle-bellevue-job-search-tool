@@ -20572,7 +20572,7 @@
    "ct": "snowflake|software engineer engineering systems continuous integration",
    "entry": false,
    "first_seen": 1796063710,
-   "last_seen": 1796236513.634911,
+   "last_seen": 1796323213.1446183,
    "loc": "US-WA-Bellevue",
    "posted": 1796063589.744,
    "source": "ashby:Snowflake",
@@ -29488,8 +29488,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 478,
- "saved_at": 1796322940,
+ "run_n": 479,
+ "saved_at": 1796323240,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
