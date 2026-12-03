@@ -300,6 +300,20 @@
    "title": "Senior Applied Scientist - Amazon Cryptographic Libraries",
    "url": "https://amazon.jobs/en/jobs/10524925/sr-applied-scientist-amazon-cryptographic-libraries"
   },
+  "amazon.jobs/job/10528841": {
+   "company": "Amazon",
+   "ct": "amazon|front end engineer amazon leo",
+   "entry": false,
+   "first_seen": 1796312713,
+   "intern": false,
+   "last_seen": 1796312713,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1788393600.0,
+   "source": "amazon:seattle-area",
+   "title": "Front End Engineer , Amazon Leo ",
+   "url": "https://www.amazon.jobs/en/jobs/10528841/front-end-engineer-amazon-leo"
+  },
   "amazon.jobs/job/10529525": {
    "company": "Amazon",
    "ct": "amazon|software development engineer intern robotics",
@@ -2845,7 +2859,7 @@
    "entry": false,
    "first_seen": 1796139612,
    "intern": false,
-   "last_seen": 1796226023.0178642,
+   "last_seen": 1796312713.1877778,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796083200.0,
@@ -29390,8 +29404,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 443,
- "saved_at": 1796312441,
+ "run_n": 444,
+ "saved_at": 1796312761,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
