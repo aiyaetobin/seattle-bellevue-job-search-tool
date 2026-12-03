@@ -2993,6 +2993,20 @@
    "title": "Software Development Engineer, Networking, Amazon Leo",
    "url": "https://www.amazon.jobs/en/jobs/10619541/software-development-engineer-networking-amazon-leo"
   },
+  "amazon.jobs/job/10619591": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer network observability leo networking software",
+   "entry": false,
+   "first_seen": 1796260812,
+   "intern": false,
+   "last_seen": 1796260812,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Network Observability, Leo Networking Software",
+   "url": "https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software"
+  },
   "amazon.jobs/job/10619653": {
    "company": "Amazon",
    "ct": "amazon|software development engineer network operations",
@@ -28900,8 +28914,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 269,
- "saved_at": 1796260547,
+ "run_n": 270,
+ "saved_at": 1796260840,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29287,8 +29301,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796260213.8682492,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
