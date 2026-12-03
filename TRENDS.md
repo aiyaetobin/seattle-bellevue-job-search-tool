@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-03 04:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-03 04:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 118 roles (previous 7 days: 87)
+## Last 7 days: 117 roles (previous 7 days: 88)
 
 Plus **31 internships** (previous 7 days: 40), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 50 | 42% | 39 | +11 |
+| 1 | General SWE / SDE | 50 | 43% | 39 | +11 |
 | 2 | Infra / cloud / DevOps / SRE | 21 | 18% | 11 | +10 |
-| 3 | ML / AI / applied science | 18 | 15% | 11 | +7 |
+| 3 | ML / AI / applied science | 17 | 15% | 12 | +5 |
 | 4 | Frontend / mobile / XR | 6 | 5% | 5 | +1 |
 | 5 | Data engineering / analytics | 5 | 4% | 6 | -1 |
 | 6 | Embedded / firmware / hardware | 5 | 4% | 4 | +1 |
@@ -24,7 +24,7 @@ Plus **31 internships** (previous 7 days: 40), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 5 | 6 | 5 | 2 |
-| ML / AI / applied science | 18 | 11 | 12 | 7 |
+| ML / AI / applied science | 17 | 12 | 12 | 7 |
 | Security | 5 | 5 | 3 | 4 |
 | QA / test automation | 4 | 2 | 3 | 1 |
 | Embedded / firmware / hardware | 5 | 4 | 1 | 3 |
@@ -33,7 +33,7 @@ Plus **31 internships** (previous 7 days: 40), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 1 | 1 | 3 | 0 |
 | General SWE / SDE | 50 | 39 | 36 | 21 |
 | Other | 3 | 3 | 1 | 2 |
-| **Total full-time** | 118 | 87 | 74 | 52 |
+| **Total full-time** | 117 | 88 | 74 | 52 |
 | Internships | 31 | 40 | 34 | 30 |
 
 ## Most active companies, last 7 days
