@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1207 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1206 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -707,7 +707,6 @@ _1207 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Data Scientist - TikTok Ads,  Ads Measurement   | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7099881617283680519) |
 |  | TikTok | Machine Learning Engineer, Ecommerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7083343567582873864) |
 |  | TikTok | Data Scientist - TikTok Ads | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7000975048551729445) |
-|  | City of Bellevue | Transportation Engineer (LTE) | Bellevue, WA |  | 2026-11-30 | [apply](https://www.governmentjobs.com/careers/bellevuewa/jobs/5558253/transportation-engineer-lte) |
 |  | Amazon | Software Development Engineer, VirtSat Team | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team) |
 |  | Amazon | Robotics Software Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612129/robotics-software-engineer-data-center-robotics) |
 |  | Amazon | Front End Engineer II, Amazon Connect - Contact Control Panel | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596640/front-end-engineer-ii-amazon-connect-contact-control-panel) |
@@ -806,6 +805,7 @@ _1207 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer, Development Test (Starlink) | Redmond, WA | 2026-11-20 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8943795002?gh_jid=8943795002) |
 |  | Weee! | IT Specialist | Seattle, Washington, United States | 2026-11-20 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/weee/jobs/8208908003) |
 |  | Boeing | Business Intelligence Analyst (BI Analysis) | USA - Tukwila, WA | 2026-11-20 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Business-Intelligence-Analyst--BI-Analysis-_JR2026528966-1) |
+|  | Superhuman | Data Scientist, Growth | Hub - Seattle | 2026-11-20 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/08d1b5f5-69e9-443a-a8df-56a9012739fb) |
 
 ## Internships
 
