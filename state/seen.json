@@ -2901,7 +2901,7 @@
    "entry": false,
    "first_seen": 1796160625,
    "intern": false,
-   "last_seen": 1796247311.7665675,
+   "last_seen": 1796334012.848432,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796083200.0,
@@ -20613,6 +20613,20 @@
    "title": "AI Research Scientist New Grad - Agents & Reinforcement Learning",
    "url": "https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698/application"
   },
+  "jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77": {
+   "company": "Snowflake",
+   "ct": "snowflake|ai deployment strategist",
+   "entry": false,
+   "first_seen": 1796334012,
+   "intern": false,
+   "last_seen": 1796334012,
+   "loc": "US-WA-Bellevue",
+   "new": true,
+   "posted": 1796333951.406,
+   "source": "ashby:Snowflake",
+   "title": "AI Deployment Strategist ",
+   "url": "https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77"
+  },
   "jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f": {
    "company": "Snowflake",
    "ct": "snowflake|software engineer trust platform security",
@@ -29572,8 +29586,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 514,
- "saved_at": 1796333749,
+ "run_n": 515,
+ "saved_at": 1796334056,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29959,7 +29973,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796334012.848432,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
