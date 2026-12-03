@@ -16739,6 +16739,34 @@
    "title": "Frontend Software Engineer, Content E-commerce (Multiple Positions)",
    "url": "https://jobright.ai/jobs/info/6b10d740a82eed946e8761db?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b112b54277b2b5c22f4b07a": {
+   "company": "ByteDance",
+   "ct": "bytedance|ai infrastructure engineer intern compute efficiency scheduling summer",
+   "entry": false,
+   "first_seen": 1796292613,
+   "intern": true,
+   "last_seen": 1796292613,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer",
+   "url": "https://jobright.ai/jobs/info/6b112b54277b2b5c22f4b07a?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b112b5d21c4a2a667e95bf7": {
+   "company": "ByteDance",
+   "ct": "bytedance|software engineer intern cis",
+   "entry": false,
+   "first_seen": 1796292613,
+   "intern": true,
+   "last_seen": 1796292613,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer - Intern (CIS) - 2027 Start",
+   "url": "https://jobright.ai/jobs/info/6b112b5d21c4a2a667e95bf7?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6b112b72a82eed946e877374": {
    "company": "ByteDance",
    "ct": "bytedance|frontend software engineer content e commerce multiple positions",
@@ -29166,8 +29194,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 376,
- "saved_at": 1796292339,
+ "run_n": 377,
+ "saved_at": 1796292655,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29553,13 +29581,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796292613.9484806,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796292311.819554,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
