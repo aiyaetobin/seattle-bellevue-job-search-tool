@@ -15775,6 +15775,62 @@
    "title": "Backend Software Engineer Graduate (Feed Safety) - 2027 Start",
    "url": "https://jobright.ai/jobs/info/6a6ffdc6160eda5948e8d14c?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a701a2c41b41d325296dda9": {
+   "company": "TikTok",
+   "ct": "tiktok|software engineer intern data arch e commerce summer",
+   "entry": false,
+   "first_seen": 1796304012,
+   "intern": true,
+   "last_seen": 1796304012,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer Intern (Data Arch - E-commerce) - 2027 Summer",
+   "url": "https://jobright.ai/jobs/info/6a701a2c41b41d325296dda9?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6a701a35160eda5948e8d48f": {
+   "company": "TikTok",
+   "ct": "tiktok|software engineer intern data arch e commerce summer",
+   "entry": false,
+   "first_seen": 1796304012,
+   "intern": true,
+   "last_seen": 1796304012,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer Intern (Data Arch - E-commerce) - 2027 Summer",
+   "url": "https://jobright.ai/jobs/info/6a701a35160eda5948e8d48f?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6a714fcf02d93145bf88ef3c": {
+   "company": "TikTok",
+   "ct": "tiktok|backend software engineer intern global e commerce summer",
+   "entry": false,
+   "first_seen": 1796304012,
+   "intern": true,
+   "last_seen": 1796304012,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer",
+   "url": "https://jobright.ai/jobs/info/6a714fcf02d93145bf88ef3c?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6a714fd0ee751e0c7934335d": {
+   "company": "TikTok",
+   "ct": "tiktok|software development engineer intern global e commerce quality platform ai test automation summer",
+   "entry": false,
+   "first_seen": 1796304012,
+   "intern": true,
+   "last_seen": 1796304012,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer",
+   "url": "https://jobright.ai/jobs/info/6a714fd0ee751e0c7934335d?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6a71a42571acd469eeda3932": {
    "company": "TikTok",
    "ct": "tiktok|backend software engineer graduate global e commerce",
@@ -16836,6 +16892,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Backend Software Engineer (Multiple Positions)",
    "url": "https://jobright.ai/jobs/info/6b112b85a82eed946e877389?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b115301a7230599b17d7841": {
+   "company": "TikTok",
+   "ct": "tiktok|software engineer project intern global e commerce search infrastructure",
+   "entry": false,
+   "first_seen": 1796304012,
+   "intern": true,
+   "last_seen": 1796304012,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer Project Intern (Global E-Commerce Search Infrastructure) - 2026 Start",
+   "url": "https://jobright.ai/jobs/info/6b115301a7230599b17d7841?utm_campaign=1079&utm_source=git"
   },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
@@ -29236,8 +29306,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 414,
- "saved_at": 1796303761,
+ "run_n": 415,
+ "saved_at": 1796304041,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29623,8 +29693,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796303713.5856678,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
