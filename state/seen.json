@@ -2985,7 +2985,7 @@
    "entry": false,
    "first_seen": 1796238313,
    "intern": false,
-   "last_seen": 1796238313,
+   "last_seen": 1796325012.7882385,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796169600.0,
@@ -29152,7 +29152,7 @@
    "entry": false,
    "first_seen": 1796151911,
    "intern": true,
-   "last_seen": 1796238313.4971163,
+   "last_seen": 1796325012.7882385,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -29488,8 +29488,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 484,
- "saved_at": 1796324752,
+ "run_n": 485,
+ "saved_at": 1796325064,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29875,7 +29875,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796325012.7882385,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
