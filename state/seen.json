@@ -16047,6 +16047,20 @@
    "title": "Quality Assurance Engineer",
    "url": "https://jobright.ai/jobs/info/6acfa8affe7a9bd5a6b99309?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6ad7a23054bbabbab070080f": {
+   "company": "Milliman",
+   "ct": "milliman|healthcare data analyst medinsight",
+   "entry": true,
+   "first_seen": 1796312111,
+   "intern": false,
+   "last_seen": 1796312111,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-data",
+   "title": "Healthcare Data Analyst (MedInsight)",
+   "url": "https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6ad92836950ef68d5184eb4f": {
    "company": "Twitch",
    "ct": "twitch|software engineer i engagement growth",
@@ -29376,8 +29390,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 441,
- "saved_at": 1796311875,
+ "run_n": 442,
+ "saved_at": 1796312141,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29763,7 +29777,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796312111.2584193,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
