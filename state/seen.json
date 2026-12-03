@@ -3063,6 +3063,20 @@
    "title": "Software Development Engineer, AWS Compliance & Security Assurance",
    "url": "https://www.amazon.jobs/en/jobs/10620473/software-development-engineer-aws-compliance-security-assurance"
   },
+  "amazon.jobs/job/10620496": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer",
+   "entry": false,
+   "first_seen": 1796333111,
+   "intern": false,
+   "last_seen": 1796333111,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10620496/software-development-engineer"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -14817,7 +14831,7 @@
    "entry": false,
    "first_seen": 1796246414,
    "intern": false,
-   "last_seen": 1796246414,
+   "last_seen": 1796333111.7572947,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796246288.0,
@@ -29558,8 +29572,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 511,
- "saved_at": 1796332841,
+ "run_n": 512,
+ "saved_at": 1796333138,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
