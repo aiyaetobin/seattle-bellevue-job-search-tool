@@ -16805,6 +16805,20 @@
    "title": "iOS Software Engineer, Shortcuts Actions - Proactive",
    "url": "https://jobs.apple.com/en-us/details/200689259-3337?board_id=JB001"
   },
+  "jobs.apple.com/en-us/details/200689638/machine-learning-engineer-system-experience-proactive": {
+   "company": "Apple",
+   "ct": "apple|machine learning engineer system experience proactive",
+   "entry": false,
+   "first_seen": 1796265013,
+   "intern": false,
+   "last_seen": 1796265013,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "apple:seattle",
+   "title": "Machine Learning Engineer, System Experience - Proactive",
+   "url": "https://jobs.apple.com/en-us/details/200689638/machine-learning-engineer-system-experience-proactive"
+  },
   "jobs.apple.com/en-us/details/200690601-3337?board_id=JB001": {
    "company": "Apple",
    "ct": "apple|ai security engineer red team",
@@ -28928,8 +28942,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 283,
- "saved_at": 1796264744,
+ "run_n": 284,
+ "saved_at": 1796265040,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29315,7 +29329,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796265013.8662465,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
