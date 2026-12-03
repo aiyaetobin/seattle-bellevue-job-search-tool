@@ -814,10 +814,11 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🏫 | Constellation Space (YC26) | Machine Learning Intern (Winter/Spring) | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://www.linkedin.com/jobs/view/4497895607/) |
+| 🏫 | Docusign | Software Engineer Intern | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b11a6252334ce8f253c08f4?utm_campaign=1079&utm_source=git) |
 | 🏫 | TikTok | Backend Software Engineer Intern (Global E-Commerce) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a714fcf02d93145bf88ef3c?utm_campaign=1079&utm_source=git) |
 | 🏫 | TikTok | Software Engineer Intern (Data Arch - E-commerce) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a701a35160eda5948e8d48f?utm_campaign=1079&utm_source=git) |
-| 🏫 | TikTok | Software Engineer Intern (Data Arch - E-commerce) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a701a2c41b41d325296dda9?utm_campaign=1079&utm_source=git) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a714fd0ee751e0c7934335d?utm_campaign=1079&utm_source=git) |
+| 🏫 | TikTok | Software Engineer Intern (Data Arch - E-commerce) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a701a2c41b41d325296dda9?utm_campaign=1079&utm_source=git) |
 | 🏫 | ByteDance | AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b54277b2b5c22f4b07a?utm_campaign=1079&utm_source=git) |
 | 🏫 | ByteDance | Software Engineer - Intern (CIS) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b5d21c4a2a667e95bf7?utm_campaign=1079&utm_source=git) |
 | 🏫 | Skyband Systems | Summer 2027 Internship: Software Engineering  | Kirkland, WA | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06/application?utm_source=aprameyak) |
@@ -859,8 +860,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
-| 🏫 | T-Mobile | Summer 2027 Software Engineering Internship | Bellevue, WA, United States | 2026-11-30 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b04c113b4933fb9f4361259?utm_campaign=1079&utm_source=git) |
-| 🏫 | Crane Company | Intern Data Analytics - IT programs | Lynnwood, WA, United States | 2026-11-30 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f1566ee8438c63c0186f9?utm_campaign=1066&utm_source=git) |
 | 🏫 | Atlassian | Data Scientist Intern, 2027 Summer U.S. | Seattle, WA, United States | 2026-11-28 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6affc4da1126e09fee09255a?utm_campaign=1066&utm_source=git) |
 | 🏫 | Atoms | Software Engineering Intern - 2027 Summer Term | Seattle, WA | 2026-11-27 | 2026-12-01 | [apply](https://grnh.se/bbtj7od12us) |
 | 🏫 | Atoms | Software Engineer Intern | Seattle, WA | 2026-11-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
@@ -1048,6 +1047,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern, Recommendation Global E-Commerce | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18l) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18r) |
 | 🏫 | TikTok | Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18A) |
+| 🏫 | Tencent | IT Operations Intern | Washington-Bellevue | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R107720?s=gh-new-grad-it-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-04fba0c4-1a5d-46d5-a69a-04bc82fec77e?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Expedia Group | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027) |
 | 🏫 | ByteDance | Site Reliability Engineer Intern, Data Infra | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/145) |

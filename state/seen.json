@@ -16310,7 +16310,7 @@
    "ct": "boeing|software engineer associate or experienced",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796240417.6790833,
+   "last_seen": 1796326819.4710116,
    "loc": "Kent, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -16322,7 +16322,7 @@
    "ct": "boeing|software engineer associate or experienced",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796240417.6790833,
+   "last_seen": 1796326819.4710116,
    "loc": "Kent, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -16843,7 +16843,7 @@
    "entry": true,
    "first_seen": 1796240417,
    "intern": false,
-   "last_seen": 1796240417,
+   "last_seen": 1796326819.4710116,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796169600.0,
@@ -17018,6 +17018,20 @@
    "source": "markdown:jobright-interns",
    "title": "Software Engineer Project Intern (Global E-Commerce Search Infrastructure) - 2026 Start",
    "url": "https://jobright.ai/jobs/info/6b115301a7230599b17d7841?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b11a6252334ce8f253c08f4": {
+   "company": "Docusign",
+   "ct": "docusign|software engineer intern",
+   "entry": false,
+   "first_seen": 1796326819,
+   "intern": true,
+   "last_seen": 1796326819,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer Intern",
+   "url": "https://jobright.ai/jobs/info/6b11a6252334ce8f253c08f4?utm_campaign=1079&utm_source=git"
   },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
@@ -29502,8 +29516,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 490,
- "saved_at": 1796326534,
+ "run_n": 491,
+ "saved_at": 1796326917,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29889,14 +29903,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796326511.7626083,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796326511.7626083,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -30444,27 +30456,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796326819.4710116,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796326819.4710116,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796326819.4710116,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796326819.4710116,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796326819.4710116,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
