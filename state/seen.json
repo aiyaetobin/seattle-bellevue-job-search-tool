@@ -14587,6 +14587,76 @@
    "title": "Vehicle Engineer, Aviation (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8967528002?gh_jid=8967528002"
   },
+  "greenhouse.io/job/8968037002": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer starlink enterprise products",
+   "entry": false,
+   "first_seen": 1796260513,
+   "intern": false,
+   "last_seen": 1796260513,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796260292.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Software Engineer (Starlink Enterprise Products)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8968037002?gh_jid=8968037002"
+  },
+  "greenhouse.io/job/8968043002": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer starlink aviation",
+   "entry": false,
+   "first_seen": 1796260513,
+   "intern": false,
+   "last_seen": 1796260513,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796260288.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Software Engineer (Starlink Aviation)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8968043002?gh_jid=8968043002"
+  },
+  "greenhouse.io/job/8968045002": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer starlink transit",
+   "entry": false,
+   "first_seen": 1796260513,
+   "intern": false,
+   "last_seen": 1796260513,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796260306.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Software Engineer (Starlink Transit)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002"
+  },
+  "greenhouse.io/job/8968047002": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer starlink community",
+   "entry": false,
+   "first_seen": 1796260513,
+   "intern": false,
+   "last_seen": 1796260513,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796260290.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Software Engineer (Starlink Community)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8968047002?gh_jid=8968047002"
+  },
+  "greenhouse.io/job/8968048002": {
+   "company": "SpaceX",
+   "ct": "spacex|software engineer starlink high throughput networking",
+   "entry": false,
+   "first_seen": 1796260513,
+   "intern": false,
+   "last_seen": 1796260513,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796260303.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Software Engineer (Starlink High-Throughput Networking)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8968048002?gh_jid=8968048002"
+  },
   "greenhouse.io/job/8969430002": {
    "company": "SpaceX",
    "ct": "spacex|software security engineer identity and access starlink",
@@ -28830,8 +28900,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 268,
- "saved_at": 1796260270,
+ "run_n": 269,
+ "saved_at": 1796260547,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29217,7 +29287,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796260213.8682492,
    "sig": "a11139fa2cd9"
   },
