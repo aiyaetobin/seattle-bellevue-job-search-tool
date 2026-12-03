@@ -15872,7 +15872,7 @@
    "ct": "leidos|quality assurance engineer",
    "entry": true,
    "first_seen": 1796007647,
-   "last_seen": 1796186111.4499044,
+   "last_seen": 1796272815.8330855,
    "loc": "Lynnwood, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -16668,6 +16668,34 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer (Starlink Community)",
    "url": "https://jobright.ai/jobs/info/6b10c49da82eed946e875db0?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b10d732a82eed946e8761d1": {
+   "company": "ByteDance",
+   "ct": "bytedance|backend software engineer multiple positions",
+   "entry": true,
+   "first_seen": 1796272815,
+   "intern": false,
+   "last_seen": 1796272815,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Backend Software Engineer (Multiple Positions)",
+   "url": "https://jobright.ai/jobs/info/6b10d732a82eed946e8761d1?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b10d740a82eed946e8761db": {
+   "company": "ByteDance",
+   "ct": "bytedance|frontend software engineer content e commerce multiple positions",
+   "entry": true,
+   "first_seen": 1796272815,
+   "intern": false,
+   "last_seen": 1796272815,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796169600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Frontend Software Engineer, Content E-commerce (Multiple Positions)",
+   "url": "https://jobright.ai/jobs/info/6b10d740a82eed946e8761db?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents": {
    "company": "Apple",
@@ -29026,8 +29054,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 310,
- "saved_at": 1796272562,
+ "run_n": 311,
+ "saved_at": 1796272854,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29413,13 +29441,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796272511.061221,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796272815.8330855,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
