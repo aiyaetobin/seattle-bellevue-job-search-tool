@@ -10762,7 +10762,7 @@
    "entry": false,
    "first_seen": 1796182812,
    "intern": false,
-   "last_seen": 1796182812,
+   "last_seen": 1796269212.5697474,
    "loc": "Kirkland, WA",
    "new": true,
    "posted": 1796182612.0,
@@ -15860,7 +15860,7 @@
    "ct": "leidos|quality assurance engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796179213.0156324,
+   "last_seen": 1796269212.5697474,
    "loc": "Lynnwood, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -29026,8 +29026,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 297,
- "saved_at": 1796268943,
+ "run_n": 298,
+ "saved_at": 1796269268,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
