@@ -16187,7 +16187,7 @@
    "ct": "spacex|infrastructure engineer starlink",
    "entry": true,
    "first_seen": 1796085613,
-   "last_seen": 1796172311.5096078,
+   "last_seen": 1796258713.2487454,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -18780,6 +18780,20 @@
    "source": "ashby:OpenAI",
    "title": "ChatGPT Performance Engineer",
    "url": "https://jobs.ashbyhq.com/openai/38ddaa2c-a490-427a-8457-0e92bf00138c"
+  },
+  "jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74": {
+   "company": "OpenAI",
+   "ct": "openai|technical sourcer applied engineering leadership",
+   "entry": false,
+   "first_seen": 1796258713,
+   "intern": false,
+   "last_seen": 1796258713,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796258447.557,
+   "source": "ashby:OpenAI",
+   "title": "Technical Sourcer, Applied Engineering Leadership",
+   "url": "https://jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74"
   },
   "jobs.ashbyhq.com/openai/4070d52e-0263-4cd5-9107-052b4ecc1209": {
    "company": "OpenAI",
@@ -28788,8 +28802,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 262,
- "saved_at": 1796258463,
+ "run_n": 263,
+ "saved_at": 1796258756,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
