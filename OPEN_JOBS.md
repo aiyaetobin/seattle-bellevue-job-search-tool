@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1222 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1222 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -847,8 +847,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f0ab9bfbd3c7230fb5a68?utm_campaign=1079&utm_source=git) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
-| 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
+| 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | T-Mobile | Summer 2027 Software Engineering Internship | Bellevue, WA, United States | 2026-11-30 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b04c113b4933fb9f4361259?utm_campaign=1079&utm_source=git) |
 | 🏫 | Crane Company | Intern Data Analytics - IT programs | Lynnwood, WA, United States | 2026-11-30 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f1566ee8438c63c0186f9?utm_campaign=1066&utm_source=git) |
 | 🏫 | Atlassian | Data Scientist Intern, 2027 Summer U.S. | Seattle, WA, United States | 2026-11-28 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6affc4da1126e09fee09255a?utm_campaign=1066&utm_source=git) |
@@ -858,7 +858,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-jobs-2027) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-26 | 2026-12-01 | [apply](https://go.vansh.nyc/1K0) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | 2026-11-26 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
-| 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | US, WA, Redmond | 2026-11-25 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-internships-2027) |
 | 🏫 | Microsoft | Research Intern - AI Systems Architecture and Efficient LLM Inference | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557079428) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.workable.com/digital-control/j/AB9A181560/) |
 | 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |
