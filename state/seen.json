@@ -15749,6 +15749,20 @@
    "title": "Software Engineer, Design Engineering (Starlink)",
    "url": "https://jobright.ai/jobs/info/6a5c6f91856af468ab00f10a?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a6ffdc1160eda5948e8d14b": {
+   "company": "TikTok",
+   "ct": "tiktok|backend software engineer graduate machine moderation platform",
+   "entry": true,
+   "first_seen": 1796301616,
+   "intern": false,
+   "last_seen": 1796301616,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Backend Software Engineer Graduate (Machine Moderation Platform) - 2027 Start",
+   "url": "https://jobright.ai/jobs/info/6a6ffdc1160eda5948e8d14b?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6a6ffdc6160eda5948e8d14c": {
    "company": "TikTok",
    "ct": "tiktok|backend software engineer graduate feed safety",
@@ -15760,6 +15774,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Backend Software Engineer Graduate (Feed Safety) - 2027 Start",
    "url": "https://jobright.ai/jobs/info/6a6ffdc6160eda5948e8d14c?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6a71a42571acd469eeda3932": {
+   "company": "TikTok",
+   "ct": "tiktok|backend software engineer graduate global e commerce",
+   "entry": true,
+   "first_seen": 1796301616,
+   "intern": false,
+   "last_seen": 1796301616,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Backend Software Engineer Graduate (Global E-commerce) - 2027 Start",
+   "url": "https://jobright.ai/jobs/info/6a71a42571acd469eeda3932?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6a798c5bb17cba5690362eeb": {
    "company": "TikTok USDS Joint Venture",
@@ -15846,6 +15874,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Applied Scientist, Amazon Cryptographic Libraries",
    "url": "https://jobright.ai/jobs/info/6a95c390cabc9f6703e19b1a?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9": {
+   "company": "TikTok",
+   "ct": "tiktok|general hire backend software engineer graduate trust safety",
+   "entry": true,
+   "first_seen": 1796301616,
+   "intern": false,
+   "last_seen": 1796301616,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "(General hire) Backend Software Engineer Graduate (Trust & Safety) - 2027 Start",
+   "url": "https://jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6aad9aa7de327d3e210d3717": {
    "company": "Amazon",
@@ -29194,8 +29236,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 406,
- "saved_at": 1796301344,
+ "run_n": 407,
+ "saved_at": 1796301649,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29581,8 +29623,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 6,
-   "fail_since": 1796299813.3947093,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
