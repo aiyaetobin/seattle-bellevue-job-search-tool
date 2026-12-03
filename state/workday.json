@@ -140,6 +140,20 @@
    "title": "MK1 Mission Analysis Infrastructure Developer",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Principle-Systems-Engineer---Project-Sunrise_R76539": {
+   "company": "Blue Origin",
+   "ct": "blue origin|principle systems engineer project sunrise",
+   "entry": false,
+   "first_seen": 1796258209,
+   "intern": false,
+   "last_seen": 1796258209,
+   "loc": "Greater Seattle Area",
+   "new": true,
+   "posted": 1796258229.2628229,
+   "source": "workday:Blue Origin",
+   "title": "Principle Systems Engineer - Project Sunrise",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Principle-Systems-Engineer---Project-Sunrise_R76539"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Software-Development-Engineer_R61479": {
    "company": "Blue Origin",
    "ct": "blue origin|software development engineer",
@@ -1232,6 +1246,20 @@
    "title": "Research Scientist/Engineer Assistant",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232"
   },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Software-Engineer--LINCC-Frameworks--2-positions-_REQ-0000130431": {
+   "company": "University of Washington",
+   "ct": "university of washington|research software engineer lincc frameworks",
+   "entry": false,
+   "first_seen": 1796258209,
+   "intern": false,
+   "last_seen": 1796258209,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796258323.9749095,
+   "source": "workday:University of Washington",
+   "title": "Research Software Engineer, LINCC Frameworks",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Software-Engineer--LINCC-Frameworks--2-positions-_REQ-0000130431"
+  },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1": {
    "company": "University of Washington",
    "ct": "university of washington|software engineer",
@@ -1303,7 +1331,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796257370,
+ "saved_at": 1796258352,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -1348,8 +1376,7 @@
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796257310.045583,
+   "fail": 0,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
