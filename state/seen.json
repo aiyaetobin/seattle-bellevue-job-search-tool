@@ -28766,7 +28766,7 @@
    "entry": true,
    "first_seen": 1796241013,
    "intern": false,
-   "last_seen": 1796241013,
+   "last_seen": 1796327417.819177,
    "loc": "WA",
    "new": true,
    "posted": null,
@@ -29249,7 +29249,7 @@
    "ct": "nvidia|research scientist robotics research phd new college grad",
    "entry": true,
    "first_seen": 1796051111,
-   "last_seen": 1796241013.948702,
+   "last_seen": 1796327417.819177,
    "loc": "US, WA, Seattle",
    "posted": 1795619111.4520833,
    "source": "markdown:zapply-data-2027",
@@ -29516,8 +29516,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 492,
- "saved_at": 1796327151,
+ "run_n": 493,
+ "saved_at": 1796327445,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
