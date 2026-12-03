@@ -11924,6 +11924,20 @@
    "title": "Software Engineer Intern",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6249810004"
   },
+  "greenhouse.io/job/6252227004": {
+   "company": "DAT Freight & Analytics",
+   "ct": "dat freight analytics|engineering manger",
+   "entry": false,
+   "first_seen": 1796257512,
+   "intern": false,
+   "last_seen": 1796257512,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1794156122.0,
+   "source": "greenhouse:DAT Freight & Analytics",
+   "title": "Engineering Manger",
+   "url": "https://careers.dat.com/jobs/6252227004?gh_jid=6252227004"
+  },
   "greenhouse.io/job/6268596004": {
    "company": "Truveta",
    "ct": "truveta|real world data analyst",
@@ -13154,7 +13168,7 @@
    "entry": false,
    "first_seen": 1796171110,
    "intern": false,
-   "last_seen": 1796171110,
+   "last_seen": 1796257512.7795115,
    "loc": "Seattle, USA",
    "new": true,
    "posted": 1796170991.0,
@@ -14399,7 +14413,7 @@
    "ct": "spacex|infrastructure security engineer bare metal platform",
    "entry": false,
    "first_seen": 1796084418,
-   "last_seen": 1796171110.3309486,
+   "last_seen": 1796257512.7795115,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796084219.0,
@@ -28760,8 +28774,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 258,
- "saved_at": 1796257261,
+ "run_n": 259,
+ "saved_at": 1796257563,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -29147,7 +29161,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796256911.808676,
    "sig": "a11139fa2cd9"
   },

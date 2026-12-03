@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-03 00:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-03 00:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 105 roles (previous 7 days: 89)
+## Last 7 days: 103 roles (previous 7 days: 90)
 
 Plus **32 internships** (previous 7 days: 41), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 43 | 41% | 39 | +4 |
-| 2 | Infra / cloud / DevOps / SRE | 17 | 16% | 12 | +5 |
-| 3 | ML / AI / applied science | 16 | 15% | 11 | +5 |
+| 1 | General SWE / SDE | 42 | 41% | 40 | +2 |
+| 2 | Infra / cloud / DevOps / SRE | 16 | 16% | 12 | +4 |
+| 3 | ML / AI / applied science | 16 | 16% | 11 | +5 |
 | 4 | Frontend / mobile / XR | 6 | 6% | 5 | +1 |
 | 5 | Data engineering / analytics | 5 | 5% | 6 | -1 |
 | 6 | Embedded / firmware / hardware | 5 | 5% | 4 | +1 |
@@ -28,17 +28,17 @@ Plus **32 internships** (previous 7 days: 41), listed separately in OPEN_JOBS.md
 | Security | 5 | 5 | 3 | 5 |
 | QA / test automation | 4 | 2 | 3 | 1 |
 | Embedded / firmware / hardware | 5 | 4 | 1 | 3 |
-| Infra / cloud / DevOps / SRE | 17 | 12 | 9 | 10 |
+| Infra / cloud / DevOps / SRE | 16 | 12 | 9 | 10 |
 | Frontend / mobile / XR | 6 | 5 | 0 | 2 |
 | Solutions / support / sales eng | 1 | 2 | 2 | 0 |
-| General SWE / SDE | 43 | 39 | 35 | 20 |
+| General SWE / SDE | 42 | 40 | 35 | 21 |
 | Other | 3 | 3 | 1 | 2 |
-| **Total full-time** | 105 | 89 | 71 | 51 |
+| **Total full-time** | 103 | 90 | 71 | 52 |
 | Internships | 32 | 41 | 35 | 32 |
 
 ## Most active companies, last 7 days
 
-- SpaceX: 26
+- SpaceX: 24
 - Amazon: 19
 - Blue Origin: 6
 - Apple: 5
