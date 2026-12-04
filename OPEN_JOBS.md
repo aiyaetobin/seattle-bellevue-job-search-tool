@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1226 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1224 full-time roles and 590 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -540,14 +540,13 @@ _1226 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Blue Origin | Software Development Engineer I - Early Career | Seattle, WA | 2026-08-10 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2026-Starts-_R70051?utm_source=aprameyak) |
 | 🎓 | Pariveda Solutions | Entry Level Software Engineer | Seattle, WA | 2026-08-08 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/pariveda/cc4fc0be-c414-4aba-a15d-64daa03476a0?utm_source=aprameyak) |
 | 🎓 | K2 Space | Ground Software Engineer | Seattle, WA | 2026-08-07 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5373554008) |
-| 🎓 | TikTok | Multimodal Generative AI Research Scientist - Intelligent Creation | Seattle, WA | 2026-08-07 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7668206857737455877) |
 | 🎓 | Meta | Data Engineer – University Grad - Product Analytics | Bellevue, WA | 2026-08-07 | 2026-11-30 | [apply](https://www.metacareers.com/jobs/1468691051611430) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance | Seattle, WA | 2026-08-06 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7669909088788138245) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance | Seattle, WA | 2026-08-06 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7669910326745434421) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation Live | Seattle, WA | 2026-08-06 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7670283981954746677) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation Live | Seattle, WA | 2026-08-06 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7670285949553707317) |
-| 🎓 | TikTok | Software Engineer Graduate - Multiple Teams | Seattle, WA | 2026-08-06 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7668582086900680965) |
 | 🎓 | TikTok | Software Engineer Graduate - Data Arch - E-commerce | Seattle, WA | 2026-08-06 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7668582542044072245) |
+| 🎓 | TikTok | Software Engineer Graduate - Multiple Teams | Seattle, WA | 2026-08-06 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7668582086900680965) |
 | 🎓 | TikTok | Software Engineer Graduate - Global E-commerce-Search - 2027 Start | Seattle, WA | 2026-08-06 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7670558992960358661) |
 | 🎓 | TikTok | Machine Learning Scientist Graduate - Trust and Safety | Seattle, WA | 2026-08-04 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7665985896410368261) |
 | 🎓 | TikTok | Frontend Software Engineer Graduate - Global E-commerce | Seattle, WA | 2026-08-04 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7668828193675036981) |
@@ -561,8 +560,8 @@ _1226 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Research Graduate - AI Infra Compute | Seattle, WA | 2026-08-03 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7667304540048787765/detail) |
 | 🎓 | ByteDance | Research Scientist New Grad - Distributed NoSQL Database Systems | Seattle, WA | 2026-08-03 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7668365143156721973/detail) |
 | 🎓 | TikTok | Backend Software Engineer Graduate - Risk & Response | Seattle, WA | 2026-08-03 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7663032057264244997) |
-| 🎓 | TikTok | Backend Software Engineer - Machine Moderation Platform | Seattle, WA | 2026-08-03 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7663036950303050037) |
 | 🎓 | TikTok | Backend Software Engineer New Grad - Feed Safety | Seattle, WA | 2026-08-03 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7663028952600807733) |
+| 🎓 | TikTok | Backend Software Engineer - Machine Moderation Platform | Seattle, WA | 2026-08-03 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7663036950303050037) |
 | 🎓 | TikTok | Backend Software Engineer New Grad - Trust & Safety | Seattle, WA | 2026-08-03 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7664533229944178949) |
 | 🎓 | TikTok | Machine Learning Engineer New Grad | Seattle, WA | 2026-08-03 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7668376903708281141) |
 | 🎓 | Artera | Software Developer Associate | Seattle, WA | 2026-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/Ai) |
@@ -584,7 +583,6 @@ _1226 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Preference Model | Member of Technical Staff New Grad - Machine Learning Capabilities | Seattle, WA | 2026-07-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application) |
 | 🎓 | Amazon | Robotics – Software Development Engineer | Seattle, WA; Bellevue, WA | 2026-06-17 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10452115/robotics-software-development-engineer) |
 | 🎓 | Snowflake | AI Research Scientist New Grad - Agents & Reinforcement Learning | Bellevue, WA | 2026-06-17 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698/application) |
-| 🎓 | TikTok | Applied Scientist - Trust and Safety - Multimodal Foundation Model | Seattle, WA | 2026-06-15 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7633601975876880645) |
 | 🎓 | Anduril | Software Engineer | Seattle, WA | 2026-06-11 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5162263007) |
 | 🎓 | Nuance Labs | Member of Technical Staff New Grad - Model Optimization and Inference | Seattle, WA | 2026-06-11 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009) |
 | 🎓 | ByteDance | Research Scientist in AI Foundation Model Infrastructure - Seed - PhD | Seattle, WA | 2026-06-04 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7623550778255165701/detail) |
@@ -806,6 +804,8 @@ _1226 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 |  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
 |  | Stripe | Software Engineer, Backend | Seattle, WA | 2026-11-27 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8421091) |
 |  | SpaceX | Software Engineer, Starlink Network | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
+|  | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
+|  | SpaceX | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) |
 
 ## Internships
 
@@ -1174,18 +1174,18 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Meta | Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science | Redmond, WA | 2026-10-16 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1141752241867684) |
 | 🏫 | Microsoft | Research Intern - Efficient AI Software Systems | Redmond, WA | 2026-10-16 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557041731) |
 | 🏫 | Microsoft | Researcher Intern - Coreai | Redmond, WA | 2026-10-15 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557027387) |
-| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694360101507762485) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Recommendation/Search Alliance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/CA) |
+| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694360101507762485) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Recommendation Video | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cz) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation Video | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694362230074673461) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation Live | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694360097210861829) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Recommendation Live | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cy) |
-| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Knowledge Graph | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7679220954338494773) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Knowledge Graph | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cv) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Recommendation Mall | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cw) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Governance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cx) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Governance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694366551807265029) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation Mall | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694362229701069109) |
+| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Knowledge Graph | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7679220954338494773) |
 | 🏫 | Microsoft | Research Intern - Interactive Multimodal Futures Group - Situated, Social & Ubiquitous Computing | Redmond, WA | 2026-10-14 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557041012) |
 | 🏫 | Meta | Hardware Engineer Intern, Camera & Sensing Architecture | Redmond, WA, United States | 2026-10-14 | 2026-12-01 | [apply](https://www.metacareers.com/profile/job_details/29216393121298039/) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce User Growth | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cn) |
@@ -1348,7 +1348,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | AI Software Engineering Intern - Edge | Redmond, WA | 2026-08-26 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556979054) |
 | 🏫 | GE Vernova | Project Engineer Intern - Summer 2027 | Bellevue, WA | 2026-08-21 | 2026-12-01 | [apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-1) |
 | 🏫 | GE Vernova | Project Engineer Intern - Summer 2027 | Bellevue, WA | 2026-08-21 | 2026-12-01 | [apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2) |
-| 🏫 | TikTok | Machine Learning Engineer Intern | Seattle, WA | 2026-08-20 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7675847556668295429) |
 | 🏫 | TikTok | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | 2026-08-20 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7672926068681951493) |
 | 🏫 | TikTok | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | 2026-08-20 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7674029284224092421) |
 | 🏫 | Docugami | Software Engineering Intern | Kirkland, WA | 2026-08-17 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/docugami/jobs/4014838003?utm_source=aprameyak) |
@@ -1361,8 +1360,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern - AML-ARK | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672392998231050549/detail) |
 | 🏫 | Blue Origin | Software Development Engineer 1 Intern | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275) |
 | 🏫 | Blue Origin | Aerospace Software Applications Engineer 1 Intern - Aerospace Software Apps | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306) |
-| 🏫 | TikTok | Software Engineer Intern - Global E-commerce-Search | Seattle, WA | 2026-08-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670839727059339525) |
 | 🏫 | TikTok | Software Engineer Intern - Global E-commerce-Search | Seattle, WA | 2026-08-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670839752644233525) |
+| 🏫 | TikTok | Software Engineer Intern - Global E-commerce-Search | Seattle, WA | 2026-08-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670839727059339525) |
 | 🏫 | ByteDance | Machine Learning Research Scientist Intern - Seed AI for Science - Atomistic AI | Seattle, WA | 2026-08-07 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7670855041951795509/detail) |
 | 🏫 | Microsoft | Software Engineer Intern, Cloud & Distributed Backend | Redmond, WA | 2026-08-07 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0) |
 | 🏫 | Microsoft | Software Engineer Intern, AI/ML & LLM | Redmond, WA | 2026-08-07 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922929&query=intern&sort_by=relevance&start=0) |
@@ -1390,7 +1389,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | ByteDance | Research Scientist Intern - Multi-modal Agentic Databases | Seattle, WA | 2026-08-03 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7667380184615127301/detail) |
 | 🏫 | ByteDance | Software Engineer Intern - AI Infra Compute | Seattle, WA | 2026-08-03 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7667378931599214853/detail) |
 | 🏫 | ByteDance | Software Engineer Intern | Seattle, WA | 2026-08-03 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7668373268886161669/detail) |
-| 🏫 | TikTok | Research Scientist Intern - Trust and Safety | Seattle, WA | 2026-08-03 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7662672903447988485) |
 | 🏫 | TikTok | Software Engineer Intern - Trust and Safety Engineering | Seattle, WA | 2026-08-03 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7662684280234232117) |
 | 🏫 | TikTok | Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture | Seattle, WA | 2026-08-03 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7667934792727906565) |
 | 🏫 | TikTok | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA | 2026-08-03 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668582146236631349) |
@@ -1398,7 +1396,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer Intern, CoreAI | Redmond, WA | 2026-08-03 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556951950) |
 | 🏫 | Palantir Technologies | Software Engineer Intern, Production Infrastructure | Seattle, WA | 2026-07-24 | 2026-12-01 | [apply](https://go.vansh.nyc/4t) |
 | 🏫 | Anduril | Software Engineer Intern | Seattle, WA | 2026-07-07 | 2026-12-01 | [apply](https://go.vansh.nyc/3h) |
-| 🏫 | TikTok | Applied Scientist Intern - Multiple Teams | Seattle, WA | 2026-06-15 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7633668456744503557) |
 | 🏫 | Anduril | Software Engineer Intern | Seattle, WA | 2026-06-11 | 2026-12-01 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007) |
 | 🏫 | ByteDance | Student Researcher Intern - Seed Model - AI Foundation Model Infrastructure | Seattle, WA | 2026-06-04 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7623552847531493685/detail) |
 | 🏫 | ByteDance | Student Researcher Intern | Seattle, WA | 2026-06-04 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7623552947364317445/detail) |
