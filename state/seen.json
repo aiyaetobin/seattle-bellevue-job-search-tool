@@ -28978,6 +28978,20 @@
    "title": "Software Engineer, 2027 New Grad",
    "url": "https://www.ycombinator.com/companies/whatnot/jobs/0hr76hr-software-engineer-2027-new-grad"
   },
+  "ycombinator.com/companies/whatnot/jobs/4E0qaCY-software-engineer-core-machine-learning": {
+   "company": "Whatnot",
+   "ct": "whatnot|software engineer core machine learning",
+   "entry": true,
+   "first_seen": 1796397613,
+   "intern": false,
+   "last_seen": 1796397613,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1788621614.41052,
+   "source": "yc:seattle",
+   "title": "Software Engineer, Core Machine Learning",
+   "url": "https://www.ycombinator.com/companies/whatnot/jobs/4E0qaCY-software-engineer-core-machine-learning"
+  },
   "ycombinator.com/companies/whatnot/jobs/5MiQakb-threat-detection-and-response-engineer": {
    "company": "Whatnot",
    "ct": "whatnot|threat detection and response engineer",
@@ -30034,8 +30048,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 728,
- "saved_at": 1796397374,
+ "run_n": 729,
+ "saved_at": 1796397655,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
