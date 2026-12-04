@@ -3077,6 +3077,34 @@
    "title": "Software Development Engineer",
    "url": "https://www.amazon.jobs/en/jobs/10620496/software-development-engineer"
   },
+  "amazon.jobs/job/10620655": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo network services",
+   "entry": false,
+   "first_seen": 1796346469,
+   "intern": false,
+   "last_seen": 1796346469,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo Network Services",
+   "url": "https://www.amazon.jobs/en/jobs/10620655/software-development-engineer-amazon-leo-network-services"
+  },
+  "amazon.jobs/job/10620657": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo network services",
+   "entry": false,
+   "first_seen": 1796346469,
+   "intern": false,
+   "last_seen": 1796346469,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo Network Services",
+   "url": "https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -29754,8 +29782,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 555,
- "saved_at": 1796346084,
+ "run_n": 556,
+ "saved_at": 1796346510,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
