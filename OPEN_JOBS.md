@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1226 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1226 full-time roles and 596 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -850,8 +850,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | UX Engineer Intern | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1Nr) |
 | 🏫 | Amazon.com Services LLC | Data Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Business Intelligence Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-77138031-9cd1-4d1c-9c7e-781282d3b2ee?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042197?s=gh-new-grad-jobs-2027) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042195?s=gh-new-grad-jobs-2027) |
@@ -1184,10 +1184,10 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Recommendation Live | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cy) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Knowledge Graph | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7679220954338494773) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation Mall | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694362229701069109) |
-| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Governance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694366551807265029) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Knowledge Graph | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cv) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Recommendation Mall | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cw) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Governance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cx) |
+| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Governance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694366551807265029) |
 | 🏫 | Microsoft | Research Intern - Interactive Multimodal Futures Group - Situated, Social & Ubiquitous Computing | Redmond, WA | 2026-10-14 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557041012) |
 | 🏫 | Meta | Hardware Engineer Intern, Camera & Sensing Architecture | Redmond, WA, United States | 2026-10-14 | 2026-12-01 | [apply](https://www.metacareers.com/profile/job_details/29216393121298039/) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce User Growth | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694357619162532149) |
@@ -1338,7 +1338,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | ByteDance | Cloud Acceleration Research Intern - DPU & AI Infra | Seattle, WA | 2026-09-01 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7679562740656933125/detail) |
 | 🏫 | Clearwater Analytics | Gen AI Intern | Seattle, WA | 2026-09-01 | 2026-12-01 | [apply](https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/Clearwater_Analytics_Careers/job/Office---Seattle/Gen-AI-Intern_R12193?utm_source=aprameyak) |
 | 🏫 | Atlassian | Software Engineer Intern, 2027 Summer U.S. | Seattle, WA | 2026-09-01 | 2026-12-01 | [apply](https://www.atlassian.com/company/careers/details/26266) |
-| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Knowledge Graph | Seattle, WA | 2026-08-31 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7676650607912601861) |
 | 🏫 | Adobe | Machine Learning Engineer Intern | Seattle, WA | 2026-08-31 | 2026-12-01 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519) |
 | 🏫 | Xaira Therapeutics | AI Scientist Intern - Computational Protein Design | Seattle, WA +1 | 2026-08-29 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/xairatherapeutics/jobs/5225658007) |
 | 🏫 | Amazon | Software Development Engineer Intern, Annapurna Labs | Seattle, WA | 2026-08-29 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027) |
