@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1220 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1221 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Bristol Myers Squibb | Specialist - MSAT Cell Therapy Engineering Services, Process Support | Bothell - WA - US |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608870?s=gh-new-grad-jobs-2027) |
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-data-science-jobs-2027) |
@@ -805,7 +806,6 @@ _1220 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer, High Performance Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) |
 |  | SpaceX | Software Engineer, Beam Planning (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962728002?gh_jid=8962728002) |
 |  | SpaceX | Network Software Integration Engineer (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002) |
-|  | Amazon | Full Stack Software Engineer, AWS Data Center Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-11-26 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering) |
 
 ## Internships
 
@@ -817,6 +817,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | T-Mobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, Washington |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384364?s=gh-new-grad-jobs-2027) |
 | 🏫 | Amazon | Software Development Engineer Apprentice - Military Veterans | Bellevue, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a550e634119652ff3862f49?utm_campaign=1079&utm_source=git) |
 | 🏫 | ByteDance | Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6b0120f8df73191d2e6b0a34?utm_campaign=1079&utm_source=git) |
+| 🏫 | Tmobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | 🏫 | Microsoft | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, WA | 2026-12-03 | 2026-12-04 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114605) |
 | 🏫 | Meta | Research Scientist Intern - Agentic Robot Policy | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://www.metacareers.com/jobs/2145755106044175) |
 | 🏫 | Meta | Research Scientist Intern - Robotics Sim-to-Real Learning | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://www.metacareers.com/jobs/2080894872740181) |

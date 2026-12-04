@@ -2985,7 +2985,7 @@
    "entry": false,
    "first_seen": 1796238313,
    "intern": false,
-   "last_seen": 1796325012.7882385,
+   "last_seen": 1796411416.2302742,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796169600.0,
@@ -28216,6 +28216,20 @@
    "title": "Summer 2027 Software Engineering Internship",
    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100"
   },
+  "tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364": {
+   "company": "Tmobile",
+   "ct": "tmobile|summer software engineering ai data intelligence internship",
+   "entry": false,
+   "first_seen": 1796411416,
+   "intern": true,
+   "last_seen": 1796411416,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
+  },
   "tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382091": {
    "company": "Tmobile",
    "ct": "tmobile|summer software engineering internship",
@@ -29768,7 +29782,7 @@
    "entry": false,
    "first_seen": 1796151911,
    "intern": true,
-   "last_seen": 1796325012.7882385,
+   "last_seen": 1796411416.2302742,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -30132,8 +30146,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 774,
- "saved_at": 1796411156,
+ "run_n": 775,
+ "saved_at": 1796411452,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30524,8 +30538,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796411110.323985,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
