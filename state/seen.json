@@ -14515,7 +14515,7 @@
    "ct": "spacex|data engineer starlink",
    "entry": false,
    "first_seen": 1796005593,
-   "last_seen": 1796329512.2998936,
+   "last_seen": 1796416218.6048071,
    "loc": "Redmond, WA",
    "posted": 1793651592.0,
    "source": "greenhouse:SpaceX",
@@ -30202,8 +30202,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 790,
- "saved_at": 1796415940,
+ "run_n": 791,
+ "saved_at": 1796416245,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30589,7 +30589,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796416218.6048071,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
