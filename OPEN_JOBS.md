@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1222 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1222 full-time roles and 590 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Bristol Myers Squibb | Specialist - MSAT Cell Therapy Engineering Services, Process Support | Bothell - WA - US |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608870?s=gh-new-grad-jobs-2027) |
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-data-science-jobs-2027) |
@@ -174,7 +175,6 @@ _1222 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Salesforce | Software Engineering AMTS New Grad | Seattle, WA; Bellevue, WA | 2026-11-11 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) |
 | 🎓 | Salesforce | Software Engineer New Grad | Seattle, WA; Bellevue, WA | 2026-11-11 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) |
 | 🎓 | Salesforce | New Grad: Software Engineering AMTS | Seattle, WA; Bellevue, WA | 2026-11-11 | 2026-11-30 | [apply](https://go.vansh.nyc/1uI) |
-| 🎓 | Citylogix | Field Data Collection Technician | Seattle, WA; Bellevue, WA | 2026-11-10 | 2026-11-30 | [apply](https://ats.rippling.com/citylogix/jobs/9cddf245-08bd-4da4-8a10-d177f4445cf7) |
 | 🎓 | Amazon | Software Development Engineer - Platform Engineering & Emerging Technology | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10602358/apply) |
 | 🎓 | Salesforce | AI Labs Rotational Fellow | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1) |
 | 🎓 | Salesforce | AI Labs Rotational Fellow | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643) |
@@ -860,7 +860,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042195?s=gh-new-grad-jobs-2027) |
-| 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042196?s=gh-new-grad-jobs-2027) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042197?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042195?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042196?s=gh-internships-2027) |
