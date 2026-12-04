@@ -14958,7 +14958,7 @@
    "ct": "spacex|infrastructure engineer starlink",
    "entry": false,
    "first_seen": 1796077813,
-   "last_seen": 1796337312.787606,
+   "last_seen": 1796423721.346589,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796077744.0,
@@ -18398,6 +18398,20 @@
    "source": "apple:seattle",
    "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
    "url": "https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services"
+  },
+  "jobs.apple.com/en-us/details/200697974/safety-system-product-fem-engineer": {
+   "company": "Apple",
+   "ct": "apple|safety system product fem engineer",
+   "entry": false,
+   "first_seen": 1796423721,
+   "intern": false,
+   "last_seen": 1796423721,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "apple:seattle",
+   "title": "Safety System Product FEM Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697974/safety-system-product-fem-engineer"
   },
   "jobs.apple.com/en-us/details/200697977/software-engineer-apple-services-engineering": {
    "company": "Apple",
@@ -30398,8 +30412,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 816,
- "saved_at": 1796423442,
+ "run_n": 817,
+ "saved_at": 1796423819,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30785,13 +30799,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796423415.242632,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796423721.346589,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -31339,27 +31353,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796423721.346589,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796423721.346589,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796423721.346589,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796423721.346589,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796423721.346589,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
