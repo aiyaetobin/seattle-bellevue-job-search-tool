@@ -3119,6 +3119,34 @@
    "title": "Software Development Engineer, Trust CX AI Innovation and Policies",
    "url": "https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies"
   },
+  "amazon.jobs/job/10621038": {
+   "company": "Amazon",
+   "ct": "amazon|embedded software engineer amazon leo government alg software",
+   "entry": false,
+   "first_seen": 1796402711,
+   "intern": false,
+   "last_seen": 1796402711,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "amazon:seattle-area",
+   "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
+   "url": "https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software"
+  },
+  "amazon.jobs/job/10621039": {
+   "company": "Amazon",
+   "ct": "amazon|embedded software engineer amazon leo government alg software",
+   "entry": false,
+   "first_seen": 1796402711,
+   "intern": false,
+   "last_seen": 1796402711,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "amazon:seattle-area",
+   "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
+   "url": "https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -18097,7 +18125,7 @@
    "entry": false,
    "first_seen": 1796142911,
    "intern": false,
-   "last_seen": 1796316013.9699073,
+   "last_seen": 1796402711.5736952,
    "loc": "Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -29968,6 +29996,34 @@
    "title": "Summer 2027 Data Analyst Internship",
    "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ383588?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-tmobile-external-REQ384364?s=gh-internships-2027": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer software engineering ai data intelligence internship",
+   "entry": false,
+   "first_seen": 1796402711,
+   "intern": true,
+   "last_seen": 1796402711,
+   "loc": "Bellevue, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
+   "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384364?s=gh-internships-2027"
+  },
+  "zapply.jobs/l/d/workday-tmobile-external-REQ384364?s=gh-new-grad-jobs-2027": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer software engineering ai data intelligence internship",
+   "entry": false,
+   "first_seen": 1796402711,
+   "intern": true,
+   "last_seen": 1796402711,
+   "loc": "Bellevue, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
+   "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384364?s=gh-new-grad-jobs-2027"
+  },
   "zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1": {
    "company": "Zillow",
    "ct": "zillow|av engineer",
@@ -30048,8 +30104,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 745,
- "saved_at": 1796402465,
+ "run_n": 746,
+ "saved_at": 1796402748,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30440,8 +30496,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796402112.5653975,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
