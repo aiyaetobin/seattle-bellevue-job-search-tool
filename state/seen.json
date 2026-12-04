@@ -16425,6 +16425,20 @@
    "title": "Healthcare Data Analyst (MedInsight)",
    "url": "https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c": {
+   "company": "Tommy Bahama",
+   "ct": "tommy bahama|associate front end web developer",
+   "entry": true,
+   "first_seen": 1796384413,
+   "intern": false,
+   "last_seen": 1796384413,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Associate Front End Web Developer",
+   "url": "https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6ad92836950ef68d5184eb4f": {
    "company": "Twitch",
    "ct": "twitch|software engineer i engagement growth",
@@ -30006,8 +30020,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 683,
- "saved_at": 1796384143,
+ "run_n": 684,
+ "saved_at": 1796384445,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
