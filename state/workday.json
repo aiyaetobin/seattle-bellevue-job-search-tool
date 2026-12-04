@@ -1036,6 +1036,20 @@
    "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
   },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Software-Engineer--Order-Management_REQ380033": {
+   "company": "T-Mobile",
+   "ct": "t mobile|software engineer order management",
+   "entry": false,
+   "first_seen": 1796422909,
+   "intern": false,
+   "last_seen": 1796422909,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796422911.3018174,
+   "source": "workday:T-Mobile",
+   "title": "Software Engineer- Order Management",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Software-Engineer--Order-Management_REQ380033"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2": {
    "company": "T-Mobile",
    "ct": "t mobile|systems reliability engineer",
@@ -1415,7 +1429,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796422130,
+ "saved_at": 1796423027,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
