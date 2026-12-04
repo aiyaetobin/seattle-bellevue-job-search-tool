@@ -2831,7 +2831,7 @@
    "ct": "amazon|system development engineer data center availability team",
    "entry": false,
    "first_seen": 1796079012,
-   "last_seen": 1796338219.6572452,
+   "last_seen": 1796424912.4550495,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1795996800.0,
@@ -11161,7 +11161,7 @@
    "ct": "coreweave|technical support engineer bare metal",
    "entry": false,
    "first_seen": 1796015145,
-   "last_seen": 1796101820.5624778,
+   "last_seen": 1796424912.4550495,
    "loc": "Sunnyvale, CA / San Francisco, CA / Bellevue, WA / New York, NY",
    "posted": 1790022032.0,
    "source": "greenhouse:CoreWeave",
@@ -30412,8 +30412,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 820,
- "saved_at": 1796424640,
+ "run_n": 821,
+ "saved_at": 1796424958,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30799,7 +30799,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796424912.4550495,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
