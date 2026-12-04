@@ -21371,6 +21371,20 @@
    "title": "Satellite Systems Engineering Intern",
    "url": "https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d"
   },
+  "jobs.ashbyhq.com/starfish-space-inc/fb0c28e5-abd5-462e-918c-5224f87695bc": {
+   "company": "Starfish Space",
+   "ct": "starfish space|experienced software engineer",
+   "entry": false,
+   "first_seen": 1796420710,
+   "intern": false,
+   "last_seen": 1796420710,
+   "loc": "Tukwila, Washington",
+   "new": true,
+   "posted": 1796420627.408,
+   "source": "ashby:Starfish Space",
+   "title": "Experienced Software Engineer",
+   "url": "https://jobs.ashbyhq.com/starfish-space-inc/fb0c28e5-abd5-462e-918c-5224f87695bc"
+  },
   "jobs.ashbyhq.com/uipath/4983eab7-099d-4c77-9a5a-8dde72084c04": {
    "company": "UiPath",
    "ct": "uipath|software engineer intern",
@@ -30300,8 +30314,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 805,
- "saved_at": 1796420455,
+ "run_n": 806,
+ "saved_at": 1796420767,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
