@@ -17965,6 +17965,20 @@
    "title": "CV/ML Systems Integration Engineer",
    "url": "https://jobs.apple.com/en-us/details/200697759/cv-ml-systems-integration-engineer"
   },
+  "jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services": {
+   "company": "Apple",
+   "ct": "apple|software engineer distributed systems reliability infrastructure services",
+   "entry": false,
+   "first_seen": 1796350211,
+   "intern": false,
+   "last_seen": 1796350211,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "apple:seattle",
+   "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+   "url": "https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services"
+  },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
    "ct": "braintrust|platform support engineer",
@@ -29796,8 +29810,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 568,
- "saved_at": 1796349943,
+ "run_n": 569,
+ "saved_at": 1796350263,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
