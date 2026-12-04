@@ -17593,6 +17593,20 @@
    "title": "Research Engineer Intern, Agentic Systems & AI Infrastructure (TikTok-Generalized Arch) - 2027 Summer",
    "url": "https://jobright.ai/jobs/info/6b125911d9699dd7c0d93056?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b12e66964a918e3999f6194": {
+   "company": "PACCAR",
+   "ct": "paccar|summer application developer intern",
+   "entry": false,
+   "first_seen": 1796426112,
+   "intern": true,
+   "last_seen": 1796426112,
+   "loc": "Kirkland, WA, United States",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "markdown:jobright-interns",
+   "title": "Summer 2027 - Application Developer Intern",
+   "url": "https://jobright.ai/jobs/info/6b12e66964a918e3999f6194?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6b130d2b1d0a5ca530b402b7": {
    "company": "Docusign",
    "ct": "docusign|software engineer intern",
@@ -30412,8 +30426,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 824,
- "saved_at": 1796425852,
+ "run_n": 825,
+ "saved_at": 1796426144,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30799,7 +30813,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796426112.4568832,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
