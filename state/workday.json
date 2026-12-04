@@ -62,7 +62,7 @@
    "entry": true,
    "first_seen": 1796251009,
    "intern": false,
-   "last_seen": 1796251009,
+   "last_seen": 1796344536.9759836,
    "loc": "Seattle",
    "new": true,
    "posted": 1796251070.2631507,
@@ -952,6 +952,20 @@
    "title": "Engineer, Software - Core & IP Services Automation",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Engineer--Software---Core---IP-Services-Automation_REQ366778-1"
   },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Engineer--Software---Transport-Automation-and-Orchestration_REQ352972": {
+   "company": "T-Mobile",
+   "ct": "t mobile|engineer software transport automation and orchestration",
+   "entry": false,
+   "first_seen": 1796344536,
+   "intern": false,
+   "last_seen": 1796344536,
+   "loc": "Bellevue, Washington",
+   "new": true,
+   "posted": 1796344538.8419094,
+   "source": "workday:T-Mobile",
+   "title": "Engineer, Software - Transport Automation and Orchestration",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Engineer--Software---Transport-Automation-and-Orchestration_REQ352972"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Forward-Deployment-Engineer_REQ383003-1": {
    "company": "T-Mobile",
    "ct": "t mobile|forward deployment engineer",
@@ -1345,7 +1359,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796334846,
+ "saved_at": 1796344669,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
