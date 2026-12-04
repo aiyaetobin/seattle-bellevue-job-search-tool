@@ -11018,6 +11018,20 @@
    "title": "AI Developer Intern - Finance",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"
   },
+  "greenhouse.io/job/4535321009": {
+   "company": "TerraPower",
+   "ct": "terrapower|digital twin developer intern",
+   "entry": false,
+   "first_seen": 1796421619,
+   "intern": true,
+   "last_seen": 1796421619,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796421579.0,
+   "source": "greenhouse:TerraPower",
+   "title": "Digital Twin Developer Intern",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"
+  },
   "greenhouse.io/job/4577764006": {
    "company": "CoreWeave",
    "ct": "coreweave|software engineer kubernetes",
@@ -18370,6 +18384,20 @@
    "source": "apple:seattle",
    "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
    "url": "https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services"
+  },
+  "jobs.apple.com/en-us/details/200697977/software-engineer-apple-services-engineering": {
+   "company": "Apple",
+   "ct": "apple|software engineer apple services engineering",
+   "entry": false,
+   "first_seen": 1796421619,
+   "intern": false,
+   "last_seen": 1796421619,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "apple:seattle",
+   "title": "Software Engineer, Apple Services Engineering",
+   "url": "https://jobs.apple.com/en-us/details/200697977/software-engineer-apple-services-engineering"
   },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
@@ -30328,8 +30356,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 809,
- "saved_at": 1796421503,
+ "run_n": 810,
+ "saved_at": 1796421647,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30715,7 +30743,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796421619.972307,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
