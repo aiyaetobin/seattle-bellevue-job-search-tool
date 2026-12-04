@@ -357,7 +357,7 @@
    "ct": "amazon|front end engineer ii, amazon leo",
    "entry": false,
    "first_seen": 1796003387,
-   "last_seen": 1796310021.5291624,
+   "last_seen": 1796396426.9684215,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "posted": null,
    "source": "amazon:seattle-area",
@@ -6508,7 +6508,7 @@
    "entry": false,
    "first_seen": 1796309710,
    "intern": true,
-   "last_seen": 1796309710,
+   "last_seen": 1796396426.9684215,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796136911.0095668,
@@ -14985,7 +14985,7 @@
    "entry": true,
    "first_seen": 1796310021,
    "intern": false,
-   "last_seen": 1796310021,
+   "last_seen": 1796396426.9684215,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796310021.760412,
@@ -26232,7 +26232,7 @@
    "entry": true,
    "first_seen": 1796310021,
    "intern": false,
-   "last_seen": 1796310021,
+   "last_seen": 1796396426.9684215,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1791644421.7241702,
@@ -28348,7 +28348,7 @@
    "entry": false,
    "first_seen": 1796309710,
    "intern": true,
-   "last_seen": 1796309710,
+   "last_seen": 1796396426.9684215,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796223310.924553,
@@ -30034,8 +30034,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 724,
- "saved_at": 1796396151,
+ "run_n": 725,
+ "saved_at": 1796396524,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30421,7 +30421,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796396426.9684215,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -30974,27 +30975,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796396426.9684215,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796396426.9684215,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796396426.9684215,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796396426.9684215,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796396426.9684215,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
