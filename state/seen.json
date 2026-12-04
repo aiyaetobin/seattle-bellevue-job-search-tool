@@ -16034,7 +16034,7 @@
    "ct": "tiktok|backend software engineer graduate feed safety",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796265311.7791471,
+   "last_seen": 1796369709.2657316,
    "loc": "Seattle, WA, United States",
    "posted": 1795651200.0,
    "source": "markdown:jobright-newgrad",
@@ -16097,6 +16097,20 @@
    "title": "Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer",
    "url": "https://jobright.ai/jobs/info/6a714fd0ee751e0c7934335d?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6a71a411ee751e0c7934463b": {
+   "company": "TikTok",
+   "ct": "tiktok|fullstack software engineer graduate global e commerce",
+   "entry": true,
+   "first_seen": 1796369709,
+   "intern": false,
+   "last_seen": 1796369709,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Fullstack Software Engineer Graduate (Global E-commerce) - 2027 Start",
+   "url": "https://jobright.ai/jobs/info/6a71a411ee751e0c7934463b?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6a71a42571acd469eeda3932": {
    "company": "TikTok",
    "ct": "tiktok|backend software engineer graduate global e commerce",
@@ -16110,6 +16124,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Backend Software Engineer Graduate (Global E-commerce) - 2027 Start",
    "url": "https://jobright.ai/jobs/info/6a71a42571acd469eeda3932?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6a73f26c1ce9647cdbcaa9c2": {
+   "company": "TikTok",
+   "ct": "tiktok|software engineer graduate global e commerce search",
+   "entry": true,
+   "first_seen": 1796369709,
+   "intern": false,
+   "last_seen": 1796369709,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer Graduate (Global E-commerce-Search) - 2027 Start",
+   "url": "https://jobright.ai/jobs/info/6a73f26c1ce9647cdbcaa9c2?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6a798c5bb17cba5690362eeb": {
    "company": "TikTok USDS Joint Venture",
@@ -16196,6 +16224,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Applied Scientist, Amazon Cryptographic Libraries",
    "url": "https://jobright.ai/jobs/info/6a95c390cabc9f6703e19b1a?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6a968cf5e4e60e4b8da595bb": {
+   "company": "TikTok",
+   "ct": "tiktok|backend software engineer graduate risk response",
+   "entry": true,
+   "first_seen": 1796369709,
+   "intern": false,
+   "last_seen": 1796369709,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Backend Software Engineer Graduate (Risk & Response) - 2027 Start",
+   "url": "https://jobright.ai/jobs/info/6a968cf5e4e60e4b8da595bb?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9": {
    "company": "TikTok",
@@ -29866,8 +29908,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 634,
- "saved_at": 1796369463,
+ "run_n": 635,
+ "saved_at": 1796369741,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
