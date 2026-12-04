@@ -5618,6 +5618,20 @@
    "title": "Software Engineer (Associate or Experienced)",
    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1?utm_source=aprameyak"
   },
+  "boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1": {
+   "company": "Boeing",
+   "ct": "boeing|associate software engineer embedded",
+   "entry": true,
+   "first_seen": 1796418911,
+   "intern": false,
+   "last_seen": 1796418911,
+   "loc": "Kent, WA",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Associate Software Engineer\u2013Embedded",
+   "url": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1"
+  },
   "boeing.wd1.myworkdayjobs.com/external_careers/job/usa---kent-wa/associate-software-engineer-embedded_jr2026519147-2": {
    "company": "Boeing",
    "ct": "boeing|associate software engineer\u2013embedded",
@@ -14695,7 +14709,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1796332221.7477114,
+   "last_seen": 1796418911.7501283,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -14767,7 +14781,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1796332221.7477114,
+   "last_seen": 1796418911.7501283,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -30258,8 +30272,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 799,
- "saved_at": 1796418653,
+ "run_n": 800,
+ "saved_at": 1796418965,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
