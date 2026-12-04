@@ -15917,6 +15917,20 @@
    "title": "Software Infrastructure Engineer (Starlink)",
    "url": "https://jobright.ai/jobs/info/6a52c0efe726ec56126a450c?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a5529f32084cd792b476915": {
+   "company": "Palantir Technologies",
+   "ct": "palantir|software engineer internship production infrastructure",
+   "entry": false,
+   "first_seen": 1796357410,
+   "intern": true,
+   "last_seen": 1796357410,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer, Internship - Production Infrastructure",
+   "url": "https://jobright.ai/jobs/info/6a5529f32084cd792b476915?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6a557daaae07d60a8d0119c6": {
    "company": "Palantir Technologies",
    "ct": "palantir|software engineer apollo platform",
@@ -16613,7 +16627,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1796265311.7791471,
+   "last_seen": 1796357410.5648665,
    "loc": "Bellevue, WA, United States",
    "new": false,
    "posted": 1795996800.0,
@@ -29838,8 +29852,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 592,
- "saved_at": 1796357217,
+ "run_n": 593,
+ "saved_at": 1796357452,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30778,32 +30792,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796357119.5779715,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796357119.5779715,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796357119.5779715,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796357119.5779715,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796357119.5779715,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
