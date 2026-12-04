@@ -84,6 +84,20 @@
    "title": "Computer Vision Engineer \u2013 Lunar Permanence",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Computer-Vision-Engineer_R76266"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mechanisms-Engineer---Radiator-Deployment-Project-Sunrise_R75752": {
+   "company": "Blue Origin",
+   "ct": "blue origin|mechanisms engineer radiator deployment project sunrise",
+   "entry": false,
+   "first_seen": 1796420060,
+   "intern": false,
+   "last_seen": 1796420060,
+   "loc": "6 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796420079.9188695,
+   "source": "workday:Blue Origin",
+   "title": "Mechanisms Engineer \u2014 Radiator Deployment-Project Sunrise",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mechanisms-Engineer---Radiator-Deployment-Project-Sunrise_R75752"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mission-Operations-Ground-Software-DevOps-Engineer---Lunar-Permanence_R74241": {
    "company": "Blue Origin",
    "ct": "blue origin|mission operations ground software devops engineer lunar permanence",
@@ -252,6 +266,20 @@
    "title": "Associate Software Engineer\u2013Embedded",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026519147-2"
   },
+  "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1": {
+   "company": "Boeing",
+   "ct": "boeing|associate software engineer embedded",
+   "entry": true,
+   "first_seen": 1796420060,
+   "intern": false,
+   "last_seen": 1796420060,
+   "loc": "USA - Kent, WA",
+   "new": true,
+   "posted": 1796420071.6532915,
+   "source": "workday:Boeing",
+   "title": "Associate Software Engineer\u2013Embedded",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1"
+  },
   "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-2": {
    "company": "Boeing",
    "ct": "boeing|software engineer associate or experienced",
@@ -335,6 +363,20 @@
    "source": "workday:Boeing (subsidiaries)",
    "title": "Associate Software Engineer\u2013Embedded",
    "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026519147-1"
+  },
+  "boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176": {
+   "company": "Boeing (subsidiaries)",
+   "ct": "boeing subsidiaries|associate software engineer embedded",
+   "entry": true,
+   "first_seen": 1796420060,
+   "intern": false,
+   "last_seen": 1796420060,
+   "loc": "USA - Kent, WA",
+   "new": true,
+   "posted": 1796420076.568566,
+   "source": "workday:Boeing (subsidiaries)",
+   "title": "Associate Software Engineer\u2013Embedded",
+   "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176"
   },
   "boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1": {
    "company": "Boeing (subsidiaries)",
@@ -980,6 +1022,20 @@
    "title": "Forward Deployment Engineer",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Forward-Deployment-Engineer_REQ383003-1"
   },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer software engineering ai data intelligence internship",
+   "entry": false,
+   "first_seen": 1796420060,
+   "intern": true,
+   "last_seen": 1796420060,
+   "loc": "Bellevue, Washington",
+   "new": true,
+   "posted": 1796420062.6874275,
+   "source": "workday:T-Mobile",
+   "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2": {
    "company": "T-Mobile",
    "ct": "t mobile|systems reliability engineer",
@@ -1359,7 +1415,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796374422,
+ "saved_at": 1796420176,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
