@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-04 05:50 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-04 05:55 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 135 roles (previous 7 days: 82)
+## Last 7 days: 136 roles (previous 7 days: 82)
 
 Plus **47 internships** (previous 7 days: 37), listed separately in OPEN_JOBS.md.
 
@@ -10,7 +10,7 @@ Plus **47 internships** (previous 7 days: 37), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 54 | 40% | 35 | +19 |
 | 2 | Infra / cloud / DevOps / SRE | 27 | 20% | 10 | +17 |
-| 3 | ML / AI / applied science | 19 | 14% | 12 | +7 |
+| 3 | ML / AI / applied science | 20 | 15% | 12 | +8 |
 | 4 | Frontend / mobile / XR | 7 | 5% | 5 | +2 |
 | 5 | Security | 7 | 5% | 5 | +2 |
 | 6 | Data engineering / analytics | 6 | 4% | 3 | +3 |
@@ -24,7 +24,7 @@ Plus **47 internships** (previous 7 days: 37), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 6 | 3 | 6 | 3 |
-| ML / AI / applied science | 19 | 12 | 11 | 8 |
+| ML / AI / applied science | 20 | 12 | 11 | 8 |
 | Security | 7 | 5 | 2 | 4 |
 | QA / test automation | 5 | 3 | 2 | 2 |
 | Embedded / firmware / hardware | 5 | 5 | 1 | 2 |
@@ -33,13 +33,13 @@ Plus **47 internships** (previous 7 days: 37), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 2 | 1 | 3 | 0 |
 | General SWE / SDE | 54 | 35 | 30 | 25 |
 | Other | 3 | 3 | 0 | 2 |
-| **Total full-time** | 135 | 82 | 65 | 56 |
+| **Total full-time** | 136 | 82 | 65 | 56 |
 | Internships | 47 | 37 | 34 | 30 |
 
 ## Most active companies, last 7 days
 
 - SpaceX: 33
-- Amazon: 21
+- Amazon: 22
 - Apple: 9
 - Blue Origin: 6
 - Microsoft: 4

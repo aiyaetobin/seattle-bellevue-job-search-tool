@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1223 full-time roles and 596 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1225 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -22,6 +22,7 @@ _1223 full-time roles and 596 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Frontend Software Engineer, Content E-commerce (Multiple Positions) | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b72a82eed946e877374?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Milliman | Healthcare Data Analyst (MedInsight) | Seattle, Washington, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
+| 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-jobs-2027) |
 | 🎓 | Boeing (subsidiaries) | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498) |
 | 🎓 | Boeing | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1) |
 | 🎓 | Sony Interactive Entertainment | Contract IT Support Specialist | WA |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/greenhouse-sonyinteractiveentertainmentglobal-6260713004?s=gh-new-grad-it-jobs-2027) |
@@ -606,6 +607,7 @@ _1223 full-time roles and 596 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Engineer, Software - Transport Automation and Orchestration | Bellevue, Washington | 2026-12-04 | 2026-12-04 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Engineer--Software---Transport-Automation-and-Orchestration_REQ352972) |
 |  | Amazon | Software Development Engineer, Amazon Leo Network Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-04 | 2026-12-04 | [apply](https://www.amazon.jobs/en/jobs/10620655/software-development-engineer-amazon-leo-network-services) |
 |  | Amazon | Software Development Engineer, Amazon Leo Network Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-04 | 2026-12-04 | [apply](https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services) |
+|  | Amazon | Software Development Engineer, Trust CX AI Innovation and Policies | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-04 | 2026-12-04 | [apply](https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies) |
 |  | Apple | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) |
 |  | SoFi | Software Engineer, Data Platform | Seattle, Washington | 2026-12-03 | 2026-12-03 | [apply](https://sofi.com/careers/job/8223788003?gh_jid=8223788003) |
 |  | Salesforce | Software Engineer: Customer Centric Engineering | 4 Locations incl. Seattle-area WA | 2026-12-03 | 2026-12-03 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681) |
@@ -804,8 +806,6 @@ _1223 full-time roles and 596 internships. 🎓 = looks entry-level / new-grad. 
 |  | Stripe | Software Engineer, Backend | Seattle, WA | 2026-11-27 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8421091) |
 |  | SpaceX | Software Engineer, Starlink Network | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
 |  | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
-|  | SpaceX | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) |
-|  | SpaceX | Software Engineer, High Performance Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) |
 
 ## Internships
 
@@ -1049,6 +1049,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern, Recommendation Global E-Commerce | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18l) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18r) |
 | 🏫 | TikTok | Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18A) |
+| 🏫 | Tencent | IT Operations Intern | Washington-Bellevue | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R107720?s=gh-new-grad-it-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-04fba0c4-1a5d-46d5-a69a-04bc82fec77e?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Expedia Group | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027) |
 | 🏫 | ByteDance | Site Reliability Engineer Intern, Data Infra | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/145) |

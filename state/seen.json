@@ -3105,6 +3105,20 @@
    "title": "Software Development Engineer, Amazon Leo Network Services",
    "url": "https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services"
   },
+  "amazon.jobs/job/10620733": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer trust cx ai innovation and policies",
+   "entry": false,
+   "first_seen": 1796363718,
+   "intern": false,
+   "last_seen": 1796363718,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Trust CX AI Innovation and Policies",
+   "url": "https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -29852,8 +29866,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 614,
- "saved_at": 1796363472,
+ "run_n": 615,
+ "saved_at": 1796363816,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30792,27 +30806,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796363718.9050908,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796363718.9050908,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796363718.9050908,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796363718.9050908,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796363718.9050908,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
