@@ -30014,6 +30014,20 @@
    "title": "Intern Data Analytics - IT programs",
    "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-new-grad-jobs-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|software engineering intern",
+   "entry": false,
+   "first_seen": 1796422212,
+   "intern": true,
+   "last_seen": 1796422212,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Engineering Intern",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027": {
    "company": "Expedia Group",
    "ct": "expedia|security engineering intern seattle",
@@ -30356,8 +30370,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 811,
- "saved_at": 1796421957,
+ "run_n": 812,
+ "saved_at": 1796422264,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30748,7 +30762,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796422212.040572,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
