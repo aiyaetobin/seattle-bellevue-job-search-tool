@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1226 full-time roles and 595 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1225 full-time roles and 596 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -92,7 +92,6 @@ _1226 full-time roles and 595 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Software Engineer, Starlink Network | Redmond, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b077c04fbcb892eea5e36c0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Software Engineer, Beam Planning (Starlink) | Redmond, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b077c4608b131a5c657ac04?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Kubernetes Platform Infrastructure Engineer (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a2d6349f1751b183c81ad54?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2026 | US, WA, Seattle | 2026-11-25 | 2026-11-30 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-jobs-2027) |
 | 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2026 | US, WA, Seattle | 2026-11-25 | 2026-11-30 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | PitchBook | AI Enablement Specialist | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006) |
 | 🎓 | SpaceX | Software Engineer - Ground Network - Starlink | Redmond, WA | 2026-11-25 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
@@ -806,6 +805,7 @@ _1226 full-time roles and 595 internships. 🎓 = looks entry-level / new-grad. 
 |  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
 |  | Stripe | Software Engineer, Backend | Seattle, WA | 2026-11-27 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8421091) |
 |  | SpaceX | Software Engineer, Starlink Network | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
+|  | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
 
 ## Internships
 
@@ -838,6 +838,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NT) |
 | 🏫 | Moloco | Machine Learning Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
+| 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-jobs-2027) |
+| 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Crane Co. | Data Analytics Intern, IT Programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NJ) |
 | 🏫 | Microsoft | UX Engineer: Intern Opportunities for University Students | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496761586/) |
 | 🏫 | Microsoft | Applied Scientist: Internship Opportunities, Turing | Redmond, Washington, United States |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-data-science-jobs-2027) |
@@ -1005,7 +1007,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | USAFacts | AI Product Intern | Bellevue, WA | 2026-11-04 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4478239009?utm_source=aprameyak) |
 | 🏫 | Microsoft | Software Engineer Intern, Teamwork Experiences | Redmond, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1dY) |
 | 🏫 | Microsoft | Software Engineer, Teamwork Experiences Internship Opportunities | Redmond, Washington, United States; Redmond, WA | 2026-11-03 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557037859-software-engineer-teamwork-experiences-internship-opportunities-united-states-washington-redmond) |
-| 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA, United States | 2026-11-03 | 2026-12-01 | [apply](https://zapply.jobs/l/d/oracle-wsp-97952?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Pacific Northwest National Laboratory | NSIP Masters Intern - Artificial Intelligence & Data Analytics - SWE Conference | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4486017781/) |
 | 🏫 | Pacific Northwest National Laboratory | NSIP Undergraduate Intern – Artificial Intelligence & Data Analytics - SWE Conference | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4486011800/) |
 | 🏫 | CWAN | Gen AI Intern | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1cn) |
