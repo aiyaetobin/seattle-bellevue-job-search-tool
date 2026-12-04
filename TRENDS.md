@@ -1,19 +1,19 @@
 # Job-type trends
 
-_Updated 2026-12-04 05:05 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-04 05:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 135 roles (previous 7 days: 84)
+## Last 7 days: 135 roles (previous 7 days: 82)
 
 Plus **47 internships** (previous 7 days: 37), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 54 | 40% | 36 | +18 |
+| 1 | General SWE / SDE | 54 | 40% | 35 | +19 |
 | 2 | Infra / cloud / DevOps / SRE | 27 | 20% | 10 | +17 |
 | 3 | ML / AI / applied science | 19 | 14% | 12 | +7 |
 | 4 | Frontend / mobile / XR | 7 | 5% | 5 | +2 |
 | 5 | Security | 7 | 5% | 5 | +2 |
-| 6 | Data engineering / analytics | 6 | 4% | 4 | +2 |
+| 6 | Data engineering / analytics | 6 | 4% | 3 | +3 |
 | 7 | Embedded / firmware / hardware | 5 | 4% | 5 | +0 |
 | 8 | QA / test automation | 5 | 4% | 3 | +2 |
 | 9 | Other | 3 | 2% | 3 | +0 |
@@ -23,7 +23,7 @@ Plus **47 internships** (previous 7 days: 37), listed separately in OPEN_JOBS.md
 
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
-| Data engineering / analytics | 6 | 4 | 6 | 3 |
+| Data engineering / analytics | 6 | 3 | 6 | 3 |
 | ML / AI / applied science | 19 | 12 | 11 | 8 |
 | Security | 7 | 5 | 2 | 4 |
 | QA / test automation | 5 | 3 | 2 | 2 |
@@ -31,9 +31,9 @@ Plus **47 internships** (previous 7 days: 37), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 27 | 10 | 10 | 9 |
 | Frontend / mobile / XR | 7 | 5 | 0 | 1 |
 | Solutions / support / sales eng | 2 | 1 | 3 | 0 |
-| General SWE / SDE | 54 | 36 | 33 | 25 |
+| General SWE / SDE | 54 | 35 | 30 | 25 |
 | Other | 3 | 3 | 0 | 2 |
-| **Total full-time** | 135 | 84 | 68 | 56 |
+| **Total full-time** | 135 | 82 | 65 | 56 |
 | Internships | 47 | 37 | 34 | 30 |
 
 ## Most active companies, last 7 days
