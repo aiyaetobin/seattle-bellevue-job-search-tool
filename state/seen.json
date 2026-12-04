@@ -14943,7 +14943,7 @@
    "entry": false,
    "first_seen": 1796262311,
    "intern": false,
-   "last_seen": 1796262311,
+   "last_seen": 1796348716.9024658,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796262118.0,
@@ -16746,7 +16746,7 @@
    "ct": "spacex|wireless software engineer starlink",
    "entry": true,
    "first_seen": 1796089213,
-   "last_seen": 1796262013.18846,
+   "last_seen": 1796348716.9024658,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -29796,8 +29796,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 563,
- "saved_at": 1796348453,
+ "run_n": 564,
+ "saved_at": 1796348814,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30736,27 +30736,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796348716.9024658,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796348716.9024658,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796348716.9024658,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796348716.9024658,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796348716.9024658,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
