@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1223 full-time roles and 598 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1223 full-time roles and 596 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1187,7 +1187,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Knowledge Graph | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cv) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Recommendation Mall | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cw) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Governance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/Cx) |
-| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694365861943953717) |
 | 🏫 | Microsoft | Research Intern - Interactive Multimodal Futures Group - Situated, Social & Ubiquitous Computing | Redmond, WA | 2026-10-14 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557041012) |
 | 🏫 | Meta | Hardware Engineer Intern, Camera & Sensing Architecture | Redmond, WA, United States | 2026-10-14 | 2026-12-01 | [apply](https://www.metacareers.com/profile/job_details/29216393121298039/) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce User Growth | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694357619162532149) |
@@ -1357,7 +1356,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | 2026-08-20 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7674029284224092421) |
 | 🏫 | Docugami | Software Engineering Intern | Kirkland, WA | 2026-08-17 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/docugami/jobs/4014838003?utm_source=aprameyak) |
 | 🏫 | ByteDance | Self-Built Engineer Intern - CDN Platform | Seattle, WA | 2026-08-14 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7673608499872827701/detail) |
-| 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation Foundation | Seattle, WA | 2026-08-12 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7672881840860940597) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation Mall | Seattle, WA | 2026-08-12 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7672920375646488885) |
 | 🏫 | ByteDance | Software Engineer Intern - AML-Engine-Orchestration | Seattle, WA | 2026-08-12 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672386983965100341/detail) |
 | 🏫 | ByteDance | Data Lake Infrastructure & Data Analytics Research Engineer Intern - Applied Machine Learning Ark | Seattle, WA | 2026-08-12 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672394389001816325/detail) |
