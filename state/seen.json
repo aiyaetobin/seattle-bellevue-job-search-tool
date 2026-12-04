@@ -11554,6 +11554,20 @@
    "title": "Channel Solutions Engineer",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5271745007"
   },
+  "greenhouse.io/job/5285246008": {
+   "company": "Anthropic",
+   "ct": "anthropic|research engineer computer use",
+   "entry": false,
+   "first_seen": 1796379013,
+   "intern": false,
+   "last_seen": 1796379013,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1782841173.0,
+   "source": "greenhouse:Anthropic",
+   "title": "Research Engineer, Computer Use",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008"
+  },
   "greenhouse.io/job/5295932007": {
    "company": "xAI",
    "ct": "xai|software engineer super intelligence",
@@ -29992,8 +30006,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 665,
- "saved_at": 1796378764,
+ "run_n": 666,
+ "saved_at": 1796379056,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
