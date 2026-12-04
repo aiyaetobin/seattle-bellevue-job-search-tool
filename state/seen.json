@@ -17607,6 +17607,20 @@
    "title": "Software Engineer Intern",
    "url": "https://jobright.ai/jobs/info/6b130d2b1d0a5ca530b402b7?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b1323b18871bada0e27fe7b": {
+   "company": "USAFacts",
+   "ct": "usafacts|graduate research data analyst intern",
+   "entry": false,
+   "first_seen": 1796422513,
+   "intern": true,
+   "last_seen": 1796422513,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "markdown:jobright-data-interns",
+   "title": "Graduate Research & Data Analyst Intern",
+   "url": "https://jobright.ai/jobs/info/6b1323b18871bada0e27fe7b?utm_campaign=1066&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems": {
    "company": "Apple",
    "ct": "apple|embedded machine learning engineer wireless technologies ecosystems",
@@ -30014,6 +30028,20 @@
    "title": "Intern Data Analytics - IT programs",
    "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-internships-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|software engineering intern",
+   "entry": false,
+   "first_seen": 1796422513,
+   "intern": true,
+   "last_seen": 1796422513,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Software Engineering Intern",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-new-grad-jobs-2027": {
    "company": "Crane Co.",
    "ct": "crane|software engineering intern",
@@ -30370,8 +30398,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 812,
- "saved_at": 1796422264,
+ "run_n": 813,
+ "saved_at": 1796422558,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30757,13 +30785,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796422513.0951707,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796422212.040572,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {

@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1226 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1226 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -813,6 +813,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | Crane Co. | Software Engineering Intern | Lynnwood, Washington |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-internships-2027) |
 | 🏫 | Crane Co. | Software Engineering Intern | Lynnwood, Washington |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-new-grad-jobs-2027) |
 | 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
 | 🏫 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
@@ -824,6 +825,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6b130d2b1d0a5ca530b402b7?utm_campaign=1079&utm_source=git) |
 | 🏫 | Amazon | Software Development Engineer Apprentice - Military Veterans | Bellevue, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a550e634119652ff3862f49?utm_campaign=1079&utm_source=git) |
 | 🏫 | ByteDance | Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6b0120f8df73191d2e6b0a34?utm_campaign=1079&utm_source=git) |
+| 🏫 | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6b1323b18871bada0e27fe7b?utm_campaign=1066&utm_source=git) |
 | 🏫 | Tmobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | 🏫 | Microsoft | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, WA | 2026-12-03 | 2026-12-04 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114605) |
 | 🏫 | Meta | Research Scientist Intern - Agentic Robot Policy | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://www.metacareers.com/jobs/2145755106044175) |
