@@ -8438,6 +8438,20 @@
    "title": "Software Engineer Intern",
    "url": "https://go.vansh.nyc/1RW"
   },
+  "go.vansh.nyc/1S1": {
+   "company": "Pacific Defense",
+   "ct": "pacific defense|software engineering intern",
+   "entry": false,
+   "first_seen": 1796345116,
+   "intern": true,
+   "last_seen": 1796345116,
+   "loc": "Mukilteo, WA",
+   "new": true,
+   "posted": 1796256000,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Software Engineering Intern",
+   "url": "https://go.vansh.nyc/1S1"
+  },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -16677,7 +16691,7 @@
    "ct": "spacex|infrastructure engineer starlink",
    "entry": true,
    "first_seen": 1796085613,
-   "last_seen": 1796258713.2487454,
+   "last_seen": 1796345116.0143952,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -19515,7 +19529,7 @@
    "entry": false,
    "first_seen": 1796258713,
    "intern": false,
-   "last_seen": 1796258713,
+   "last_seen": 1796345116.0143952,
    "loc": "Seattle",
    "new": true,
    "posted": 1796258447.557,
@@ -29726,8 +29740,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 551,
- "saved_at": 1796344863,
+ "run_n": 552,
+ "saved_at": 1796345146,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30113,7 +30127,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796345116.0143952,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
