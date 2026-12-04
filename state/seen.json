@@ -28977,7 +28977,7 @@
    "ct": "copycat ai|founding product engineer ai",
    "entry": false,
    "first_seen": 1796061615,
-   "last_seen": 1796321124.2478297,
+   "last_seen": 1796407810.8319955,
    "loc": "Seattle, WA, US",
    "posted": 1795888815.7403257,
    "source": "yc:seattle",
@@ -30132,8 +30132,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 762,
- "saved_at": 1796407544,
+ "run_n": 763,
+ "saved_at": 1796407841,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30519,8 +30519,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796407219.4059565,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
