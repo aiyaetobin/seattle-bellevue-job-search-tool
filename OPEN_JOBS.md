@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1230 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1227 full-time roles and 590 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -29,8 +29,6 @@ _1230 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Frontend Software Engineer, Content E-commerce (Multiple Positions) | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b72a82eed946e877374?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Milliman | Healthcare Data Analyst (MedInsight) | Seattle, Washington, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
-| 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-jobs-2027) |
-| 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | Boeing (subsidiaries) | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498) |
 | 🎓 | Boeing | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1) |
 | 🎓 | Sony Interactive Entertainment | Contract IT Support Specialist | WA |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/greenhouse-sonyinteractiveentertainmentglobal-6260713004?s=gh-new-grad-it-jobs-2027) |
@@ -46,7 +44,6 @@ _1230 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Backend Software Engineer, GNC (Starlink) | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6afe4baf8cffea7c97c91eca?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Software Engineer, Development Test (Starlink) | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6b00b2d53a9a0230ab029cf8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Satellite Systems Software Engineer (Starlink) | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6a8f2f09a10ee661e24d6f6c?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Apple | Database Systems SRE, ASE Coordination SRE | Seattle |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-jobs-2027) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false) |
@@ -806,6 +803,9 @@ _1230 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. 
 |  | OpenAI | Software Engineer, Infranomics | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/b6e0d9c6-a5ad-4d27-ad67-fde760e277b6) |
 |  | OpenAI | Software Engineer, Traffic Infrastructure | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/1d386acc-5fe0-44ed-b288-a6b1b891c9a8) |
 |  | OpenAI | Software Engineer, Space Foundations — Real-Time Systems | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) |
+|  | OpenAI | Software Engineer, Space Foundations — Search & Databases | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
+|  | Amazon | Network Development Engineer, AWS ADC Networking | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking) |
+|  | Amazon | System Development Engineer, Data Center Availability Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team) |
 
 ## Internships
 
@@ -813,6 +813,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
 | 🏫 | T-Mobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, Washington | 2026-12-04 | 2026-12-04 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | 🏫 | TerraPower | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
 | 🏫 | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) |
@@ -844,6 +845,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NT) |
 | 🏫 | Moloco | Machine Learning Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
+| 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-internships-2027) |
+| 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-jobs-2027) |
+| 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Crane Co. | Data Analytics Intern, IT Programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NJ) |
 | 🏫 | Microsoft | UX Engineer: Intern Opportunities for University Students | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496761586/) |
 | 🏫 | Microsoft | Applied Scientist: Internship Opportunities, Turing | Redmond, Washington, United States |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-data-science-jobs-2027) |
