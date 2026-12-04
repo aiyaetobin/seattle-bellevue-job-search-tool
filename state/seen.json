@@ -15973,6 +15973,20 @@
    "title": "Software Infrastructure Engineer (Starlink)",
    "url": "https://jobright.ai/jobs/info/6a52c0efe726ec56126a450c?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a550e634119652ff3862f49": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer apprentice military veterans",
+   "entry": false,
+   "first_seen": 1796403013,
+   "intern": true,
+   "last_seen": 1796403013,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Development Engineer Apprentice - Military Veterans",
+   "url": "https://jobright.ai/jobs/info/6a550e634119652ff3862f49?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6a5529f32084cd792b476915": {
    "company": "Palantir Technologies",
    "ct": "palantir|software engineer internship production infrastructure",
@@ -16240,7 +16254,7 @@
    "ct": "spacex|new graduate engineer software 26 27 starlink",
    "entry": true,
    "first_seen": 1796056519,
-   "last_seen": 1796316613.6913493,
+   "last_seen": 1796403013.8760066,
    "loc": "Redmond, WA, United States",
    "posted": 1795996800.0,
    "source": "markdown:jobright-newgrad",
@@ -30104,8 +30118,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 746,
- "saved_at": 1796402748,
+ "run_n": 747,
+ "saved_at": 1796403056,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30491,7 +30505,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796403013.8760066,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
