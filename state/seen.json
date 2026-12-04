@@ -3946,6 +3946,20 @@
    "title": "Software Engineer",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113257"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557114605": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern ai for digital fabrication models materials and machines",
+   "entry": false,
+   "first_seen": 1796342712,
+   "intern": true,
+   "last_seen": 1796342712,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796341981,
+   "source": "simplify:internships",
+   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605"
+  },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern cloud distributed backend",
@@ -4029,6 +4043,20 @@
    "source": "markdown:speedyapply-interns-2027",
    "title": "Software Engineering Intern",
    "url": "https://apply.workable.com/digital-control/j/AB9A181560/"
+  },
+  "apply.workable.com/pacific-defense/j/C5EDC22A89": {
+   "company": "Pacific Defense",
+   "ct": "pacific defense|software engineer intern",
+   "entry": false,
+   "first_seen": 1796342712,
+   "intern": true,
+   "last_seen": 1796342712,
+   "loc": "Mukilteo, WA",
+   "new": true,
+   "posted": 1796337687,
+   "source": "simplify:internships",
+   "title": "Software Engineer Intern",
+   "url": "https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply"
   },
   "apply.workable.com/serko-ltd/j/2BD3D4F4DE": {
    "company": "Serko",
@@ -7514,7 +7542,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796256021.3898787,
+   "last_seen": 1796342712.0930984,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -7648,7 +7676,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796256021.3898787,
+   "last_seen": 1796342712.0930984,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -7662,7 +7690,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796256021.3898787,
+   "last_seen": 1796342712.0930984,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -7724,7 +7752,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796256021.3898787,
+   "last_seen": 1796342712.0930984,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -7858,7 +7886,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796256021.3898787,
+   "last_seen": 1796342712.0930984,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -9606,7 +9634,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796256021.3898787,
+   "last_seen": 1796342712.0930984,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1787790979,
@@ -29670,8 +29698,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 543,
- "saved_at": 1796342458,
+ "run_n": 544,
+ "saved_at": 1796342750,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30057,8 +30085,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796342419.3552403,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
