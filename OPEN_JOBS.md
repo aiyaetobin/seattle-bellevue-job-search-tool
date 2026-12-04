@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1221 full-time roles and 595 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1221 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -890,6 +890,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - AI /Machine Learning Numerics & Efficiency | Redmond, Washington, United States | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068183?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383588?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383587?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383588?s=gh-new-grad-jobs-2027) |
+| 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383587?s=gh-new-grad-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383588?s=gh-internships-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383587?s=gh-internships-2027) |
 | 🏫 | CrowdStrike | Product Engineering Intern - Threat Detection | 2 Locations incl. Seattle-area WA | 2026-11-24 | 2026-12-02 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Threat-Detection_R30621) |
