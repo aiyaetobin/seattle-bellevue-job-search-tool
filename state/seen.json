@@ -11341,7 +11341,7 @@
    "ct": "anduril|multinational digital infrastructure full stack sw eng",
    "entry": false,
    "first_seen": 1796061911,
-   "last_seen": 1796322013.1973078,
+   "last_seen": 1796408709.8696218,
    "loc": "Seattle, Washington, United States",
    "posted": 1778514668.0,
    "source": "greenhouse:Anduril",
@@ -30132,8 +30132,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 765,
- "saved_at": 1796408464,
+ "run_n": 766,
+ "saved_at": 1796408756,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30519,7 +30519,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796408709.8696218,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
