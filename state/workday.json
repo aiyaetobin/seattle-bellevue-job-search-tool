@@ -224,6 +224,20 @@
    "title": "CNC Machining and CAM Automation Engineer",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Customer-Deployment-Engineer---Master-Scheduler_R69104": {
+   "company": "Blue Origin",
+   "ct": "blue origin|master scheduler customer deployment engineer",
+   "entry": false,
+   "first_seen": 1796423809,
+   "intern": false,
+   "last_seen": 1796423809,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796423828.6332438,
+   "source": "workday:Blue Origin",
+   "title": "Master Scheduler - Customer Deployment Engineer",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Customer-Deployment-Engineer---Master-Scheduler_R69104"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Software-Development-Engineer_R76003": {
    "company": "Blue Origin",
    "ct": "blue origin|software development engineer",
@@ -1429,7 +1443,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796423027,
+ "saved_at": 1796423935,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
