@@ -10,6 +10,7 @@ _1224 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-data-science-jobs-2027) |
+| 🎓 | SoFi | Software Engineer, Data Platform (Master's) | Seattle, WA | 2026-12-03 | 2026-12-04 | [apply](https://go.vansh.nyc/1Sn) |
 | 🎓 | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/greenhouse-spacex-8970732002?s=gh-new-grad-it-jobs-2027) |
 | 🎓 | SpaceX | RF Front-End Module Design Engineer - RFIC Engineering | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) |
 | 🎓 | TikTok | Backend Software Engineer Graduate (Risk & Response) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a968cf5e4e60e4b8da595bb?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -805,7 +806,6 @@ _1224 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer, Starlink Network | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
 |  | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
 |  | SpaceX | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) |
-|  | SpaceX | Software Engineer, High Performance Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) |
 
 ## Internships
 

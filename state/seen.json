@@ -8536,6 +8536,20 @@
    "title": "Software Engineering Intern",
    "url": "https://go.vansh.nyc/1S1"
   },
+  "go.vansh.nyc/1Sn": {
+   "company": "SoFi",
+   "ct": "sofi|software engineer data platform master s",
+   "entry": true,
+   "first_seen": 1796415318,
+   "intern": false,
+   "last_seen": 1796415318,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796334848,
+   "source": "simplify:vanshb03-2027",
+   "title": "Software Engineer, Data Platform (Master's)",
+   "url": "https://go.vansh.nyc/1Sn"
+  },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -30188,8 +30202,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 787,
- "saved_at": 1796415056,
+ "run_n": 788,
+ "saved_at": 1796415416,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31128,27 +31142,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796415318.3671293,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796415318.3671293,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796415318.3671293,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796415318.3671293,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796415318.3671293,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
