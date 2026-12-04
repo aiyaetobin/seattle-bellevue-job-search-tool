@@ -21769,6 +21769,20 @@
    "title": "Member of Technical Staff, Reliability Engineer",
    "url": "https://jobs.lever.co/lumotive/1e497d72-4507-4cef-952a-40627df652e0"
   },
+  "jobs.lever.co/lumotive/3c80151c-5229-4d7f-b84f-69a5723918c1": {
+   "company": "Lumotive",
+   "ct": "lumotive|member of technical staff hardware test automation engineer",
+   "entry": false,
+   "first_seen": 1796357119,
+   "intern": false,
+   "last_seen": 1796357119,
+   "loc": "Redmond, Washington",
+   "new": true,
+   "posted": 1796356894.071,
+   "source": "lever:Lumotive",
+   "title": "Member of Technical Staff, Hardware Test Automation Engineer",
+   "url": "https://jobs.lever.co/lumotive/3c80151c-5229-4d7f-b84f-69a5723918c1"
+  },
   "jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1": {
    "company": "Palantir",
    "ct": "palantir|software engineer, internship - production infrastructure",
@@ -29824,8 +29838,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 591,
- "saved_at": 1796356845,
+ "run_n": 592,
+ "saved_at": 1796357217,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30211,8 +30225,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796356818.2066257,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -30765,27 +30778,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796357119.5779715,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796357119.5779715,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796357119.5779715,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796357119.5779715,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796357119.5779715,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
