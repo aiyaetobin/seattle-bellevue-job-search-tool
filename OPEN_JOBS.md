@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1219 full-time roles and 601 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1218 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -107,7 +107,6 @@ _1219 full-time roles and 601 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Serko Ltd | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd) |
 | 🎓 | Ryan | Full Stack AI Engineer - May 2027 Grads | Washington | 2026-11-24 | 2026-11-30 | [apply](https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Apple | New Grad 2027: Engineer Evolve Services Rotation Program | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://go.vansh.nyc/1Kc) |
-| 🎓 | Amazon.com Services LLC | Data Engineer I | Bellevue, WA | 2026-11-23 | 2026-11-30 | [apply](https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | UST | Junior Full Stack Developer (Data CoE) | Bellevue, WA, United States | 2026-11-23 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b00aabfd1fe3bc162e3db6b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Wsrb | Software Engineer I | Washington | 2026-11-23 | 2026-12-02 | [apply](https://wsrb.bamboohr.com/careers/25) |
 | 🎓 | Nintendo | CONTRACT - Associate Software Engineer, Audio (NTD) | Redmond, WA | 2026-11-23 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4251061009) |
@@ -806,6 +805,7 @@ _1219 full-time roles and 601 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Full Stack Software Engineer, AWS Data Center Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-11-26 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering) |
 |  | Cisco | Leader, Software Engineering | 10 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018) |
 |  | Blue Origin | Space Systems Security Engineer | 2 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Space-Coast-FL/Space-Systems-Security-Engineer_R75956) |
+|  | Stripe | Infrastructure Engineer, Workflow Engine | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8414532) |
 
 ## Internships
 
@@ -826,6 +826,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Software Engineer Intern (Data Arch - E-commerce) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a701a2c41b41d325296dda9?utm_campaign=1079&utm_source=git) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a714fd0ee751e0c7934335d?utm_campaign=1079&utm_source=git) |
 | 🏫 | ByteDance | AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b54277b2b5c22f4b07a?utm_campaign=1079&utm_source=git) |
+| 🏫 | Pacific Defense | Software Engineering Intern- Mukilteo, WA | Mukilteo, WA | 2026-12-03 | 2026-12-04 | [apply](https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense) |
 | 🏫 | Skyband Systems | Summer 2027 Internship: Software Engineering  | Kirkland, WA | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06/application?utm_source=aprameyak) |
 | 🏫 | Carnival Corporation | Intern, Crew Operations BI Report Developer | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14495?utm_source=aprameyak) |
 | 🏫 | Carnival Corporation | Intern, AI-Powered Competitive Intelligence & Revenue Analytics | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14511?utm_source=aprameyak) |

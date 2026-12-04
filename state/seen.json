@@ -12126,7 +12126,7 @@
    "entry": false,
    "first_seen": 1796257512,
    "intern": false,
-   "last_seen": 1796257512,
+   "last_seen": 1796343924.3857987,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1794156122.0,
@@ -13392,7 +13392,7 @@
    "entry": false,
    "first_seen": 1796171110,
    "intern": false,
-   "last_seen": 1796257512.7795115,
+   "last_seen": 1796343924.3857987,
    "loc": "Seattle, USA",
    "new": true,
    "posted": 1796170991.0,
@@ -14637,7 +14637,7 @@
    "ct": "spacex|infrastructure security engineer bare metal platform",
    "entry": false,
    "first_seen": 1796084418,
-   "last_seen": 1796257512.7795115,
+   "last_seen": 1796343924.3857987,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796084219.0,
@@ -22457,6 +22457,20 @@
    "title": "Software Engineer 1",
    "url": "https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd"
   },
+  "jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense": {
+   "company": "Pacific Defense",
+   "ct": "pacific defense|software engineering intern mukilteo wa",
+   "entry": false,
+   "first_seen": 1796343924,
+   "intern": true,
+   "last_seen": 1796343924,
+   "loc": "Mukilteo, WA",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Software Engineering Intern- Mukilteo, WA",
+   "url": "https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense"
+  },
   "jobs.zs.com/jobs/63368?icims=1": {
    "company": "ZS",
    "ct": "zs|advanced data science associate intern university students",
@@ -29712,8 +29726,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 547,
- "saved_at": 1796343719,
+ "run_n": 548,
+ "saved_at": 1796343951,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30099,7 +30113,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796343924.3857987,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -30652,32 +30667,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796343621.2783785,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796343621.2783785,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796343621.2783785,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796343621.2783785,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796343621.2783785,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
