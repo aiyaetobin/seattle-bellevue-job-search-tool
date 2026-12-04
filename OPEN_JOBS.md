@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1221 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1221 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -876,6 +876,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-jobs-2027) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-26 | 2026-12-01 | [apply](https://go.vansh.nyc/1K0) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | 2026-11-26 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
+| 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | US, WA, Redmond | 2026-11-25 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-internships-2027) |
 | 🏫 | Microsoft | Research Intern - AI Systems Architecture and Efficient LLM Inference | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557079428) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.workable.com/digital-control/j/AB9A181560/) |
 | 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |
@@ -886,6 +887,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - AI /Machine Learning Numerics & Efficiency | Redmond, Washington, United States | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068183?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383588?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383587?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383588?s=gh-new-grad-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383587?s=gh-new-grad-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383588?s=gh-internships-2027) |
 | 🏫 | T-Mobile | Summer 2027 Data Analyst Internship | Bellevue, Washington | 2026-11-24 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ383587?s=gh-internships-2027) |
@@ -1014,7 +1016,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | USAFacts | AI Product Intern | Bellevue, WA | 2026-11-04 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4478239009?utm_source=aprameyak) |
 | 🏫 | Microsoft | Software Engineer Intern, Teamwork Experiences | Redmond, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1dY) |
 | 🏫 | Microsoft | Software Engineer, Teamwork Experiences Internship Opportunities | Redmond, Washington, United States; Redmond, WA | 2026-11-03 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557037859-software-engineer-teamwork-experiences-internship-opportunities-united-states-washington-redmond) |
-| 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA, United States | 2026-11-03 | 2026-12-01 | [apply](https://zapply.jobs/l/d/oracle-wsp-97952?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Pacific Northwest National Laboratory | NSIP Masters Intern - Artificial Intelligence & Data Analytics - SWE Conference | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4486017781/) |
 | 🏫 | Pacific Northwest National Laboratory | NSIP Undergraduate Intern – Artificial Intelligence & Data Analytics - SWE Conference | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4486011800/) |
 | 🏫 | CWAN | Gen AI Intern | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1cn) |
