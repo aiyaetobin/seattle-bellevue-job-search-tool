@@ -15917,6 +15917,20 @@
    "title": "Software Infrastructure Engineer (Starlink)",
    "url": "https://jobright.ai/jobs/info/6a52c0efe726ec56126a450c?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a557daaae07d60a8d0119c6": {
+   "company": "Palantir Technologies",
+   "ct": "palantir|software engineer apollo platform",
+   "entry": true,
+   "first_seen": 1796355611,
+   "intern": false,
+   "last_seen": 1796355611,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796256000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer - Apollo Platform",
+   "url": "https://jobright.ai/jobs/info/6a557daaae07d60a8d0119c6?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86": {
    "company": "Palantir Technologies",
    "ct": "palantir|software engineer new grad production infrastructure",
@@ -16110,7 +16124,7 @@
    "ct": "tiktok|self built engineer graduate cdn platform",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796265311.7791471,
+   "last_seen": 1796355611.937594,
    "loc": "Seattle, WA, United States",
    "posted": 1795910400.0,
    "source": "markdown:jobright-newgrad",
@@ -29810,8 +29824,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 586,
- "saved_at": 1796355338,
+ "run_n": 587,
+ "saved_at": 1796355643,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
