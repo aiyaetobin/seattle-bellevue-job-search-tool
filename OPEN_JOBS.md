@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1220 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1219 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -10,7 +10,6 @@ _1220 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/greenhouse-spacex-8970732002?s=gh-new-grad-it-jobs-2027) |
 | 🎓 | SpaceX | RF Front-End Module Design Engineer - RFIC Engineering | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) |
-| 🎓 | Microsoft | Software Engineer - Red Team | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557045558) |
 | 🎓 | TikTok | Backend Software Engineer Graduate (Risk & Response) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a968cf5e4e60e4b8da595bb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok | Backend Software Engineer Graduate (Machine Moderation Platform) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a6ffdc1160eda5948e8d14b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok | Software Engineer Graduate (Global E-commerce-Search) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a73f26c1ce9647cdbcaa9c2?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -806,6 +805,7 @@ _1220 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Network Software Integration Engineer (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002) |
 |  | Amazon | Full Stack Software Engineer, AWS Data Center Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-11-26 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering) |
 |  | Cisco | Leader, Software Engineering | 10 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018) |
+|  | Blue Origin | Space Systems Security Engineer | 2 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Space-Coast-FL/Space-Systems-Security-Engineer_R75956) |
 
 ## Internships
 
