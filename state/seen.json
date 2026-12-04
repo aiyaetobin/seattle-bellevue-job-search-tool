@@ -29048,7 +29048,7 @@
    "entry": true,
    "first_seen": 1796311214,
    "intern": false,
-   "last_seen": 1796311214,
+   "last_seen": 1796397912.9620163,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1788535215.257374,
@@ -29097,7 +29097,7 @@
    "ct": "whatnot|machine learning platform engineer",
    "entry": true,
    "first_seen": 1796051111,
-   "last_seen": 1796311214.2255397,
+   "last_seen": 1796397912.9620163,
    "loc": "Seattle, WA",
    "posted": 1790867111.7915776,
    "source": "yc:seattle",
@@ -29740,7 +29740,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1796301917.6169562,
+   "last_seen": 1796397912.9620163,
    "loc": "Washington - Seattle",
    "new": false,
    "posted": 1793524213.4475749,
@@ -30048,8 +30048,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 729,
- "saved_at": 1796397655,
+ "run_n": 730,
+ "saved_at": 1796397939,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
