@@ -1,12 +1,11 @@
 # Open matching jobs
 
-_1221 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1219 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
-| 🎓 | Bristol Myers Squibb | Specialist - MSAT Cell Therapy Engineering Services, Process Support | Bothell - WA - US |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608870?s=gh-new-grad-jobs-2027) |
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-data-science-jobs-2027) |
@@ -534,7 +533,6 @@ _1221 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Graduate | Seattle, WA | 2026-08-11 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7672392998189959429/detail) |
 | 🎓 | Amazon | Data Engineer I - Fire TV | Seattle, WA | 2026-08-11 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10513820/apply) |
 | 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad | Seattle, WA | 2026-08-11 | 2026-11-30 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473?utm_source=aprameyak) |
-| 🎓 | Axon | Software Engineer I | Seattle, Washington, United States | 2026-08-10 | 2026-12-03 | [apply](https://job-boards.greenhouse.io/axon/jobs/7576576003) |
 | 🎓 | Blue Origin | Software Development Engineer I - Early Career | Seattle, WA | 2026-08-10 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2026-Starts-_R70051?utm_source=aprameyak) |
 | 🎓 | Pariveda Solutions | Entry Level Software Engineer | Seattle, WA | 2026-08-08 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/pariveda/cc4fc0be-c414-4aba-a15d-64daa03476a0?utm_source=aprameyak) |
 | 🎓 | K2 Space | Ground Software Engineer | Seattle, WA | 2026-08-07 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5373554008) |
@@ -806,6 +804,8 @@ _1221 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer, High Performance Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) |
 |  | SpaceX | Software Engineer, Beam Planning (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962728002?gh_jid=8962728002) |
 |  | SpaceX | Network Software Integration Engineer (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002) |
+|  | Amazon | Full Stack Software Engineer, AWS Data Center Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-11-26 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering) |
+|  | Cisco | Leader, Software Engineering | 10 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018) |
 
 ## Internships
 
@@ -863,8 +863,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
-| 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
+| 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Atoms | Software Engineering Intern - 2027 Summer Term | Seattle, WA | 2026-11-27 | 2026-12-01 | [apply](https://grnh.se/bbtj7od12us) |
 | 🏫 | Atoms | Software Engineer Intern | Seattle, WA | 2026-11-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-data-science-jobs-2027) |
