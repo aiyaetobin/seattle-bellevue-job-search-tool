@@ -3806,6 +3806,20 @@
    "title": "Research Intern - AI Coding Agents",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557073425": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer securing ai",
+   "entry": true,
+   "first_seen": 1796427310,
+   "intern": false,
+   "last_seen": 1796427310,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1795488684,
+   "source": "simplify:newgrad",
+   "title": "Software Engineer-Securing AI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557073455": {
    "company": "Microsoft",
    "ct": "microsoft|research intern microsoft research software hardware co design",
@@ -22151,6 +22165,34 @@
    "title": "AI/ML Engineer",
    "url": "https://jobs.gsk.com/gb/en/job/450418"
   },
+  "jobs.jobvite.com/mckinstry/job/oVobBfwP?fr=false&nl=1": {
+   "company": "McKinstry",
+   "ct": "mckinstry|ai software development intern",
+   "entry": false,
+   "first_seen": 1796427310,
+   "intern": true,
+   "last_seen": 1796427310,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796426657,
+   "source": "simplify:internships",
+   "title": "AI Software Development Intern",
+   "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false"
+  },
+  "jobs.jobvite.com/mckinstry/job/olobBfwf?fr=false&nl=1": {
+   "company": "McKinstry",
+   "ct": "mckinstry|ai intern",
+   "entry": false,
+   "first_seen": 1796427310,
+   "intern": true,
+   "last_seen": 1796427310,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796426657,
+   "source": "simplify:internships",
+   "title": "AI Intern",
+   "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false"
+  },
   "jobs.lever.co/artera-2/66019d50-3ae7-490e-9d64-6d4ad7e60ad4": {
    "company": "Artera",
    "ct": "artera|ai builder",
@@ -29876,6 +29918,20 @@
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "url": "https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/microsoft-200070031?s=gh-internships-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern ai system architecture modeling and performance",
+   "entry": false,
+   "first_seen": 1796427310,
+   "intern": true,
+   "last_seen": 1796427310,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": 1796423710.484148,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "url": "https://zapply.jobs/l/d/microsoft-200070031?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/oracle-fortive-11064?s=gh-internships-2027": {
    "company": "Fortive",
    "ct": "fortive|service engineer intern",
@@ -29978,7 +30034,7 @@
    "entry": true,
    "first_seen": 1796252418,
    "intern": false,
-   "last_seen": 1796338818.6005414,
+   "last_seen": 1796427310.3604448,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -30426,8 +30482,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 828,
- "saved_at": 1796427051,
+ "run_n": 829,
+ "saved_at": 1796427337,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -30813,7 +30869,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796427014.4709158,
    "sig": "a11139fa2cd9"
   },
