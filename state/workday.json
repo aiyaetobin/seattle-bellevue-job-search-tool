@@ -812,6 +812,34 @@
    "title": "Summer 2027 Intern - Software Engineer (Security/Government)",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1"
   },
+  "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1": {
+   "company": "Salesforce",
+   "ct": "salesforce|summer intern software engineer",
+   "entry": false,
+   "first_seen": 1796460710,
+   "intern": true,
+   "last_seen": 1796460710,
+   "loc": "8 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1793868720.4823954,
+   "source": "workday:Salesforce",
+   "title": "Summer 2027 Intern - Software Engineer",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1"
+  },
+  "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Forward-Deployed-Engineer--FDE----Agentforce-Orchestration_JR357427": {
+   "company": "Salesforce",
+   "ct": "salesforce|forward deployed engineer fde agentforce orchestration",
+   "entry": false,
+   "first_seen": 1796460710,
+   "intern": false,
+   "last_seen": 1796460710,
+   "loc": "11 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1793868720.4824016,
+   "source": "workday:Salesforce",
+   "title": "Forward Deployed Engineer (FDE) \u2014 Agentforce Orchestration",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Forward-Deployed-Engineer--FDE----Agentforce-Orchestration_JR357427"
+  },
   "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Product-Vulnerability-Engineer_JR355838": {
    "company": "Salesforce",
    "ct": "salesforce|product vulnerability engineer",
@@ -1457,7 +1485,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796459852,
+ "saved_at": 1796460752,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -1488,49 +1516,49 @@
   "workday:Adobe": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "c35b3223bf8f"
   },
@@ -1542,21 +1570,21 @@
   "workday:F5": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "9896d2dfc865"
   },
@@ -1568,7 +1596,7 @@
   "workday:Remitly": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "bb88278680c3"
   },
@@ -1590,56 +1618,56 @@
   "workday:Seattle Children's": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "0b9a6d48a6aa"
   },
   "workday:Sonos": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "e32e0f3fcee9"
   },
   "workday:Visa": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1796454410.309789,
    "sig": "cc71547de5a6"
   }
