@@ -16782,7 +16782,7 @@
    "ct": "leidos|quality assurance engineer",
    "entry": true,
    "first_seen": 1796007647,
-   "last_seen": 1796359511.507192,
+   "last_seen": 1796446210.7201118,
    "loc": "Lynnwood, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -30776,8 +30776,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 892,
- "saved_at": 1796445938,
+ "run_n": 893,
+ "saved_at": 1796446237,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31163,7 +31163,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796446210.7201118,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
