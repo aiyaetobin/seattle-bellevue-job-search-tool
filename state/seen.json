@@ -16329,7 +16329,7 @@
    "entry": false,
    "first_seen": 1796403013,
    "intern": true,
-   "last_seen": 1796403013,
+   "last_seen": 1796489710.4679139,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796342400.0,
@@ -16618,7 +16618,7 @@
    "ct": "spacex|new graduate engineer software 26 27 starlink",
    "entry": true,
    "first_seen": 1796056519,
-   "last_seen": 1796403013.8760066,
+   "last_seen": 1796489710.4679139,
    "loc": "Redmond, WA, United States",
    "posted": 1795996800.0,
    "source": "markdown:jobright-newgrad",
@@ -30860,8 +30860,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1038,
- "saved_at": 1796489437,
+ "run_n": 1039,
+ "saved_at": 1796489737,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
