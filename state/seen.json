@@ -8570,7 +8570,7 @@
    "entry": false,
    "first_seen": 1796345116,
    "intern": true,
-   "last_seen": 1796345116,
+   "last_seen": 1796431519.0446153,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796256000,
@@ -8620,6 +8620,34 @@
    "title": "AI Software Development Intern",
    "url": "https://go.vansh.nyc/1SQ"
   },
+  "go.vansh.nyc/1SX": {
+   "company": "TerraPower",
+   "ct": "terrapower|ai developer intern hr technology and workforce intelligence",
+   "entry": false,
+   "first_seen": 1796431519,
+   "intern": true,
+   "last_seen": 1796431519,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796419292,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "AI Developer Intern, HR Technology and Workforce Intelligence",
+   "url": "https://go.vansh.nyc/1SX"
+  },
+  "go.vansh.nyc/1SY": {
+   "company": "TerraPower",
+   "ct": "terrapower|digital twin developer intern",
+   "entry": false,
+   "first_seen": 1796431519,
+   "intern": true,
+   "last_seen": 1796431519,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796421579,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Digital Twin Developer Intern",
+   "url": "https://go.vansh.nyc/1SY"
+  },
   "go.vansh.nyc/1Sn": {
    "company": "SoFi",
    "ct": "sofi|software engineer data platform master s",
@@ -8633,6 +8661,20 @@
    "source": "simplify:vanshb03-2027",
    "title": "Software Engineer, Data Platform (Master's)",
    "url": "https://go.vansh.nyc/1Sn"
+  },
+  "go.vansh.nyc/1T0": {
+   "company": "TerraPower",
+   "ct": "terrapower|ai developer intern finance",
+   "entry": false,
+   "first_seen": 1796431519,
+   "intern": true,
+   "last_seen": 1796431519,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796420948,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "AI Developer Intern, Finance",
+   "url": "https://go.vansh.nyc/1T0"
   },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
@@ -17181,7 +17223,7 @@
    "ct": "spacex|infrastructure engineer starlink",
    "entry": true,
    "first_seen": 1796085613,
-   "last_seen": 1796345116.0143952,
+   "last_seen": 1796431519.0446153,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -18461,7 +18503,7 @@
    "entry": false,
    "first_seen": 1796258419,
    "intern": false,
-   "last_seen": 1796344831.1787446,
+   "last_seen": 1796431519.0446153,
    "loc": "Seattle",
    "new": true,
    "posted": 1796256000.0,
@@ -20187,7 +20229,7 @@
    "entry": false,
    "first_seen": 1796258713,
    "intern": false,
-   "last_seen": 1796345116.0143952,
+   "last_seen": 1796431519.0446153,
    "loc": "Seattle",
    "new": true,
    "posted": 1796258447.557,
@@ -30608,8 +30650,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 842,
- "saved_at": 1796431259,
+ "run_n": 843,
+ "saved_at": 1796431616,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31548,27 +31590,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796431519.0446153,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796431519.0446153,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796431519.0446153,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796431519.0446153,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796431519.0446153,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
