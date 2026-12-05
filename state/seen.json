@@ -16343,7 +16343,7 @@
    "entry": true,
    "first_seen": 1796355611,
    "intern": false,
-   "last_seen": 1796355611,
+   "last_seen": 1796442013.4428468,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796256000.0,
@@ -16614,7 +16614,7 @@
    "ct": "tiktok|self built engineer graduate cdn platform",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796355611.937594,
+   "last_seen": 1796442013.4428468,
    "loc": "Seattle, WA, United States",
    "posted": 1795910400.0,
    "source": "markdown:jobright-newgrad",
@@ -30776,8 +30776,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 878,
- "saved_at": 1796441736,
+ "run_n": 879,
+ "saved_at": 1796442045,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
