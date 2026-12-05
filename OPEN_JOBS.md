@@ -1,13 +1,12 @@
 # Open matching jobs
 
-_1230 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1228 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🎓 | Boeing (subsidiaries) | Associate Software Engineer–Embedded | USA - Kent, WA | 2026-12-04 | 2026-12-04 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176) |
-| 🎓 | Bristol Myers Squibb | Specialist - MSAT Cell Therapy Engineering Services, Process Support | Bothell - WA - US |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608870?s=gh-new-grad-jobs-2027) |
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Boeing | Associate Software Engineer–Embedded | Kent, WA | 2026-12-04 | 2026-12-05 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027) |
@@ -17,8 +16,8 @@ _1230 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | TikTok | Software Engineer Graduate (Global E-commerce-Search) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a73f26c1ce9647cdbcaa9c2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok | Backend Software Engineer Graduate (Risk & Response) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a968cf5e4e60e4b8da595bb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok | Backend Software Engineer Graduate (Machine Moderation Platform) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a6ffdc1160eda5948e8d14b?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | TikTok | (General hire) Backend Software Engineer Graduate (Trust & Safety) - 2027 Start | Seattle | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok | Fullstack Software Engineer Graduate (Global E-commerce) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a71a411ee751e0c7934463b?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | TikTok | (General hire) Backend Software Engineer Graduate (Trust & Safety) - 2027 Start | Seattle | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok | Backend Software Engineer Graduate (Global E-commerce) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6a71a42571acd469eeda3932?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Palantir Technologies | Software Engineer - Apollo Platform | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a557daaae07d60a8d0119c6?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Software Development Engineer, Platform Engineering & Emerging Technology | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6af493851b2c5dcbbcd61ff2?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -36,8 +35,8 @@ _1230 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Adobe | Applied Scientist | Seattle, WA | 2026-12-02 | 2026-12-03 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6b105e9c311724ec505f8cb2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Software Engineer (Starlink Community) | Redmond, WA, United States | 2026-12-02 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b10c49da82eed946e875db0?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | SpaceX | Software Engineer (Starlink High-Throughput Networking) | Redmond, WA, United States | 2026-12-02 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b10c48f277b2b5c22f49af5?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Software Engineer (Starlink Aviation) | Redmond, WA, United States | 2026-12-02 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b10c48e277b2b5c22f49af4?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | SpaceX | Software Engineer (Starlink High-Throughput Networking) | Redmond, WA, United States | 2026-12-02 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b10c48f277b2b5c22f49af5?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Software Engineer (Starlink Transit) | Redmond, WA, United States | 2026-12-02 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b10c48f7b95ec2d6bf96409?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6b00b4410f536e0ba72767f2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Backend Software Engineer, GNC (Starlink) | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6afe4baf8cffea7c97c91eca?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -80,7 +79,6 @@ _1230 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon.com Services LLC | Data Engineer I, SPIV Data Engineering | Seattle, WA | 2026-11-28 | 2026-11-30 | [apply](https://zapply.jobs/l/d/amazon-69339374-aade-4d6f-aa6c-a6cbe6ae8547?s=gh-new-grad-jobs-2027) |
 | 🎓 | SpaceX | Software Infrastructure Engineer (Starlink) | Redmond, WA, United States | 2026-11-28 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a52c0efe726ec56126a450c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Software Development Engineer, Platform Engineering & Emerging Technology | Seattle, WA, United States | 2026-11-28 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aeec0ba40b5de2d2b30e5e4?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Overland AI | Software Engineer - Behaviors & Planning | Seattle, WA, United States | 2026-11-28 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aee30d1c7498922fe0c9bcb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Data Engineer I, SPIV Data Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-11-28 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10616076/data-engineer-i-spiv-data-engineering) |
 | 🎓 | Leidos | Quality Assurance Engineer | Lynnwood, WA, United States | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6acfa8affe7a9bd5a6b99309?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Blue Origin | Additive Machine Programmer I (Early Career) | Greater Seattle Area | 2026-11-26 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Additive-Machine-Programmer-I--Early-Career-_R74547) |
@@ -806,6 +804,8 @@ _1230 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 |  | OpenAI | Machine Learning Engineer, Core Experimentation | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/9d4d2727-27f3-4a63-857c-a96466130645) |
 |  | OpenAI | Forward Deployed Engineer (FDE) - Seattle | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9) |
 |  | OpenAI | Physical Network & Structured Cabling Engineer | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/9eb3a6a6-adff-4e82-83b6-97df514ba9bd) |
+|  | OpenAI | Software Engineer, Cooperative AI | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/7613aca3-9dd8-41cd-b114-06ef4de967a9) |
+|  | OpenAI | Software Engineer, HSM Infrastructure Security, Consumer Devices | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/96475a30-5aa1-4c56-802d-fe8a54c9cbd9) |
 
 ## Internships
 
