@@ -821,6 +821,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Starfish Space | Software Engineer Intern | Tukwila, WA | 2026-12-05 | 2026-12-05 | [apply](https://go.vansh.nyc/1T4) |
 | 🏫 | Cranecompany | Software Engineering Intern | Lynnwood, WA | 2026-12-05 | 2026-12-05 | [apply](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
 | 🏫 | Salesforce | AI Labs Summer Internship, Emerging Talent | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248-2?utm_source=aprameyak) |
+| 🏫 | Salesforce | Summer 2027 Intern - Software Engineer (Security/Government) | Bellevue, WA | 2026-12-05 | 2026-12-05 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911?utm_source=aprameyak) |
 | 🏫 | McKinstry | AI Software Development Intern | Seattle, WA | 2026-12-04 | 2026-12-04 | [apply](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) |
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-04 | 2026-12-04 | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
 | 🏫 | McKinstry | Software Development Intern, AI | Seattle, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SL) |
@@ -1033,7 +1034,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | USAFacts | AI Product Intern | Bellevue, WA | 2026-11-04 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4478239009?utm_source=aprameyak) |
 | 🏫 | Microsoft | Software Engineer Intern, Teamwork Experiences | Redmond, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1dY) |
 | 🏫 | Microsoft | Software Engineer, Teamwork Experiences Internship Opportunities | Redmond, Washington, United States; Redmond, WA | 2026-11-03 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557037859-software-engineer-teamwork-experiences-internship-opportunities-united-states-washington-redmond) |
-| 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA, United States | 2026-11-03 | 2026-12-01 | [apply](https://zapply.jobs/l/d/oracle-wsp-97952?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Pacific Northwest National Laboratory | NSIP Masters Intern - Artificial Intelligence & Data Analytics - SWE Conference | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4486017781/) |
 | 🏫 | Pacific Northwest National Laboratory | NSIP Undergraduate Intern – Artificial Intelligence & Data Analytics - SWE Conference | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4486011800/) |
 | 🏫 | CWAN | Gen AI Intern | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1cn) |

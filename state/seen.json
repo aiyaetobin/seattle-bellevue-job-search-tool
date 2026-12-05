@@ -306,7 +306,7 @@
    "entry": false,
    "first_seen": 1796312713,
    "intern": false,
-   "last_seen": 1796399416.2626255,
+   "last_seen": 1796485817.3310816,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1788393600.0,
@@ -2859,7 +2859,7 @@
    "entry": false,
    "first_seen": 1796139612,
    "intern": false,
-   "last_seen": 1796399416.2626255,
+   "last_seen": 1796485817.3310816,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796083200.0,
@@ -28166,6 +28166,20 @@
    "title": "AI Labs Summer Internship, Emerging Talent",
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248-2?utm_source=aprameyak"
   },
+  "salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911": {
+   "company": "Salesforce",
+   "ct": "salesforce|summer intern software engineer security government",
+   "entry": false,
+   "first_seen": 1796485817,
+   "intern": true,
+   "last_seen": 1796485817,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796428800.0,
+   "source": "jsonfeed:aprameyak-interns-2027",
+   "title": "Summer 2027 Intern - Software Engineer (Security/Government)",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911?utm_source=aprameyak"
+  },
   "salesforce.wd12.myworkdayjobs.com/external_career_site/job/california---palo-alto/senior-software-engineer_jr360316": {
    "company": "Salesforce",
    "ct": "salesforce|software engineering mts",
@@ -30134,7 +30148,7 @@
    "entry": false,
    "first_seen": 1796139016,
    "intern": true,
-   "last_seen": 1796399112.6777968,
+   "last_seen": 1796485817.3310816,
    "loc": "Redmond, Washington, United States",
    "new": true,
    "posted": null,
@@ -30846,8 +30860,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1025,
- "saved_at": 1796485552,
+ "run_n": 1026,
+ "saved_at": 1796485914,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31786,27 +31800,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796485817.3310816,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796485817.3310816,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796485817.3310816,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796485817.3310816,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796485817.3310816,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
