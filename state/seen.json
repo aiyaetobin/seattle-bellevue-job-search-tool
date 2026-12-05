@@ -3175,6 +3175,20 @@
    "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
    "url": "https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software"
   },
+  "amazon.jobs/job/10621352": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist automated vehicle testing",
+   "entry": true,
+   "first_seen": 1796502011,
+   "intern": false,
+   "last_seen": 1796502011,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796415611.4802258,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Applied Scientist - Automated Vehicle Testing",
+   "url": "https://www.amazon.jobs/jobs/10621352/apply"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -3432,6 +3446,20 @@
    "source": "simplify:internships",
    "title": "Software Engineer Intern",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556983221"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393556988108": {
+   "company": "Microsoft",
+   "ct": "microsoft|data scientist product analytics xbox growth",
+   "entry": true,
+   "first_seen": 1796502011,
+   "intern": false,
+   "last_seen": 1796502011,
+   "loc": "Redmond, WA +1",
+   "new": true,
+   "posted": 1788466811.4852548,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Data Scientist - Product Analytics - XBOX Growth",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556988108"
   },
   "apply.careers.microsoft.com/careers/job/1970393557008574": {
    "company": "Microsoft",
@@ -4071,6 +4099,20 @@
    "source": "simplify:internships",
    "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557115280": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern ai system architecture modeling and performance",
+   "entry": false,
+   "first_seen": 1796502011,
+   "intern": true,
+   "last_seen": 1796502011,
+   "loc": "Redmond, WA +1",
+   "new": true,
+   "posted": 1796502011.6072328,
+   "source": "markdown:speedyapply-ai-interns-2027",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280"
   },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
@@ -6642,6 +6684,20 @@
    "title": "Intern Data Analytics - IT programs",
    "url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977"
   },
+  "cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036": {
+   "company": "Crane Co.",
+   "ct": "crane|software engineering intern",
+   "entry": false,
+   "first_seen": 1796502011,
+   "intern": true,
+   "last_seen": 1796502011,
+   "loc": "Lynnwood, WA",
+   "new": true,
+   "posted": 1796415611.3726203,
+   "source": "markdown:speedyapply-interns-2027",
+   "title": "Software Engineering Intern",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
+  },
   "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599": {
    "company": "CrowdStrike",
    "ct": "crowdstrike|ai research intern launch",
@@ -8696,7 +8752,7 @@
    "entry": true,
    "first_seen": 1796415318,
    "intern": false,
-   "last_seen": 1796415318,
+   "last_seen": 1796502011.291752,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796334848,
@@ -22473,6 +22529,20 @@
    "title": "AI/ML Engineer",
    "url": "https://jobs.gsk.com/gb/en/job/450418"
   },
+  "jobs.jobvite.com/mckinstry/job/oVobBfwP": {
+   "company": "McKinstry",
+   "ct": "mckinstry|ai software development intern",
+   "entry": false,
+   "first_seen": 1796502011,
+   "intern": true,
+   "last_seen": 1796502011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796502011.3720603,
+   "source": "markdown:speedyapply-interns-2027",
+   "title": "AI Software Development Intern",
+   "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP"
+  },
   "jobs.jobvite.com/mckinstry/job/oVobBfwP?fr=false&nl=1": {
    "company": "McKinstry",
    "ct": "mckinstry|ai software development intern",
@@ -22486,6 +22556,20 @@
    "source": "simplify:internships",
    "title": "AI Software Development Intern",
    "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false"
+  },
+  "jobs.jobvite.com/mckinstry/job/olobBfwf": {
+   "company": "McKinstry",
+   "ct": "mckinstry|ai intern",
+   "entry": false,
+   "first_seen": 1796502011,
+   "intern": true,
+   "last_seen": 1796502011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796502011.660278,
+   "source": "markdown:speedyapply-ai-interns-2027",
+   "title": "AI Intern",
+   "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf"
   },
   "jobs.jobvite.com/mckinstry/job/olobBfwf?fr=false&nl=1": {
    "company": "McKinstry",
@@ -28818,6 +28902,20 @@
    "title": "Summer 2027 Software Engineering Internship",
    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ383767?utm_source=aprameyak"
   },
+  "tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer software engineering ai data intelligence internship",
+   "entry": false,
+   "first_seen": 1796502011,
+   "intern": true,
+   "last_seen": 1796502011,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796415611.3728364,
+   "source": "markdown:speedyapply-interns-2027",
+   "title": "Summer 2027 Software Engineering - AI & Data Intelligence Internship",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
+  },
   "tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459": {
    "company": "T-Mobile",
    "ct": "t mobile|summer software engineering internship",
@@ -29020,7 +29118,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1796289014.204321,
+   "last_seen": 1796502011.291752,
    "loc": "Seattle, WA",
    "new": false,
    "posted": 1792660213.2180667,
@@ -30888,8 +30986,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1079,
- "saved_at": 1796501737,
+ "run_n": 1080,
+ "saved_at": 1796502053,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31275,8 +31373,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796501710.355087,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
