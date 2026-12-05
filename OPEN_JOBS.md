@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1217 full-time roles and 626 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1217 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -898,7 +898,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-jobs-2027) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-26 | 2026-12-01 | [apply](https://go.vansh.nyc/1K0) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | 2026-11-26 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
-| 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | US, WA, Redmond | 2026-11-25 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-internships-2027) |
 | 🏫 | Microsoft | Research Intern - AI Systems Architecture and Efficient LLM Inference | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557079428) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.workable.com/digital-control/j/AB9A181560/) |
 | 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |
@@ -994,6 +993,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TRC Companies | GIS Intern | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us) |
 | 🏫 | TikTok | Software Engineer Project Intern (Global E-Commerce Search Infrastructure) - 2026 Start | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4448713024/) |
 | 🏫 | Meta | Research Intern - Neural Network Training and Hardware-Software Co-Design | Redmond, WA | 2026-11-10 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1560905132724186) |
+| 🏫 | Itron | Intern - Data Analytics and Automation, Finance | WA | 2026-11-10 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | GE Vernova | GE Vernova - Energy Optimization Software Engineer Intern - Summer 2027 | Bellevue, WA | 2026-11-10 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4489422447/) |
 | 🏫 | UiPath | AI Engineer Intern | Bellevue, WA | 2026-11-10 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/uipath/f6857594-645c-4833-aa5b-763e9759b555/application?utm_source=aprameyak) |
 | 🏫 | UiPath | Software Engineer Intern | Bellevue, WA | 2026-11-10 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/uipath/4983eab7-099d-4c77-9a5a-8dde72084c04/application?utm_source=aprameyak) |
@@ -1074,7 +1074,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern, Recommendation Global E-Commerce | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18l) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18r) |
 | 🏫 | TikTok | Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18A) |
-| 🏫 | Tencent | IT Operations Intern | Washington-Bellevue | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R107720?s=gh-new-grad-it-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-04fba0c4-1a5d-46d5-a69a-04bc82fec77e?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Expedia Group | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027) |
 | 🏫 | ByteDance | Site Reliability Engineer Intern, Data Infra | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/145) |
