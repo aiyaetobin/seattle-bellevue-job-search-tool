@@ -11158,6 +11158,20 @@
    "title": "Digital Twin Developer Intern",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"
   },
+  "greenhouse.io/job/4535490009": {
+   "company": "TerraPower",
+   "ct": "terrapower|project engineering intern",
+   "entry": false,
+   "first_seen": 1796439618,
+   "intern": true,
+   "last_seen": 1796439618,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796424642.0,
+   "source": "greenhouse:TerraPower",
+   "title": "Project Engineering Intern",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535490009"
+  },
   "greenhouse.io/job/4535620009": {
    "company": "TerraPower",
    "ct": "terrapower|probabilistic risk assessment pra engineer intern",
@@ -30734,8 +30748,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 869,
- "saved_at": 1796439337,
+ "run_n": 870,
+ "saved_at": 1796439655,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31121,7 +31135,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796439618.5390842,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
