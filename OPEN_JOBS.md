@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1234 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1234 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -818,6 +818,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Starfish Space | Software Engineering Intern | Tukwila, Washington | 2026-12-05 | 2026-12-05 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e) |
 | 🏫 | McKinstry | AI Software Development Intern | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://go.vansh.nyc/1SQ) |
 | 🏫 | Starfish Space | Software Engineer Intern | Tukwila, WA | 2026-12-05 | 2026-12-05 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
+| 🏫 | Cranecompany | Software Engineering Intern | Lynnwood, WA | 2026-12-05 | 2026-12-05 | [apply](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
 | 🏫 | McKinstry | AI Software Development Intern | Seattle, WA | 2026-12-04 | 2026-12-04 | [apply](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) |
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-04 | 2026-12-04 | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
 | 🏫 | McKinstry | Software Development Intern, AI | Seattle, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SL) |

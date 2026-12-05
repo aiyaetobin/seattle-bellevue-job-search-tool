@@ -6586,6 +6586,20 @@
    "title": "Software Engineer Intern",
    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
   },
+  "cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036": {
+   "company": "Cranecompany",
+   "ct": "cranecompany|software engineering intern",
+   "entry": false,
+   "first_seen": 1796439310,
+   "intern": true,
+   "last_seen": 1796439310,
+   "loc": "Lynnwood, WA",
+   "new": true,
+   "posted": 1796428800.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Software Engineering Intern",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
+  },
   "cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977": {
    "company": "Crane Co.",
    "ct": "crane|intern data analytics it programs",
@@ -30720,8 +30734,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 868,
- "saved_at": 1796439042,
+ "run_n": 869,
+ "saved_at": 1796439337,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
