@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1218 full-time roles and 630 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1216 full-time roles and 630 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -32,8 +32,6 @@ _1218 full-time roles and 630 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Frontend Software Engineer, Content E-commerce (Multiple Positions) | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b72a82eed946e877374?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Milliman | Healthcare Data Analyst (MedInsight) | Seattle, Washington, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
-| 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-jobs-2027) |
-| 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | Boeing (subsidiaries) | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498) |
 | 🎓 | Boeing | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1) |
 | 🎓 | Sony Interactive Entertainment | Contract IT Support Specialist | WA |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/greenhouse-sonyinteractiveentertainmentglobal-6260713004?s=gh-new-grad-it-jobs-2027) |
@@ -806,6 +804,8 @@ _1218 full-time roles and 630 internships. 🎓 = looks entry-level / new-grad. 
 |  | OpenAI | Software Engineer, Space Foundations — Search & Databases | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
 |  | Amazon | Network Development Engineer, AWS ADC Networking | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking) |
 |  | Amazon | System Development Engineer, Data Center Availability Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team) |
+|  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
+|  | SpaceX | Software Engineer, Starlink Network | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
 
 ## Internships
 
@@ -894,9 +894,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042196?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
+| 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
-| 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
 | 🏫 | Atoms | Software Engineering Intern - 2027 Summer Term | Seattle, WA | 2026-11-27 | 2026-12-01 | [apply](https://grnh.se/bbtj7od12us) |
 | 🏫 | Atoms | Software Engineer Intern | Seattle, WA | 2026-11-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-data-science-jobs-2027) |
