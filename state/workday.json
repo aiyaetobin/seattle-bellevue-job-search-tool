@@ -1092,6 +1092,20 @@
    "title": "Research Scientist, Research",
    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935"
   },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693-1": {
+   "company": "Snap",
+   "ct": "snap|software engineer c specs",
+   "entry": false,
+   "first_seen": 1796429209,
+   "intern": false,
+   "last_seen": 1796429209,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796429280.9212124,
+   "source": "workday:Snap",
+   "title": "Software Engineer, C++, Specs",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693-1"
+  },
   "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6": {
    "company": "Snap",
    "ct": "snap|security engineer level 5 detection response",
@@ -1443,7 +1457,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796428425,
+ "saved_at": 1796429326,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
