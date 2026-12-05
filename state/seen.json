@@ -11144,6 +11144,20 @@
    "title": "Digital Twin Developer Intern",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"
   },
+  "greenhouse.io/job/4535620009": {
+   "company": "TerraPower",
+   "ct": "terrapower|probabilistic risk assessment pra engineer intern",
+   "entry": false,
+   "first_seen": 1796434509,
+   "intern": true,
+   "last_seen": 1796434509,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796434371.0,
+   "source": "greenhouse:TerraPower",
+   "title": "Probabilistic Risk Assessment (PRA) Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535620009"
+  },
   "greenhouse.io/job/4577764006": {
    "company": "CoreWeave",
    "ct": "coreweave|software engineer kubernetes",
@@ -30650,8 +30664,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 852,
- "saved_at": 1796434258,
+ "run_n": 853,
+ "saved_at": 1796434541,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31037,8 +31051,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
-   "fail_since": 1796433612.3132303,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {

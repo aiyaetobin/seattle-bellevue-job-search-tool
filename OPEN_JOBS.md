@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1231 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1231 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -813,6 +813,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | TerraPower | Probabilistic Risk Assessment (PRA) Engineer Intern | Bellevue, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535620009) |
 | 🏫 | Starfish Space | Software Engineering Intern | Tukwila, Washington | 2026-12-05 | 2026-12-05 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e) |
 | 🏫 | McKinstry | AI Software Development Intern | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://go.vansh.nyc/1SQ) |
 | 🏫 | McKinstry | AI Software Development Intern | Seattle, WA | 2026-12-04 | 2026-12-04 | [apply](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) |
