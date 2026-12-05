@@ -28110,6 +28110,20 @@
    "title": "Software Engineer New Grad",
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047"
   },
+  "salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248-2": {
+   "company": "Salesforce",
+   "ct": "salesforce|ai labs summer internship emerging talent",
+   "entry": false,
+   "first_seen": 1796446826,
+   "intern": true,
+   "last_seen": 1796446826,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796428800.0,
+   "source": "jsonfeed:aprameyak-interns-2027",
+   "title": "AI Labs Summer Internship, Emerging Talent",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248-2?utm_source=aprameyak"
+  },
   "salesforce.wd12.myworkdayjobs.com/external_career_site/job/california---palo-alto/senior-software-engineer_jr360316": {
    "company": "Salesforce",
    "ct": "salesforce|software engineering mts",
@@ -30776,8 +30790,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 894,
- "saved_at": 1796446541,
+ "run_n": 895,
+ "saved_at": 1796446924,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31163,7 +31177,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796446826.8601763,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -31716,27 +31731,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796446826.8601763,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796446826.8601763,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796446826.8601763,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796446826.8601763,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796446826.8601763,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
