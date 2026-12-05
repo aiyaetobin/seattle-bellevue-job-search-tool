@@ -5505,6 +5505,20 @@
    "title": "Associate Software Engineer\u2013Embedded",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026519147-2"
   },
+  "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1": {
+   "company": "Boeing",
+   "ct": "boeing|associate software engineer embedded",
+   "entry": true,
+   "first_seen": 1796440511,
+   "intern": false,
+   "last_seen": 1796440511,
+   "loc": "Kent, WA",
+   "new": true,
+   "posted": 1796342400.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Associate Software Engineer\u2013Embedded",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1"
+  },
   "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-2": {
    "company": "Boeing",
    "ct": "boeing|software engineer associate or experienced",
@@ -8689,6 +8703,20 @@
    "source": "simplify:vanshb03-interns-2027",
    "title": "AI Developer Intern, Finance",
    "url": "https://go.vansh.nyc/1T0"
+  },
+  "go.vansh.nyc/1T4": {
+   "company": "Starfish Space",
+   "ct": "starfish space|software engineer intern",
+   "entry": false,
+   "first_seen": 1796440511,
+   "intern": true,
+   "last_seen": 1796440511,
+   "loc": "Tukwila, WA",
+   "new": true,
+   "posted": 1796428800,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Software Engineer Intern",
+   "url": "https://go.vansh.nyc/1T4"
   },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
@@ -30748,8 +30776,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 872,
- "saved_at": 1796440263,
+ "run_n": 873,
+ "saved_at": 1796440549,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
