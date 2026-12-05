@@ -16421,6 +16421,20 @@
    "title": "Software Engineer, Design Engineering (Starlink)",
    "url": "https://jobright.ai/jobs/info/6a5c6f91856af468ab00f10a?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a613fb3ab14335fc0f171c5": {
+   "company": "Amazon",
+   "ct": "amazon|efa network software engineer i annapurna labs",
+   "entry": true,
+   "first_seen": 1796481911,
+   "intern": false,
+   "last_seen": 1796481911,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796428800.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "EFA Network Software Engineer I, Annapurna Labs",
+   "url": "https://jobright.ai/jobs/info/6a613fb3ab14335fc0f171c5?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6a6ffdc1160eda5948e8d14b": {
    "company": "TikTok",
    "ct": "tiktok|backend software engineer graduate machine moderation platform",
@@ -30818,8 +30832,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1012,
- "saved_at": 1796481641,
+ "run_n": 1013,
+ "saved_at": 1796481943,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
