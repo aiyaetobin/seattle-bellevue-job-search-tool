@@ -2572,6 +2572,20 @@
    "title": "Software Development Engineer II, AWS Invoicing",
    "url": "https://www.amazon.jobs/en/jobs/10612239/software-development-engineer-ii-aws-invoicing"
   },
+  "amazon.jobs/job/10612240": {
+   "company": "Amazon",
+   "ct": "amazon|front end engineer ii aws solutions",
+   "entry": true,
+   "first_seen": 1796501710,
+   "intern": false,
+   "last_seen": 1796501710,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1793909710.4938295,
+   "source": "markdown:speedyapply-2027",
+   "title": "Front End Engineer II - AWS Solutions",
+   "url": "https://www.amazon.jobs/jobs/10612240/apply"
+  },
   "amazon.jobs/job/10612772": {
    "company": "Amazon",
    "ct": "amazon|data engineer flex analytics",
@@ -28958,6 +28972,20 @@
    "title": "Systems Reliability Engineer",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2"
   },
+  "travelhrportal.wd1.myworkdayjobs.com/en-US/jobs/job/Bellevue-Washington-United-States/Software-Development-Engineer-III_J-87069": {
+   "company": "American Express GBT",
+   "ct": "american express gbt|software development engineer iii",
+   "entry": true,
+   "first_seen": 1796501710,
+   "intern": false,
+   "last_seen": 1796501710,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796415310.5140128,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Development Engineer III",
+   "url": "https://travelhrportal.wd1.myworkdayjobs.com/en-US/jobs/job/Bellevue-Washington-United-States/Software-Development-Engineer-III_J-87069"
+  },
   "unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/XMLNAME--Req-6087--Software-Developer_JOBREQ-2615965": {
    "company": "Unity",
    "ct": "unity|machine learning engineer intern",
@@ -30860,8 +30888,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1078,
- "saved_at": 1796501448,
+ "run_n": 1079,
+ "saved_at": 1796501737,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31247,7 +31275,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796501710.355087,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
