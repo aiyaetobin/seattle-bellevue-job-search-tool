@@ -16362,7 +16362,7 @@
    "ct": "spacex|infrastructure engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796424613.2173197,
+   "last_seen": 1796511310.1168244,
    "loc": "Redmond, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -17257,7 +17257,7 @@
    "entry": true,
    "first_seen": 1796251513,
    "intern": false,
-   "last_seen": 1796424613.2173197,
+   "last_seen": 1796511310.1168244,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796169600.0,
@@ -17406,7 +17406,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": true,
    "first_seen": 1796078412,
-   "last_seen": 1796424613.2173197,
+   "last_seen": 1796511310.1168244,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -30986,8 +30986,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1111,
- "saved_at": 1796511051,
+ "run_n": 1112,
+ "saved_at": 1796511341,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
