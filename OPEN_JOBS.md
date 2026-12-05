@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1218 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1217 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -479,7 +479,6 @@ _1218 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Atlassian | New Grad 2027: Software Engineer | Seattle, WA | 2026-09-15 | 2026-11-30 | [apply](https://go.vansh.nyc/KE) |
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA | 2026-09-15 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/25813) |
 | 🎓 | Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA | 2026-09-12 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10538147/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
-| 🎓 | Whatnot | Software Engineer, Core Machine Learning | Seattle, WA | 2026-09-05 | 2026-12-04 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/4E0qaCY-software-engineer-core-machine-learning) |
 | 🎓 | Whatnot | Machine Learning Engineer, Growth | Seattle, WA | 2026-09-04 | 2026-12-03 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/jbUKQac-machine-learning-engineer-growth) |
 | 🎓 | DoorDash | Software Engineer 1 - Entry-Level | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) |
 | 🎓 | DoorDash | New Grad 2027: Software Engineer I | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://go.vansh.nyc/Nh) |
@@ -806,6 +805,7 @@ _1218 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 |  | OpenAI | Software Engineer, Space Foundations — Search & Databases | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
 |  | Amazon | Network Development Engineer, AWS ADC Networking | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking) |
 |  | Amazon | System Development Engineer, Data Center Availability Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team) |
+|  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
 
 ## Internships
 
