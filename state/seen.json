@@ -15251,7 +15251,7 @@
    "entry": false,
    "first_seen": 1796262311,
    "intern": false,
-   "last_seen": 1796348716.9024658,
+   "last_seen": 1796435411.8403618,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796262118.0,
@@ -17250,7 +17250,7 @@
    "ct": "spacex|wireless software engineer starlink",
    "entry": true,
    "first_seen": 1796089213,
-   "last_seen": 1796348716.9024658,
+   "last_seen": 1796435411.8403618,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -30664,8 +30664,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 855,
- "saved_at": 1796435144,
+ "run_n": 856,
+ "saved_at": 1796435439,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31051,8 +31051,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796435110.9617796,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
