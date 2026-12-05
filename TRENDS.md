@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-05 15:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-05 15:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 155 roles (previous 7 days: 76)
+## Last 7 days: 156 roles (previous 7 days: 76)
 
 Plus **77 internships** (previous 7 days: 31), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 63 | 41% | 31 | +32 |
+| 1 | General SWE / SDE | 64 | 41% | 31 | +33 |
 | 2 | Infra / cloud / DevOps / SRE | 29 | 19% | 13 | +16 |
-| 3 | ML / AI / applied science | 21 | 14% | 9 | +12 |
+| 3 | ML / AI / applied science | 21 | 13% | 9 | +12 |
 | 4 | Embedded / firmware / hardware | 9 | 6% | 5 | +4 |
 | 5 | Security | 9 | 6% | 4 | +5 |
 | 6 | Frontend / mobile / XR | 8 | 5% | 5 | +3 |
@@ -31,15 +31,15 @@ Plus **77 internships** (previous 7 days: 31), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 29 | 13 | 6 | 12 |
 | Frontend / mobile / XR | 8 | 5 | 0 | 1 |
 | Solutions / support / sales eng | 4 | 1 | 3 | 0 |
-| General SWE / SDE | 63 | 31 | 33 | 25 |
+| General SWE / SDE | 64 | 31 | 33 | 25 |
 | Other | 3 | 1 | 2 | 2 |
-| **Total full-time** | 155 | 76 | 64 | 63 |
+| **Total full-time** | 156 | 76 | 64 | 63 |
 | Internships | 77 | 31 | 34 | 35 |
 
 ## Most active companies, last 7 days
 
 - SpaceX: 33
-- Amazon: 24
+- Amazon: 25
 - Apple: 12
 - Blue Origin: 8
 - TikTok: 7
