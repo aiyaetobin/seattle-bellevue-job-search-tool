@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1217 full-time roles and 627 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1213 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -348,9 +348,6 @@ _1217 full-time roles and 627 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Shield AI | Software Engineer I - New Grad (R6052) | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://jobs.lever.co/shieldai/633a3038-574c-45ff-babb-7e1b8b7c6196?utm_source=aprameyak) |
 | 🎓 | SpaceX | Software Engineer - Linux Kernel - Starlink | Redmond, WA | 2026-10-22 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8852114002) |
 | 🎓 | SpaceX | Software Engineer, Linux Kernel - Linux Kernel | Bellevue, WA | 2026-10-22 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8852121002) |
-| 🎓 | Atlassian | Data Scientist, 2027 Graduate U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/26000) |
-| 🎓 | Atlassian | Machine Learning Engineer, 2027 Graduate U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/25999) |
-| 🎓 | Atlassian | Data Engineer, 2027 Graduate U.S | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/25998) |
 | 🎓 | Amazon | New Grad 2027: Software Engineer | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://go.vansh.nyc/AD) |
 | 🎓 | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232) |
 | 🎓 | Delart | Engineering Program Specialist | Redmond, WA, USA | 2026-10-22 | 2026-11-30 | [apply](https://boards.greenhouse.io/delartech/jobs/4722965005?gh_jid=4722965005) |
@@ -367,7 +364,6 @@ _1217 full-time roles and 627 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon.com | Software Development Engineer, Last Mile Delivery Prdct&Tech (Level 5), CORTEX - Monitoring & Projections | Bellevue, WA | 2026-10-21 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10589094/software-development-engineer-last-mile-delivery-prdcttech-level--cortex--monitoring--projections?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, OneMHS | Bellevue, WA | 2026-10-21 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10591736/software-development-engineer-onemhs?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Promotions Calculations Lifecycle (PCL) | Seattle, WA | 2026-10-21 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10595008/software-development-engineer-promotions-calculations-lifecycle-pcl?cmpid=DA_INAD200785B) |
-| 🎓 | Atlassian | Security Engineer, 2027 Graduate U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-20 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/25997) |
 | 🎓 | University of Washington | Research Scientist/Engineer 1 | Seattle, WA | 2026-10-20 | 2026-11-30 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138108) |
 | 🎓 | Amazon.com | Software Development Engineer, Alexa Sensitive Content Intelligence (ASCI) | Bellevue, WA | 2026-10-20 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10594618/software-development-engineer-alexa-sensitive-content-intelligence-asci?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Amazon Leo, Embedded Platform | Redmond, WA | 2026-10-20 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10599299/software-development-engineer-amazon-leo-embedded-platform?cmpid=DA_INAD200785B) |
@@ -806,6 +802,10 @@ _1217 full-time roles and 627 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Network Development Engineer, AWS ADC Networking | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking) |
 |  | Amazon | System Development Engineer, Data Center Availability Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team) |
 |  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
+|  | SpaceX | Software Engineer, Starlink Network | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
+|  | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
+|  | SpaceX | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) |
+|  | SpaceX | Software Engineer, High Performance Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) |
 
 ## Internships
 
@@ -855,6 +855,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Starfish Space | Satellite Systems Engineering Intern | Tukwila, Washington | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d) |
 | 🏫 | Constellation Space (YC26) | Machine Learning Intern (Winter/Spring) | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://www.linkedin.com/jobs/view/4497895607/) |
 | 🏫 | Pacific Defense | Software Engineering Intern | Mukilteo, WA | 2026-12-03 | 2026-12-04 | [apply](https://go.vansh.nyc/1S1) |
+| 🏫 | ByteDance | Software Engineer - Intern (CIS) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b5d21c4a2a667e95bf7?utm_campaign=1079&utm_source=git) |
 | 🏫 | Pacific Defense | Software Engineering Intern- Mukilteo, WA | Mukilteo, WA | 2026-12-03 | 2026-12-04 | [apply](https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense) |
 | 🏫 | Skyband Systems | Summer 2027 Internship: Software Engineering  | Kirkland, WA | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06/application?utm_source=aprameyak) |
 | 🏫 | Carnival Corporation | Intern, Crew Operations BI Report Developer | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14495?utm_source=aprameyak) |
@@ -1166,10 +1167,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Meta | Research Scientist Intern - FAIR - Multimodal Foundations | Bellevue, WA | 2026-10-22 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2322361288548512) |
 | 🏫 | Meta | Research Scientist Intern - Physical Engineering AI | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1081255008061721) |
 | 🏫 | Microsoft | Research Intern | Redmond, WA | 2026-10-22 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557045445) |
-| 🏫 | Atlassian | Data Engineer Intern, 2027 Summer U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-12-01 | [apply](https://www.atlassian.com/company/careers/details/26272) |
-| 🏫 | Atlassian | Data Scientist Intern, 2027 Summer U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-12-01 | [apply](https://www.atlassian.com/company/careers/details/26271) |
-| 🏫 | Atlassian | Machine Learning Intern, 2027 Summer U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-12-01 | [apply](https://www.atlassian.com/company/careers/details/26268) |
-| 🏫 | Atlassian | Security Engineer Intern, 2027 Summer U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-12-01 | [apply](https://www.atlassian.com/company/careers/details/26267) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/software-engineer-intern/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/job) |
