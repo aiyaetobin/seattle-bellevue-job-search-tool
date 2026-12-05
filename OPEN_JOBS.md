@@ -1,12 +1,13 @@
 # Open matching jobs
 
-_1227 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1228 full-time roles and 626 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🎓 | Boeing (subsidiaries) | Associate Software Engineer–Embedded | USA - Kent, WA | 2026-12-04 | 2026-12-04 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176) |
+| 🎓 | Bristol Myers Squibb | Specialist - MSAT Cell Therapy Engineering Services, Process Support | Bothell - WA - US |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608870?s=gh-new-grad-jobs-2027) |
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Boeing | Associate Software Engineer–Embedded | Kent, WA | 2026-12-04 | 2026-12-05 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027) |
@@ -805,7 +806,6 @@ _1227 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 |  | OpenAI | Physical Network & Structured Cabling Engineer | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/9eb3a6a6-adff-4e82-83b6-97df514ba9bd) |
 |  | OpenAI | Software Engineer, Cooperative AI | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/7613aca3-9dd8-41cd-b114-06ef4de967a9) |
 |  | OpenAI | Software Engineer, HSM Infrastructure Security, Consumer Devices | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/96475a30-5aa1-4c56-802d-fe8a54c9cbd9) |
-|  | OpenAI | Software Engineer, Infranomics | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/b6e0d9c6-a5ad-4d27-ad67-fde760e277b6) |
 
 ## Internships
 
@@ -1076,6 +1076,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18r) |
 | 🏫 | TikTok | Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18A) |
 | 🏫 | Amazon.com Services LLC | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-04fba0c4-1a5d-46d5-a69a-04bc82fec77e?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Expedia Group | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027) |
 | 🏫 | ByteDance | Site Reliability Engineer Intern, Data Infra | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/145) |
 | 🏫 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/147) |
 | 🏫 | ByteDance | Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/149) |
