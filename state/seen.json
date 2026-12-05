@@ -11158,6 +11158,20 @@
    "title": "Probabilistic Risk Assessment (PRA) Engineer Intern",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535620009"
   },
+  "greenhouse.io/job/4535630009": {
+   "company": "TerraPower",
+   "ct": "terrapower|operations technical data intern",
+   "entry": false,
+   "first_seen": 1796438413,
+   "intern": true,
+   "last_seen": 1796438413,
+   "loc": "Everett, WA",
+   "new": true,
+   "posted": 1796435851,
+   "source": "simplify:internships",
+   "title": "Operations Technical Data Intern",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009"
+  },
   "greenhouse.io/job/4577764006": {
    "company": "CoreWeave",
    "ct": "coreweave|software engineer kubernetes",
@@ -21637,6 +21651,20 @@
    "title": "Software Engineering Intern",
    "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e"
   },
+  "jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e?embed=true": {
+   "company": "Starfish Space",
+   "ct": "starfish space|software engineer intern",
+   "entry": false,
+   "first_seen": 1796438413,
+   "intern": true,
+   "last_seen": 1796438413,
+   "loc": "Tukwila, WA",
+   "new": true,
+   "posted": 1796428800,
+   "source": "simplify:internships",
+   "title": "Software Engineer Intern",
+   "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true"
+  },
   "jobs.ashbyhq.com/starfish-space-inc/fb0c28e5-abd5-462e-918c-5224f87695bc": {
    "company": "Starfish Space",
    "ct": "starfish space|experienced software engineer",
@@ -29028,6 +29056,20 @@
    "title": "Software Engineer 3",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1"
   },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689": {
+   "company": "Snap",
+   "ct": "snap|research intern",
+   "entry": false,
+   "first_seen": 1796438413,
+   "intern": true,
+   "last_seen": 1796438413,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796342400,
+   "source": "simplify:internships",
+   "title": "Research Intern",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689"
+  },
   "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935": {
    "company": "Snap",
    "ct": "snap|research scientist research",
@@ -30678,8 +30720,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 865,
- "saved_at": 1796438140,
+ "run_n": 866,
+ "saved_at": 1796438459,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
