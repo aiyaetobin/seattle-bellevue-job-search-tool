@@ -30240,6 +30240,20 @@
    "title": "Research Intern - AI System Architecture Modeling and Performance",
    "url": "https://zapply.jobs/l/d/microsoft-200070031?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/microsoft-200070031?s=gh-new-grad-jobs-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern ai system architecture modeling and performance",
+   "entry": false,
+   "first_seen": 1796475309,
+   "intern": true,
+   "last_seen": 1796475309,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": 1796424909.542964,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "url": "https://zapply.jobs/l/d/microsoft-200070031?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/oracle-fortive-11064?s=gh-internships-2027": {
    "company": "Fortive",
    "ct": "fortive|service engineer intern",
@@ -30804,8 +30818,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 990,
- "saved_at": 1796475052,
+ "run_n": 991,
+ "saved_at": 1796475356,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
