@@ -2985,7 +2985,7 @@
    "entry": false,
    "first_seen": 1796238313,
    "intern": false,
-   "last_seen": 1796411416.2302742,
+   "last_seen": 1796498119.7072945,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796169600.0,
@@ -28852,7 +28852,7 @@
    "entry": false,
    "first_seen": 1796411416,
    "intern": true,
-   "last_seen": 1796411416,
+   "last_seen": 1796498119.7072945,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796342400.0,
@@ -30860,8 +30860,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1066,
- "saved_at": 1796497864,
+ "run_n": 1067,
+ "saved_at": 1796498217,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31247,7 +31247,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796498119.7072945,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -31800,27 +31801,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796498119.7072945,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796498119.7072945,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796498119.7072945,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796498119.7072945,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796498119.7072945,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
