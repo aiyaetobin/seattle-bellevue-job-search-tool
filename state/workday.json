@@ -1485,7 +1485,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796461722,
+ "saved_at": 1796462622,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -1526,17 +1526,15 @@
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 9,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 9,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
@@ -1613,24 +1611,21 @@
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 9,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "0b9a6d48a6aa"
   },
   "workday:Sonos": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 9,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 9,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
