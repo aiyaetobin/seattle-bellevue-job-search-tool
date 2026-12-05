@@ -1485,7 +1485,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796460752,
+ "saved_at": 1796461722,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -1514,52 +1514,47 @@
  ],
  "sources": {
   "workday:Adobe": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
+   "fail": 9,
    "fail_since": 1796454410.309789,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
+   "fail": 9,
    "fail_since": 1796454410.309789,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
@@ -1568,24 +1563,21 @@
    "sig": "6873d7465b40"
   },
   "workday:F5": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
@@ -1594,10 +1586,9 @@
    "sig": "83211b908f1f"
   },
   "workday:Remitly": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
@@ -1616,59 +1607,54 @@
    "sig": "778ef8b3a5b5"
   },
   "workday:Seattle Children's": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
+   "fail": 9,
    "fail_since": 1796454410.309789,
    "sig": "0b9a6d48a6aa"
   },
   "workday:Sonos": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
+   "fail": 9,
    "fail_since": 1796454410.309789,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": true,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
+   "fail": 9,
    "fail_since": 1796454410.309789,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "e32e0f3fcee9"
   },
   "workday:Visa": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
-   "alerted": true,
+   "alerted": false,
    "alerted_at": 1796458909.9158483,
-   "fail": 8,
-   "fail_since": 1796454410.309789,
+   "fail": 0,
    "sig": "cc71547de5a6"
   }
  },
