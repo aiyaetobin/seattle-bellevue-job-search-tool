@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1221 full-time roles and 623 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1221 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -921,7 +921,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Nintendo | Intern - IT Software Engineer | Redmond, WA | 2026-11-23 | 2026-12-01 | [apply](https://careers.nintendo.com/?gh_jid=4421632009) |
 | 🏫 | Nintendo | Intern - Localization Systems Analyst | Redmond, WA | 2026-11-23 | 2026-12-01 | [apply](https://careers.nintendo.com/?gh_jid=4417305009) |
 | 🏫 | Nintendo | Intern - Software Engineer, DevOps (NTD) | Redmond, WA | 2026-11-23 | 2026-12-01 | [apply](https://careers.nintendo.com/?gh_jid=4472002009) |
-| 🏫 | Truveta | Winter Software Engineering Intern | Seattle, WA | 2026-11-22 | 2026-12-06 | [apply](https://zapply.jobs/l/d/greenhouse-truveta-6249810004?s=gh-internships-2027) |
 | 🏫 | Amazon.com Services LLC | Front-End Engineer Internship – 2027 (US) | Seattle, WA | 2026-11-22 | 2026-12-06 | [apply](https://zapply.jobs/l/d/amazon-2b72be15-a4df-43a5-b980-44706e7c5f23?s=gh-internships-2027) |
 | 🏫 | Amazon | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Bellevue, WA; Seattle, WA | 2026-11-21 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4485386809/) |
 | 🏫 | Holland America Line | Intern, AI-Powered Competitive Intelligence & Revenue Analytics | Seattle, WA | 2026-11-21 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4493239192/) |
