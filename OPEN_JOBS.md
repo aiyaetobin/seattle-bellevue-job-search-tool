@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1214 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1216 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -21,8 +21,10 @@ _1214 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Boeing | Associate Software Engineer–Embedded | Kent, WA | 2026-12-04 | 2026-12-04 | [apply](https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1) |
 | 🎓 | SoFi | Software Engineer, Data Platform (Master's) | Seattle, WA | 2026-12-03 | 2026-12-04 | [apply](https://go.vansh.nyc/1Sn) |
+| 🎓 | SID Global Solutions | Computer Vision Engineer | Bellevue, WA | 2026-12-03 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4495745072/) |
 | 🎓 | Amazon | Applied Scientist, Amazon Robotics - Vulcan, Amazon Robotics - Vulcan Stow | Seattle, WA | 2026-12-03 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4498212984/) |
 | 🎓 | SpaceX | RF Front-End Module Design Engineer - RFIC Engineering | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) |
+| 🎓 | Amazon | Software Development Engineer, Leo Autopilot | Redmond, WA | 2026-12-03 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4455780931/) |
 | 🎓 | Leidos | Information Technology - Systems Administration | Lynnwood, WA | 2026-12-03 | 2026-12-06 | [apply](https://zapply.jobs/l/d/workday-leidos-external-R-00198052?s=gh-new-grad-it-jobs-2027) |
 | 🎓 | Avantor | SAP Spartacus / Angular Developer | Washington, United States | 2026-12-03 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4498111363/) |
 | 🎓 | TikTok | Software Engineer Graduate (Global E-commerce-Search) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a73f26c1ce9647cdbcaa9c2?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -804,8 +806,6 @@ _1214 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | System Development Engineer, Data Center Availability Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team) |
 |  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
 |  | SpaceX | Software Engineer, Starlink Network | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
-|  | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
-|  | SpaceX | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) |
 
 ## Internships
 
@@ -935,7 +935,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - AI /Machine Learning Numerics & Efficiency | Redmond, WA | 2026-11-20 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557076215) |
 | 🏫 | Microsoft | Research Intern - Quantum Applications | Redmond, WA | 2026-11-20 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557076525) |
 | 🏫 | ServiceNow | Security Software Engineer Intern | Kirkland, WA | 2026-11-20 | 2026-12-01 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000162827365) |
-| 🏫 | ServiceNow | Security Software Engineer Intern | Kirkland, Washington, United States; Kirkland, WA | 2026-11-20 | 2026-12-01 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000162827365-security-software-engineer-intern) |
 | 🏫 | The Allen Institute for AI | Research Intern - Climate Modeling | Seattle, WA | 2026-11-20 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
 | 🏫 | Shield AI | 2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377 | Seattle, WA, US | 2026-11-20 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7) |
 | 🏫 | Microsoft | Research Intern - AI /Machine Learning Numerics & Efficiency | Redmond, WA | 2026-11-20 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4492936779/) |

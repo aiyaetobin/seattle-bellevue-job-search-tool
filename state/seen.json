@@ -18769,7 +18769,7 @@
    "entry": false,
    "first_seen": 1796151618,
    "intern": false,
-   "last_seen": 1796497516.979205,
+   "last_seen": 1796584210.9624484,
    "loc": "Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -25414,6 +25414,20 @@
    "title": "Software Engineer Project Intern (Global E-Commerce Search Infrastructure) - 2026 Start",
    "url": "https://www.linkedin.com/jobs/view/4448713024/"
   },
+  "linkedin.com/jobs/view/4455780931": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer leo autopilot",
+   "entry": true,
+   "first_seen": 1796584210,
+   "intern": false,
+   "last_seen": 1796584210,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796301660.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Leo Autopilot",
+   "url": "https://www.linkedin.com/jobs/view/4455780931/"
+  },
   "linkedin.com/jobs/view/4457609522": {
    "company": "Tata Consultancy Services",
    "ct": "tata consultancy services|azure fabric data engineer",
@@ -26843,6 +26857,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Innovation and Design Engineer: PM & AI Tooling, Worldwide Design Engineering",
    "url": "https://www.linkedin.com/jobs/view/4495740985/"
+  },
+  "linkedin.com/jobs/view/4495745072": {
+   "company": "SID Global Solutions",
+   "ct": "sid global solutions|computer vision engineer",
+   "entry": true,
+   "first_seen": 1796584210,
+   "intern": false,
+   "last_seen": 1796584210,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796334480.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Computer Vision Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495745072/"
   },
   "linkedin.com/jobs/view/4496139737": {
    "company": "Amazon Science",
@@ -31476,8 +31504,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1357,
- "saved_at": 1796583948,
+ "run_n": 1358,
+ "saved_at": 1796584253,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
