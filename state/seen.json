@@ -26844,6 +26844,20 @@
    "title": "Software Development Engineer, Eva Trust Team",
    "url": "https://www.linkedin.com/jobs/view/4497053001/"
   },
+  "linkedin.com/jobs/view/4497577625": {
+   "company": "Crane Company",
+   "ct": "crane|software engineering intern",
+   "entry": false,
+   "first_seen": 1796551811,
+   "intern": true,
+   "last_seen": 1796551811,
+   "loc": "Lynnwood, WA",
+   "new": true,
+   "posted": 1796426460.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineering Intern",
+   "url": "https://www.linkedin.com/jobs/view/4497577625/"
+  },
   "linkedin.com/jobs/view/4497814143": {
    "company": "Amazon Web Services (AWS)",
    "ct": "amazon web services aws|embedded c c engineer aws hardware engineering",
@@ -26871,6 +26885,20 @@
    "source": "jsonfeed:kevin-interns-2027",
    "title": "Machine Learning Intern (Winter/Spring)",
    "url": "https://www.linkedin.com/jobs/view/4497895607/"
+  },
+  "linkedin.com/jobs/view/4498940810": {
+   "company": "EngRadar",
+   "ct": "engradar|software engineering intern",
+   "entry": false,
+   "first_seen": 1796551811,
+   "intern": true,
+   "last_seen": 1796551811,
+   "loc": "Tukwila, WA",
+   "new": true,
+   "posted": 1796532420.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineering Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498940810/"
   },
   "metacareers.com/jobs/1023154190171838": {
    "company": "Meta",
@@ -31280,8 +31308,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1248,
- "saved_at": 1796551608,
+ "run_n": 1249,
+ "saved_at": 1796551842,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31672,7 +31700,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796551811.5704567,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
