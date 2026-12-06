@@ -25418,6 +25418,20 @@
    "title": "AI Blockchain Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4464166851/"
   },
+  "linkedin.com/jobs/view/4465376184": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo amazon leo commerce",
+   "entry": true,
+   "first_seen": 1796544912,
+   "intern": false,
+   "last_seen": 1796544912,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796476860.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer , Amazon Leo , Amazon Leo Commerce",
+   "url": "https://www.linkedin.com/jobs/view/4465376184/"
+  },
   "linkedin.com/jobs/view/4465583627": {
    "company": "Amazon",
    "ct": "amazon|software development engineer leo commerce data platform",
@@ -26732,6 +26746,34 @@
    "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
    "url": "https://www.linkedin.com/jobs/view/4495153000/"
   },
+  "linkedin.com/jobs/view/4495740985": {
+   "company": "Amazon",
+   "ct": "amazon|innovation and design engineer pm ai tooling worldwide design engineering",
+   "entry": true,
+   "first_seen": 1796544912,
+   "intern": false,
+   "last_seen": 1796544912,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796347500.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Innovation and Design Engineer: PM & AI Tooling, Worldwide Design Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4495740985/"
+  },
+  "linkedin.com/jobs/view/4496139737": {
+   "company": "Amazon Science",
+   "ct": "amazon science|applied scientist amazon robotics vulcan amazon robotics vulcan stow",
+   "entry": true,
+   "first_seen": 1796544912,
+   "intern": false,
+   "last_seen": 1796544912,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796429340.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Amazon Robotics - Vulcan, Amazon Robotics - Vulcan Stow",
+   "url": "https://www.linkedin.com/jobs/view/4496139737/"
+  },
   "linkedin.com/jobs/view/4496635304": {
    "company": "Unity",
    "ct": "unity|machine learning engineer attribution",
@@ -27107,6 +27149,20 @@
    "source": "simplify:internships",
    "title": "Research Scientist Intern - Computer Vision - Video Intelligence",
    "url": "https://www.metacareers.com/jobs/1789380188995838"
+  },
+  "metacareers.com/jobs/1834749594231798": {
+   "company": "Meta",
+   "ct": "meta|research scientist demography and survey sciences phd",
+   "entry": true,
+   "first_seen": 1796544912,
+   "intern": false,
+   "last_seen": 1796544912,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796404500.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Research Scientist, Demography and Survey Sciences (PhD)",
+   "url": "https://www.metacareers.com/jobs/1834749594231798/"
   },
   "metacareers.com/jobs/1839680137188723": {
    "company": "Meta",
@@ -31014,8 +31070,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1224,
- "saved_at": 1796544638,
+ "run_n": 1225,
+ "saved_at": 1796544956,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31401,8 +31457,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796544611.2523577,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
