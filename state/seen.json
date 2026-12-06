@@ -27012,6 +27012,20 @@
    "title": "Applied Scientist, Amazon Robotics - Vulcan, Amazon Robotics - Vulcan Stow",
    "url": "https://www.linkedin.com/jobs/view/4498212984/"
   },
+  "linkedin.com/jobs/view/4498827219": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer software engineering ai data intelligence internship",
+   "entry": false,
+   "first_seen": 1796580911,
+   "intern": true,
+   "last_seen": 1796580911,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796429820.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
+   "url": "https://www.linkedin.com/jobs/view/4498827219/"
+  },
   "linkedin.com/jobs/view/4498940810": {
    "company": "EngRadar",
    "ct": "engradar|software engineering intern",
@@ -30041,7 +30055,7 @@
    "ct": "copycat ai|founding product engineer ai",
    "entry": false,
    "first_seen": 1796061615,
-   "last_seen": 1796494211.669256,
+   "last_seen": 1796580911.7506793,
    "loc": "Seattle, WA, US",
    "posted": 1795888815.7403257,
    "source": "yc:seattle",
@@ -31462,8 +31476,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1345,
- "saved_at": 1796580638,
+ "run_n": 1346,
+ "saved_at": 1796580958,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31849,8 +31863,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796580611.5259185,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {

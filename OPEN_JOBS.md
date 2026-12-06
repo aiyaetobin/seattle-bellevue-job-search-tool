@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1214 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1214 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -821,6 +821,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | McKinstry | AI Software Development Intern | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://jobs.jobvite.com/mckinstry/job/oVobBfwP) |
 | 🏫 | TerraPower | Operations Technical Data Intern | Everett, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | 🏫 | TerraPower | Probabilistic Risk Assessment (PRA) Engineer Intern | Bellevue, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535620009) |
+| 🏫 | T-Mobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, WA | 2026-12-05 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4498827219/) |
 | 🏫 | Starfish Space | Software Engineering Intern | Tukwila, Washington | 2026-12-05 | 2026-12-05 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e) |
 | 🏫 | McKinstry | AI Software Development Intern | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://go.vansh.nyc/1SQ) |
 | 🏫 | Starfish Space | Software Engineer Intern | Tukwila, WA | 2026-12-05 | 2026-12-05 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
@@ -961,6 +962,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Meta | Visiting Researcher Intern - AI Mentorship Program | Seattle, WA; Bellevue, WA | 2026-11-16 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/4529244430625751) |
 | 🏫 | Meta | Research Scientist Intern - Intelligent Camera Systems | Redmond, WA | 2026-11-16 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/971210335715482) |
 | 🏫 | Microsoft | Software Engineering Intern - CTJ - TS | Redmond, WA | 2026-11-15 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4466490278/) |
+| 🏫 | Itron | Intern - Data Analytics and Automation, Finance | WA | 2026-11-15 | 2026-12-06 | [apply](https://zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-internships-2027) |
 | 🏫 | Tesla | Internship, Software Engineer, Information Security (Winter/Spring 2027) | Bellevue, WA | 2026-11-15 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4491208392/) |
 | 🏫 | Docusign | Software Engineering Intern – Self-Service Directory Diagnostics | Seattle, WA | 2026-11-14 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4473373323/) |
 | 🏫 | ByteDance | Multi-Cloud CDN Scheduling Platform Engineer Intern (CDN Platform) - 2027 Summer | Seattle, WA | 2026-11-14 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4475058356/) |
