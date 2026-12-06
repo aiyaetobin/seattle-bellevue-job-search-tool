@@ -3175,6 +3175,20 @@
    "title": "Software Development Engineer, Trust CX AI Innovation and Policies",
    "url": "https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies"
   },
+  "amazon.jobs/job/10620779": {
+   "company": "Amazon.com",
+   "ct": "amazon com|business intelligence engineer awf exports visibility team",
+   "entry": true,
+   "first_seen": 1796580611,
+   "intern": false,
+   "last_seen": 1796580611,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796104800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Business Intelligence Engineer, AWF Exports Visibility Team",
+   "url": "https://www.amazon.jobs/jobs/10620779/business-intelligence-engineer-awf-exports-visibility-team?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10621038": {
    "company": "Amazon",
    "ct": "amazon|embedded software engineer amazon leo government alg software",
@@ -6373,6 +6387,20 @@
    "source": "jsonfeed:aprameyak-interns-2027",
    "title": "Software Developer Intern",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail/Software-Developer-Intern-2027/128497"
+  },
+  "careers.leidos.com/jobs/18538004-design-engineer-i-2026-new-grads-welcome?tm_company=2502&tm_event=view&tm_job=R-00198167": {
+   "company": "Leidos",
+   "ct": "leidos|design engineer i new grads welcome",
+   "entry": true,
+   "first_seen": 1796580611,
+   "intern": false,
+   "last_seen": 1796580611,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796191200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Design Engineer I (2026 New Grads Welcome!)",
+   "url": "https://careers.leidos.com/jobs/18538004-design-engineer-i-2026-new-grads-welcome?tm_job=R-00198167&tm_event=view&tm_company=2502"
   },
   "careers.t-mobile.com/embedded-software-engineer-broadband-cpe/job/A8C4C0B4771F37B0D2E280962F98F9BF": {
    "company": "T-Mobile",
@@ -28022,6 +28050,20 @@
    "title": "Master's University Graduate Data Scientist",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140389"
   },
+  "portal.dynamicsats.com/JobListing/Details/06afd8b2-ca70-435a-80d3-55ecefe3b361/cb80f2d9-d744-f111-88b5-0022480923be": {
+   "company": "Electroimpact",
+   "ct": "electroimpact|software programmer",
+   "entry": true,
+   "first_seen": 1796580611,
+   "intern": false,
+   "last_seen": 1796580611,
+   "loc": "Mukilteo, WA",
+   "new": true,
+   "posted": 1796364000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Programmer",
+   "url": "https://portal.dynamicsats.com/JobListing/Details/06afd8b2-ca70-435a-80d3-55ecefe3b361/cb80f2d9-d744-f111-88b5-0022480923be"
+  },
   "quickenloans.wd5.myworkdayjobs.com/en-US/rocket_careers/job/Seattle-WA/Software-Developer-I_R-083083": {
    "company": "Rocket Companies",
    "ct": "rocket companies|software developer i",
@@ -31420,8 +31462,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1344,
- "saved_at": 1796580347,
+ "run_n": 1345,
+ "saved_at": 1796580638,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31807,7 +31849,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796580611.5259185,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
