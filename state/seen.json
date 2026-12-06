@@ -3063,6 +3063,20 @@
    "title": "Software Development Engineer, Network Operations",
    "url": "https://www.amazon.jobs/en/jobs/10619653/software-development-engineer-network-operations"
   },
+  "amazon.jobs/job/10619985": {
+   "company": "Amazon.com",
+   "ct": "amazon com|innovation and design engineer pm ai tooling worldwide design engineering",
+   "entry": true,
+   "first_seen": 1796552111,
+   "intern": false,
+   "last_seen": 1796552111,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1794895200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Innovation and Design Engineer: PM & AI Tooling, Worldwide Design Engineering",
+   "url": "https://www.amazon.jobs/jobs/10619985/innovation-and-design-engineer-pm--ai-tooling-worldwide-design-engineering?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10620444": {
    "company": "Amazon",
    "ct": "amazon|software development engineer foundational compute security",
@@ -3174,6 +3188,20 @@
    "source": "amazon:seattle-area",
    "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
    "url": "https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software"
+  },
+  "amazon.jobs/job/10621162": {
+   "company": "Amazon.com",
+   "ct": "amazon com|software development engineer fintech intercompany",
+   "entry": true,
+   "first_seen": 1796552111,
+   "intern": false,
+   "last_seen": 1796552111,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1794290400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, FinTech Intercompany",
+   "url": "https://www.amazon.jobs/jobs/10621162/software-development-engineer-fintech-intercompany?cmpid=DA_INAD200785B"
   },
   "amazon.jobs/job/10621352": {
    "company": "Amazon",
@@ -26844,6 +26872,20 @@
    "title": "Software Development Engineer, Eva Trust Team",
    "url": "https://www.linkedin.com/jobs/view/4497053001/"
   },
+  "linkedin.com/jobs/view/4497558355": {
+   "company": "Dexian",
+   "ct": "dexian|algorithm developer",
+   "entry": true,
+   "first_seen": 1796552111,
+   "intern": false,
+   "last_seen": 1796552111,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796445000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Algorithm Developer",
+   "url": "https://www.linkedin.com/jobs/view/4497558355/"
+  },
   "linkedin.com/jobs/view/4497577625": {
    "company": "Crane Company",
    "ct": "crane|software engineering intern",
@@ -31308,8 +31350,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1249,
- "saved_at": 1796551842,
+ "run_n": 1250,
+ "saved_at": 1796552146,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31700,7 +31742,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796551811.5704567,
    "sig": "d7d6a03960da"
   },
