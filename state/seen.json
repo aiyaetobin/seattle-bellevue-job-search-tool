@@ -30492,6 +30492,20 @@
    "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
    "url": "https://zapply.jobs/l/d/microsoft-200042197?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/microsoft-200064359?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern machine learning and optimization redmond",
+   "entry": false,
+   "first_seen": 1796551217,
+   "intern": true,
+   "last_seen": 1796551217,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": 1793959217.7774222,
+   "source": "markdown:zapply-data-2027",
+   "title": "Research Intern - Machine Learning and Optimization - Redmond",
+   "url": "https://zapply.jobs/l/d/microsoft-200064359?s=gh-new-grad-data-science-jobs-2027"
+  },
   "zapply.jobs/l/d/microsoft-200064446?s=gh-internships-2027": {
    "company": "Microsoft",
    "ct": "microsoft|applied scientist internship opportunities turing",
@@ -31266,8 +31280,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1245,
- "saved_at": 1796550944,
+ "run_n": 1246,
+ "saved_at": 1796551256,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31653,7 +31667,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796551217.3572385,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
