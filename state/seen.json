@@ -17528,7 +17528,7 @@
    "ct": "atlassian|data scientist graduate u s",
    "entry": true,
    "first_seen": 1796051111,
-   "last_seen": 1796511010.959158,
+   "last_seen": 1796597411.7538595,
    "loc": "Seattle, WA, United States",
    "posted": 1795564800.0,
    "source": "markdown:jobright-data",
@@ -31630,8 +31630,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1401,
- "saved_at": 1796597155,
+ "run_n": 1402,
+ "saved_at": 1796597443,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
