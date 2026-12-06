@@ -13936,7 +13936,7 @@
    "entry": false,
    "first_seen": 1796452811,
    "intern": false,
-   "last_seen": 1796452811,
+   "last_seen": 1796539211.8681045,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796452750.0,
@@ -16896,7 +16896,7 @@
    "ct": "leidos|quality assurance engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796449212.4492843,
+   "last_seen": 1796539211.8681045,
    "loc": "Lynnwood, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -17718,6 +17718,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer",
    "url": "https://jobright.ai/jobs/info/6b105e9c311724ec505f8cb2?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b10967247161f4e18f5d616": {
+   "company": "Meta",
+   "ct": "meta|software engineer systems",
+   "entry": true,
+   "first_seen": 1796539211,
+   "intern": false,
+   "last_seen": 1796539211,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796428800.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer, Systems",
+   "url": "https://jobright.ai/jobs/info/6b10967247161f4e18f5d616?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6b10bff7277b2b5c22f496d1": {
    "company": "Leidos",
@@ -31000,8 +31014,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1205,
- "saved_at": 1796539012,
+ "run_n": 1206,
+ "saved_at": 1796539244,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31940,32 +31954,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796538618.436695,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796538618.436695,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796538618.436695,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796538618.436695,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796538618.436695,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
