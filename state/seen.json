@@ -2086,6 +2086,20 @@
    "title": "Hardware Development Engineer II, Systems Safety & Automation Engineering",
    "url": "https://www.amazon.jobs/en/jobs/10605456/hardware-development-engineer-ii-systems-safety-automation-engineering"
   },
+  "amazon.jobs/job/10606691": {
+   "company": "Amazon.com",
+   "ct": "amazon com|device software engineer amazon leo government",
+   "entry": true,
+   "first_seen": 1796595012,
+   "intern": false,
+   "last_seen": 1796595012,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1794808800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Device Software Engineer, Amazon Leo Government",
+   "url": "https://www.amazon.jobs/jobs/10606691/device-software-engineer-amazon-leo-government?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10606820": {
    "company": "Amazon",
    "ct": "amazon|systems development engineer, dc robotics, data center robotics",
@@ -6782,6 +6796,20 @@
    "title": "Software Engineering Intern",
    "url": "https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
   },
+  "cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036": {
+   "company": "Crane Aerospace & Electronics",
+   "ct": "crane aerospace electronics|software engineering intern",
+   "entry": false,
+   "first_seen": 1796595012,
+   "intern": true,
+   "last_seen": 1796595012,
+   "loc": "Lynnwood, WA",
+   "new": true,
+   "posted": 1796364000.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineering Intern",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
+  },
   "cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977": {
    "company": "Crane Co.",
    "ct": "crane|intern data analytics it programs",
@@ -11388,7 +11416,7 @@
    "entry": false,
    "first_seen": 1796421619,
    "intern": true,
-   "last_seen": 1796508318.0459292,
+   "last_seen": 1796595012.305345,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796421579.0,
@@ -18951,7 +18979,7 @@
    "entry": false,
    "first_seen": 1796421619,
    "intern": false,
-   "last_seen": 1796508318.0459292,
+   "last_seen": 1796595012.305345,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -31602,8 +31630,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1393,
- "saved_at": 1796594743,
+ "run_n": 1394,
+ "saved_at": 1796595076,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
