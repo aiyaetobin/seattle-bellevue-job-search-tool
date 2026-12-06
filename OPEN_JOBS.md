@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1216 full-time roles and 629 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1215 full-time roles and 629 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -420,7 +420,6 @@ _1216 full-time roles and 629 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Luma AI | Research Scientist / Engineer – Training Infrastructure | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce Knowledge Graph | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694054165508557109) |
 | 🎓 | TikTok | New Grad 2027: Machine Learning Engineer, E-Commerce Knowledge Graph | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://go.vansh.nyc/HR) |
-| 🎓 | Amazon.com | Systems Development Engineer, ADC Networking | Bellevue, WA | 2026-10-07 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10573857/systems-development-engineer-adc-networking?cmpid=DA_INAD200785B) |
 | 🎓 | Network Bio | AI Scientist | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/networkbio/jobs/5445891008) |
 | 🎓 | West Monroe | Data & Analytics Consultant | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://westmonroe.com/careers/job-details-students?gh_jid=6167522004) |
 | 🎓 | Aurora Innovation | Applied Researcher | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurora-operations-inc/eb7ed3f2-a8f5-416d-b880-4ed7c930f9c3/application?embed=true) |
@@ -806,6 +805,7 @@ _1216 full-time roles and 629 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | System Development Engineer, Data Center Availability Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-30 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team) |
 |  | CopyCat AI | Founding Product Engineer (AI) | Seattle, WA, US | 2026-11-28 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai) |
 |  | SpaceX | Software Engineer, Starlink Network | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
+|  | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
 
 ## Internships
 
