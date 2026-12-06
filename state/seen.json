@@ -4268,6 +4268,20 @@
    "title": "Software Engineering Intern",
    "url": "https://apply.workable.com/digital-control/j/AB9A181560/"
   },
+  "apply.workable.com/j/C366B12CAE": {
+   "company": "Pacific Defense",
+   "ct": "pacific defense|software engineering intern mukilteo wa",
+   "entry": false,
+   "first_seen": 1796591417,
+   "intern": true,
+   "last_seen": 1796591417,
+   "loc": "Mukilteo, WA",
+   "new": true,
+   "posted": 1796340300.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineering Intern- Mukilteo, WA",
+   "url": "https://apply.workable.com/j/C366B12CAE"
+  },
   "apply.workable.com/pacific-defense/j/C5EDC22A89": {
    "company": "Pacific Defense",
    "ct": "pacific defense|software engineer intern",
@@ -6453,6 +6467,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Software Engineer Graduate (Search) - 2027 Start",
    "url": "https://careers.tiktokusds.com/usds/position/7692944776280443141/detail"
+  },
+  "careers.tiktokusds.com/usds/position/7697003169240058117/detail": {
+   "company": "TikTok USDS JV",
+   "ct": "tiktok usds jv|machine learning engineer mlops recommendations",
+   "entry": true,
+   "first_seen": 1796591417,
+   "intern": false,
+   "last_seen": 1796591417,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796277600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Machine Learning Engineer (MLOps), Recommendations",
+   "url": "https://careers.tiktokusds.com/usds/position/7697003169240058117/detail"
   },
   "careers.trccompanies.com/jobs/26961?icims=1": {
    "company": "TRC Companies",
@@ -18131,7 +18159,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1796505012.3520477,
+   "last_seen": 1796591417.7443426,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -19637,7 +19665,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1796505012.3520477,
+   "last_seen": 1796591417.7443426,
    "loc": "Seattle",
    "new": true,
    "posted": 1796418350.769,
@@ -19759,7 +19787,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1796505012.3520477,
+   "last_seen": 1796591417.7443426,
    "loc": "Seattle",
    "new": true,
    "posted": 1796418302.28,
@@ -31126,7 +31154,7 @@
    "entry": false,
    "first_seen": 1796152222,
    "intern": true,
-   "last_seen": 1796505012.3520477,
+   "last_seen": 1796591417.7443426,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -31154,7 +31182,7 @@
    "entry": false,
    "first_seen": 1796152222,
    "intern": true,
-   "last_seen": 1796505012.3520477,
+   "last_seen": 1796591417.7443426,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -31574,8 +31602,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1381,
- "saved_at": 1796591156,
+ "run_n": 1382,
+ "saved_at": 1796591515,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32514,27 +32542,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796591417.7443426,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796591417.7443426,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796591417.7443426,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796591417.7443426,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796591417.7443426,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
