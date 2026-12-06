@@ -26956,6 +26956,20 @@
    "title": "Machine Learning Intern (Winter/Spring)",
    "url": "https://www.linkedin.com/jobs/view/4497895607/"
   },
+  "linkedin.com/jobs/view/4498111363": {
+   "company": "Avantor",
+   "ct": "avantor|sap spartacus angular developer",
+   "entry": true,
+   "first_seen": 1796562617,
+   "intern": false,
+   "last_seen": 1796562617,
+   "loc": "Washington, United States",
+   "new": true,
+   "posted": 1796282280.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "SAP Spartacus / Angular Developer",
+   "url": "https://www.linkedin.com/jobs/view/4498111363/"
+  },
   "linkedin.com/jobs/view/4498212984": {
    "company": "Amazon",
    "ct": "amazon|applied scientist amazon robotics vulcan amazon robotics vulcan stow",
@@ -31406,8 +31420,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1284,
- "saved_at": 1796562361,
+ "run_n": 1285,
+ "saved_at": 1796562715,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32346,27 +32360,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796562617.8121622,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796562617.8121622,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796562617.8121622,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796562617.8121622,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796562617.8121622,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
