@@ -3175,6 +3175,20 @@
    "title": "Software Development Engineer, Amazon Leo Network Services",
    "url": "https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services"
   },
+  "amazon.jobs/job/10620661": {
+   "company": "Amazon.com",
+   "ct": "amazon com|applied scientist internal audit",
+   "entry": true,
+   "first_seen": 1796598612,
+   "intern": false,
+   "last_seen": 1796598612,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1795586400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Internal Audit",
+   "url": "https://www.amazon.jobs/jobs/10620661/applied-scientist-internal-audit?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10620707": {
    "company": "Amazon",
    "ct": "amazon|software development engineer enterprise productivity",
@@ -31630,8 +31644,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1405,
- "saved_at": 1796598352,
+ "run_n": 1406,
+ "saved_at": 1796598644,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
