@@ -8780,7 +8780,7 @@
    "entry": false,
    "first_seen": 1796440511,
    "intern": true,
-   "last_seen": 1796440511,
+   "last_seen": 1796526911.0985107,
    "loc": "Tukwila, WA",
    "new": true,
    "posted": 1796428800,
@@ -31000,8 +31000,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1164,
- "saved_at": 1796526643,
+ "run_n": 1165,
+ "saved_at": 1796526957,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
