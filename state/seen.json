@@ -17879,7 +17879,7 @@
    "entry": true,
    "first_seen": 1796291121,
    "intern": false,
-   "last_seen": 1796464211.7322028,
+   "last_seen": 1796550617.8323245,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796256000.0,
@@ -17893,7 +17893,7 @@
    "entry": true,
    "first_seen": 1796291121,
    "intern": false,
-   "last_seen": 1796464211.7322028,
+   "last_seen": 1796550617.8323245,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796256000.0,
@@ -30244,6 +30244,20 @@
    "title": "AI Research Scientist, New Grad \u2013 Agents & Reinforcement Learning",
    "url": "https://zapply.jobs/l/d/ashby-snowflake-1bad12df-f443-426f-9d09-e96fc780d698?s=gh-new-grad-data-science-jobs-2027"
   },
+  "zapply.jobs/l/d/bytedance-7623550778255165701?s=gh-new-grad-jobs-2027": {
+   "company": "ByteDance",
+   "ct": "bytedance|research engineer graduate seed model ai foundation model infrastructure phd",
+   "entry": true,
+   "first_seen": 1796550617,
+   "intern": false,
+   "last_seen": 1796550617,
+   "loc": "Seattle, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD)",
+   "url": "https://zapply.jobs/l/d/bytedance-7623550778255165701?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/bytedance-7670285492619266309?s=gh-new-grad-it-jobs-2027": {
    "company": "ByteDance",
    "ct": "bytedance|network engineer graduate physical network infra",
@@ -30519,6 +30533,20 @@
    "source": "markdown:zapply-swe-2027",
    "title": "Applied Scientist: Internship Opportunities, Turing",
    "url": "https://zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-jobs-2027"
+  },
+  "zapply.jobs/l/d/microsoft-200066468?s=gh-internships-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern next generation ai agents",
+   "entry": false,
+   "first_seen": 1796550617,
+   "intern": true,
+   "last_seen": 1796550617,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": 1794736218.070253,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Research Intern - Next-Generation AI Agents",
+   "url": "https://zapply.jobs/l/d/microsoft-200066468?s=gh-internships-2027"
   },
   "zapply.jobs/l/d/microsoft-200068183?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Microsoft",
@@ -30882,6 +30910,20 @@
    "title": "Security Engineering Intern - 2027 - Seattle",
    "url": "https://zapply.jobs/l/d/workday-expedia-private-R-110310?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056820?s=gh-internships-2027": {
+   "company": "GE Vernova",
+   "ct": "ge vernova|ge vernova grid engineering internship summer",
+   "entry": false,
+   "first_seen": 1796550617,
+   "intern": true,
+   "last_seen": 1796550617,
+   "loc": "Bellevue",
+   "new": true,
+   "posted": 1793958618.066696,
+   "source": "markdown:zapply-interns-2027",
+   "title": "GE Vernova- Grid Engineering Internship - Summer 2027",
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056820?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Itron",
    "ct": "itron|intern data analytics and automation finance",
@@ -31224,8 +31266,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1243,
- "saved_at": 1796550342,
+ "run_n": 1244,
+ "saved_at": 1796550715,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31616,8 +31658,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796550311.5398645,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -32165,27 +32206,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796550617.8323245,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796550617.8323245,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796550617.8323245,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796550617.8323245,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796550617.8323245,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
