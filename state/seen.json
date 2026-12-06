@@ -21923,7 +21923,7 @@
    "entry": false,
    "first_seen": 1796327711,
    "intern": true,
-   "last_seen": 1796500819.3772397,
+   "last_seen": 1796587509.559525,
    "loc": "Tukwila, Washington",
    "new": true,
    "posted": 1796327477.692,
@@ -30128,6 +30128,20 @@
    "title": "Platform Engineer ",
    "url": "https://www.ycombinator.com/companies/quindar/jobs/sVU8ZbT-platform-engineer"
   },
+  "ycombinator.com/companies/radical/jobs/ZqVTpAF-flight-test-ops-engineer": {
+   "company": "Radical",
+   "ct": "radical|flight test ops engineer",
+   "entry": true,
+   "first_seen": 1796587509,
+   "intern": false,
+   "last_seen": 1796587509,
+   "loc": "Seattle, WA, US",
+   "new": true,
+   "posted": null,
+   "source": "yc:seattle",
+   "title": "Flight Test & Ops Engineer",
+   "url": "https://www.ycombinator.com/companies/radical/jobs/ZqVTpAF-flight-test-ops-engineer"
+  },
   "ycombinator.com/companies/whatnot/jobs/0hr76hr-software-engineer-2027-new-grad": {
    "company": "Whatnot",
    "ct": "whatnot|software engineer new grad",
@@ -30558,7 +30572,7 @@
    "entry": true,
    "first_seen": 1796241013,
    "intern": false,
-   "last_seen": 1796500819.3772397,
+   "last_seen": 1796587509.559525,
    "loc": "WA",
    "new": true,
    "posted": null,
@@ -31518,8 +31532,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1368,
- "saved_at": 1796587248,
+ "run_n": 1369,
+ "saved_at": 1796587556,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31905,13 +31919,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796587215.9556491,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796587509.559525,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {

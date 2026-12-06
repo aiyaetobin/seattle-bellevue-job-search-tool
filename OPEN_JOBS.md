@@ -6,6 +6,7 @@ _1217 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Radical | Flight Test & Ops Engineer | Seattle, WA, US |  | 2026-12-06 | [apply](https://www.ycombinator.com/companies/radical/jobs/ZqVTpAF-flight-test-ops-engineer) |
 | 🎓 | ByteDance | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-06 | [apply](https://zapply.jobs/l/d/bytedance-7623550778255165701?s=gh-new-grad-jobs-2027) |
 | 🎓 | ByteDance | Network Engineer Graduate (Physical Network Infra) - 2027 Start | Seattle, Washington |  | 2026-12-06 | [apply](https://zapply.jobs/l/d/bytedance-7670285492619266309?s=gh-new-grad-it-jobs-2027) |
 | 🎓 | Meta | Software Engineer, Systems | Bellevue, WA, United States | 2026-12-05 | 2026-12-06 | [apply](https://jobright.ai/jobs/info/6b10967247161f4e18f5d616?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -479,7 +480,6 @@ _1217 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Atlassian | New Grad 2027: Software Engineer | Seattle, WA | 2026-09-15 | 2026-11-30 | [apply](https://go.vansh.nyc/KE) |
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA | 2026-09-15 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/25813) |
 | 🎓 | Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA | 2026-09-12 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10538147/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
-| 🎓 | Whatnot | Machine Learning Engineer, Growth | Seattle, WA | 2026-09-04 | 2026-12-03 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/jbUKQac-machine-learning-engineer-growth) |
 | 🎓 | DoorDash | Software Engineer 1 - Entry-Level | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) |
 | 🎓 | DoorDash | New Grad 2027: Software Engineer I | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://go.vansh.nyc/Nh) |
 | 🎓 | Microsoft | Data Scientist - Product Analytics - XBOX Growth | Redmond, WA +1 | 2026-09-03 | 2026-12-05 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556988108) |
