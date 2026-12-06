@@ -30080,6 +30080,20 @@
    "title": "Data Engineer I",
    "url": "https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/amazon-2b72be15-a4df-43a5-b980-44706e7c5f23?s=gh-internships-2027": {
+   "company": "Amazon.com Services LLC",
+   "ct": "amazon com services|front end engineer internship",
+   "entry": false,
+   "first_seen": 1796550011,
+   "intern": true,
+   "last_seen": 1796550011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1795340412.250852,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Front-End Engineer Internship \u2013 2027 (US)",
+   "url": "https://zapply.jobs/l/d/amazon-2b72be15-a4df-43a5-b980-44706e7c5f23?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/amazon-69339374-aade-4d6f-aa6c-a6cbe6ae8547?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Amazon.com Services LLC",
    "ct": "amazon com services|data engineer i spiv data engineering",
@@ -30160,6 +30174,20 @@
    "title": "2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -...",
    "url": "https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027"
   },
+  "zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-internships-2027": {
+   "company": "Amazon.com Services LLC",
+   "ct": "amazon com services|data engineer internship",
+   "entry": false,
+   "first_seen": 1796550011,
+   "intern": true,
+   "last_seen": 1796550011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Data Engineer Internship - 2027 (US)",
+   "url": "https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Amazon.com Services LLC",
    "ct": "amazon com services|data engineer internship",
@@ -30194,13 +30222,69 @@
    "entry": false,
    "first_seen": 1796126428,
    "intern": true,
-   "last_seen": 1796126428,
+   "last_seen": 1796550011.928208,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": 1795521628.6566956,
    "source": "markdown:zapply-interns-2027",
    "title": "2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377",
    "url": "https://zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7?s=gh-internships-2027"
+  },
+  "zapply.jobs/l/d/ashby-snowflake-1bad12df-f443-426f-9d09-e96fc780d698?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "Snowflake",
+   "ct": "snowflake|ai research scientist new grad agents reinforcement learning",
+   "entry": true,
+   "first_seen": 1796550011,
+   "intern": false,
+   "last_seen": 1796550011,
+   "loc": "WA-Bellevue",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-data-2027",
+   "title": "AI Research Scientist, New Grad \u2013 Agents & Reinforcement Learning",
+   "url": "https://zapply.jobs/l/d/ashby-snowflake-1bad12df-f443-426f-9d09-e96fc780d698?s=gh-new-grad-data-science-jobs-2027"
+  },
+  "zapply.jobs/l/d/bytedance-7670285492619266309?s=gh-new-grad-it-jobs-2027": {
+   "company": "ByteDance",
+   "ct": "bytedance|network engineer graduate physical network infra",
+   "entry": true,
+   "first_seen": 1796550011,
+   "intern": false,
+   "last_seen": 1796550011,
+   "loc": "Seattle, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-it-2027",
+   "title": "Network Engineer Graduate (Physical Network Infra) - 2027 Start",
+   "url": "https://zapply.jobs/l/d/bytedance-7670285492619266309?s=gh-new-grad-it-jobs-2027"
+  },
+  "zapply.jobs/l/d/bytedance-7672391300141877557?s=gh-internships-2027": {
+   "company": "ByteDance",
+   "ct": "bytedance|agent evaluation evolution machine learning engineer intern aml ark summer",
+   "entry": false,
+   "first_seen": 1796550011,
+   "intern": true,
+   "last_seen": 1796550011,
+   "loc": "Seattle, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern (AML-Ark-US) - 2027 Summer",
+   "url": "https://zapply.jobs/l/d/bytedance-7672391300141877557?s=gh-internships-2027"
+  },
+  "zapply.jobs/l/d/bytedance-7673608499872827701?s=gh-internships-2027": {
+   "company": "ByteDance",
+   "ct": "bytedance|self built engineer intern cdn platform summer",
+   "entry": false,
+   "first_seen": 1796550011,
+   "intern": true,
+   "last_seen": 1796550011,
+   "loc": "Seattle, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Self-Built Engineer Intern (CDN Platform) - 2027 Summer",
+   "url": "https://zapply.jobs/l/d/bytedance-7673608499872827701?s=gh-internships-2027"
   },
   "zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-data-science-jobs-2027": {
    "company": "ByteDance",
@@ -30281,6 +30365,34 @@
    "source": "markdown:zapply-it-2027",
    "title": "Network Operations Engineer (Starlink Mobile)",
    "url": "https://zapply.jobs/l/d/greenhouse-spacex-8970732002?s=gh-new-grad-it-jobs-2027"
+  },
+  "zapply.jobs/l/d/greenhouse-truveta-6249810004?s=gh-internships-2027": {
+   "company": "Truveta",
+   "ct": "truveta|winter software engineering intern",
+   "entry": false,
+   "first_seen": 1796550011,
+   "intern": true,
+   "last_seen": 1796550011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1795340412.2510781,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Winter Software Engineering Intern",
+   "url": "https://zapply.jobs/l/d/greenhouse-truveta-6249810004?s=gh-internships-2027"
+  },
+  "zapply.jobs/l/d/greenhouse-truveta-6249810004?s=gh-new-grad-jobs-2027": {
+   "company": "Truveta",
+   "ct": "truveta|winter software engineering intern",
+   "entry": false,
+   "first_seen": 1796550011,
+   "intern": true,
+   "last_seen": 1796550011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1795340412.4929194,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Winter Software Engineering Intern",
+   "url": "https://zapply.jobs/l/d/greenhouse-truveta-6249810004?s=gh-new-grad-jobs-2027"
   },
   "zapply.jobs/l/d/microsoft-200042195?s=gh-internships-2027": {
    "company": "Microsoft",
@@ -30784,6 +30896,20 @@
    "title": "Intern - Data Analytics and Automation, Finance",
    "url": "https://zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-new-grad-data-science-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-leidos-external-R-00198052?s=gh-new-grad-it-jobs-2027": {
+   "company": "Leidos",
+   "ct": "leidos|information technology systems administration",
+   "entry": true,
+   "first_seen": 1796550011,
+   "intern": false,
+   "last_seen": 1796550011,
+   "loc": "Lynnwood, WA",
+   "new": true,
+   "posted": 1796290813.2303858,
+   "source": "markdown:zapply-it-2027",
+   "title": "Information Technology - Systems Administration",
+   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00198052?s=gh-new-grad-it-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-leidos-external-R-00198226?s=gh-new-grad-jobs-2027": {
    "company": "Leidos",
    "ct": "leidos|design engineer i",
@@ -31098,8 +31224,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1241,
- "saved_at": 1796549738,
+ "run_n": 1242,
+ "saved_at": 1796550044,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
