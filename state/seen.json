@@ -31224,7 +31224,7 @@
    "entry": false,
    "first_seen": 1796422513,
    "intern": true,
-   "last_seen": 1796508913.0776215,
+   "last_seen": 1796597709.8948486,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -31238,7 +31238,7 @@
    "entry": false,
    "first_seen": 1796422212,
    "intern": true,
-   "last_seen": 1796508913.0776215,
+   "last_seen": 1796597709.8948486,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -31630,8 +31630,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1402,
- "saved_at": 1796597443,
+ "run_n": 1403,
+ "saved_at": 1796597735,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
