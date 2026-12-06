@@ -3147,6 +3147,20 @@
    "title": "Software Development Engineer, Amazon Leo Network Services",
    "url": "https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services"
   },
+  "amazon.jobs/job/10620707": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer enterprise productivity",
+   "entry": true,
+   "first_seen": 1796555419,
+   "intern": false,
+   "last_seen": 1796555419,
+   "loc": "Seattle, WA; Seattle, Washington, United States",
+   "new": true,
+   "posted": 1796387100.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Enterprise Productivity",
+   "url": "https://www.amazon.jobs/en/jobs/10620707/software-development-engineer-enterprise-productivity"
+  },
   "amazon.jobs/job/10620733": {
    "company": "Amazon",
    "ct": "amazon|software development engineer trust cx ai innovation and policies",
@@ -26886,6 +26900,20 @@
    "title": "Algorithm Developer",
    "url": "https://www.linkedin.com/jobs/view/4497558355/"
   },
+  "linkedin.com/jobs/view/4497572340": {
+   "company": "Red Canyon Engineering & Software",
+   "ct": "red canyon engineering software|sil software engineer",
+   "entry": true,
+   "first_seen": 1796555419,
+   "intern": false,
+   "last_seen": 1796555419,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796414040.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "SIL Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497572340/"
+  },
   "linkedin.com/jobs/view/4497577625": {
    "company": "Crane Company",
    "ct": "crane|software engineering intern",
@@ -31008,6 +31036,20 @@
    "title": "GE Vernova- Grid Engineering Internship - Summer 2027",
    "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056820?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-internships-2027": {
+   "company": "Itron",
+   "ct": "itron|intern data analytics and automation finance",
+   "entry": false,
+   "first_seen": 1796555419,
+   "intern": true,
+   "last_seen": 1796555419,
+   "loc": "WA",
+   "new": true,
+   "posted": 1794741019.697267,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Intern - Data Analytics and Automation, Finance",
+   "url": "https://zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Itron",
    "ct": "itron|intern data analytics and automation finance",
@@ -31350,8 +31392,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1260,
- "saved_at": 1796555211,
+ "run_n": 1261,
+ "saved_at": 1796555517,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31737,8 +31779,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796554825.1965954,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -32291,31 +32332,31 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796554825.1965954,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796554825.1965954,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796554825.1965954,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796554825.1965954,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796554825.1965954,
    "sig": "8e18d8a60a36"
   },
