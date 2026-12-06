@@ -26956,6 +26956,20 @@
    "title": "Machine Learning Intern (Winter/Spring)",
    "url": "https://www.linkedin.com/jobs/view/4497895607/"
   },
+  "linkedin.com/jobs/view/4498212984": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist amazon robotics vulcan amazon robotics vulcan stow",
+   "entry": true,
+   "first_seen": 1796559310,
+   "intern": false,
+   "last_seen": 1796559310,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796327760.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Amazon Robotics - Vulcan, Amazon Robotics - Vulcan Stow",
+   "url": "https://www.linkedin.com/jobs/view/4498212984/"
+  },
   "linkedin.com/jobs/view/4498940810": {
    "company": "EngRadar",
    "ct": "engradar|software engineering intern",
@@ -31392,8 +31406,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1273,
- "saved_at": 1796559072,
+ "run_n": 1274,
+ "saved_at": 1796559343,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -31779,7 +31793,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796559310.9551013,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {

@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-06 12:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-06 12:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 169 roles (previous 7 days: 76)
+## Last 7 days: 170 roles (previous 7 days: 76)
 
 Plus **82 internships** (previous 7 days: 31), listed separately in OPEN_JOBS.md.
 
@@ -10,7 +10,7 @@ Plus **82 internships** (previous 7 days: 31), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 71 | 42% | 31 | +40 |
 | 2 | Infra / cloud / DevOps / SRE | 29 | 17% | 12 | +17 |
-| 3 | ML / AI / applied science | 26 | 15% | 9 | +17 |
+| 3 | ML / AI / applied science | 27 | 16% | 9 | +18 |
 | 4 | Embedded / firmware / hardware | 9 | 5% | 5 | +4 |
 | 5 | Security | 9 | 5% | 4 | +5 |
 | 6 | Frontend / mobile / XR | 7 | 4% | 6 | +1 |
@@ -24,7 +24,7 @@ Plus **82 internships** (previous 7 days: 31), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 4 | 5 | 4 | 5 |
-| ML / AI / applied science | 26 | 9 | 12 | 11 |
+| ML / AI / applied science | 27 | 9 | 12 | 11 |
 | Security | 9 | 4 | 2 | 4 |
 | QA / test automation | 5 | 2 | 3 | 2 |
 | Embedded / firmware / hardware | 9 | 5 | 1 | 1 |
@@ -33,13 +33,13 @@ Plus **82 internships** (previous 7 days: 31), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 5 | 1 | 3 | 0 |
 | General SWE / SDE | 71 | 31 | 32 | 27 |
 | Other | 4 | 1 | 2 | 2 |
-| **Total full-time** | 169 | 76 | 66 | 65 |
+| **Total full-time** | 170 | 76 | 66 | 65 |
 | Internships | 82 | 31 | 34 | 37 |
 
 ## Most active companies, last 7 days
 
 - SpaceX: 33
-- Amazon: 29
+- Amazon: 30
 - Apple: 12
 - Blue Origin: 8
 - TikTok: 6
