@@ -10684,6 +10684,20 @@
    "title": "Software Engineer Early Career - Multiple Teams",
    "url": "https://www.google.com/about/careers/applications/jobs/results/84680705375642310"
   },
+  "governmentjobs.com/careers/auburn/jobs/5565739/it-support-specialist": {
+   "company": "City of Auburn, WA",
+   "ct": "city of auburn wa|it support specialist",
+   "entry": true,
+   "first_seen": 1796548211,
+   "intern": false,
+   "last_seen": 1796548211,
+   "loc": "Auburn, WA",
+   "new": true,
+   "posted": 1796191200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "IT Support Specialist",
+   "url": "https://www.governmentjobs.com/careers/auburn/jobs/5565739/it-support-specialist"
+  },
   "governmentjobs.com/careers/bellevuewa/jobs/5558253/transportation-engineer-lte": {
    "company": "City of Bellevue",
    "ct": "city of bellevue|transportation engineer lte",
@@ -27932,6 +27946,20 @@
    "title": "Client Engineer 1",
    "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=15f57ffc-5a1e-4431-8c7b-b7177171d600"
   },
+  "recruiting2.ultipro.com/NAE1000NAES/JobBoard/f858dd65-f751-41a6-add7-7b877e9b6076/OpportunityDetail?opportunityId=b9337793-e6b8-4dd6-9dea-e392a3c46d01": {
+   "company": "North American Energy Services",
+   "ct": "north american energy services|software engineer",
+   "entry": true,
+   "first_seen": 1796548211,
+   "intern": false,
+   "last_seen": 1796548211,
+   "loc": "Issaquah, WA, 98027",
+   "new": true,
+   "posted": 1796405831.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer",
+   "url": "https://recruiting2.ultipro.com/NAE1000NAES/JobBoard/f858dd65-f751-41a6-add7-7b877e9b6076/OpportunityDetail?opportunityId=b9337793-e6b8-4dd6-9dea-e392a3c46d01"
+  },
   "recruiting2.ultipro.com/mil1017/jobboard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/opportunitydetail": {
    "company": "Milliman",
    "ct": "milliman|client engineer 1",
@@ -31070,8 +31098,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1235,
- "saved_at": 1796547936,
+ "run_n": 1236,
+ "saved_at": 1796548243,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
