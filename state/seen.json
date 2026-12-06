@@ -13555,7 +13555,7 @@
    "ct": "waymo|system safety engineer strategic programs integration",
    "entry": false,
    "first_seen": 1796047811,
-   "last_seen": 1796480412.4995635,
+   "last_seen": 1796566813.0393536,
    "loc": "Mountain View, CA, USA, Kirkland, WA, USA",
    "posted": 1790205183.0,
    "source": "greenhouse:Waymo",
@@ -31420,8 +31420,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1298,
- "saved_at": 1796566555,
+ "run_n": 1299,
+ "saved_at": 1796566874,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
