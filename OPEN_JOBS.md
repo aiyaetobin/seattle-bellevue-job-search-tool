@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1219 full-time roles and 626 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1219 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1338,7 +1338,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | GE Vernova | Energy Optimization Software Engineer Intern - Summer 2027 | Bellevue, WA | 2026-09-14 | 2026-12-01 | [apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---Energy-Optimization-Software-Engineer-Intern---Summer-2027_R5050015-2?utm_source=aprameyak) |
 | 🏫 | Microsoft | Software Engineer Intern | Redmond, WA | 2026-09-11 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556983221) |
 | 🏫 | Microsoft | Software Engineering Intern | Redmond, WA | 2026-09-11 | 2026-12-01 | [apply](https://go.vansh.nyc/17x) |
-| 🏫 | Walmart | Software Engineer 2 Intern | Bellevue, WA | 2026-09-10 | 2026-12-01 | [apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1) |
 | 🏫 | Zoox | Contract Student Worker - Data Analyst (20 hrs/wk) | Seattle, WA | 2026-09-10 | 2026-12-01 | [apply](https://jobs.lever.co/zoox/ae2785ae-dfee-484b-8add-3cf32ca2d10e?utm_source=aprameyak) |
 | 🏫 | NewsBreak | New Market Launch Intern - MBA - Nearby AI | Remote - Bellevue, WA +2 | 2026-09-04 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/newsbreak/jobs/4711146006) |
 | 🏫 | Amazon | Software Development Engineer Intern - Robotics | Seattle, WA; Bellevue, WA | 2026-09-04 | 2026-12-01 | [apply](https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027) |
