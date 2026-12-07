@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1186 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1185 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -342,7 +342,6 @@ _1186 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://oxford.wd5.myworkdayjobs.com/en-US/tommybahamaus/job/Corporate---SeattleWA/Associate-Front-End-Web-Developer_R49502) |
 | 🎓 | Amazon Web Services | Applied Scientist, Neuron ARG | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10590952/applied-scientist-neuron-arg?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer - AWS, Amazon Dedicated Cloud (ADC) Networking | Bellevue, WA | 2026-10-22 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10612825/software-development-engineer--aws-amazon-dedicated-cloud-adc-networking?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | Software Development Engineer, AWS Security Communications | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10589857/software-development-engineer-aws-security-communications?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Devices Software & Services | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10590870/software-development-engineer-devices-software--services?cmpid=DA_INAD200785B) |
 | 🎓 | Apple | AI Security Engineer - Red Team | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690601-3337?board_id=JB001) |
 | 🎓 | Digital Realty | Site Operations Engineer I | Seattle, WA, United States | 2026-10-22 | 2026-11-30 | [apply](https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/8994) |
@@ -806,6 +805,7 @@ _1186 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | Superhuman | Data Scientist, Growth | Hub - Seattle | 2026-11-20 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/08d1b5f5-69e9-443a-a8df-56a9012739fb) |
 |  | Amazon | Data Engineer, Central InfraOps Analytics Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-20 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610630/data-engineer-central-infraops-analytics-team) |
 |  | Seattle Children's | Engineer - Research | Seattle, WA | 2026-11-19 | 2026-12-02 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Engineer---Research_R264876) |
+|  | Apple | Research Scientist/Engineer - Multimodal Agents | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents) |
 
 ## Internships
 
@@ -1120,7 +1120,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Meta | Research Scientist Intern - User Modeling and Reinforcement Learning | Bellevue, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1751935042548465) |
 | 🏫 | Meta | Research Scientist Intern - Computer Vision - Video Intelligence | Bellevue, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1789380188995838) |
 | 🏫 | Meta | Research Scientist Intern - Neural Representations Compression | Redmond, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2368433610564528) |
-| 🏫 | PACCAR | Summer 2027 - Application Developer Intern (OH) | Kirkland, WA | 2026-10-27 | 2026-12-01 | [apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Application-Developer-Intern-%28OH%29-WA-98033/1451927133/) |
 | 🏫 | Amazon | Database Engineer Intern - Summer 2027 | Seattle, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10590290/database-engineer-intern-summer-2027) |
 | 🏫 | Amazon | Network Development Engineer Intern, 2027 Summer | Seattle, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer) |
 | 🏫 | Visa | 2027 Sophomore Internship Program - Software Engineer Intern, Bellevue | Bellevue, WA | 2026-10-27 | 2026-12-01 | [apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/US---Bellevue-WA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF089920W-1?utm_source=aprameyak) |
