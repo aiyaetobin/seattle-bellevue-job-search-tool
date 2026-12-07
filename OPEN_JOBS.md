@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1185 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1186 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -13,6 +13,7 @@ _1185 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | Software Engineer, Systems | Bellevue, WA, United States | 2026-12-05 | 2026-12-06 | [apply](https://jobright.ai/jobs/info/6b10967247161f4e18f5d616?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Software Development Engineer, Amazon Leo, Early Career - 2026 | Redmond, WA, United States | 2026-12-05 | 2026-12-05 | [apply](https://jobright.ai/jobs/info/6a8cdd5725fc4e7ae3dbac71?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | EFA Network Software Engineer I, Annapurna Labs | Seattle, WA, United States | 2026-12-05 | 2026-12-05 | [apply](https://jobright.ai/jobs/info/6a613fb3ab14335fc0f171c5?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Boeing | Cybersecurity - Information System Security Officer (ISSO) | USA - Tukwila, WA |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527166?s=gh-new-grad-jobs-2027) |
 | 🎓 | Boeing (subsidiaries) | Associate Software Engineer–Embedded | USA - Kent, WA | 2026-12-04 | 2026-12-04 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176) |
 | 🎓 | Boeing | Associate Software Engineer–Embedded | USA - Kent, WA | 2026-12-04 | 2026-12-04 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1) |
 | 🎓 | Amazon | Applied Scientist - Automated Vehicle Testing | Redmond, WA | 2026-12-04 | 2026-12-05 | [apply](https://www.amazon.jobs/jobs/10621352/apply) |
@@ -805,7 +806,6 @@ _1185 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | Superhuman | Data Scientist, Growth | Hub - Seattle | 2026-11-20 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/08d1b5f5-69e9-443a-a8df-56a9012739fb) |
 |  | Amazon | Data Engineer, Central InfraOps Analytics Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-20 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610630/data-engineer-central-infraops-analytics-team) |
 |  | Seattle Children's | Engineer - Research | Seattle, WA | 2026-11-19 | 2026-12-02 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Engineer---Research_R264876) |
-|  | Apple | Research Scientist/Engineer - Multimodal Agents | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents) |
 
 ## Internships
 
