@@ -12534,6 +12534,20 @@
    "title": "Offensive Hardware Security Engineer, Platform Security",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008"
   },
+  "greenhouse.io/job/5503755008": {
+   "company": "Anthropic",
+   "ct": "anthropic|product engineer finetuning",
+   "entry": false,
+   "first_seen": 1796655625,
+   "intern": false,
+   "last_seen": 1796655625,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796655435.0,
+   "source": "greenhouse:Anthropic",
+   "title": "Product Engineer, Finetuning ",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503755008"
+  },
   "greenhouse.io/job/5555819004": {
    "company": "Stoke Space",
    "ct": "stoke space|information security systems engineer",
@@ -31182,7 +31196,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1796569220.9778678,
+   "last_seen": 1796655625.6694987,
    "loc": "Seattle, WA, United States",
    "new": false,
    "posted": 1793697013.4827125,
@@ -31742,8 +31756,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1597,
- "saved_at": 1796655350,
+ "run_n": 1598,
+ "saved_at": 1796655723,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32129,7 +32143,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796655625.6694987,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -32682,27 +32697,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796655625.6694987,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796655625.6694987,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796655625.6694987,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796655625.6694987,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796655625.6694987,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
