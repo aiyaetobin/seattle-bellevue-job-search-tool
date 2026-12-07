@@ -8984,6 +8984,20 @@
    "title": "Software Engineer Intern",
    "url": "https://go.vansh.nyc/1Tp"
   },
+  "go.vansh.nyc/1U7": {
+   "company": "Pinterest",
+   "ct": "pinterest|software engineer intern ai enablement",
+   "entry": false,
+   "first_seen": 1796667311,
+   "intern": true,
+   "last_seen": 1796667311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796663845,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Software Engineer Intern, AI Enablement",
+   "url": "https://go.vansh.nyc/1U7"
+  },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -27284,7 +27298,7 @@
    "entry": false,
    "first_seen": 1796580911,
    "intern": true,
-   "last_seen": 1796580911,
+   "last_seen": 1796667311.8108063,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796429820.0,
@@ -30349,7 +30363,7 @@
    "ct": "copycat ai|founding product engineer ai",
    "entry": false,
    "first_seen": 1796061615,
-   "last_seen": 1796580911.7506793,
+   "last_seen": 1796667311.8108063,
    "loc": "Seattle, WA, US",
    "posted": 1795888815.7403257,
    "source": "yc:seattle",
@@ -31826,8 +31840,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1636,
- "saved_at": 1796667040,
+ "run_n": 1637,
+ "saved_at": 1796667344,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32213,8 +32227,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796667013.919631,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
