@@ -4226,6 +4226,20 @@
    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557114913?domain=microsoft.com": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
+   "entry": false,
+   "first_seen": 1796674211,
+   "intern": true,
+   "last_seen": 1796674211,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796660280.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913?domain=microsoft.com"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557115280": {
    "company": "Microsoft",
    "ct": "microsoft|research intern ai system architecture modeling and performance",
@@ -31882,8 +31896,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1656,
- "saved_at": 1796673940,
+ "run_n": 1657,
+ "saved_at": 1796674241,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
