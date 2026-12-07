@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1160 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1161 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -550,6 +550,7 @@ _1160 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
 |  | Anthropic | Product Engineer, Finetuning  | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |
+|  | Amazon | Software Development Engineer, Fleet Telematics and Traceability | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-07 | 2026-12-07 | [apply](https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability) |
 |  | Apple | Software Applications Engineer - User Interface iOS | Seattle | 2026-12-07 | 2026-12-07 | [apply](https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios) |
 |  | DoorDash | Software Engineer, Compute | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) |
 |  | Snap | Software Engineer, C++, Specs | 2 Locations incl. Seattle-area WA | 2026-12-05 | 2026-12-05 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693-1) |
@@ -805,7 +806,6 @@ _1160 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 |  | Superhuman | Data Engineer, Foundations  | Hub - Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1eb01ef7-8fef-4a7c-ae90-adfdaa46b9b0) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, UWMC – Montlake Transfusion Services | Seattle, WA | 2026-11-13 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000138392-1) |
 |  | Apple | GenAI Research Engineer | Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694136/genai-research-engineer) |
-|  | Shield AI | Flight Sciences Engineer, Aerodynamic Design (R6357) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/643c67ec-f059-4ad9-9fbb-86796a910244) |
 
 ## Internships
 

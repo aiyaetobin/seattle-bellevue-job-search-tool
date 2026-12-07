@@ -3287,6 +3287,20 @@
    "title": "Applied Scientist - Automated Vehicle Testing",
    "url": "https://www.amazon.jobs/jobs/10621352/apply"
   },
+  "amazon.jobs/job/10622229": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer fleet telematics and traceability",
+   "entry": false,
+   "first_seen": 1796666109,
+   "intern": false,
+   "last_seen": 1796666109,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Fleet Telematics and Traceability",
+   "url": "https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -31812,8 +31826,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1632,
- "saved_at": 1796665839,
+ "run_n": 1633,
+ "saved_at": 1796666156,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
