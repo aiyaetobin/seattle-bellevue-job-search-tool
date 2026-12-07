@@ -5876,7 +5876,7 @@
    "entry": true,
    "first_seen": 1796418911,
    "intern": false,
-   "last_seen": 1796592011.4719281,
+   "last_seen": 1796678412.0419118,
    "loc": "Kent, WA",
    "new": true,
    "posted": 1796342400.0,
@@ -15381,7 +15381,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1796592011.4719281,
+   "last_seen": 1796678412.0419118,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -15453,7 +15453,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1796592011.4719281,
+   "last_seen": 1796678412.0419118,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -31952,8 +31952,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1670,
- "saved_at": 1796678139,
+ "run_n": 1671,
+ "saved_at": 1796678439,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32339,8 +32339,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1796677217.3566785,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
