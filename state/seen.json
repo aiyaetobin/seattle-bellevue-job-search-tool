@@ -12604,6 +12604,20 @@
    "title": "Offensive Hardware Security Engineer, Platform Security",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008"
   },
+  "greenhouse.io/job/5502405008": {
+   "company": "Anthropic",
+   "ct": "anthropic|platform security engineering robotics security researcher",
+   "entry": false,
+   "first_seen": 1796677217,
+   "intern": false,
+   "last_seen": 1796677217,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796677016.0,
+   "source": "greenhouse:Anthropic",
+   "title": "Platform Security Engineering \u2014 Robotics Security Researcher",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008"
+  },
   "greenhouse.io/job/5503755008": {
    "company": "Anthropic",
    "ct": "anthropic|product engineer finetuning",
@@ -31910,8 +31924,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1666,
- "saved_at": 1796676938,
+ "run_n": 1667,
+ "saved_at": 1796677245,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32297,7 +32311,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796677217.3566785,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
