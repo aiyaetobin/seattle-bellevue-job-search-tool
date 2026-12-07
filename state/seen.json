@@ -17186,7 +17186,7 @@
    "ct": "twitch|software engineer i engagement growth",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796578813.4498866,
+   "last_seen": 1796665511.4832041,
    "loc": "Seattle, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -19098,6 +19098,20 @@
    "source": "apple:seattle",
    "title": "Software Engineer, Apple Services Engineering",
    "url": "https://jobs.apple.com/en-us/details/200697977/software-engineer-apple-services-engineering"
+  },
+  "jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios": {
+   "company": "Apple",
+   "ct": "apple|software applications engineer user interface ios",
+   "entry": false,
+   "first_seen": 1796665511,
+   "intern": false,
+   "last_seen": 1796665511,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "apple:seattle",
+   "title": "Software Applications Engineer - User Interface iOS",
+   "url": "https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios"
   },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
@@ -31798,8 +31812,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1630,
- "saved_at": 1796665237,
+ "run_n": 1631,
+ "saved_at": 1796665549,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32185,7 +32199,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796665210.9664958,
    "sig": "a11139fa2cd9"
   },
