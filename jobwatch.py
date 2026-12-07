@@ -1306,8 +1306,11 @@ def send_weekly_summary(notifier, cur, prev, total, interns=0):
 
 SKIPPED = "skipped"
 SERIAL_TYPES = {"workday"}  # one shared platform: fetch its sites one at a time, not in a burst
+# "not JSON" is usually an HTML maintenance/error page served during a platform outage (e.g. Workday
+# going down for a couple of hours), so it gets the same 24h grace as 5xx errors. A site that has moved
+# for good still alerts, just a day later.
 TRANSIENT_RE = re.compile(r"429|too many requests|timed out|timeout|HTTP Error 5\d\d|urlopen error|"
-                          r"temporar|connection (reset|refused|aborted)", re.I)
+                          r"temporar|connection (reset|refused|aborted)|not JSON", re.I)
 
 
 def is_transient(err: str) -> bool:

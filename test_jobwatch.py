@@ -489,6 +489,20 @@ class RateLimits(unittest.TestCase):
         self.run_with([("greenhouse:Stripe", None, err)], now=t0 + 52 * 3600)
         self.assertEqual(self.sent, [])
 
+    def test_outage_page_not_json_is_transient(self):
+        # Workday outage of 4 Dec 2026: two hours of HTML error pages must not alert
+        ok = jw.Job("greenhouse:Stripe", "Stripe", "Software Engineer", ["Seattle, WA"], "https://s/1")
+        t0 = 1_800_000_000
+        self.run_with([("greenhouse:Stripe", [ok], None)], now=t0)
+        err = ("RuntimeError: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
+               " -> not JSON (Expecting value: line 1 column 1 (char 0))")
+        self.assertTrue(jw.is_transient(err))
+        for i in range(1, 9):
+            self.run_with([("greenhouse:Stripe", None, err)], now=t0 + i * 900)
+        self.assertEqual(self.sent, [])
+        self.run_with([("greenhouse:Stripe", None, err)], now=t0 + 25 * 3600)
+        self.assertEqual(len(self.sent), 1)  # still alerts if it lasts a day
+
     def test_skipped_is_not_a_failure_and_keeps_jobs_listed(self):
         ok = jw.Job("greenhouse:Stripe", "Stripe", "Software Engineer", ["Seattle, WA"], "https://s/1")
         self.run_with([("greenhouse:Stripe", [ok], None)])

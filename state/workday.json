@@ -1515,43 +1515,36 @@
  "sources": {
   "workday:Adobe": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "8e90b30cde56"
   },
   "workday:Boeing (subsidiaries)": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "0da020423089"
   },
   "workday:Chewy": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "c35b3223bf8f"
   },
@@ -1562,19 +1555,16 @@
   },
   "workday:F5": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "9896d2dfc865"
   },
@@ -1585,7 +1575,6 @@
   },
   "workday:Remitly": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "bb88278680c3"
   },
@@ -1606,49 +1595,41 @@
   },
   "workday:Seattle Children's": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "0b9a6d48a6aa"
   },
   "workday:Sonos": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "69e535c7f012"
   },
   "workday:T-Mobile": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "e32e0f3fcee9"
   },
   "workday:Visa": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "e9f0e77df37a"
   },
   "workday:Workday": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
    "alerted": false,
-   "alerted_at": 1796458909.9158483,
    "fail": 0,
    "sig": "cc71547de5a6"
   }
