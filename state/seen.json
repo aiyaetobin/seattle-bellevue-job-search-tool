@@ -31024,6 +31024,34 @@
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "url": "https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/microsoft-200070000?s=gh-new-grad-jobs-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineering coreai",
+   "entry": true,
+   "first_seen": 1796632510,
+   "intern": false,
+   "last_seen": 1796632510,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Engineering, CoreAI",
+   "url": "https://zapply.jobs/l/d/microsoft-200070000?s=gh-new-grad-jobs-2027"
+  },
+  "zapply.jobs/l/d/microsoft-200070001?s=gh-new-grad-jobs-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
+   "entry": false,
+   "first_seen": 1796632510,
+   "intern": true,
+   "last_seen": 1796632510,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://zapply.jobs/l/d/microsoft-200070001?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/microsoft-200070031?s=gh-internships-2027": {
    "company": "Microsoft",
    "ct": "microsoft|research intern ai system architecture modeling and performance",
@@ -31658,8 +31686,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1519,
- "saved_at": 1796632283,
+ "run_n": 1520,
+ "saved_at": 1796632537,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",

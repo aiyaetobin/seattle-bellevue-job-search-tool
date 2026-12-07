@@ -1,14 +1,14 @@
 # Job-type trends
 
-_Updated 2026-12-07 08:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-07 08:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 172 roles (previous 7 days: 83)
+## Last 7 days: 173 roles (previous 7 days: 83)
 
 Plus **84 internships** (previous 7 days: 25), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 72 | 42% | 33 | +39 |
+| 1 | General SWE / SDE | 73 | 42% | 33 | +40 |
 | 2 | Infra / cloud / DevOps / SRE | 28 | 16% | 13 | +15 |
 | 3 | ML / AI / applied science | 28 | 16% | 12 | +16 |
 | 4 | Embedded / firmware / hardware | 10 | 6% | 5 | +5 |
@@ -31,9 +31,9 @@ Plus **84 internships** (previous 7 days: 25), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 28 | 13 | 8 | 11 |
 | Frontend / mobile / XR | 6 | 7 | 0 | 1 |
 | Solutions / support / sales eng | 5 | 1 | 3 | 0 |
-| General SWE / SDE | 72 | 33 | 36 | 28 |
+| General SWE / SDE | 73 | 33 | 36 | 28 |
 | Other | 4 | 1 | 2 | 2 |
-| **Total full-time** | 172 | 83 | 71 | 67 |
+| **Total full-time** | 173 | 83 | 71 | 67 |
 | Internships | 84 | 25 | 42 | 38 |
 
 ## Most active companies, last 7 days
@@ -44,7 +44,7 @@ Plus **84 internships** (previous 7 days: 25), listed separately in OPEN_JOBS.md
 - Blue Origin: 8
 - TikTok: 6
 - ByteDance: 5
+- Microsoft: 5
 - Boeing: 4
 - Leidos: 4
-- Microsoft: 4
 - Snowflake: 4
