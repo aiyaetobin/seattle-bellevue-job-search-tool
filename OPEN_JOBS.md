@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1166 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1162 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -284,9 +284,6 @@ _1166 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Blue Origin | GSE & Tooling Engineer I - Early Career | Greater Seattle Area | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4469367181/) |
 | 🎓 | BCforward | Azure DevOps Engineer | Redmond, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484706919/) |
 | 🎓 | Auger | Software Development Engineer in Test | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484722098/) |
-| 🎓 | Amazon | Software Development Engineer, Piezo | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476513286/) |
-| 🎓 | T-Mobile | Embedded Software Engineer - Broadband CPE | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://careers.t-mobile.com/embedded-software-engineer-broadband-cpe/job/A8C4C0B4771F37B0D2E280962F98F9BF) |
-| 🎓 | Boeing | Systems Engineer – Requirements, Integration & Verification | Tukwila, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4482543365/) |
 | 🎓 | US Tech Solutions | GenAI / Conversational AI Assistant Designer & Content Strategist - #26-27364 | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484104488/) |
 | 🎓 | Amazon Web Services | Software Engineer, AWS Applied AI Solutions | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10599517/software-engineer-aws-applied-ai-solutions?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Application Security Engineer, ASSET | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10591156/application-security-engineer-asset?cmpid=DA_INAD200785B) |
@@ -375,7 +372,6 @@ _1166 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694346612567214389) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694353236283935029) |
 | 🎓 | TikTok | New Grad 2027: Machine Learning Engineer, E-Commerce User Growth | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://go.vansh.nyc/HT) |
-| 🎓 | Luma AI | Research Scientist / Engineer – Training Infrastructure | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce Knowledge Graph | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694054165508557109) |
 | 🎓 | TikTok | New Grad 2027: Machine Learning Engineer, E-Commerce Knowledge Graph | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://go.vansh.nyc/HR) |
 | 🎓 | Network Bio | AI Scientist | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/networkbio/jobs/5445891008) |
@@ -806,6 +802,10 @@ _1166 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | AI Measurement Scientist, AI Evaluation Platform | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695284/ai-measurement-scientist-ai-evaluation-platform) |
 |  | Lambda | Software Engineer - Data Center Tooling | Bellevue Office | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97) |
 |  | Baseten | Software Engineer - Cloud Platform | Seattle | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0) |
+|  | Superhuman | Data Engineer, Foundations  | Hub - Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1eb01ef7-8fef-4a7c-ae90-adfdaa46b9b0) |
+|  | University of Washington | Medical Laboratory Scientist Trainee/1, UWMC – Montlake Transfusion Services | Seattle, WA | 2026-11-13 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000138392-1) |
+|  | Apple | GenAI Research Engineer | Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694136/genai-research-engineer) |
+|  | Shield AI | Flight Sciences Engineer, Aerodynamic Design (R6357) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/643c67ec-f059-4ad9-9fbb-86796a910244) |
 
 ## Internships
 
