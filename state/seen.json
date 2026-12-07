@@ -8934,7 +8934,7 @@
    "entry": false,
    "first_seen": 1796440511,
    "intern": true,
-   "last_seen": 1796526911.0985107,
+   "last_seen": 1796613611.7499154,
    "loc": "Tukwila, WA",
    "new": true,
    "posted": 1796428800,
@@ -31644,8 +31644,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1456,
- "saved_at": 1796613337,
+ "run_n": 1457,
+ "saved_at": 1796613644,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32031,8 +32031,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796613010.8357794,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
