@@ -17403,7 +17403,7 @@
    "entry": true,
    "first_seen": 1796319620,
    "intern": false,
-   "last_seen": 1796579114.8399467,
+   "last_seen": 1796665811.9222896,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796256000.0,
@@ -17441,7 +17441,7 @@
    "entry": true,
    "first_seen": 1796319620,
    "intern": false,
-   "last_seen": 1796579114.8399467,
+   "last_seen": 1796665811.9222896,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796256000.0,
@@ -31517,7 +31517,7 @@
    "ct": "nvidia|research scientist robotics research phd new college grad",
    "entry": true,
    "first_seen": 1796051111,
-   "last_seen": 1796535912.1594384,
+   "last_seen": 1796665811.9222896,
    "loc": "US, WA, Seattle",
    "posted": 1795619111.4520833,
    "source": "markdown:zapply-data-2027",
@@ -31812,8 +31812,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1631,
- "saved_at": 1796665549,
+ "run_n": 1632,
+ "saved_at": 1796665839,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32199,8 +32199,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796665210.9664958,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
