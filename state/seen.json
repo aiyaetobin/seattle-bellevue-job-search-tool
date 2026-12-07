@@ -2985,7 +2985,7 @@
    "entry": false,
    "first_seen": 1796229016,
    "intern": false,
-   "last_seen": 1796575212.7168567,
+   "last_seen": 1796661623.9943557,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796169600.0,
@@ -2999,7 +2999,7 @@
    "entry": false,
    "first_seen": 1796229016,
    "intern": false,
-   "last_seen": 1796575212.7168567,
+   "last_seen": 1796661623.9943557,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796169600.0,
@@ -17072,6 +17072,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Development Engineer (New Grad / Entry Level)",
    "url": "https://jobright.ai/jobs/info/6ab40c510e0ae54eeea46484?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6abfd6ab0e027c0f3b39e2a3": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer intern embedded systems summer",
+   "entry": false,
+   "first_seen": 1796661623,
+   "intern": true,
+   "last_seen": 1796661623,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
+   "url": "https://jobright.ai/jobs/info/6abfd6ab0e027c0f3b39e2a3?utm_campaign=1079&utm_source=git"
   },
   "jobright.ai/jobs/info/6ac12f568ff3fb9b3bc7d2ce": {
    "company": "Microsoft",
@@ -31756,8 +31770,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1617,
- "saved_at": 1796661350,
+ "run_n": 1618,
+ "saved_at": 1796661721,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32143,7 +32157,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796661623.9943557,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -32696,27 +32711,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796661623.9943557,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796661623.9943557,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796661623.9943557,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796661623.9943557,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796661623.9943557,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
