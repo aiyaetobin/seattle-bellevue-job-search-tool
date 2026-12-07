@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1155 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1154 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -588,7 +588,6 @@ _1155 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer | Seattle, Washington, USA; US, WA, Seattle | 2026-12-03 | 2026-12-03 | [apply](https://www.amazon.jobs/en/jobs/10620496/software-development-engineer) |
 |  | Amazon | Software Development Engineer, Network Observability, Leo Networking Software | Redmond, Washington, USA; US, WA, Redmond | 2026-12-03 | 2026-12-03 | [apply](https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software) |
 |  | Amazon | Software Development Engineer, Network Operations | Redmond, Washington, USA; US, WA, Redmond | 2026-12-03 | 2026-12-03 | [apply](https://www.amazon.jobs/en/jobs/10619653/software-development-engineer-network-operations) |
-|  | Amazon | Software Development Engineer, AWS Compliance & Security Assurance | Seattle, Washington, USA; US, WA, Seattle | 2026-12-03 | 2026-12-03 | [apply](https://www.amazon.jobs/en/jobs/10620473/software-development-engineer-aws-compliance-security-assurance) |
 |  | Apple | CV/ML Systems Integration Engineer | Seattle | 2026-12-03 | 2026-12-03 | [apply](https://jobs.apple.com/en-us/details/200697759/cv-ml-systems-integration-engineer) |
 |  | Apple | Software Engineer - Compute Networking | Seattle | 2026-12-03 | 2026-12-03 | [apply](https://jobs.apple.com/en-us/details/200697708/software-engineer-compute-networking) |
 |  | Apple | Machine Learning Engineer, System Experience - Proactive | Seattle | 2026-12-03 | 2026-12-03 | [apply](https://jobs.apple.com/en-us/details/200689638/machine-learning-engineer-system-experience-proactive) |
@@ -806,6 +805,7 @@ _1155 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Shield AI | Cybersecurity Platform Engineer (R5983) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/abea19fb-df2c-4c3b-ae6a-f30db2c33683) |
 |  | F5 | Forward Deployed Engineer - AI Security | 6 Locations incl. Seattle-area WA | 2026-11-12 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/Forward-Deployed-Engineer---AI-Security_RP1039456-1) |
 |  | Snap | Research Scientist, Research | 2 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935) |
+|  | Salesforce | Software Engineering MTS | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316) |
 
 ## Internships
 
