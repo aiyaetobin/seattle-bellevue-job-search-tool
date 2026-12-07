@@ -17059,6 +17059,20 @@
    "title": "Software Development Engineer (New Grad / Entry Level)",
    "url": "https://jobright.ai/jobs/info/6ab40c510e0ae54eeea46484?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6ac12f568ff3fb9b3bc7d2ce": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineering intern ctj ts",
+   "entry": false,
+   "first_seen": 1796645713,
+   "intern": true,
+   "last_seen": 1796645713,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796515200.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineering Intern - CTJ - TS",
+   "url": "https://jobright.ai/jobs/info/6ac12f568ff3fb9b3bc7d2ce?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6acd0d11002e496d4bef03f5": {
    "company": "Databricks",
    "ct": "databricks|software engineering intern",
@@ -18222,6 +18236,20 @@
    "source": "markdown:jobright-interns",
    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
    "url": "https://jobright.ai/jobs/info/6b1669541b008128d0cd107f?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b168d6f1b008128d0cd178a": {
+   "company": "ByteDance",
+   "ct": "bytedance|software engineer intern distributed nosql database systems summer",
+   "entry": false,
+   "first_seen": 1796645713,
+   "intern": true,
+   "last_seen": 1796645713,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer",
+   "url": "https://jobright.ai/jobs/info/6b168d6f1b008128d0cd178a?utm_campaign=1079&utm_source=git"
   },
   "jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems": {
    "company": "Apple",
@@ -31714,8 +31742,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1564,
- "saved_at": 1796645443,
+ "run_n": 1565,
+ "saved_at": 1796645739,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32101,7 +32129,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1796644819.9468844,
    "sig": "a11139fa2cd9"
   },
