@@ -18209,6 +18209,20 @@
    "title": "Software Engineering Intern",
    "url": "https://jobright.ai/jobs/info/6b1357b977e3753873e1dead?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b1669541b008128d0cd107f": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
+   "entry": false,
+   "first_seen": 1796638217,
+   "intern": true,
+   "last_seen": 1796638217,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://jobright.ai/jobs/info/6b1669541b008128d0cd107f?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems": {
    "company": "Apple",
    "ct": "apple|embedded machine learning engineer wireless technologies ecosystems",
@@ -27088,7 +27102,7 @@
    "entry": false,
    "first_seen": 1796551811,
    "intern": true,
-   "last_seen": 1796551811,
+   "last_seen": 1796638217.9600644,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796426460.0,
@@ -27186,7 +27200,7 @@
    "entry": false,
    "first_seen": 1796551811,
    "intern": true,
-   "last_seen": 1796551811,
+   "last_seen": 1796638217.9600644,
    "loc": "Tukwila, WA",
    "new": true,
    "posted": 1796532420.0,
@@ -31700,8 +31714,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1539,
- "saved_at": 1796637943,
+ "run_n": 1540,
+ "saved_at": 1796638315,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32092,7 +32106,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796637909.647277,
    "sig": "d7d6a03960da"
   },
@@ -32641,27 +32655,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796638217.9600644,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796638217.9600644,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796638217.9600644,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796638217.9600644,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796638217.9600644,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
