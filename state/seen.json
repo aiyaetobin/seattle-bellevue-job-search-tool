@@ -3301,6 +3301,20 @@
    "title": "Software Development Engineer, Fleet Telematics and Traceability",
    "url": "https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability"
   },
+  "amazon.jobs/job/10622642": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer checkout applications team",
+   "entry": false,
+   "first_seen": 1796676909,
+   "intern": false,
+   "last_seen": 1796676909,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Checkout Applications Team",
+   "url": "https://www.amazon.jobs/en/jobs/10622642/software-development-engineer-checkout-applications-team"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -31896,8 +31910,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1665,
- "saved_at": 1796676638,
+ "run_n": 1666,
+ "saved_at": 1796676938,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
