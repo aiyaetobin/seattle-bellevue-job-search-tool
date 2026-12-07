@@ -31038,6 +31038,20 @@
    "title": "Software Engineering, CoreAI",
    "url": "https://zapply.jobs/l/d/microsoft-200070000?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/microsoft-200070001?s=gh-internships-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
+   "entry": false,
+   "first_seen": 1796632813,
+   "intern": true,
+   "last_seen": 1796632813,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://zapply.jobs/l/d/microsoft-200070001?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/microsoft-200070001?s=gh-new-grad-jobs-2027": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
@@ -31686,8 +31700,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1520,
- "saved_at": 1796632537,
+ "run_n": 1521,
+ "saved_at": 1796632844,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
