@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1195 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1196 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -13,6 +13,7 @@ _1195 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | Software Engineer, Systems | Bellevue, WA, United States | 2026-12-05 | 2026-12-06 | [apply](https://jobright.ai/jobs/info/6b10967247161f4e18f5d616?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Software Development Engineer, Amazon Leo, Early Career - 2026 | Redmond, WA, United States | 2026-12-05 | 2026-12-05 | [apply](https://jobright.ai/jobs/info/6a8cdd5725fc4e7ae3dbac71?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | EFA Network Software Engineer I, Annapurna Labs | Seattle, WA, United States | 2026-12-05 | 2026-12-05 | [apply](https://jobright.ai/jobs/info/6a613fb3ab14335fc0f171c5?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Boeing | Cybersecurity - Information System Security Officer (ISSO) | USA - Tukwila, WA |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527166?s=gh-new-grad-jobs-2027) |
 | 🎓 | Boeing (subsidiaries) | Associate Software Engineer–Embedded | USA - Kent, WA | 2026-12-04 | 2026-12-04 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176) |
 | 🎓 | Boeing | Associate Software Engineer–Embedded | USA - Kent, WA | 2026-12-04 | 2026-12-04 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1) |
 | 🎓 | Amazon | Applied Scientist - Automated Vehicle Testing | Redmond, WA | 2026-12-04 | 2026-12-05 | [apply](https://www.amazon.jobs/jobs/10621352/apply) |
@@ -805,7 +806,6 @@ _1195 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snap | Security Engineer, Level 5, Detection & Response | 3 Locations incl. Seattle-area WA | 2026-11-24 | 2026-12-02 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6) |
 |  | Truveta | Real World Data Analyst | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6268596004) |
 |  | Snowflake | IT Auditor | US-WA-Bellevue | 2026-11-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/e5806abe-d416-4dae-b086-88a519a4bc62) |
-|  | Gusto | Site Reliability Engineer  | Seattle, WA - Remote | 2026-11-23 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/gusto/jobs/8394537) |
 
 ## Internships
 
