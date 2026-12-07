@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1154 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1154 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -823,6 +823,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Amazon | Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA) | Seattle, WA, United States | 2026-12-07 | 2026-12-07 | [apply](https://jobright.ai/jobs/info/6abfd6ab0e027c0f3b39e2a3?utm_campaign=1079&utm_source=git) |
 | 🏫 | ByteDance | Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer | Seattle, WA, United States | 2026-12-07 | 2026-12-07 | [apply](https://jobright.ai/jobs/info/6b168d6f1b008128d0cd178a?utm_campaign=1079&utm_source=git) |
 | 🏫 | Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Redmond, WA, United States | 2026-12-07 | 2026-12-07 | [apply](https://jobright.ai/jobs/info/6b1669541b008128d0cd107f?utm_campaign=1079&utm_source=git) |
+| 🏫 | Smartsheet Job Ads | Software Engineering Internship, Table Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) |
+| 🏫 | Smartsheet Job Ads | Product Management Internship - AI Experiences Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
 | 🏫 | ByteDance | Agent Evaluation & Evolution Machine Learning Engineer Intern (AML-Ark-US) - 2027 Summer | Seattle, Washington |  | 2026-12-06 | [apply](https://zapply.jobs/l/d/bytedance-7672391300141877557?s=gh-internships-2027) |
 | 🏫 | EngRadar | Software Engineering Intern | Tukwila, WA | 2026-12-06 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4498940810/) |
 | 🏫 | Microsoft | Software Engineering Intern - CTJ - TS | Redmond, WA, United States | 2026-12-06 | 2026-12-07 | [apply](https://jobright.ai/jobs/info/6ac12f568ff3fb9b3bc7d2ce?utm_campaign=1079&utm_source=git) |
@@ -903,8 +905,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
-| 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
+| 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Atoms | Software Engineering Intern - 2027 Summer Term | Seattle, WA | 2026-11-27 | 2026-12-01 | [apply](https://grnh.se/bbtj7od12us) |
 | 🏫 | Atoms | Software Engineer Intern | Seattle, WA | 2026-11-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-data-science-jobs-2027) |

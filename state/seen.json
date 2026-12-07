@@ -14224,6 +14224,20 @@
    "title": "Software Engineer Intern, AI Enablement (USA)",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
   },
+  "greenhouse.io/job/8443526": {
+   "company": "Smartsheet Job Ads",
+   "ct": "smartsheet job ads|software engineering internship table team",
+   "entry": false,
+   "first_seen": 1796677811,
+   "intern": true,
+   "last_seen": 1796677811,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Software Engineering Internship, Table Team",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"
+  },
   "greenhouse.io/job/8448683": {
    "company": "DoorDash",
    "ct": "doordash|software engineer compute",
@@ -14237,6 +14251,20 @@
    "source": "greenhouse:DoorDash",
    "title": "Software Engineer, Compute",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448683"
+  },
+  "greenhouse.io/job/8457673": {
+   "company": "Smartsheet Job Ads",
+   "ct": "smartsheet job ads|product management internship ai experiences team",
+   "entry": false,
+   "first_seen": 1796677811,
+   "intern": true,
+   "last_seen": 1796677811,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Product Management Internship - AI Experiences Team",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673"
   },
   "greenhouse.io/job/8482086002": {
    "company": "Databricks",
@@ -31924,8 +31952,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1668,
- "saved_at": 1796677539,
+ "run_n": 1669,
+ "saved_at": 1796677838,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32311,7 +32339,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796677217.3566785,
    "sig": "a11139fa2cd9"
   },
