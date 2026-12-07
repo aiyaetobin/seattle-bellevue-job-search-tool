@@ -11810,6 +11810,20 @@
    "title": "Software Engineer, MetalDev Infrastructure",
    "url": "https://coreweave.com/careers/job?4732095006&board=coreweave&gh_jid=4732095006"
   },
+  "greenhouse.io/job/4734524006": {
+   "company": "CoreWeave",
+   "ct": "coreweave|firmware engineer",
+   "entry": false,
+   "first_seen": 1796686509,
+   "intern": false,
+   "last_seen": 1796686509,
+   "loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+   "new": true,
+   "posted": 1796686254.0,
+   "source": "greenhouse:CoreWeave",
+   "title": "Firmware Engineer",
+   "url": "https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006"
+  },
   "greenhouse.io/job/4802146007": {
    "company": "Anduril",
    "ct": "anduril|early career software engineer",
@@ -14293,6 +14307,20 @@
    "source": "jsonfeed:applyguy-interns-2027",
    "title": "Product Management Internship - AI Experiences Team",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673"
+  },
+  "greenhouse.io/job/8457811": {
+   "company": "Smartsheet",
+   "ct": "smartsheet|software engineering intern subscriptions team",
+   "entry": false,
+   "first_seen": 1796686509,
+   "intern": true,
+   "last_seen": 1796686509,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796671671,
+   "source": "simplify:internships",
+   "title": "Software Engineering Intern - Subscriptions Team",
+   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"
   },
   "greenhouse.io/job/8482086002": {
    "company": "Databricks",
@@ -27284,7 +27312,7 @@
    "entry": false,
    "first_seen": 1796166912,
    "intern": true,
-   "last_seen": 1796599814.2415643,
+   "last_seen": 1796686509.4837244,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796141700.0,
@@ -27751,6 +27779,20 @@
    "source": "simplify:internships",
    "title": "Research Scientist Intern - User Modeling and Reinforcement Learning",
    "url": "https://www.metacareers.com/jobs/1751935042548465"
+  },
+  "metacareers.com/jobs/1788979895518004": {
+   "company": "Meta",
+   "ct": "meta|embodied ai intern advanced manufacturing",
+   "entry": false,
+   "first_seen": 1796686509,
+   "intern": true,
+   "last_seen": 1796686509,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796685340,
+   "source": "simplify:internships",
+   "title": "Embodied AI Intern - Advanced Manufacturing",
+   "url": "https://www.metacareers.com/jobs/1788979895518004"
   },
   "metacareers.com/jobs/1789380188995838": {
    "company": "Meta",
@@ -32008,8 +32050,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1698,
- "saved_at": 1796686258,
+ "run_n": 1699,
+ "saved_at": 1796686560,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32395,14 +32437,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796686213.2048976,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796686213.2048976,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
