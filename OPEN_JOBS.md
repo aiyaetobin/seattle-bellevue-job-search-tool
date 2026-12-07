@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1177 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1175 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -295,9 +295,7 @@ _1177 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Robinhood | AI Operations Engineer | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4482536221/) |
 | 🎓 | King County Sheriff's Office | TLT/SDA Data Technical Analyst (PPM I) | Renton, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4484488518/) |
 | 🎓 | Amazon | System Dev Engineer - Power , Amazon Leo | Redmond, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476501884/) |
-| 🎓 | Amazon | Software Development Engineer, Inventory Genealogy | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467401654/) |
 | 🎓 | Amazon | Software Development Engineer, Platform Engineering and Services (AFT Labor Insights) | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476355097/) |
-| 🎓 | Amazon | System Development Engineer, Secure Endpoint Connectivity, CS Security | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467413522/) |
 | 🎓 | Amazon Web Services | Software Engineer, AWS Applied AI Solutions | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10599517/software-engineer-aws-applied-ai-solutions?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Application Security Engineer, ASSET | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10591156/application-security-engineer-asset?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Kinesis Data Streams | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10597835/software-development-engineer-kinesis-data-streams?cmpid=DA_INAD200785B) |
@@ -806,6 +804,8 @@ _1177 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Hardware Test Automation Engineer, Satellites (Starlink) | Redmond, WA | 2026-11-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8945159002?gh_jid=8945159002) |
 |  | Yoodli | AI Professional Services Consultant | Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/yoodliinc/jobs/4511546009) |
 |  | SpaceX | Technical Operations Engineer, Customer Excellence (Starlink) | Redmond, WA | 2026-11-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948776002?gh_jid=8948776002) |
+|  | Rivet Industries | Software Engineer, Embedded Systems/ Firmware | Bellevue, WA | 2026-11-17 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/rivet/b8170f55-6900-417b-9534-8c37f6346279) |
+|  | MORSE Corp | Cloud Engineer | Cambridge, MA, Arlington, VA, Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://boards.greenhouse.io/morsecorp/jobs/8207239003?gh_jid=8207239003) |
 
 ## Internships
 
