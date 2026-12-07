@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1170 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1170 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1115,7 +1115,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Nintendo | Software Engineer Intern, CPU Profiler | Redmond, WA | 2026-10-28 | 2026-12-01 | [apply](https://go.vansh.nyc/12l) |
 | 🏫 | Nintendo | Software Engineer Intern - CPU Debugger - NTD | Redmond, WA | 2026-10-28 | 2026-12-01 | [apply](https://careers.nintendo.com/?gh_jid=4471972009) |
 | 🏫 | Nintendo | Software Engineer Intern, CPU Debugger | Redmond, WA | 2026-10-28 | 2026-12-01 | [apply](https://go.vansh.nyc/12k) |
-| 🏫 | F5 | Software Development Engineer Intern (Seattle, WA) | Greater Seattle Area | 2026-10-28 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4476558031/) |
 | 🏫 | Meta | Research Scientist Intern - Video Generation Self-Improvement | Seattle, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/29358420983776961) |
 | 🏫 | Meta | Research Scientist Intern - Ranking & Recommendations | Bellevue, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1625515955324134) |
 | 🏫 | Meta | Research Scientist Intern - User Modeling and Reinforcement Learning | Bellevue, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1751935042548465) |
