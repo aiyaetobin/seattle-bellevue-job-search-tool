@@ -4198,6 +4198,20 @@
    "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557114913": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
+   "entry": false,
+   "first_seen": 1796632216,
+   "intern": true,
+   "last_seen": 1796632216,
+   "loc": "United States, Washington, Redmond",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557115280": {
    "company": "Microsoft",
    "ct": "microsoft|research intern ai system architecture modeling and performance",
@@ -8794,7 +8808,7 @@
    "entry": false,
    "first_seen": 1796286013,
    "intern": true,
-   "last_seen": 1796545813.8832397,
+   "last_seen": 1796632216.4576309,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1794434011,
@@ -31644,8 +31658,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1518,
- "saved_at": 1796631940,
+ "run_n": 1519,
+ "saved_at": 1796632283,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
