@@ -15616,7 +15616,7 @@
    "ct": "spacex|infrastructure engineer starlink",
    "entry": false,
    "first_seen": 1796077813,
-   "last_seen": 1796597111.724708,
+   "last_seen": 1796683517.5046911,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796077744.0,
@@ -19245,7 +19245,7 @@
    "entry": false,
    "first_seen": 1796423721,
    "intern": false,
-   "last_seen": 1796597111.724708,
+   "last_seen": 1796683517.5046911,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -32008,8 +32008,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1688,
- "saved_at": 1796683507,
+ "run_n": 1689,
+ "saved_at": 1796683560,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
