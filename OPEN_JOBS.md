@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1202 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1200 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -41,8 +41,6 @@ _1202 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Boeing | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1) |
 | 🎓 | Sony Interactive Entertainment | Contract IT Support Specialist | WA |  | 2026-12-02 | [apply](https://zapply.jobs/l/d/greenhouse-sonyinteractiveentertainmentglobal-6260713004?s=gh-new-grad-it-jobs-2027) |
 | 🎓 | Amazon.com | Hardware Development Engineer, Amazon Leo Customer Terminal Hardware Team | Redmond, WA | 2026-12-02 | 2026-12-06 | [apply](https://www.amazon.jobs/jobs/10619492/hardware-development-engineer-amazon-leo-customer-terminal-hardware-team?cmpid=DA_INAD200785B) |
-| 🎓 | City of Auburn, WA | IT Support Specialist | Auburn, WA | 2026-12-02 | 2026-12-06 | [apply](https://www.governmentjobs.com/careers/auburn/jobs/5565739/it-support-specialist) |
-| 🎓 | Leidos | Design Engineer I (2026 New Grads Welcome!) | Seattle, WA | 2026-12-02 | 2026-12-06 | [apply](https://careers.leidos.com/jobs/18538004-design-engineer-i-2026-new-grads-welcome?tm_job=R-00198167&tm_event=view&tm_company=2502) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556972217) |
 | 🎓 | Adobe | Applied Scientist | Seattle, WA | 2026-12-02 | 2026-12-03 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6b105e9c311724ec505f8cb2?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -806,6 +804,8 @@ _1202 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 |  | Cisco | Leader, Software Engineering | 10 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018) |
 |  | Blue Origin | Space Systems Security Engineer | 2 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Space-Coast-FL/Space-Systems-Security-Engineer_R75956) |
 |  | Stripe | Infrastructure Engineer, Workflow Engine | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8414532) |
+|  | Braintrust | GRC Engineer | Seattle | 2026-11-24 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/fe7f5626-265f-4f95-a190-4a774d4b275e) |
+|  | Nintex | Salesforce Developer | Bellevue, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://www.nintex.com/careers/jobs/?gh_jid=8222236) |
 
 ## Internships
 
