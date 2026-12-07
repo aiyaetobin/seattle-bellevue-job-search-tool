@@ -14126,6 +14126,20 @@
    "title": "IT Internal Auditor, AI & Automation",
    "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8433897"
   },
+  "greenhouse.io/job/8443043": {
+   "company": "Pinterest",
+   "ct": "pinterest|software engineer intern ai enablement",
+   "entry": false,
+   "first_seen": 1796663412,
+   "intern": true,
+   "last_seen": 1796663412,
+   "loc": "Seattle, WA, US",
+   "new": true,
+   "posted": 1796663272.0,
+   "source": "greenhouse:Pinterest",
+   "title": "Software Engineer Intern, AI Enablement (USA)",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
+  },
   "greenhouse.io/job/8448683": {
    "company": "DoorDash",
    "ct": "doordash|software engineer compute",
@@ -19021,7 +19035,7 @@
    "entry": false,
    "first_seen": 1796317219,
    "intern": false,
-   "last_seen": 1796577010.6854186,
+   "last_seen": 1796663412.9700174,
    "loc": "Seattle",
    "new": true,
    "posted": 1796256000.0,
@@ -27264,6 +27278,20 @@
    "title": "Software Engineering Intern",
    "url": "https://www.linkedin.com/jobs/view/4498940810/"
   },
+  "linkedin.com/jobs/view/4499277279": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
+   "entry": false,
+   "first_seen": 1796663412,
+   "intern": true,
+   "last_seen": 1796663412,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796660280.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://www.linkedin.com/jobs/view/4499277279/"
+  },
   "metacareers.com/jobs/1023154190171838": {
    "company": "Meta",
    "ct": "meta|research scientist intern meta recommendation systems core ml",
@@ -31770,8 +31798,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1623,
- "saved_at": 1796663150,
+ "run_n": 1624,
+ "saved_at": 1796663447,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32157,7 +32185,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796663412.9700174,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
