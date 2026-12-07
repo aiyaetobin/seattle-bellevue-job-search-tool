@@ -18369,7 +18369,7 @@
    "entry": false,
    "first_seen": 1796422513,
    "intern": true,
-   "last_seen": 1796595617.7636647,
+   "last_seen": 1796682312.9120142,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796342400.0,
@@ -21530,7 +21530,7 @@
    "ct": "plaid|software engineer security engineering",
    "entry": false,
    "first_seen": 1796051111,
-   "last_seen": 1796397312.096698,
+   "last_seen": 1796682312.9120142,
    "loc": "Seattle Office",
    "posted": 1792543066.534,
    "source": "ashby:Plaid",
@@ -31994,8 +31994,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1683,
- "saved_at": 1796682040,
+ "run_n": 1684,
+ "saved_at": 1796682346,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
