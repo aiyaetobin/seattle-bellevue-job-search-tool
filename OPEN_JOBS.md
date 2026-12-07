@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1159 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1158 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -617,7 +617,6 @@ _1159 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Front-End Engineer, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10618399/front-end-engineer-amazon-leo) |
 |  | Amazon | Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10618311/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services) |
 |  | Amazon | Software Development Engineer, Amazon Leo for Government | Redmond, Washington, USA; US, WA, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government) |
-|  | Amazon | Software Development Engineer, Eva Trust Team | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team) |
 |  | Apple | Database Systems SRE, ASE Coordination SRE | Seattle | 2026-12-01 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200697078/database-systems-sre-ase-coordination-sre) |
 |  | Apple | Machine Learning Engineer - Data & Evaluation Infrastructure | Seattle | 2026-12-01 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200697177/machine-learning-engineer-data-evaluation-infrastructure) |
 |  | SpaceX | Infrastructure Engineer (Starlink) | Redmond, WA | 2026-11-30 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002) |
@@ -806,6 +805,7 @@ _1159 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | GenAI Research Engineer | Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694136/genai-research-engineer) |
 |  | Shield AI | Flight Sciences Engineer, Aerodynamic Design (R6357) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/643c67ec-f059-4ad9-9fbb-86796a910244) |
 |  | TerraPower | System Engineer | Everett, WA | 2026-11-12 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4487552009) |
+|  | Snowflake | Software Engineer, Identity & Access Management | US-WA-Bellevue | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536) |
 
 ## Internships
 
