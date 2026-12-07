@@ -31498,6 +31498,20 @@
    "title": "Specialist - MSAT Cell Therapy Engineering Services, Process Support",
    "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608870?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308?s=gh-new-grad-jobs-2027": {
+   "company": "Bristol Myers Squibb",
+   "ct": "bristol myers squibb|summer intern ai for single cell spatial genomics in neurodegeneration",
+   "entry": false,
+   "first_seen": 1796679920,
+   "intern": true,
+   "last_seen": 1796679920,
+   "loc": "Seattle 400 Dexter - WA - US",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Summer Intern \u2013 AI for Single-Cell & Spatial Genomics in Neurodegeneration",
+   "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-internships-2027": {
    "company": "Crane Co.",
    "ct": "crane|intern data analytics it programs",
@@ -31952,8 +31966,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1675,
- "saved_at": 1796679656,
+ "run_n": 1676,
+ "saved_at": 1796680018,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32892,27 +32906,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796679920.2857807,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796679920.2857807,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796679920.2857807,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796679920.2857807,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796679920.2857807,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
