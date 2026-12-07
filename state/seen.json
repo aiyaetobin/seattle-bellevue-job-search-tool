@@ -18321,6 +18321,20 @@
    "title": "Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer",
    "url": "https://jobright.ai/jobs/info/6b168d6f1b008128d0cd178a?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b16e1191b008128d0cd363c": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
+   "entry": false,
+   "first_seen": 1796669111,
+   "intern": true,
+   "last_seen": 1796669111,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://jobright.ai/jobs/info/6b16e1191b008128d0cd363c?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems": {
    "company": "Apple",
    "ct": "apple|embedded machine learning engineer wireless technologies ecosystems",
@@ -19035,7 +19049,7 @@
    "entry": false,
    "first_seen": 1796236219,
    "intern": false,
-   "last_seen": 1796582600.2341213,
+   "last_seen": 1796669111.4889271,
    "loc": "Seattle",
    "new": true,
    "posted": 1796169600.0,
@@ -31840,8 +31854,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1642,
- "saved_at": 1796668861,
+ "run_n": 1643,
+ "saved_at": 1796669144,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32227,7 +32241,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796669111.4889271,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
