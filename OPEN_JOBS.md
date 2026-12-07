@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1185 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1181 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -302,8 +302,6 @@ _1185 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon Web Services (AWS) | Software Development Engineer, Amazon DynamoDB | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476714428/) |
 | 🎓 | Amazon | Software Development Engineer, Platform Engineering and Services (AFT Labor Insights) | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476355097/) |
 | 🎓 | Amazon | System Development Engineer, Secure Endpoint Connectivity, CS Security | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467413522/) |
-| 🎓 | Amazon Web Services (AWS) | Software Dev Engineer, AWS CX - Cloudscape | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467407590/) |
-| 🎓 | Sophus IT Solutions | Site Reliability Engineer | Bellevue, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4483878509/) |
 | 🎓 | Amazon Web Services | Software Engineer, AWS Applied AI Solutions | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10599517/software-engineer-aws-applied-ai-solutions?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Application Security Engineer, ASSET | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10591156/application-security-engineer-asset?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Kinesis Data Streams | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10597835/software-development-engineer-kinesis-data-streams?cmpid=DA_INAD200785B) |
@@ -338,13 +336,11 @@ _1185 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Atlassian | Data Engineer, 2027 Graduate U.S | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/25998) |
 | 🎓 | Amazon | New Grad 2027: Software Engineer | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://go.vansh.nyc/AD) |
 | 🎓 | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232) |
-| 🎓 | Delart | Engineering Program Specialist | Redmond, WA, USA | 2026-10-22 | 2026-11-30 | [apply](https://boards.greenhouse.io/delartech/jobs/4722965005?gh_jid=4722965005) |
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://oxford.wd5.myworkdayjobs.com/en-US/tommybahamaus/job/Corporate---SeattleWA/Associate-Front-End-Web-Developer_R49502) |
 | 🎓 | Amazon Web Services | Applied Scientist, Neuron ARG | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10590952/applied-scientist-neuron-arg?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer - AWS, Amazon Dedicated Cloud (ADC) Networking | Bellevue, WA | 2026-10-22 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10612825/software-development-engineer--aws-amazon-dedicated-cloud-adc-networking?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Devices Software & Services | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10590870/software-development-engineer-devices-software--services?cmpid=DA_INAD200785B) |
 | 🎓 | Apple | AI Security Engineer - Red Team | Seattle, WA | 2026-10-22 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690601-3337?board_id=JB001) |
-| 🎓 | Digital Realty | Site Operations Engineer I | Seattle, WA, United States | 2026-10-22 | 2026-11-30 | [apply](https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/8994) |
 | 🎓 | Twitch | Software Engineer 1 | Seattle, WA | 2026-10-21 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/twitch/jobs/8906750002) |
 | 🎓 | Amazon.com | Software Development Engineer, Amazon Fulfillment Technologies | Bellevue, WA | 2026-10-21 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10609710/software-development-engineer-amazon-fulfillment-technologies?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Last Mile Delivery Prdct&Tech (Level 5), CORTEX - Monitoring & Projections | Bellevue, WA | 2026-10-21 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10589094/software-development-engineer-last-mile-delivery-prdcttech-level--cortex--monitoring--projections?cmpid=DA_INAD200785B) |
@@ -806,6 +802,10 @@ _1185 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Data Engineer, Central InfraOps Analytics Team | Seattle, Washington, USA; US, WA, Seattle | 2026-11-20 | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10610630/data-engineer-central-infraops-analytics-team) |
 |  | Seattle Children's | Engineer - Research | Seattle, WA | 2026-11-19 | 2026-12-02 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Engineer---Research_R264876) |
 |  | Apple | Research Scientist/Engineer - Multimodal Agents | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200631338/research-scientist-engineer-multimodal-agents) |
+|  | Apple | AIML - LLM Inference Quality Engineer | Seattle | 2026-11-19 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695825/aiml-llm-inference-quality-engineer) |
+|  | Read AI | Software Engineer - Backend (Core) | Read AI - Seattle HQ | 2026-11-18 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/read-ai/afe75ea2-4657-46e7-9f9f-43c348dbc796) |
+|  | SpaceX | Software Engineer, Alerts (Starlink) | Redmond, WA | 2026-11-18 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002) |
+|  | CoreWeave | Engineering Program Coordinator | Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA | 2026-11-18 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4730432006&board=coreweave&gh_jid=4730432006) |
 
 ## Internships
 
