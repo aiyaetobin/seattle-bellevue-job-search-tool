@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1169 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1169 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1171,7 +1171,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Rakuten International | Intern - Software Engineer, AI User Experience | Bellevue, WA | 2026-10-21 | 2026-12-01 | [apply](https://rakuten.wd1.myworkdayjobs.com/en-US/RakutenAmericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171?utm_source=aprameyak) |
 | 🏫 | Meta | Research Scientist Intern - Multimodal Behavioral AI | Redmond, WA | 2026-10-20 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1428978125312655) |
 | 🏫 | JP Morgan Chase | Machine Learning Summer Associate Intern - NLP | Seattle, WA | 2026-10-20 | 2026-12-01 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801790) |
-| 🏫 | Highmark Health | Evaluation Analytics Graduate Intern | Washington | 2026-10-20 | 2026-12-01 | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Evaluation-Analytics-Graduate-Intern_J288013) |
 | 🏫 | Integrate | Software Engineer Intern | Seattle, WA | 2026-10-20 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3/application?embed=true) |
 | 🏫 | Integrate | Software Engineer Intern | Seattle, WA | 2026-10-20 | 2026-12-01 | [apply](https://go.vansh.nyc/1ng) |
 | 🏫 | Philips | Intern – R&D Front-End Innovation Intern - Oral Healthcare – Bothell, WA – Summer 2027 | Bothell, WA | 2026-10-20 | 2026-12-01 | [apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bothell-Washington-United-States/Intern---R-D-Front-End-Innovation-Intern---Oral-Healthcare---Bothell--WA---Summer-2027_593146?utm_source=aprameyak) |
