@@ -16740,7 +16740,7 @@
    "ct": "spacex|infrastructure engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796598019.3405755,
+   "last_seen": 1796684422.6555943,
    "loc": "Redmond, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -17677,7 +17677,7 @@
    "entry": true,
    "first_seen": 1796251513,
    "intern": false,
-   "last_seen": 1796598019.3405755,
+   "last_seen": 1796684422.6555943,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796169600.0,
@@ -17826,7 +17826,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": true,
    "first_seen": 1796078412,
-   "last_seen": 1796598019.3405755,
+   "last_seen": 1796684422.6555943,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -32008,8 +32008,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1691,
- "saved_at": 1796684158,
+ "run_n": 1692,
+ "saved_at": 1796684520,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32395,7 +32395,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796684110.400424,
    "sig": "a11139fa2cd9"
   },
@@ -32949,27 +32949,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796684422.6555943,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796684422.6555943,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796684422.6555943,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796684422.6555943,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796684422.6555943,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
