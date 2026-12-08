@@ -31094,6 +31094,20 @@
    "title": "Network Operations Engineer (Starlink Mobile)",
    "url": "https://zapply.jobs/l/d/greenhouse-spacex-8970732002?s=gh-new-grad-it-jobs-2027"
   },
+  "zapply.jobs/l/d/greenhouse-spacex-8975263002?s=gh-new-grad-it-jobs-2027": {
+   "company": "SpaceX",
+   "ct": "spacex|network operations engineer starlink mobile",
+   "entry": true,
+   "first_seen": 1796690412,
+   "intern": false,
+   "last_seen": 1796690412,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-it-2027",
+   "title": "Network Operations Engineer (Starlink Mobile)",
+   "url": "https://zapply.jobs/l/d/greenhouse-spacex-8975263002?s=gh-new-grad-it-jobs-2027"
+  },
   "zapply.jobs/l/d/greenhouse-truveta-6249810004?s=gh-internships-2027": {
    "company": "Truveta",
    "ct": "truveta|winter software engineering intern",
@@ -32106,8 +32120,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1711,
- "saved_at": 1796690150,
+ "run_n": 1712,
+ "saved_at": 1796690442,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
