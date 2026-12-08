@@ -6315,7 +6315,7 @@
    "ct": "amd|software development engineer ai workload optimization",
    "entry": true,
    "first_seen": 1796051711,
-   "last_seen": 1796658012.655715,
+   "last_seen": 1796744415.082208,
    "loc": "Bellevue, WA",
    "posted": 1793163600.0,
    "source": "jsonfeed:kevin-2027",
@@ -11265,7 +11265,7 @@
    "ct": "nintendo of america|devops engineer",
    "entry": false,
    "first_seen": 1796051711,
-   "last_seen": 1796658012.655715,
+   "last_seen": 1796744415.082208,
    "loc": "Redmond, WA",
    "posted": 1788546055.0,
    "source": "greenhouse:Nintendo of America",
@@ -30900,7 +30900,7 @@
    "entry": true,
    "first_seen": 1796138412,
    "intern": false,
-   "last_seen": 1796658012.655715,
+   "last_seen": 1796744415.082208,
    "loc": "Seattle, WA",
    "new": true,
    "posted": null,
@@ -32358,8 +32358,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1892,
- "saved_at": 1796744143,
+ "run_n": 1893,
+ "saved_at": 1796744448,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
