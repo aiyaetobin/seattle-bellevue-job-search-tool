@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1144 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1143 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -104,7 +104,6 @@ _1144 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Software Engineer, Starlink Network | Redmond, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b077c04fbcb892eea5e36c0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Software Engineer, Beam Planning (Starlink) | Redmond, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b077c4608b131a5c657ac04?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Kubernetes Platform Infrastructure Engineer (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a2d6349f1751b183c81ad54?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2026 | US, WA, Seattle | 2026-11-25 | 2026-11-30 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | PitchBook | AI Enablement Specialist | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006) |
 | 🎓 | SpaceX | Software Engineer - Ground Network - Starlink | Redmond, WA | 2026-11-25 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
 | 🎓 | Sonos | Junior Software Development Engineer - Web | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) |
@@ -806,6 +805,7 @@ _1144 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Anthropic | Security Risk & Compliance, SOX IT  | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5477464008) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
+|  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
 
 ## Internships
 
