@@ -47,6 +47,7 @@ _1132 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Backend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b85a82eed946e877389?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | ByteDance | Frontend Software Engineer, Content E-commerce (Multiple Positions) | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b72a82eed946e877374?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Milliman | Healthcare Data Analyst (MedInsight) | Seattle, Washington, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103) |
+| 🎓 | Microsoft | Firmware Engineer II | Redmond, WA | 2026-12-02 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114219) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
 | 🎓 | Boeing (subsidiaries) | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498) |
 | 🎓 | Boeing | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1) |
@@ -346,7 +347,6 @@ _1132 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Aurora Innovation | Applied Researcher | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurora-operations-inc/eb7ed3f2-a8f5-416d-b880-4ed7c930f9c3/application?embed=true) |
 | 🎓 | Atlassian | Data Engineer New Grad | Seattle, WA | 2026-10-05 | 2026-11-30 | [apply](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job) |
 | 🎓 | Atlassian | New Grad 2027: Data Engineer | Seattle, WA | 2026-10-05 | 2026-11-30 | [apply](https://go.vansh.nyc/1u2) |
-| 🎓 | Amazon | Software Dev Engineer III - AMZ10430678 | Seattle, WA | 2026-10-03 | 2026-12-02 | [apply](https://www.amazon.jobs/jobs/10569592/apply) |
 | 🎓 | ExtraHop | Support Engineer I \| Seattle, WA | Seattle, WA | 2026-10-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/extrahopnetworks/jobs/6215921004) |
 | 🎓 | Amazon | Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC | Seattle, WA | 2026-10-02 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc) |
 | 🎓 | Imagine One | Hardware/Software Management Support | Washington, USA | 2026-10-02 | 2026-11-30 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&jobId=584389) |
@@ -670,8 +670,8 @@ _1132 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, VirtSat Team | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team) |
 |  | Amazon | Robotics Software Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612129/robotics-software-engineer-data-center-robotics) |
 |  | Amazon | Front End Engineer II, Amazon Connect - Contact Control Panel | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596640/front-end-engineer-ii-amazon-connect-contact-control-panel) |
-|  | Amazon | Front End Engineer  II, Amazon Leo  | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10590154/front-end-engineer-ii-amazon-leo) |
 |  | Amazon | Front End Engineer  II, Amazon Leo  | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10590151/front-end-engineer-ii-amazon-leo) |
+|  | Amazon | Front End Engineer  II, Amazon Leo  | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10590154/front-end-engineer-ii-amazon-leo) |
 |  | Amazon | Front-End Engineer II, AWS Agentic WorkSpaces -  WorkSpaces Admin and Builder CX | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10601883/front-end-engineer-ii-aws-agentic-workspaces-workspaces-admin-and-builder-cx) |
 |  | Amazon | Front-End Engineer | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10573988/front-end-engineer) |
 |  | Amazon | Front End Engineer, Workforce Solutions - Talent Mobility | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10594584/front-end-engineer-workforce-solutions-talent-mobility) |
@@ -1166,7 +1166,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/software-engineer-intern/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/job) |
-| 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/software-engineer-intern/job) |
 | 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952?utm_source=aprameyak) |
 | 🏫 | Meta | Research Scientist Intern, Low-Power Scene Reconstruction for AR/VR | Redmond, WA, United States | 2026-10-21 | 2026-12-01 | [apply](https://www.metacareers.com/profile/job_details/1075160338670575/) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-21 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30488?icims=1) |
@@ -1384,6 +1383,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | ByteDance | Machine Learning Engineer Intern - AML-Engine-Orchestration | Seattle, WA | 2026-08-12 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672382828525832501/detail) |
 | 🏫 | ByteDance | Agent Evaluation & Evolution Machine Learning Engineer Intern - Applied Machine Learning Ark | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672391300141877557/detail) |
 | 🏫 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern - AML-ARK | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672392998231050549/detail) |
+| 🏫 | Blue Origin | 2026 Intern Conversion - Aerospace Software Apps Engineer I | Seattle, WA +8 | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306) |
 | 🏫 | Blue Origin | Software Development Engineer 1 Intern | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275) |
 | 🏫 | Blue Origin | Aerospace Software Applications Engineer 1 Intern - Aerospace Software Apps | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306) |
 | 🏫 | TikTok | Software Engineer Intern - Global E-commerce-Search | Seattle, WA | 2026-08-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670839727059339525) |

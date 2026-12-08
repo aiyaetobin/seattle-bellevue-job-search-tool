@@ -1,17 +1,17 @@
 # Job-type trends
 
-_Updated 2026-12-08 23:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-08 23:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 155 roles (previous 7 days: 105)
+## Last 7 days: 156 roles (previous 7 days: 105)
 
-Plus **86 internships** (previous 7 days: 28), listed separately in OPEN_JOBS.md.
+Plus **85 internships** (previous 7 days: 29), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 65 | 42% | 42 | +23 |
 | 2 | Infra / cloud / DevOps / SRE | 26 | 17% | 18 | +8 |
 | 3 | ML / AI / applied science | 26 | 17% | 16 | +10 |
-| 4 | Embedded / firmware / hardware | 10 | 6% | 5 | +5 |
+| 4 | Embedded / firmware / hardware | 11 | 7% | 5 | +6 |
 | 5 | Security | 8 | 5% | 5 | +3 |
 | 6 | QA / test automation | 6 | 4% | 2 | +4 |
 | 7 | Frontend / mobile / XR | 5 | 3% | 8 | -3 |
@@ -27,14 +27,14 @@ Plus **86 internships** (previous 7 days: 28), listed separately in OPEN_JOBS.md
 | ML / AI / applied science | 26 | 16 | 12 | 12 |
 | Security | 8 | 5 | 3 | 3 |
 | QA / test automation | 6 | 2 | 2 | 3 |
-| Embedded / firmware / hardware | 10 | 5 | 2 | 1 |
+| Embedded / firmware / hardware | 11 | 5 | 2 | 1 |
 | Infra / cloud / DevOps / SRE | 26 | 18 | 8 | 12 |
 | Frontend / mobile / XR | 5 | 8 | 2 | 1 |
 | Solutions / support / sales eng | 5 | 0 | 3 | 1 |
 | General SWE / SDE | 65 | 42 | 40 | 31 |
 | Other | 3 | 2 | 3 | 2 |
-| **Total full-time** | 155 | 105 | 80 | 71 |
-| Internships | 86 | 28 | 47 | 35 |
+| **Total full-time** | 156 | 105 | 80 | 71 |
+| Internships | 85 | 29 | 47 | 35 |
 
 ## Most active companies, last 7 days
 
@@ -43,8 +43,8 @@ Plus **86 internships** (previous 7 days: 28), listed separately in OPEN_JOBS.md
 - Apple: 13
 - Blue Origin: 7
 - ByteDance: 6
+- Microsoft: 6
 - TikTok: 6
-- Microsoft: 5
 - Adobe: 4
 - Anthropic: 4
 - Leidos: 4
