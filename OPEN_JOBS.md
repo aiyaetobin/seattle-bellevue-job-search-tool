@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1145 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1145 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -814,6 +814,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🏫 | Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://www.metacareers.com/jobs/1788979895518004) |
+| 🏫 | Bristol Myers Squibb | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US |  | 2026-12-07 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308?s=gh-internships-2027) |
+| 🏫 | Bristol Myers Squibb | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US |  | 2026-12-07 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308?s=gh-new-grad-jobs-2027) |
 | 🏫 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
 | 🏫 | Smartsheet | Software Engineering Intern, Subscriptions Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1Uj) |
 | 🏫 | Pinterest | Software Engineer Intern, AI Enablement | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1U7) |
