@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1153 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1152 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -100,6 +100,7 @@ _1153 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Software Engineer, Starlink Network | Redmond, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b077c04fbcb892eea5e36c0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Software Engineer, Beam Planning (Starlink) | Redmond, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b077c4608b131a5c657ac04?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | SpaceX | Kubernetes Platform Infrastructure Engineer (Starlink) | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a2d6349f1751b183c81ad54?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2026 | US, WA, Seattle | 2026-11-25 | 2026-11-30 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2011473?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | PitchBook | AI Enablement Specialist | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006) |
 | 🎓 | SpaceX | Software Engineer - Ground Network - Starlink | Redmond, WA | 2026-11-25 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
 | 🎓 | Sonos | Junior Software Development Engineer - Web | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) |
@@ -266,8 +267,6 @@ _1153 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Applied Scientist - North America Sort Centers - Amazon Transportation Services | Bellevue, WA | 2026-10-29 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10592906/applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services) |
 | 🎓 | Mott MacDonald | Graduate Bridge Engineer - 2027 | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4468260161/) |
 | 🎓 | Amazon | Applied Scientist-LLM, Buy For Me | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476792577/) |
-| 🎓 | Amazon Web Services (AWS) | Software Dev Engineer, AWS Billing | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467925069/) |
-| 🎓 | Amazon | Security Engineer, AppSec, Stores Security | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476903239/) |
 | 🎓 | Amazon.com | Business Intelligence Engineer, Advertising Finance | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10593878/business-intelligence-engineer-advertising-finance?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Lab Engineer, LEO - Plexus Lab | Redmond, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10603824/lab-engineer-leo--plexus-lab?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Network Development Engineer, Amazon Customer Service | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10596649/network-development-engineer-amazon-customer-service-?cmpid=DA_INAD200785B) |
@@ -806,6 +805,7 @@ _1153 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | TerraPower | System Engineer | Everett, WA | 2026-11-12 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4487552009) |
 |  | Snowflake | Software Engineer, Identity & Access Management | US-WA-Bellevue | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536) |
 |  | Shield AI | DevOps Engineer (R6610) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/e1026a8d-9433-4798-be19-7d44d9e42825) |
+|  | Shield AI | Cybersecurity Platform Engineer (R5983) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/abea19fb-df2c-4c3b-ae6a-f30db2c33683) |
 
 ## Internships
 
