@@ -38,6 +38,34 @@
    "title": "Software Engineer Intern",
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666?utm_source=aprameyak"
   },
+  "adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577": {
+   "company": "Adobe",
+   "ct": "adobe|university graduate applied scientist",
+   "entry": true,
+   "first_seen": 1796715016,
+   "intern": false,
+   "last_seen": 1796715016,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "2027 University Graduate - Applied Scientist",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577?utm_source=aprameyak"
+  },
+  "adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582": {
+   "company": "Adobe",
+   "ct": "adobe|university graduate research scientist engineerr",
+   "entry": true,
+   "first_seen": 1796715016,
+   "intern": false,
+   "last_seen": 1796715016,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "2027 University Graduate - Research Scientist/Engineerr",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582?utm_source=aprameyak"
+  },
   "adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064": {
    "company": "Adobe",
    "ct": "adobe|applied and research scientist engineer intern",
@@ -32316,8 +32344,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1793,
- "saved_at": 1796714741,
+ "run_n": 1794,
+ "saved_at": 1796715045,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
