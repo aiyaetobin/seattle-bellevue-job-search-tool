@@ -4218,7 +4218,7 @@
    "entry": false,
    "first_seen": 1796342712,
    "intern": true,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796341981,
@@ -4372,7 +4372,7 @@
    "entry": false,
    "first_seen": 1796342712,
    "intern": true,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796337687,
@@ -6844,7 +6844,7 @@
    "entry": false,
    "first_seen": 1796429411,
    "intern": true,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796342400,
@@ -7976,7 +7976,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -8110,7 +8110,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -8124,7 +8124,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -8186,7 +8186,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -8320,7 +8320,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793526076,
@@ -10264,7 +10264,7 @@
    "entry": true,
    "first_seen": 1796169620,
    "intern": false,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1787790979,
@@ -12638,7 +12638,7 @@
    "entry": false,
    "first_seen": 1796428824,
    "intern": false,
-   "last_seen": 1796601911.1496422,
+   "last_seen": 1796688618.5504203,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796428765.0,
@@ -22343,7 +22343,7 @@
    "entry": false,
    "first_seen": 1796429411,
    "intern": true,
-   "last_seen": 1796602214.2419925,
+   "last_seen": 1796688618.5504203,
    "loc": "Tukwila, Washington",
    "new": true,
    "posted": 1796429348.159,
@@ -32064,8 +32064,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1705,
- "saved_at": 1796688344,
+ "run_n": 1706,
+ "saved_at": 1796688715,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32451,8 +32451,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796688021.0693235,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -33005,27 +33004,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796688618.5504203,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796688618.5504203,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796688618.5504203,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796688618.5504203,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796688618.5504203,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
