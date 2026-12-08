@@ -18573,6 +18573,34 @@
    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
    "url": "https://jobright.ai/jobs/info/6b16e1191b008128d0cd363c?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b17551a846376c5e53cadcb": {
+   "company": "SpaceX",
+   "ct": "spacex|full stack engineer application software",
+   "entry": true,
+   "first_seen": 1796697613,
+   "intern": false,
+   "last_seen": 1796697613,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Full Stack Engineer (Application Software)",
+   "url": "https://jobright.ai/jobs/info/6b17551a846376c5e53cadcb?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b17552037079c74d55867ae": {
+   "company": "SpaceX",
+   "ct": "spacex|application software engineer",
+   "entry": true,
+   "first_seen": 1796697613,
+   "intern": false,
+   "last_seen": 1796697613,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Application Software Engineer",
+   "url": "https://jobright.ai/jobs/info/6b17552037079c74d55867ae?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems": {
    "company": "Apple",
    "ct": "apple|embedded machine learning engineer wireless technologies ecosystems",
@@ -18813,7 +18841,7 @@
    "entry": false,
    "first_seen": 1796265013,
    "intern": false,
-   "last_seen": 1796610911.792583,
+   "last_seen": 1796697613.6763914,
    "loc": "Seattle",
    "new": true,
    "posted": 1796256000.0,
@@ -32190,8 +32218,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1735,
- "saved_at": 1796697352,
+ "run_n": 1736,
+ "saved_at": 1796697656,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32577,8 +32605,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796697013.9486516,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
