@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-08 15:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-08 15:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 156 roles (previous 7 days: 98)
+## Last 7 days: 155 roles (previous 7 days: 99)
 
-Plus **89 internships** (previous 7 days: 25), listed separately in OPEN_JOBS.md.
+Plus **89 internships** (previous 7 days: 26), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 67 | 43% | 37 | +30 |
 | 2 | Infra / cloud / DevOps / SRE | 26 | 17% | 18 | +8 |
-| 3 | ML / AI / applied science | 26 | 17% | 13 | +13 |
+| 3 | ML / AI / applied science | 25 | 16% | 14 | +11 |
 | 4 | Embedded / firmware / hardware | 9 | 6% | 5 | +4 |
 | 5 | Security | 8 | 5% | 5 | +3 |
 | 6 | QA / test automation | 6 | 4% | 2 | +4 |
@@ -24,7 +24,7 @@ Plus **89 internships** (previous 7 days: 25), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 2 | 6 | 5 | 5 |
-| ML / AI / applied science | 26 | 13 | 13 | 11 |
+| ML / AI / applied science | 25 | 14 | 13 | 11 |
 | Security | 8 | 5 | 3 | 3 |
 | QA / test automation | 6 | 2 | 3 | 2 |
 | Embedded / firmware / hardware | 9 | 5 | 3 | 1 |
@@ -33,8 +33,8 @@ Plus **89 internships** (previous 7 days: 25), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 5 | 1 | 3 | 0 |
 | General SWE / SDE | 67 | 37 | 39 | 31 |
 | Other | 2 | 2 | 3 | 2 |
-| **Total full-time** | 156 | 98 | 80 | 67 |
-| Internships | 89 | 25 | 47 | 35 |
+| **Total full-time** | 155 | 99 | 80 | 67 |
+| Internships | 89 | 26 | 47 | 35 |
 
 ## Most active companies, last 7 days
 
