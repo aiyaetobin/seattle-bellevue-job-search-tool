@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1139 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1138 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -261,7 +261,6 @@ _1139 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Sinclair | Contract Associate Engineer, Software Development | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/16722?utm_source=aprameyak) |
 | 🎓 | Amazon | Software Development Engineer - Database | Seattle, WA; Redmond, WA | 2026-10-30 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Database | Seattle, WA; Redmond, WA | 2026-10-30 | 2026-11-30 | [apply](https://go.vansh.nyc/11i) |
-| 🎓 | Ardurra | Entry-Level Engineer – Transportation | Everett, WA | 2026-10-30 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4467838112/) |
 | 🎓 | fehr-&-peers | Entry-level Transportation Engineer/Planner | Seattle, Washington | 2026-10-30 | 2026-11-30 | [apply](https://jobs.lever.co/fehrandpeers/1b7f95a5-a277-4537-9db3-0dddbdd3c7b7) |
 | 🎓 | Axon | Unity Developer - Internal Tools | Seattle, WA | 2026-10-30 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/axon/jobs/8040053003) |
 | 🎓 | Amazon | Salesforce Developer & Administrator - Ads Services | Seattle, WA | 2026-10-30 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10598403/apply) |
@@ -806,6 +805,7 @@ _1139 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694377/applied-ai-scientist-multimodal-intelligence) |
 |  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
+|  | Apple | Software Engineer, Deployment Platform MultiDev | Seattle | 2026-11-09 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694167/software-engineer-deployment-platform-multidev) |
 
 ## Internships
 
