@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1139 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1138 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -569,7 +569,6 @@ _1139 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Embedded Machine Learning Engineer, Wireless Technologies & Ecosystems | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems) |
 |  | Apple | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) |
 |  | Apple | Safety System Product FEM Engineer | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697974/safety-system-product-fem-engineer) |
-|  | SoFi | Software Engineer, Data Platform | Seattle, Washington | 2026-12-03 | 2026-12-03 | [apply](https://sofi.com/careers/job/8223788003?gh_jid=8223788003) |
 |  | Salesforce | Software Engineer: Customer Centric Engineering | 4 Locations incl. Seattle-area WA | 2026-12-03 | 2026-12-03 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681) |
 |  | Snowflake | AI Deployment Strategist  | US-WA-Bellevue | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) |
 |  | SpaceX | Build Engineer (Enterprise Products) | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8969606002?gh_jid=8969606002) |
@@ -806,6 +805,7 @@ _1139 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694377/applied-ai-scientist-multimodal-intelligence) |
 |  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
+|  | Apple | Software Engineer, Deployment Platform MultiDev | Seattle | 2026-11-09 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694167/software-engineer-deployment-platform-multidev) |
 
 ## Internships
 
