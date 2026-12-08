@@ -17415,6 +17415,20 @@
    "title": "Backend Software Engineer Graduate (Risk & Response) - 2027 Start",
    "url": "https://jobright.ai/jobs/info/6a968cf5e4e60e4b8da595bb?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6aa53440930bff471a29dadd": {
+   "company": "Amazon",
+   "ct": "amazon|software privacy engineer trust platform automation devices services trust privacy and accessibility tpa",
+   "entry": true,
+   "first_seen": 1796751612,
+   "intern": false,
+   "last_seen": 1796751612,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Privacy Engineer, Trust Platform & Automation, Devices & Services Trust, Privacy, and Accessibility (TPA)",
+   "url": "https://jobright.ai/jobs/info/6aa53440930bff471a29dadd?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6aa7e3c6930bff471a2a43b9": {
    "company": "TikTok",
    "ct": "tiktok|general hire backend software engineer graduate trust safety",
@@ -32358,8 +32372,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1916,
- "saved_at": 1796751351,
+ "run_n": 1917,
+ "saved_at": 1796751661,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
