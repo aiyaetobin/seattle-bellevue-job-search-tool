@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1146 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1146 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -814,7 +814,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🏫 | Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://www.metacareers.com/jobs/1788979895518004) |
-| 🏫 | Bristol Myers Squibb | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US |  | 2026-12-07 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308?s=gh-internships-2027) |
 | 🏫 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
 | 🏫 | Smartsheet | Software Engineering Intern, Subscriptions Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1Uj) |
 | 🏫 | Pinterest | Software Engineer Intern, AI Enablement | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1U7) |
@@ -910,8 +909,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
-| 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
+| 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Atoms | Software Engineering Intern - 2027 Summer Term | Seattle, WA | 2026-11-27 | 2026-12-01 | [apply](https://grnh.se/bbtj7od12us) |
 | 🏫 | Atoms | Software Engineer Intern | Seattle, WA | 2026-11-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, Washington, United States | 2026-11-26 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200068907?s=gh-new-grad-data-science-jobs-2027) |
@@ -1167,6 +1166,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/software-engineer-intern/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/job) |
+| 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/software-engineer-intern/job) |
 | 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952?utm_source=aprameyak) |
 | 🏫 | Meta | Research Scientist Intern, Low-Power Scene Reconstruction for AR/VR | Redmond, WA, United States | 2026-10-21 | 2026-12-01 | [apply](https://www.metacareers.com/profile/job_details/1075160338670575/) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-21 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30488?icims=1) |
@@ -1384,7 +1384,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | ByteDance | Machine Learning Engineer Intern - AML-Engine-Orchestration | Seattle, WA | 2026-08-12 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672382828525832501/detail) |
 | 🏫 | ByteDance | Agent Evaluation & Evolution Machine Learning Engineer Intern - Applied Machine Learning Ark | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672391300141877557/detail) |
 | 🏫 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern - AML-ARK | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7672392998231050549/detail) |
-| 🏫 | Blue Origin | 2026 Intern Conversion - Aerospace Software Apps Engineer I | Seattle, WA +8 | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306) |
 | 🏫 | Blue Origin | Software Development Engineer 1 Intern | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275) |
 | 🏫 | Blue Origin | Aerospace Software Applications Engineer 1 Intern - Aerospace Software Apps | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306) |
 | 🏫 | TikTok | Software Engineer Intern - Global E-commerce-Search | Seattle, WA | 2026-08-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670839727059339525) |
