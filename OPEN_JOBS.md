@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1154 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1154 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1069,7 +1069,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Alaska Airlines | Engineering Co-op (Summer 2027) | SeaTac, WA | 2026-11-02 | 2026-12-01 | [apply](https://corporatejobs-alaskaair.icims.com/jobs/21283/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
 | 🏫 | Microsoft | First-Year Explore Program Engineering Intern | Redmond, WA | 2026-11-02 | 2026-12-01 | [apply](https://go.vansh.nyc/199) |
 | 🏫 | Amazon | Software Development Engineer Apprentice - Military Veterans | Seattle, WA; Bellevue, WA | 2026-11-02 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/3188438/software-development-engineer-apprentice-military-veterans) |
-| 🏫 | TikTok | Research Engineer Intern, Agentic Systems & AI Infrastructure - TikTok-Generalized Arch | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/17U) |
 | 🏫 | TikTok | Software Engineer Intern, Global E-commerce-Search | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/17W) |
 | 🏫 | TikTok | Software Engineer Intern, Global E-commerce-Search | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/188) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, Recommendation Global E-Commerce | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18l) |
