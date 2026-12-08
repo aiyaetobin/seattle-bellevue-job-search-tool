@@ -3413,6 +3413,20 @@
    "title": "System Development Engineer, Software, Controls and Science",
    "url": "https://www.amazon.jobs/en/jobs/10623719/system-development-engineer-software-controls-and-science"
   },
+  "amazon.jobs/job/10623792": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo trust services amazon leo trust services",
+   "entry": false,
+   "first_seen": 1796762111,
+   "intern": false,
+   "last_seen": 1796762111,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
+   "url": "https://www.amazon.jobs/en/jobs/10623792/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -18783,6 +18797,20 @@
    "title": "Software Engineer (Seed Model - Infrastructures - SRE)",
    "url": "https://jobright.ai/jobs/info/6b178a7dde7588c096cb33b2?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b1853666e492f1d10aa845e": {
+   "company": "Axon",
+   "ct": "axon|software engineering internship",
+   "entry": false,
+   "first_seen": 1796762111,
+   "intern": true,
+   "last_seen": 1796762111,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "markdown:jobright-interns",
+   "title": "2027 US Software Engineering Internship",
+   "url": "https://jobright.ai/jobs/info/6b1853666e492f1d10aa845e?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems": {
    "company": "Apple",
    "ct": "apple|embedded machine learning engineer wireless technologies ecosystems",
@@ -32414,8 +32442,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1952,
- "saved_at": 1796761847,
+ "run_n": 1953,
+ "saved_at": 1796762150,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32801,8 +32829,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796761814.7933998,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
