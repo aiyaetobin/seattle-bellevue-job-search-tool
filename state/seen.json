@@ -14588,6 +14588,20 @@
    "title": "Software Engineering Internship, Knowledge Graph Team",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
   },
+  "greenhouse.io/job/8465328": {
+   "company": "Stripe",
+   "ct": "stripe|android engineer terminal",
+   "entry": false,
+   "first_seen": 1796769015,
+   "intern": false,
+   "last_seen": 1796769015,
+   "loc": "San Francisco, Seattle",
+   "new": true,
+   "posted": 1796768888.0,
+   "source": "greenhouse:Stripe",
+   "title": "Android Engineer, Terminal, US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8465328"
+  },
   "greenhouse.io/job/8482086002": {
    "company": "Databricks",
    "ct": "databricks|systems phd software engineer",
@@ -21964,7 +21978,7 @@
    "ct": "plaid|software engineer security engineering",
    "entry": false,
    "first_seen": 1796051111,
-   "last_seen": 1796682312.9120142,
+   "last_seen": 1796769015.5295422,
    "loc": "Seattle Office",
    "posted": 1792543066.534,
    "source": "ashby:Plaid",
@@ -32498,8 +32512,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1975,
- "saved_at": 1796768741,
+ "run_n": 1976,
+ "saved_at": 1796769043,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32885,7 +32899,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796768709.7843301,
    "sig": "a11139fa2cd9"
   },
