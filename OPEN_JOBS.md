@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1152 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1153 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -545,6 +545,7 @@ _1152 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | ClickHouse | Offensive Security Engineer - AMER | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6) |
 |  | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002) |
 |  | Amazon | Software Development Engineer, Region Reliability Engineering | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) |
+|  | Amazon | Software Development Engineer, Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10619560/software-development-engineer-amazon-leo-e-commerce) |
 |  | CoreWeave | Firmware Engineer | New York, NY / Sunnyvale, CA / Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006) |
 |  | Anthropic | Research Engineer, Visual Safety | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5503602008) |
 |  | Anthropic | Platform Security Engineering — Robotics Security Researcher | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5502405008) |
@@ -805,7 +806,6 @@ _1152 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | TerraPower | System Engineer | Everett, WA | 2026-11-12 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4487552009) |
 |  | Snowflake | Software Engineer, Identity & Access Management | US-WA-Bellevue | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536) |
 |  | Shield AI | DevOps Engineer (R6610) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/e1026a8d-9433-4798-be19-7d44d9e42825) |
-|  | Shield AI | Cybersecurity Platform Engineer (R5983) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/abea19fb-df2c-4c3b-ae6a-f30db2c33683) |
 
 ## Internships
 

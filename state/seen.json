@@ -3063,6 +3063,20 @@
    "title": "Software Development Engineer, Networking, Amazon Leo",
    "url": "https://www.amazon.jobs/en/jobs/10619541/software-development-engineer-networking-amazon-leo"
   },
+  "amazon.jobs/job/10619560": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo e commerce",
+   "entry": false,
+   "first_seen": 1796709911,
+   "intern": false,
+   "last_seen": 1796709911,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo e-commerce",
+   "url": "https://www.amazon.jobs/en/jobs/10619560/software-development-engineer-amazon-leo-e-commerce"
+  },
   "amazon.jobs/job/10619561": {
    "company": "Amazon",
    "ct": "amazon|software development engineer amazon leo e commerce",
@@ -32302,8 +32316,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1776,
- "saved_at": 1796709668,
+ "run_n": 1777,
+ "saved_at": 1796709941,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32689,7 +32703,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796709619.7990143,
    "sig": "a11139fa2cd9"
   },
