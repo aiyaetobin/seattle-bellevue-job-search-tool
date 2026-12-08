@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1145 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1144 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -275,7 +275,6 @@ _1145 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon.com | Software Development Engineer, WW Stores FinTech | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10595040/software-development-engineer-ww-stores-fintech?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | SSL Production Lab Engineer, Space Simulation Lab | Redmond, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10593946/ssl-production-lab-engineer-space-simulation-lab?cmpid=DA_INAD200785B) |
 | 🎓 | Zoom | AI Engineer | Seattle, WA | 2026-10-29 | 2026-12-01 | [apply](https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1) |
-| 🎓 | F5 | Site Reliability Engineer | Greater Seattle Area | 2026-10-29 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4476795042/) |
 | 🎓 | Amazon | Software Developer Engineer - Product Knowledge Store | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store) |
 | 🎓 | Amazon Web Services | Software Engineer, AWS Applied AI Solutions | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10599517/software-engineer-aws-applied-ai-solutions?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Kinesis Data Streams | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10597835/software-development-engineer-kinesis-data-streams?cmpid=DA_INAD200785B) |
@@ -806,6 +805,7 @@ _1145 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Server Hardware Systems Engineer (Starlink) | Redmond, WA | 2026-11-10 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8934139002?gh_jid=8934139002) |
 |  | Anthropic | Security Risk & Compliance, SOX IT  | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5477464008) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
+|  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 
 ## Internships
 
