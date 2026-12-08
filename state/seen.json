@@ -14546,6 +14546,20 @@
    "title": "Software Engineering Intern - Vsactual",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
   },
+  "greenhouse.io/job/8464329": {
+   "company": "Smartsheet Job Ads",
+   "ct": "smartsheet job ads|software engineering internship knowledge graph team",
+   "entry": false,
+   "first_seen": 1796764513,
+   "intern": true,
+   "last_seen": 1796764513,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Software Engineering Internship, Knowledge Graph Team",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
+  },
   "greenhouse.io/job/8482086002": {
    "company": "Databricks",
    "ct": "databricks|systems phd software engineer",
@@ -23833,6 +23847,20 @@
    "title": "Contract Student Worker - Data Analyst (20 hrs/wk)",
    "url": "https://jobs.lever.co/zoox/ae2785ae-dfee-484b-8add-3cf32ca2d10e?utm_source=aprameyak"
   },
+  "jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452": {
+   "company": "Zoox",
+   "ct": "zoox|software engineer perception metrics platform",
+   "entry": false,
+   "first_seen": 1796764513,
+   "intern": false,
+   "last_seen": 1796764513,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796675988.528,
+   "source": "lever:Zoox",
+   "title": "Software Engineer - Perception Metrics Platform",
+   "url": "https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452"
+  },
   "jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08": {
    "company": "Zoox",
    "ct": "zoox|machine learning engineer planning",
@@ -32442,8 +32470,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1960,
- "saved_at": 1796764244,
+ "run_n": 1961,
+ "saved_at": 1796764542,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32829,8 +32857,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796764212.7679775,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {

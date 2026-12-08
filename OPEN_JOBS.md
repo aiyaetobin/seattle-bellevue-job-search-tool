@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1141 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1142 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -540,6 +540,7 @@ _1141 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Software Engineer, OS and System Services | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.apple.com/en-us/details/200683813/software-engineer-os-and-system-services) |
 |  | CoreWeave | Firmware Engineer | New York, NY / Sunnyvale, CA / Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006) |
 |  | Anthropic | Research Engineer, Visual Safety | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5503602008) |
+|  | Zoox | Software Engineer - Perception Metrics Platform | Seattle, WA | 2026-12-07 | 2026-12-08 | [apply](https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452) |
 |  | SpaceX | Quality Systems Engineer  | Woodinville, WA | 2026-12-07 | 2026-12-07 | [apply](https://boards.greenhouse.io/spacex/jobs/8973368002?gh_jid=8973368002) |
 |  | Anthropic | Product Engineer, Finetuning  | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |
 |  | Amazon | Software Development Engineer, Fleet Telematics and Traceability | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-07 | 2026-12-07 | [apply](https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability) |
@@ -805,7 +806,6 @@ _1141 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694377/applied-ai-scientist-multimodal-intelligence) |
-|  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
 
 ## Internships
 
@@ -817,6 +817,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet | Software Engineering Intern - Vsactual | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Vsactual | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://go.vansh.nyc/1UF) |
 | 🏫 | Axon | 2027 US Software Engineering Internship | Seattle, Washington, United States | 2026-12-08 | 2026-12-08 | [apply](https://jobright.ai/jobs/info/6b1853666e492f1d10aa845e?utm_campaign=1079&utm_source=git) |
+| 🏫 | Smartsheet Job Ads | Software Engineering Internship, Knowledge Graph Team | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
 | 🏫 | Smartsheet | Software Engineer Intern - Find Team | Bellevue, WA | 2026-12-07 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) |
 | 🏫 | Smartsheet Job Ads | Software Engineer Intern, Find Team | Bellevue, WA | 2026-12-07 | 2026-12-08 | [apply](https://go.vansh.nyc/1UE) |
 | 🏫 | Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://www.metacareers.com/jobs/1788979895518004) |
