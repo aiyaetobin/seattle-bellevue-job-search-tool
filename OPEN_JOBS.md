@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1142 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1141 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -594,7 +594,6 @@ _1142 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | Echodyne | Military Standards Qualification Test Engineer (Contractor) | Kirkland, WA | 2026-12-02 | 2026-12-02 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4665117006) |
 |  | Coupang | Data Governance Operations Analyst | Seattle, USA | 2026-12-02 | 2026-12-02 | [apply](https://www.coupang.jobs/en/jobs/?gh_jid=8416349) |
 |  | Amazon | Software Development Engineer, Amazon Leo Network Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-02 | 2026-12-02 | [apply](https://www.amazon.jobs/en/jobs/10619400/software-development-engineer-amazon-leo-network-services) |
-|  | Amazon | Embedded C/C++ Engineer, AWS Hardware Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-12-02 | 2026-12-02 | [apply](https://www.amazon.jobs/en/jobs/10618982/embedded-c-c-engineer-aws-hardware-engineering) |
 |  | Apple | iOS Software Engineer - Video Applications | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications) |
 |  | Apple | ML Engineer - Creator Studio | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697458/ml-engineer-creator-studio) |
 |  | SpaceX | Vehicle Engineer, Aviation (Starlink) | Woodinville, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8967528002?gh_jid=8967528002) |
@@ -806,6 +805,7 @@ _1142 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694377/applied-ai-scientist-multimodal-intelligence) |
+|  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
 
 ## Internships
 
