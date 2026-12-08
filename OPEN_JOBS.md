@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1143 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1144 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -178,6 +178,7 @@ _1143 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Salesforce | Software Engineering AMTS New Grad | Seattle, WA; Bellevue, WA | 2026-11-11 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) |
 | 🎓 | Salesforce | Software Engineer New Grad | Seattle, WA; Bellevue, WA | 2026-11-11 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) |
 | 🎓 | Salesforce | New Grad: Software Engineering AMTS | Seattle, WA; Bellevue, WA | 2026-11-11 | 2026-11-30 | [apply](https://go.vansh.nyc/1uI) |
+| 🎓 | Amazon Web Services | Software Dev Engineer, Elastic VMware Service | Seattle, WA | 2026-11-10 | 2026-12-08 | [apply](https://www.amazon.jobs/jobs/10606729/software-dev-engineer-elastic-vmware-service?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | Software Development Engineer - Platform Engineering & Emerging Technology | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10602358/apply) |
 | 🎓 | Salesforce | AI Labs Rotational Fellow | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1) |
 | 🎓 | Salesforce | AI Labs Rotational Fellow | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643) |
@@ -805,7 +806,6 @@ _1143 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Anthropic | Security Risk & Compliance, SOX IT  | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5477464008) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
-|  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
 
 ## Internships
 

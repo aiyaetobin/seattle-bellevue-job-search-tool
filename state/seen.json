@@ -2142,6 +2142,20 @@
    "title": "Device Software Engineer, Amazon Leo Government",
    "url": "https://www.amazon.jobs/jobs/10606691/device-software-engineer-amazon-leo-government?cmpid=DA_INAD200785B"
   },
+  "amazon.jobs/job/10606729": {
+   "company": "Amazon Web Services",
+   "ct": "amazon web services|software dev engineer elastic vmware service",
+   "entry": true,
+   "first_seen": 1796732111,
+   "intern": false,
+   "last_seen": 1796732111,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1794290400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Dev Engineer, Elastic VMware Service",
+   "url": "https://www.amazon.jobs/jobs/10606729/software-dev-engineer-elastic-vmware-service?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10606820": {
    "company": "Amazon",
    "ct": "amazon|systems development engineer, dc robotics, data center robotics",
@@ -32344,8 +32358,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1851,
- "saved_at": 1796731871,
+ "run_n": 1852,
+ "saved_at": 1796732143,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32731,7 +32745,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796732111.7853634,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
