@@ -11556,7 +11556,7 @@
    "entry": false,
    "first_seen": 1796434509,
    "intern": true,
-   "last_seen": 1796607316.5064898,
+   "last_seen": 1796694021.054449,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796434371.0,
@@ -17706,7 +17706,7 @@
    "ct": "ust|junior full stack developer data coe",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796525412.1002467,
+   "last_seen": 1796694021.054449,
    "loc": "Bellevue, WA, United States",
    "posted": 1795392000.0,
    "source": "markdown:jobright-newgrad",
@@ -32134,8 +32134,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1723,
- "saved_at": 1796693758,
+ "run_n": 1724,
+ "saved_at": 1796694118,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33074,27 +33074,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796694021.054449,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796694021.054449,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796694021.054449,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796694021.054449,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796694021.054449,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
