@@ -3013,7 +3013,7 @@
    "entry": true,
    "first_seen": 1796167212,
    "intern": false,
-   "last_seen": 1796686812.5470438,
+   "last_seen": 1796773213.6524413,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -18923,6 +18923,20 @@
    "title": "2027 US Software Engineering Internship",
    "url": "https://jobright.ai/jobs/info/6b1853666e492f1d10aa845e?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b187fb7cba916cb1a637f35": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer ctj poly",
+   "entry": true,
+   "first_seen": 1796773213,
+   "intern": false,
+   "last_seen": 1796773213,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer- CTJ - POLY",
+   "url": "https://jobright.ai/jobs/info/6b187fb7cba916cb1a637f35?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems": {
    "company": "Apple",
    "ct": "apple|embedded machine learning engineer wireless technologies ecosystems",
@@ -32610,8 +32624,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1989,
- "saved_at": 1796772948,
+ "run_n": 1990,
+ "saved_at": 1796773252,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
