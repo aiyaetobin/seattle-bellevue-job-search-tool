@@ -3455,6 +3455,20 @@
    "title": "Software Development Engineer, Prime Offers Tech",
    "url": "https://www.amazon.jobs/en/jobs/10623855/software-development-engineer-prime-offers-tech"
   },
+  "amazon.jobs/job/10623992": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist intern prime air flight sciences vehicle design modeling test vehicle design test prime air dev",
+   "entry": false,
+   "first_seen": 1796774109,
+   "intern": true,
+   "last_seen": 1796774109,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "amazon:seattle-area",
+   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+   "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -32624,8 +32638,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1992,
- "saved_at": 1796773853,
+ "run_n": 1993,
+ "saved_at": 1796774155,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
