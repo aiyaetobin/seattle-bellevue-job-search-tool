@@ -1,6 +1,6 @@
 # Job-type trends
 
-_Updated 2026-12-08 21:55 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-08 22:00 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
 ## Last 7 days: 153 roles (previous 7 days: 106)
 
@@ -24,7 +24,7 @@ Plus **86 internships** (previous 7 days: 28), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 1 | 7 | 5 | 5 |
-| ML / AI / applied science | 25 | 16 | 13 | 11 |
+| ML / AI / applied science | 25 | 16 | 12 | 12 |
 | Security | 8 | 5 | 3 | 3 |
 | QA / test automation | 6 | 2 | 3 | 2 |
 | Embedded / firmware / hardware | 10 | 5 | 2 | 1 |
@@ -33,7 +33,7 @@ Plus **86 internships** (previous 7 days: 28), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 5 | 0 | 3 | 1 |
 | General SWE / SDE | 65 | 42 | 40 | 31 |
 | Other | 3 | 2 | 3 | 2 |
-| **Total full-time** | 153 | 106 | 81 | 69 |
+| **Total full-time** | 153 | 106 | 80 | 70 |
 | Internships | 86 | 28 | 47 | 35 |
 
 ## Most active companies, last 7 days
