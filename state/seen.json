@@ -18857,6 +18857,20 @@
    "title": "Software Development Engineer in Test ",
    "url": "https://jobs.apple.com/en-us/details/200677065/software-development-engineer-in-test"
   },
+  "jobs.apple.com/en-us/details/200683813/software-engineer-os-and-system-services": {
+   "company": "Apple",
+   "ct": "apple|software engineer os and system services",
+   "entry": false,
+   "first_seen": 1796753414,
+   "intern": false,
+   "last_seen": 1796753414,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "apple:seattle",
+   "title": "Software Engineer, OS and System Services",
+   "url": "https://jobs.apple.com/en-us/details/200683813/software-engineer-os-and-system-services"
+  },
   "jobs.apple.com/en-us/details/200684113/site-reliability-engineer-sre-elastic-disk": {
    "company": "Apple",
    "ct": "apple|site reliability engineer sre elastic disk",
@@ -28826,7 +28840,7 @@
    "entry": true,
    "first_seen": 1796580611,
    "intern": false,
-   "last_seen": 1796667013.919631,
+   "last_seen": 1796753414.2835553,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -32372,8 +32386,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1922,
- "saved_at": 1796753214,
+ "run_n": 1923,
+ "saved_at": 1796753461,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32759,7 +32773,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796752820.3522046,
    "sig": "a11139fa2cd9"
   },
@@ -33313,32 +33327,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796753116.8523996,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796753116.8523996,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796753116.8523996,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796753116.8523996,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796753116.8523996,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
