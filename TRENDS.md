@@ -1,6 +1,6 @@
 # Job-type trends
 
-_Updated 2026-12-08 19:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-08 19:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
 ## Last 7 days: 151 roles (previous 7 days: 102)
 
@@ -8,8 +8,8 @@ Plus **85 internships** (previous 7 days: 26), listed separately in OPEN_JOBS.md
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 65 | 43% | 39 | +26 |
-| 2 | Infra / cloud / DevOps / SRE | 26 | 17% | 18 | +8 |
+| 1 | General SWE / SDE | 66 | 44% | 39 | +27 |
+| 2 | Infra / cloud / DevOps / SRE | 25 | 17% | 18 | +7 |
 | 3 | ML / AI / applied science | 24 | 16% | 15 | +9 |
 | 4 | Embedded / firmware / hardware | 9 | 6% | 5 | +4 |
 | 5 | Security | 8 | 5% | 5 | +3 |
@@ -28,19 +28,19 @@ Plus **85 internships** (previous 7 days: 26), listed separately in OPEN_JOBS.md
 | Security | 8 | 5 | 3 | 3 |
 | QA / test automation | 6 | 2 | 3 | 2 |
 | Embedded / firmware / hardware | 9 | 5 | 2 | 2 |
-| Infra / cloud / DevOps / SRE | 26 | 18 | 8 | 12 |
+| Infra / cloud / DevOps / SRE | 25 | 18 | 8 | 12 |
 | Frontend / mobile / XR | 5 | 9 | 0 | 1 |
 | Solutions / support / sales eng | 5 | 0 | 4 | 0 |
-| General SWE / SDE | 65 | 39 | 40 | 31 |
+| General SWE / SDE | 66 | 39 | 40 | 31 |
 | Other | 2 | 2 | 3 | 2 |
 | **Total full-time** | 151 | 102 | 81 | 69 |
 | Internships | 85 | 26 | 47 | 35 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 25
+- Amazon: 26
 - SpaceX: 21
-- Apple: 13
+- Apple: 12
 - Blue Origin: 9
 - ByteDance: 6
 - TikTok: 6

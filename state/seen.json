@@ -3399,6 +3399,20 @@
    "title": "Software Development Engineer, Region Reliability Engineering",
    "url": "https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering"
   },
+  "amazon.jobs/job/10623719": {
+   "company": "Amazon",
+   "ct": "amazon|system development engineer software controls and science",
+   "entry": false,
+   "first_seen": 1796758212,
+   "intern": false,
+   "last_seen": 1796758212,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "amazon:seattle-area",
+   "title": "System Development Engineer, Software, Controls and Science",
+   "url": "https://www.amazon.jobs/en/jobs/10623719/system-development-engineer-software-controls-and-science"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -32386,8 +32400,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1938,
- "saved_at": 1796757953,
+ "run_n": 1939,
+ "saved_at": 1796758261,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32773,13 +32787,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796758212.7462726,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796757909.797117,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
