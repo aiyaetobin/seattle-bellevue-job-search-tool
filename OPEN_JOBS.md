@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1143 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1143 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -879,7 +879,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Starfish Space | Satellite Systems Engineering Intern | Tukwila, Washington | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d) |
 | 🏫 | Constellation Space (YC26) | Machine Learning Intern (Winter/Spring) | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://www.linkedin.com/jobs/view/4497895607/) |
 | 🏫 | Pacific Defense | Software Engineering Intern | Mukilteo, WA | 2026-12-03 | 2026-12-04 | [apply](https://go.vansh.nyc/1S1) |
-| 🏫 | Palantir Technologies | Software Engineer, Internship - Production Infrastructure | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a5529f32084cd792b476915?utm_campaign=1079&utm_source=git) |
 | 🏫 | Pacific Defense | Software Engineering Intern- Mukilteo, WA | Mukilteo, WA | 2026-12-03 | 2026-12-04 | [apply](https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense) |
 | 🏫 | Skyband Systems | Summer 2027 Internship: Software Engineering  | Kirkland, WA | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06/application?utm_source=aprameyak) |
 | 🏫 | Carnival Corporation | Intern, Crew Operations BI Report Developer | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14495?utm_source=aprameyak) |
@@ -1100,7 +1099,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Stripe | Machine Learning Engineer Intern | Seattle, WA | 2026-10-30 | 2026-12-01 | [apply](https://stripe.com/jobs/search?gh_jid=8328662) |
 | 🏫 | Stripe | Machine Learning Engineer Intern | Seattle, WA | 2026-10-30 | 2026-12-01 | [apply](https://stripe.com/jobs/search?gh_jid=8333074) |
 | 🏫 | Meta | Research Scientist Intern - Photorealistic Telepresence | Redmond, WA | 2026-10-30 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1358944629494375) |
-| 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA | 2026-10-30 | 2026-12-01 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |
 | 🏫 | Amazon | Software Development Engineer Intern, Machine Learning/Automated Reasoning | Seattle, WA | 2026-10-30 | 2026-12-01 | [apply](https://go.vansh.nyc/10y) |
 | 🏫 | Nintendo | Software Engineer Intern, Graphics | Redmond, WA | 2026-10-30 | 2026-12-01 | [apply](https://go.vansh.nyc/121) |
 | 🏫 | Nintendo | Software Engineer Intern, Performance Tools | Redmond, WA | 2026-10-30 | 2026-12-01 | [apply](https://go.vansh.nyc/12q) |
