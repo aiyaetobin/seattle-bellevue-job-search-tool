@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-08 05:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-08 05:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 159 roles (previous 7 days: 96)
+## Last 7 days: 160 roles (previous 7 days: 96)
 
 Plus **94 internships** (previous 7 days: 30), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 70 | 44% | 36 | +34 |
-| 2 | ML / AI / applied science | 26 | 16% | 13 | +13 |
-| 3 | Infra / cloud / DevOps / SRE | 25 | 16% | 18 | +7 |
+| 2 | Infra / cloud / DevOps / SRE | 26 | 16% | 18 | +8 |
+| 3 | ML / AI / applied science | 26 | 16% | 13 | +13 |
 | 4 | Embedded / firmware / hardware | 9 | 6% | 5 | +4 |
 | 5 | Security | 8 | 5% | 5 | +3 |
 | 6 | QA / test automation | 6 | 4% | 2 | +4 |
@@ -28,12 +28,12 @@ Plus **94 internships** (previous 7 days: 30), listed separately in OPEN_JOBS.md
 | Security | 8 | 5 | 3 | 3 |
 | QA / test automation | 6 | 2 | 3 | 2 |
 | Embedded / firmware / hardware | 9 | 5 | 3 | 1 |
-| Infra / cloud / DevOps / SRE | 25 | 18 | 8 | 11 |
+| Infra / cloud / DevOps / SRE | 26 | 18 | 8 | 11 |
 | Frontend / mobile / XR | 5 | 9 | 0 | 1 |
 | Solutions / support / sales eng | 5 | 1 | 3 | 0 |
 | General SWE / SDE | 70 | 36 | 41 | 29 |
 | Other | 2 | 2 | 3 | 2 |
-| **Total full-time** | 159 | 96 | 83 | 64 |
+| **Total full-time** | 160 | 96 | 83 | 64 |
 | Internships | 94 | 30 | 46 | 35 |
 
 ## Most active companies, last 7 days
@@ -42,8 +42,8 @@ Plus **94 internships** (previous 7 days: 30), listed separately in OPEN_JOBS.md
 - SpaceX: 21
 - Apple: 12
 - Blue Origin: 10
+- ByteDance: 6
 - TikTok: 6
-- ByteDance: 5
 - Adobe: 4
 - Anthropic: 4
 - Leidos: 4
