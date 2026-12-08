@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1143 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1142 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -319,7 +319,6 @@ _1143 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Hive | Machine Learning Engineer | Seattle, WA | 2026-10-17 | 2026-11-30 | [apply](https://jobs.lever.co/hive/8977b31f-787d-4b17-ab00-5825764774fe) |
 | 🎓 | Hive | Software Engineer - Frontend | Seattle, WA | 2026-10-17 | 2026-11-30 | [apply](https://jobs.lever.co/hive/818e2024-c973-4cf7-84fd-7b14bd3a24f8) |
 | 🎓 | Amazon | Frontend Engineer - AI Business Automation - Prime Video | Seattle, WA | 2026-10-17 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10586228/apply) |
-| 🎓 | Apple | Platform Engineer, Privacy Preserving ML | Seattle, Washington, United States | 2026-10-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200658504) |
 | 🎓 | Amazon.com | Software Development Engineer, Amazon Elastic VMware Service(EVS) | Seattle, WA | 2026-10-15 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10587925/software-development-engineer-amazon-elastic-vmware-serviceevs?cmpid=DA_INAD200785B) |
 | 🎓 | Apple | Software Engineer, Apple Streaming Platform and Solutions | Seattle, WA | 2026-10-15 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200688626-3337?board_id=JB001) |
 | 🎓 | Amazon Web Services | Software Development Engineer, Amazon Braket, Amazon Braket | Seattle, WA | 2026-10-14 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10597687/software-development-engineer-amazon-braket-amazon-braket?cmpid=DA_INAD200785B) |
@@ -806,6 +805,7 @@ _1143 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
+|  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694377/applied-ai-scientist-multimodal-intelligence) |
 
 ## Internships
 

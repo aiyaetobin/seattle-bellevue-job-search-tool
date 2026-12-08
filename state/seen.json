@@ -9116,7 +9116,7 @@
    "entry": false,
    "first_seen": 1796667311,
    "intern": true,
-   "last_seen": 1796667311,
+   "last_seen": 1796753718.9844017,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796663845,
@@ -27760,7 +27760,7 @@
    "entry": false,
    "first_seen": 1796580911,
    "intern": true,
-   "last_seen": 1796667311.8108063,
+   "last_seen": 1796753718.9844017,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796429820.0,
@@ -30839,7 +30839,7 @@
    "ct": "copycat ai|founding product engineer ai",
    "entry": false,
    "first_seen": 1796061615,
-   "last_seen": 1796667311.8108063,
+   "last_seen": 1796753718.9844017,
    "loc": "Seattle, WA, US",
    "posted": 1795888815.7403257,
    "source": "yc:seattle",
@@ -32386,8 +32386,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1923,
- "saved_at": 1796753461,
+ "run_n": 1924,
+ "saved_at": 1796753816,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32773,8 +32773,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
-   "fail_since": 1796752820.3522046,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -33327,27 +33326,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796753718.9844017,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796753718.9844017,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796753718.9844017,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796753718.9844017,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796753718.9844017,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
