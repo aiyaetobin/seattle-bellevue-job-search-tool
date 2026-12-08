@@ -130,6 +130,20 @@
    "title": "Applied Scientist",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577"
   },
+  "adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582": {
+   "company": "Adobe",
+   "ct": "adobe|research scientist engineer",
+   "entry": true,
+   "first_seen": 1796697311,
+   "intern": false,
+   "last_seen": 1796697311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796601600,
+   "source": "simplify:newgrad",
+   "title": "Research Scientist/Engineer",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582"
+  },
   "adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-university-graduate---machine-learning-engineer_r172085": {
    "company": "Adobe",
    "ct": "adobe|machine learning engineer new grad",
@@ -14349,6 +14363,34 @@
    "source": "simplify:internships",
    "title": "Software Engineering Intern - Subscriptions Team",
    "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"
+  },
+  "greenhouse.io/job/8460665": {
+   "company": "Smartsheet",
+   "ct": "smartsheet|software engineer intern find team",
+   "entry": false,
+   "first_seen": 1796697311,
+   "intern": true,
+   "last_seen": 1796697311,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796686226,
+   "source": "simplify:internships",
+   "title": "Software Engineer Intern - Find Team",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665"
+  },
+  "greenhouse.io/job/8460760": {
+   "company": "Smartsheet",
+   "ct": "smartsheet|software engineering intern vsactual",
+   "entry": false,
+   "first_seen": 1796697311,
+   "intern": true,
+   "last_seen": 1796697311,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796688194,
+   "source": "simplify:internships",
+   "title": "Software Engineering Intern - Vsactual",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
   },
   "greenhouse.io/job/8482086002": {
    "company": "Databricks",
@@ -32148,8 +32190,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1734,
- "saved_at": 1796697053,
+ "run_n": 1735,
+ "saved_at": 1796697352,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32535,7 +32577,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796697013.9486516,
    "sig": "a11139fa2cd9"
   },
