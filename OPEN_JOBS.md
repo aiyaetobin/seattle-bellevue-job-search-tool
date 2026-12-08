@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1144 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1143 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -283,7 +283,6 @@ _1144 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon.com | Hardware Development Engineer, Amazon Key | Bellevue, WA | 2026-10-27 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10592411/hardware-development-engineer-amazon-key?cmpid=DA_INAD200785B) |
 | 🎓 | Databricks | Software Engineer - New Grad (2027 Start) | Bellevue, WA | 2026-10-27 | 2026-11-30 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002) |
 | 🎓 | Databricks | Software Engineer - New Grad, Distributed Data Systems (2027 Start) | Bellevue, WA | 2026-10-27 | 2026-11-30 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002) |
-| 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-10-26 | 2026-11-30 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
 | 🎓 | Atlassian | New Grad 2027: Security Engineer | Seattle, WA | 2026-10-26 | 2026-11-30 | [apply](https://go.vansh.nyc/X1) |
 | 🎓 | Amazon Web Services | Software Development Engineer, AWS Experience Analytics | Seattle, WA | 2026-10-26 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10596654/software-development-engineer-aws-experience-analytics?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Embedded Software Engineer, Merlin Platform | Redmond, WA | 2026-10-26 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10600836/embedded-software-engineer-merlin-platform?cmpid=DA_INAD200785B) |
@@ -806,6 +805,7 @@ _1144 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 |  | Anthropic | Security Risk & Compliance, SOX IT  | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5477464008) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
+|  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
 
 ## Internships
 
@@ -819,7 +819,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet Job Ads | Software Engineer Intern, Find Team | Bellevue, WA | 2026-12-07 | 2026-12-08 | [apply](https://go.vansh.nyc/1UE) |
 | 🏫 | Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://www.metacareers.com/jobs/1788979895518004) |
 | 🏫 | Bristol Myers Squibb | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US |  | 2026-12-07 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308?s=gh-internships-2027) |
-| 🏫 | Bristol Myers Squibb | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US |  | 2026-12-07 | [apply](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308?s=gh-new-grad-jobs-2027) |
 | 🏫 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
 | 🏫 | Smartsheet | Software Engineering Intern, Subscriptions Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1Uj) |
 | 🏫 | Pinterest | Software Engineer Intern, AI Enablement | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1U7) |
