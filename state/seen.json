@@ -3083,7 +3083,7 @@
    "entry": false,
    "first_seen": 1796260213,
    "intern": false,
-   "last_seen": 1796606411.9755378,
+   "last_seen": 1796692819.7246027,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796256000.0,
@@ -9004,7 +9004,7 @@
    "entry": false,
    "first_seen": 1796519713,
    "intern": true,
-   "last_seen": 1796606411.9755378,
+   "last_seen": 1796692819.7246027,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796342400,
@@ -20450,6 +20450,20 @@
    "source": "ashby:ClickHouse",
    "title": "Full Stack Software Engineer, Support Operations",
    "url": "https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a"
+  },
+  "jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6": {
+   "company": "ClickHouse",
+   "ct": "clickhouse|offensive security engineer amer",
+   "entry": false,
+   "first_seen": 1796692819,
+   "intern": false,
+   "last_seen": 1796692819,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796692663.194,
+   "source": "ashby:ClickHouse",
+   "title": "Offensive Security Engineer - AMER",
+   "url": "https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6"
   },
   "jobs.ashbyhq.com/clickhouse/e0a5ee0f-44b9-4b96-8504-b576cc843966": {
    "company": "ClickHouse",
@@ -32120,8 +32134,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1719,
- "saved_at": 1796692555,
+ "run_n": 1720,
+ "saved_at": 1796692917,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33060,27 +33074,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796692819.7246027,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796692819.7246027,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796692819.7246027,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796692819.7246027,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796692819.7246027,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
