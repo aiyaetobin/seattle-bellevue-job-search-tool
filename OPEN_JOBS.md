@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1134 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1134 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -908,6 +908,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042195?s=gh-internships-2027) |
+| 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042196?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
