@@ -18102,7 +18102,7 @@
    "ct": "atlassian|data scientist graduate u s",
    "entry": true,
    "first_seen": 1796051111,
-   "last_seen": 1796683813.270927,
+   "last_seen": 1796770510.6991463,
    "loc": "Seattle, WA, United States",
    "posted": 1795564800.0,
    "source": "markdown:jobright-data",
@@ -19700,6 +19700,20 @@
    "source": "apple:seattle",
    "title": "Software Applications Engineer - User Interface iOS",
    "url": "https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios"
+  },
+  "jobs.apple.com/en-us/details/200698286/tools-and-automation-engineer-vision-products-software": {
+   "company": "Apple",
+   "ct": "apple|tools and automation engineer vision products software",
+   "entry": false,
+   "first_seen": 1796770510,
+   "intern": false,
+   "last_seen": 1796770510,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "apple:seattle",
+   "title": "Tools and Automation Engineer, Vision Products Software",
+   "url": "https://jobs.apple.com/en-us/details/200698286/tools-and-automation-engineer-vision-products-software"
   },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
@@ -30036,6 +30050,20 @@
    "title": "Summer 2027 Software Engineer HR Data Products Internship",
    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineer-HR-Data-Products-Internship_REQ380916?utm_source=aprameyak"
   },
+  "tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer software engineering ai data intelligence internship",
+   "entry": false,
+   "first_seen": 1796770510,
+   "intern": true,
+   "last_seen": 1796770510,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "jsonfeed:aprameyak-interns-2027",
+   "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364?utm_source=aprameyak"
+  },
   "tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380757": {
    "company": "T-Mobile",
    "ct": "t mobile|summer software engineering internship",
@@ -32106,7 +32134,7 @@
    "entry": false,
    "first_seen": 1796422513,
    "intern": true,
-   "last_seen": 1796684110.400424,
+   "last_seen": 1796770510.6991463,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -32120,7 +32148,7 @@
    "entry": false,
    "first_seen": 1796422212,
    "intern": true,
-   "last_seen": 1796684110.400424,
+   "last_seen": 1796770510.6991463,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -32512,8 +32540,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1980,
- "saved_at": 1796770243,
+ "run_n": 1981,
+ "saved_at": 1796770550,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
