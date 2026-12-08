@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1140 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1140 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -816,7 +816,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Knowledge Graph | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://go.vansh.nyc/1V5) |
 | 🏫 | Smartsheet | Software Engineering Intern - Vsactual | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Vsactual | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://go.vansh.nyc/1UF) |
-| 🏫 | Axon | 2027 US Software Engineering Internship | Seattle, Washington, United States | 2026-12-08 | 2026-12-08 | [apply](https://jobright.ai/jobs/info/6b1853666e492f1d10aa845e?utm_campaign=1079&utm_source=git) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship, Knowledge Graph Team | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
 | 🏫 | Smartsheet | Software Engineer Intern - Find Team | Bellevue, WA | 2026-12-07 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) |
 | 🏫 | Smartsheet Job Ads | Software Engineer Intern, Find Team | Bellevue, WA | 2026-12-07 | 2026-12-08 | [apply](https://go.vansh.nyc/1UE) |
