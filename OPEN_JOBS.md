@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1147 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1148 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -537,6 +537,7 @@ _1147 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Echodyne | Special Projects Engineer | Kirkland, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4734039006) |
 |  | ClickHouse | Offensive Security Engineer - AMER | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6) |
 |  | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002) |
 |  | CoreWeave | Firmware Engineer | New York, NY / Sunnyvale, CA / Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006) |
@@ -805,7 +806,6 @@ _1147 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snap | Research Scientist, Research | 2 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935) |
 |  | Salesforce | Software Engineering MTS | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316) |
 |  | T-Mobile | Systems Reliability Engineer | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2) |
-|  | SpaceX | Server Hardware Systems Engineer (Starlink) | Redmond, WA | 2026-11-10 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8934139002?gh_jid=8934139002) |
 
 ## Internships
 

@@ -11880,6 +11880,20 @@
    "title": "Software Engineer, MetalDev Infrastructure",
    "url": "https://coreweave.com/careers/job?4732095006&board=coreweave&gh_jid=4732095006"
   },
+  "greenhouse.io/job/4734039006": {
+   "company": "Echodyne",
+   "ct": "echodyne|special projects engineer",
+   "entry": false,
+   "first_seen": 1796701512,
+   "intern": false,
+   "last_seen": 1796701512,
+   "loc": "Kirkland, WA",
+   "new": true,
+   "posted": 1796701372.0,
+   "source": "greenhouse:Echodyne",
+   "title": "Special Projects Engineer",
+   "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4734039006"
+  },
   "greenhouse.io/job/4734524006": {
    "company": "CoreWeave",
    "ct": "coreweave|firmware engineer",
@@ -32246,8 +32260,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1748,
- "saved_at": 1796701275,
+ "run_n": 1749,
+ "saved_at": 1796701542,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
