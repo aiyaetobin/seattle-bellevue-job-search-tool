@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1146 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1147 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -9,6 +9,7 @@ _1146 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/greenhouse-spacex-8975263002?s=gh-new-grad-it-jobs-2027) |
 | 🎓 | Microsoft | Software Engineering, CoreAI | Redmond, Washington, United States |  | 2026-12-07 | [apply](https://zapply.jobs/l/d/microsoft-200070000?s=gh-new-grad-jobs-2027) |
 | 🎓 | Radical | Flight Test & Ops Engineer | Seattle, WA, US |  | 2026-12-06 | [apply](https://www.ycombinator.com/companies/radical/jobs/ZqVTpAF-flight-test-ops-engineer) |
+| 🎓 | Microsoft | Software Engineering - CoreAI | Redmond, WA | 2026-12-05 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
 | 🎓 | Meta | Software Engineer, Systems | Bellevue, WA, United States | 2026-12-05 | 2026-12-06 | [apply](https://jobright.ai/jobs/info/6b10967247161f4e18f5d616?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Software Development Engineer, Amazon Leo, Early Career - 2026 | Redmond, WA, United States | 2026-12-05 | 2026-12-05 | [apply](https://jobright.ai/jobs/info/6a8cdd5725fc4e7ae3dbac71?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | EFA Network Software Engineer I, Annapurna Labs | Seattle, WA, United States | 2026-12-05 | 2026-12-05 | [apply](https://jobright.ai/jobs/info/6a613fb3ab14335fc0f171c5?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -683,8 +684,8 @@ _1146 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Robotics Software Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10612129/robotics-software-engineer-data-center-robotics) |
 |  | Amazon | Front End Engineer II, Amazon Connect - Contact Control Panel | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596640/front-end-engineer-ii-amazon-connect-contact-control-panel) |
 |  | Amazon | Front End Engineer  II, Amazon Leo  | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10590154/front-end-engineer-ii-amazon-leo) |
-|  | Amazon | Front-End Engineer II, AWS Agentic WorkSpaces -  WorkSpaces Admin and Builder CX | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10601883/front-end-engineer-ii-aws-agentic-workspaces-workspaces-admin-and-builder-cx) |
 |  | Amazon | Front End Engineer  II, Amazon Leo  | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10590151/front-end-engineer-ii-amazon-leo) |
+|  | Amazon | Front-End Engineer II, AWS Agentic WorkSpaces -  WorkSpaces Admin and Builder CX | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10601883/front-end-engineer-ii-aws-agentic-workspaces-workspaces-admin-and-builder-cx) |
 |  | Amazon | Front-End Engineer | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10573988/front-end-engineer) |
 |  | Amazon | Front End Engineer, Workforce Solutions - Talent Mobility | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10594584/front-end-engineer-workforce-solutions-talent-mobility) |
 |  | Amazon | Front End Development Engineer, DASH | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10594886/front-end-development-engineer-dash) |
@@ -805,7 +806,6 @@ _1146 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | Software Engineering MTS | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316) |
 |  | T-Mobile | Systems Reliability Engineer | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2) |
 |  | SpaceX | Server Hardware Systems Engineer (Starlink) | Redmond, WA | 2026-11-10 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8934139002?gh_jid=8934139002) |
-|  | Anthropic | Security Risk & Compliance, SOX IT  | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5477464008) |
 
 ## Internships
 
