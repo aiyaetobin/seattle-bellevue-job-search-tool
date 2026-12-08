@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1152 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1154 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -535,6 +535,8 @@ _1152 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Blue Origin | Mechanisms Engineer — Radiator Deployment-Project Sunrise | 6 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mechanisms-Engineer---Radiator-Deployment-Project-Sunrise_R76868-1) |
+|  | Blue Origin | Mechanisms Engineer — Solar Array-Project Sunrise | 6 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mechanisms-Engineer---Solar-Array-Project-Sunrise_R76869-1) |
 |  | Nordstrom | Nordstrom Made - Pattern Engineer - Remote | 8 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/United-States/Nordstrom-Made---Pattern-Engineer---Remote_R-902360) |
 |  | Blue Origin | Design Engineer — Platform-Project Sunrise | 6 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Design-Engineer---Platform-Project-Sunrise_R75751) |
 |  | Blue Origin | Automation Test Engineer - Blue Ring (TS/SCI Required) | Greater Seattle Area | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Automation-Test-Engineer---Blue-Ring--TS-SCI-Required-_R76499) |
@@ -804,8 +806,6 @@ _1152 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | Shield AI | Flight Sciences Engineer, Aerodynamic Design (R6357) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/643c67ec-f059-4ad9-9fbb-86796a910244) |
 |  | TerraPower | System Engineer | Everett, WA | 2026-11-12 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4487552009) |
 |  | Snowflake | Software Engineer, Identity & Access Management | US-WA-Bellevue | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536) |
-|  | Shield AI | DevOps Engineer (R6610) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/e1026a8d-9433-4798-be19-7d44d9e42825) |
-|  | Shield AI | Cybersecurity Platform Engineer (R5983) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/abea19fb-df2c-4c3b-ae6a-f30db2c33683) |
 
 ## Internships
 
@@ -904,8 +904,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | UX Engineer Intern | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1Nr) |
 | 🏫 | Amazon.com Services LLC | Data Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Business Intelligence Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-77138031-9cd1-4d1c-9c7e-781282d3b2ee?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042195?s=gh-internships-2027) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | 2026-12-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200042196?s=gh-internships-2027) |
