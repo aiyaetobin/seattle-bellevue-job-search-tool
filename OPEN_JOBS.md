@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1140 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1139 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -535,7 +535,6 @@ _1140 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Software Engineer, OS and System Services | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.apple.com/en-us/details/200683813/software-engineer-os-and-system-services) |
 |  | CoreWeave | Firmware Engineer | New York, NY / Sunnyvale, CA / Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006) |
 |  | Anthropic | Research Engineer, Visual Safety | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5503602008) |
-|  | Anthropic | Platform Security Engineering — Robotics Security Researcher | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5502405008) |
 |  | SpaceX | Quality Systems Engineer  | Woodinville, WA | 2026-12-07 | 2026-12-07 | [apply](https://boards.greenhouse.io/spacex/jobs/8973368002?gh_jid=8973368002) |
 |  | Anthropic | Product Engineer, Finetuning  | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |
 |  | Amazon | Software Development Engineer, Fleet Telematics and Traceability | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-07 | 2026-12-07 | [apply](https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability) |
@@ -806,6 +805,7 @@ _1140 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694377/applied-ai-scientist-multimodal-intelligence) |
 |  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
 |  | Apple | Software Engineer, Deployment Platform MultiDev | Seattle | 2026-11-09 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694167/software-engineer-deployment-platform-multidev) |
+|  | DAT Freight & Analytics | Engineering Manger | Seattle, Washington, United States | 2026-11-08 | 2026-12-03 | [apply](https://careers.dat.com/jobs/6252227004?gh_jid=6252227004) |
 
 ## Internships
 
