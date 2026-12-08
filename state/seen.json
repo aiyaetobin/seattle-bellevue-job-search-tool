@@ -9194,6 +9194,20 @@
    "title": "Software Engineering Intern, Subscriptions Team",
    "url": "https://go.vansh.nyc/1Uj"
   },
+  "go.vansh.nyc/1V5": {
+   "company": "Smartsheet Job Ads",
+   "ct": "smartsheet job ads|software engineering intern knowledge graph",
+   "entry": false,
+   "first_seen": 1796759413,
+   "intern": true,
+   "last_seen": 1796759413,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796757606,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Software Engineering Intern, Knowledge Graph",
+   "url": "https://go.vansh.nyc/1V5"
+  },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -32400,8 +32414,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1942,
- "saved_at": 1796759156,
+ "run_n": 1943,
+ "saved_at": 1796759451,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32787,8 +32801,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796758812.3029382,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
