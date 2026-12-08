@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1151 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1152 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -543,6 +543,7 @@ _1151 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 |  | Echodyne | Special Projects Engineer | Kirkland, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4734039006) |
 |  | ClickHouse | Offensive Security Engineer - AMER | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6) |
 |  | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002) |
+|  | Amazon | Software Development Engineer, Region Reliability Engineering | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) |
 |  | CoreWeave | Firmware Engineer | New York, NY / Sunnyvale, CA / Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006) |
 |  | Anthropic | Research Engineer, Visual Safety | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5503602008) |
 |  | Anthropic | Platform Security Engineering — Robotics Security Researcher | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5502405008) |
@@ -805,7 +806,6 @@ _1151 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snowflake | Software Engineer, Identity & Access Management | US-WA-Bellevue | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536) |
 |  | Shield AI | DevOps Engineer (R6610) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/e1026a8d-9433-4798-be19-7d44d9e42825) |
 |  | Shield AI | Cybersecurity Platform Engineer (R5983) | Seattle, WA, US | 2026-11-12 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/abea19fb-df2c-4c3b-ae6a-f30db2c33683) |
-|  | F5 | Forward Deployed Engineer - AI Security | 6 Locations incl. Seattle-area WA | 2026-11-12 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/Forward-Deployed-Engineer---AI-Security_RP1039456-1) |
 
 ## Internships
 
