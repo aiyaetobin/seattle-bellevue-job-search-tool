@@ -4352,6 +4352,20 @@
    "title": "Software Engineer",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113257"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557113820": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer",
+   "entry": true,
+   "first_seen": 1796772910,
+   "intern": false,
+   "last_seen": 1796772910,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796772006,
+   "source": "simplify:newgrad",
+   "title": "Software Engineer",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113820"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557114219": {
    "company": "Microsoft",
    "ct": "microsoft|firmware engineer ii",
@@ -12082,7 +12096,7 @@
    "entry": false,
    "first_seen": 1796686509,
    "intern": false,
-   "last_seen": 1796686509,
+   "last_seen": 1796772910.399121,
    "loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
    "new": true,
    "posted": 1796686254.0,
@@ -14580,7 +14594,7 @@
    "entry": false,
    "first_seen": 1796686509,
    "intern": true,
-   "last_seen": 1796686509,
+   "last_seen": 1796772910.399121,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796671671,
@@ -27788,7 +27802,7 @@
    "entry": false,
    "first_seen": 1796166912,
    "intern": true,
-   "last_seen": 1796686509.4837244,
+   "last_seen": 1796772910.399121,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796141700.0,
@@ -28262,7 +28276,7 @@
    "entry": false,
    "first_seen": 1796686509,
    "intern": true,
-   "last_seen": 1796686509,
+   "last_seen": 1796772910.399121,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796685340,
@@ -29951,6 +29965,20 @@
    "source": "workday:T-Mobile",
    "title": "Systems Reliability Engineer",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2"
+  },
+  "tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432": {
+   "company": "T-Mobile",
+   "ct": "t mobile|associate software engineer",
+   "entry": true,
+   "first_seen": 1796772910,
+   "intern": false,
+   "last_seen": 1796772910,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796688000,
+   "source": "simplify:newgrad",
+   "title": "Associate Software Engineer",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432"
   },
   "tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765": {
    "company": "T-Mobile",
@@ -32582,8 +32610,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1988,
- "saved_at": 1796772641,
+ "run_n": 1989,
+ "saved_at": 1796772948,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -32969,8 +32997,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796772614.988518,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
