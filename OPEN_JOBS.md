@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1120 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1120 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1248,7 +1248,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Amazon | Data Engineer Intern | Seattle, WA | 2026-10-08 | 2026-12-01 | [apply](https://go.vansh.nyc/G7) |
 | 🏫 | Amazon | Business Intelligence Engineer Intern | Seattle, WA | 2026-10-08 | 2026-12-01 | [apply](https://go.vansh.nyc/PX) |
 | 🏫 | Amazon | Systems Development Engineer Intern, (US) 2027 | Bellevue, WA | 2026-10-08 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027) |
-| 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-07 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30484?icims=1) |
 | 🏫 | Microsoft | Applied Scientist Intern | Redmond, WA | 2026-10-07 | 2026-12-01 | [apply](https://go.vansh.nyc/FW) |
 | 🏫 | Salesforce | Tableau Research Intern | Seattle, WA | 2026-10-07 | 2026-12-01 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252-1) |
 | 🏫 | Salesforce | Tableau Research Intern | Seattle, WA | 2026-10-07 | 2026-12-01 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252) |
