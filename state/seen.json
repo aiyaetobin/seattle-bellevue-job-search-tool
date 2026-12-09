@@ -3511,6 +3511,20 @@
    "title": "Software Development Engineer",
    "url": "https://www.amazon.jobs/en/jobs/10624601/software-development-engineer"
   },
+  "amazon.jobs/job/10624751": {
+   "company": "Amazon",
+   "ct": "amazon|dc robotics engineer data center robotics",
+   "entry": false,
+   "first_seen": 1796842212,
+   "intern": false,
+   "last_seen": 1796842212,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "amazon:seattle-area",
+   "title": "DC Robotics Engineer, Data Center Robotics",
+   "url": "https://www.amazon.jobs/en/jobs/10624751/dc-robotics-engineer-data-center-robotics"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -19875,7 +19889,7 @@
    "entry": false,
    "first_seen": 1796236219,
    "intern": false,
-   "last_seen": 1796755811.788499,
+   "last_seen": 1796842212.1026385,
    "loc": "Seattle",
    "new": true,
    "posted": 1796169600.0,
@@ -33086,8 +33100,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2221,
- "saved_at": 1796841963,
+ "run_n": 2222,
+ "saved_at": 1796842252,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
