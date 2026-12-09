@@ -6,6 +6,7 @@ _1105 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Quindar | Forward Deployed Product Engineer | Seattle, WA |  | 2026-12-09 | [apply](https://www.ycombinator.com/companies/quindar/jobs/StwGp7U-forward-deployed-product-engineer) |
 | 🎓 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1VF) |
 | 🎓 | ByteDance | Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start | Seattle, Washington |  | 2026-12-09 | [apply](https://zapply.jobs/l/d/bytedance-7717151597931776309?s=gh-new-grad-jobs-2027) |
 | 🎓 | FS Studio | Robot Teleoperator | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
@@ -325,7 +326,6 @@ _1105 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer - Robotics | Seattle, WA; Bellevue, WA | 2026-10-01 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Robotics | Seattle, WA; Bellevue, WA | 2026-10-01 | 2026-11-30 | [apply](https://go.vansh.nyc/HB) |
 | 🎓 | Pinterest | New Grad 2027: Machine Learning Engineer (Master's) | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://go.vansh.nyc/1uk) |
-| 🎓 | Whatnot | Machine Learning Platform Engineer | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/zG7UlQq-machine-learning-platform-engineer) |
 | 🎓 | Whatnot | Security Engineer (GRC) | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/g26Ltld-security-engineer-grc) |
 | 🎓 | Whatnot | Software Engineer, 2027 New Grad | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/0hr76hr-software-engineer-2027-new-grad) |
 | 🎓 | Whatnot | Software Engineer, Data Developer Platform | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/qqW5amq-software-engineer-data-developer-platform) |

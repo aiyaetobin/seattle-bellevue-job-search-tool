@@ -31308,6 +31308,20 @@
    "title": "Founding Product Engineer (AI)",
    "url": "https://www.ycombinator.com/companies/copycat-ai/jobs/w88i6Zi-founding-product-engineer-ai"
   },
+  "ycombinator.com/companies/quindar/jobs/StwGp7U-forward-deployed-product-engineer": {
+   "company": "Quindar",
+   "ct": "quindar|forward deployed product engineer",
+   "entry": true,
+   "first_seen": 1796829613,
+   "intern": false,
+   "last_seen": 1796829613,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": null,
+   "source": "yc:seattle",
+   "title": "Forward Deployed Product Engineer",
+   "url": "https://www.ycombinator.com/companies/quindar/jobs/StwGp7U-forward-deployed-product-engineer"
+  },
   "ycombinator.com/companies/quindar/jobs/Ws7hNg4-cleared-forward-deployed-engineer": {
    "company": "Quindar",
    "ct": "quindar|cleared forward deployed engineer",
@@ -32904,8 +32918,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2178,
- "saved_at": 1796829347,
+ "run_n": 2179,
+ "saved_at": 1796829650,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33291,8 +33305,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1796828421.0850456,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
