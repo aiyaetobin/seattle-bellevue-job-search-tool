@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-09 03:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-09 03:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 151 roles (previous 7 days: 116)
+## Last 7 days: 150 roles (previous 7 days: 117)
 
 Plus **83 internships** (previous 7 days: 34), listed separately in OPEN_JOBS.md.
 
@@ -15,8 +15,8 @@ Plus **83 internships** (previous 7 days: 34), listed separately in OPEN_JOBS.md
 | 5 | Security | 9 | 6% | 5 | +4 |
 | 6 | Solutions / support / sales eng | 5 | 3% | 0 | +5 |
 | 7 | Frontend / mobile / XR | 4 | 3% | 7 | -3 |
-| 8 | QA / test automation | 4 | 3% | 3 | +1 |
-| 9 | Other | 3 | 2% | 3 | +0 |
+| 8 | Other | 3 | 2% | 3 | +0 |
+| 9 | QA / test automation | 3 | 2% | 4 | -1 |
 | 10 | Data engineering / analytics | 1 | 1% | 6 | -5 |
 
 ## Last 4 weeks (newest first)
@@ -26,14 +26,14 @@ Plus **83 internships** (previous 7 days: 34), listed separately in OPEN_JOBS.md
 | Data engineering / analytics | 1 | 6 | 6 | 5 |
 | ML / AI / applied science | 24 | 18 | 12 | 12 |
 | Security | 9 | 5 | 4 | 3 |
-| QA / test automation | 4 | 3 | 2 | 3 |
+| QA / test automation | 3 | 4 | 2 | 3 |
 | Embedded / firmware / hardware | 10 | 5 | 4 | 1 |
 | Infra / cloud / DevOps / SRE | 25 | 19 | 9 | 11 |
 | Frontend / mobile / XR | 4 | 7 | 5 | 0 |
 | Solutions / support / sales eng | 5 | 0 | 2 | 2 |
 | General SWE / SDE | 66 | 50 | 39 | 33 |
 | Other | 3 | 3 | 3 | 1 |
-| **Total full-time** | 151 | 116 | 86 | 71 |
+| **Total full-time** | 150 | 117 | 86 | 71 |
 | Internships | 83 | 34 | 46 | 37 |
 
 ## Most active companies, last 7 days
