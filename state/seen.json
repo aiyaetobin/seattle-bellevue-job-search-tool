@@ -20419,6 +20419,20 @@
    "title": "Software Engineer - Fleet Orchestration Data Platform",
    "url": "https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd"
   },
+  "jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406": {
+   "company": "Lambda",
+   "ct": "lambda|software engineer",
+   "entry": false,
+   "first_seen": 1796857219,
+   "intern": false,
+   "last_seen": 1796857219,
+   "loc": "Bellevue Office",
+   "new": true,
+   "posted": 1796857062.295,
+   "source": "ashby:Lambda",
+   "title": "Software Engineer",
+   "url": "https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406"
+  },
   "jobs.ashbyhq.com/Perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941": {
    "company": "Perplexity",
    "ct": "perplexity|member of technical staff software engineer enterprise ai products",
@@ -33394,8 +33408,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2271,
- "saved_at": 1796856942,
+ "run_n": 2272,
+ "saved_at": 1796857247,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33781,12 +33795,14 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796857219.2908368,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796857219.2908368,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {

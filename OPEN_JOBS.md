@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1116 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1117 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -481,6 +481,7 @@ _1116 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Lambda | Software Engineer | Bellevue Office | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406) |
 |  | Baseten | Docs Engineer | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e) |
 |  | Boeing | Cybersecurity - Information System Security Officer | 2 Locations incl. Seattle-area WA | 2026-12-09 | 2026-12-09 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384) |
 |  | Robinhood | Software Engineer, AI Security | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185) |
@@ -805,7 +806,6 @@ _1116 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Shield AI | Mission Systems Software Engineer (R5888) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/ad864afa-eb47-4f0e-8f0a-fea72f6b1fe3) |
 |  | Shield AI | FPGA Design Engineer (R5347) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0) |
 |  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
-|  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 
 ## Internships
 
