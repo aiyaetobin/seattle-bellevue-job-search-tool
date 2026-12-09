@@ -3433,7 +3433,7 @@
    "entry": true,
    "first_seen": 1796765110,
    "intern": false,
-   "last_seen": 1796765110,
+   "last_seen": 1796851516.8138425,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796688000.0,
@@ -6198,7 +6198,7 @@
    "entry": true,
    "first_seen": 1796418911,
    "intern": false,
-   "last_seen": 1796765110.7917306,
+   "last_seen": 1796851516.8138425,
    "loc": "Kent, WA",
    "new": true,
    "posted": 1796342400.0,
@@ -16053,7 +16053,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1796765110.7917306,
+   "last_seen": 1796851516.8138425,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -16125,7 +16125,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1796765110.7917306,
+   "last_seen": 1796851516.8138425,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -33282,8 +33282,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2252,
- "saved_at": 1796851241,
+ "run_n": 2253,
+ "saved_at": 1796851614,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34222,27 +34222,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796851516.8138425,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796851516.8138425,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796851516.8138425,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796851516.8138425,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796851516.8138425,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
