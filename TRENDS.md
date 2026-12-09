@@ -1,14 +1,14 @@
 # Job-type trends
 
-_Updated 2026-12-09 05:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-09 05:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 152 roles (previous 7 days: 114)
+## Last 7 days: 153 roles (previous 7 days: 114)
 
 Plus **83 internships** (previous 7 days: 34), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 68 | 45% | 49 | +19 |
+| 1 | General SWE / SDE | 69 | 45% | 49 | +20 |
 | 2 | Infra / cloud / DevOps / SRE | 25 | 16% | 19 | +6 |
 | 3 | ML / AI / applied science | 24 | 16% | 18 | +6 |
 | 4 | Embedded / firmware / hardware | 10 | 7% | 4 | +6 |
@@ -31,9 +31,9 @@ Plus **83 internships** (previous 7 days: 34), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 25 | 19 | 9 | 10 |
 | Frontend / mobile / XR | 4 | 7 | 5 | 0 |
 | Solutions / support / sales eng | 5 | 0 | 2 | 2 |
-| General SWE / SDE | 68 | 49 | 37 | 32 |
+| General SWE / SDE | 69 | 49 | 37 | 32 |
 | Other | 3 | 3 | 3 | 1 |
-| **Total full-time** | 152 | 114 | 84 | 68 |
+| **Total full-time** | 153 | 114 | 84 | 68 |
 | Internships | 83 | 34 | 46 | 37 |
 
 ## Most active companies, last 7 days
@@ -42,7 +42,7 @@ Plus **83 internships** (previous 7 days: 34), listed separately in OPEN_JOBS.md
 - SpaceX: 15
 - Apple: 11
 - Blue Origin: 9
-- ByteDance: 7
+- ByteDance: 8
 - Anthropic: 6
 - Microsoft: 6
 - TikTok: 6
