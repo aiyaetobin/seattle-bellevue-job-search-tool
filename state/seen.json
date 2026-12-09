@@ -14650,7 +14650,7 @@
    "entry": false,
    "first_seen": 1796663412,
    "intern": true,
-   "last_seen": 1796750111.6458764,
+   "last_seen": 1796836513.8848016,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": 1796663272.0,
@@ -19847,7 +19847,7 @@
    "entry": false,
    "first_seen": 1796317219,
    "intern": false,
-   "last_seen": 1796750111.6458764,
+   "last_seen": 1796836513.8848016,
    "loc": "Seattle",
    "new": true,
    "posted": 1796256000.0,
@@ -32768,6 +32768,20 @@
    "title": "Intern \u2013 AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027",
    "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-594989?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/workday-philips-jobs-and-careers-596983?s=gh-internships-2027": {
+   "company": "Philips",
+   "ct": "philips|intern ultrasound acoustics engineering bothell wa summer",
+   "entry": false,
+   "first_seen": 1796836513,
+   "intern": true,
+   "last_seen": 1796836513,
+   "loc": "Bothell, Washington, United States",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Intern \u2013 Ultrasound Acoustics Engineering \u2013 Bothell, WA \u2013 Summer 2027",
+   "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596983?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/workday-philips-jobs-and-careers-596983?s=gh-new-grad-jobs-2027": {
    "company": "Philips",
    "ct": "philips|intern ultrasound acoustics engineering bothell wa summer",
@@ -33016,8 +33030,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2201,
- "saved_at": 1796836242,
+ "run_n": 2202,
+ "saved_at": 1796836570,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33403,8 +33417,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796835910.2247312,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
