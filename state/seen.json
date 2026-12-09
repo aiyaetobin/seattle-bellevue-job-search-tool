@@ -28538,6 +28538,20 @@
    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
    "url": "https://www.linkedin.com/jobs/view/4499277279/"
   },
+  "linkedin.com/jobs/view/4500453916": {
+   "company": "TikTok USDS Joint Venture",
+   "ct": "tiktok usds joint venture|software engineer privacy infrastructure",
+   "entry": true,
+   "first_seen": 1796854211,
+   "intern": false,
+   "last_seen": 1796854211,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796852100.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer, Privacy Infrastructure",
+   "url": "https://www.linkedin.com/jobs/view/4500453916/"
+  },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
    "ct": "ltm limited|cloud engineer",
@@ -33324,8 +33338,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2261,
- "saved_at": 1796853963,
+ "run_n": 2262,
+ "saved_at": 1796854252,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33711,7 +33725,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796854211.6894963,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
