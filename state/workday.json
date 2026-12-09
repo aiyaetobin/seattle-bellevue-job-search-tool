@@ -882,6 +882,20 @@
    "title": "Account Solution Engineer - Enterprise Nonprofit Team",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Account-Solution-Engineer---Enterprise-Nonprofit-Team_JR363934"
   },
+  "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-Research-Engineer_JR345672-1": {
+   "company": "Salesforce",
+   "ct": "salesforce|applied research engineer",
+   "entry": false,
+   "first_seen": 1796836910,
+   "intern": false,
+   "last_seen": 1796836910,
+   "loc": "8 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1794244948.5979378,
+   "source": "workday:Salesforce",
+   "title": "Applied Research Engineer",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-Research-Engineer_JR345672-1"
+  },
   "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681": {
    "company": "Salesforce",
    "ct": "salesforce|govcloud software engineer",
@@ -1512,6 +1526,20 @@
    "title": "Medical Laboratory Scientist Trainee/1, UWMC \u2013 Montlake Transfusion Services",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000138392-1"
   },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000139431-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|medical laboratory scientist trainee 1 uwmc montlake transfusion services",
+   "entry": false,
+   "first_seen": 1796836910,
+   "intern": false,
+   "last_seen": 1796836910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796837008.334183,
+   "source": "workday:University of Washington",
+   "title": "Medical Laboratory Scientist Trainee/1, UWMC \u2013 Montlake Transfusion Services",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000139431-1"
+  },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511": {
    "company": "University of Washington",
    "ct": "university of washington|network operations engineer",
@@ -1681,7 +1709,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796836139,
+ "saved_at": 1796837029,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
