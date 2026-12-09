@@ -16203,7 +16203,7 @@
    "entry": false,
    "first_seen": 1796262311,
    "intern": false,
-   "last_seen": 1796695520.0970702,
+   "last_seen": 1796782216.7157536,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796262118.0,
@@ -18314,7 +18314,7 @@
    "ct": "spacex|wireless software engineer starlink",
    "entry": true,
    "first_seen": 1796089213,
-   "last_seen": 1796695520.0970702,
+   "last_seen": 1796782216.7157536,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1795996800.0,
@@ -18978,6 +18978,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer (Seed Model - Infrastructures - SRE)",
    "url": "https://jobright.ai/jobs/info/6b178a7dde7588c096cb33b2?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b17cd52b9f85466568f7b73": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer software engineering intern",
+   "entry": false,
+   "first_seen": 1796782216,
+   "intern": true,
+   "last_seen": 1796782216,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Summer 2027 Software Engineering Intern",
+   "url": "https://jobright.ai/jobs/info/6b17cd52b9f85466568f7b73?utm_campaign=1079&utm_source=git"
   },
   "jobright.ai/jobs/info/6b1853666e492f1d10aa845e": {
    "company": "Axon",
@@ -32764,8 +32778,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2019,
- "saved_at": 1796781937,
+ "run_n": 2020,
+ "saved_at": 1796782267,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
