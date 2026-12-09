@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1115 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1114 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -518,7 +518,6 @@ _1115 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Echodyne | Special Projects Engineer | Kirkland, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4734039006) |
 |  | ClickHouse | Offensive Security Engineer - AMER | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6) |
 |  | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002) |
-|  | Amazon | Software Development Engineer, Prime Offers Tech | Seattle, Washington, USA; US, WA, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10623855/software-development-engineer-prime-offers-tech) |
 |  | Amazon | Software Development Engineer, Region Reliability Engineering | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) |
 |  | Amazon | Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10623792/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services) |
 |  | Amazon | Software Development Engineer, Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10619560/software-development-engineer-amazon-leo-e-commerce) |
@@ -806,6 +805,7 @@ _1115 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 |  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
+|  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
 
 ## Internships
 
