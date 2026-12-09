@@ -12660,6 +12660,20 @@
    "title": "IT Support Engineer ",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386949008"
   },
+  "greenhouse.io/job/5392856008": {
+   "company": "Anthropic",
+   "ct": "anthropic|devops agentops engineer gtm systems",
+   "entry": false,
+   "first_seen": 1796781311,
+   "intern": false,
+   "last_seen": 1796781311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1787164239.0,
+   "source": "greenhouse:Anthropic",
+   "title": "DevOps / AgentOps Engineer, GTM Systems",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392856008"
+  },
   "greenhouse.io/job/5396384008": {
    "company": "Anthropic",
    "ct": "anthropic|it systems engineer mobile client platform engineer",
@@ -12743,6 +12757,20 @@
    "source": "greenhouse:Anthropic",
    "title": "Security Engineer, Offensive Security",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418977008"
+  },
+  "greenhouse.io/job/5420994008": {
+   "company": "Anthropic",
+   "ct": "anthropic|integrations engineer gtm systems",
+   "entry": false,
+   "first_seen": 1796781311,
+   "intern": false,
+   "last_seen": 1796781311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1789507413.0,
+   "source": "greenhouse:Anthropic",
+   "title": "Integrations Engineer, GTM Systems",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5420994008"
   },
   "greenhouse.io/job/5438030008": {
    "company": "Anthropic",
@@ -32736,8 +32764,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2016,
- "saved_at": 1796781052,
+ "run_n": 2017,
+ "saved_at": 1796781343,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33123,7 +33151,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796781311.0038183,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
