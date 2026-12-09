@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1138 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1137 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -287,7 +287,6 @@ _1138 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon.com | IT Application Engineer I, Amazon Leo, ALM365, Amazon Leo | Bellevue, WA | 2026-10-26 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10601769/it-application-engineer-i-amazon-leo-alm-amazon-leo?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon.com | Software Development Engineer, Autonomous Fleet Services | Bellevue, WA | 2026-10-26 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10594481/software-development-engineer-autonomous-fleet-services?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer 1, Annapurna Labs | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://go.vansh.nyc/Bg) |
-| 🎓 | Amazon Web Services | Software Dev Engineer, AWS DevOps Agent | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10593684/software-dev-engineer-aws-devops-agent-?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | Software Development Engineer - Prime Video Personalization & Discovery | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10412948/software-dev-engineer-prime-video-personalization-discovery) |
 | 🎓 | Amazon | Software Development Engineer 1 Early Career - Annapurna Labs | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) |
 | 🎓 | Shield AI | Software Engineer I - New Grad (R6052) | Seattle, WA | 2026-10-23 | 2026-11-30 | [apply](https://jobs.lever.co/shieldai/633a3038-574c-45ff-babb-7e1b8b7c6196?utm_source=aprameyak) |
@@ -806,6 +805,7 @@ _1138 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
 |  | Apple | Software Engineer, Deployment Platform MultiDev | Seattle | 2026-11-09 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694167/software-engineer-deployment-platform-multidev) |
 |  | Salesforce | Forward Deployed Engineer (FDE) - Data 360 | 11 Locations incl. Seattle-area WA | 2026-11-08 | 2026-12-08 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Forward-Deployed-Engineer--FDE----Data-360_JR357428) |
+|  | DAT Freight & Analytics | Engineering Manger | Seattle, Washington, United States | 2026-11-08 | 2026-12-03 | [apply](https://careers.dat.com/jobs/6252227004?gh_jid=6252227004) |
 
 ## Internships
 
