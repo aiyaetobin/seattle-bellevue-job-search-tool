@@ -4590,6 +4590,20 @@
    "title": "Software Engineering - CoreAI",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557115217": {
+   "company": "Microsoft",
+   "ct": "microsoft|site reliability engineer",
+   "entry": true,
+   "first_seen": 1796855110,
+   "intern": false,
+   "last_seen": 1796855110,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Site Reliability Engineer",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115217"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557115280": {
    "company": "Microsoft",
    "ct": "microsoft|research intern ai system architecture modeling and performance",
@@ -33352,8 +33366,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2264,
- "saved_at": 1796854843,
+ "run_n": 2265,
+ "saved_at": 1796855145,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33739,8 +33753,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796854812.5312936,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
