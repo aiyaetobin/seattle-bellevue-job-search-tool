@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1116 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1116 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -979,7 +979,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Rakuten International | Intern - Software Engineer, AI User Experience | Bellevue, WA | 2026-11-18 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4491751409/) |
 | 🏫 | Futurepillar | Full Stack Software Engineer Intern - Summer 2027 | Seattle, WA | 2026-11-18 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4491816545/) |
 | 🏫 | Microsoft | Research Intern - Firmware Security | Redmond, WA | 2026-11-18 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075140) |
-| 🏫 | Viavi Solutions | Robotics Intern | Bothell, WA | 2026-11-18 | 2026-12-01 | [apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/COOP---EFI-FIT-Intern_260005313-1) |
 | 🏫 | Microsoft | Research Intern - Frontier Tuning | Redmond, WA | 2026-11-17 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075074) |
 | 🏫 | Meta | Visiting Researcher Intern - AI Mentorship Program | Seattle, WA; Bellevue, WA | 2026-11-16 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/4529244430625751) |
 | 🏫 | Meta | Research Scientist Intern - Intelligent Camera Systems | Redmond, WA | 2026-11-16 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/971210335715482) |
