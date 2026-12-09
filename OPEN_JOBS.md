@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1137 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1138 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | FS Studio | Robot Teleoperator | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/greenhouse-spacex-8975263002?s=gh-new-grad-it-jobs-2027) |
 | 🎓 | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-jobs-2027) |
@@ -805,7 +806,6 @@ _1137 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
 |  | Apple | Software Engineer, Deployment Platform MultiDev | Seattle | 2026-11-09 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694167/software-engineer-deployment-platform-multidev) |
 |  | Salesforce | Forward Deployed Engineer (FDE) - Data 360 | 11 Locations incl. Seattle-area WA | 2026-11-08 | 2026-12-08 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Forward-Deployed-Engineer--FDE----Data-360_JR357428) |
-|  | DAT Freight & Analytics | Engineering Manger | Seattle, Washington, United States | 2026-11-08 | 2026-12-03 | [apply](https://careers.dat.com/jobs/6252227004?gh_jid=6252227004) |
 
 ## Internships
 

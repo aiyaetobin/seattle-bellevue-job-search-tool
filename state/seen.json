@@ -21207,6 +21207,20 @@
    "title": "Network Engineer, Connectivity & Strategy",
    "url": "https://jobs.ashbyhq.com/fluidstack/172c522b-b085-401b-8bd6-c7e98c1da318"
   },
+  "jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9?embed=true": {
+   "company": "FS Studio",
+   "ct": "fs studio|robot teleoperator",
+   "entry": true,
+   "first_seen": 1796785510,
+   "intern": false,
+   "last_seen": 1796785510,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796774400,
+   "source": "simplify:newgrad",
+   "title": "Robot Teleoperator",
+   "url": "https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true"
+  },
   "jobs.ashbyhq.com/helion/010f7d80-9850-4b65-a23a-b5bbd71370db": {
    "company": "Helion Energy",
    "ct": "helion energy|machine maintenance and integration engineer",
@@ -32778,8 +32792,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2030,
- "saved_at": 1796785263,
+ "run_n": 2031,
+ "saved_at": 1796785540,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33165,8 +33179,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796785215.4935338,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
