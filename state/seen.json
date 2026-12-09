@@ -22854,7 +22854,7 @@
    "ct": "shield ai|modeling simulation engineer r4869",
    "entry": false,
    "first_seen": 1796005593,
-   "last_seen": 1796763628.2721426,
+   "last_seen": 1796850320.1609564,
    "loc": "Seattle, WA, US",
    "posted": 1793325642.56,
    "source": "ashby:Shield AI",
@@ -33254,8 +33254,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2248,
- "saved_at": 1796850045,
+ "run_n": 2249,
+ "saved_at": 1796850417,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33641,8 +33641,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796850015.9104435,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -34195,27 +34194,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796850320.1609564,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796850320.1609564,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796850320.1609564,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796850320.1609564,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796850320.1609564,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
