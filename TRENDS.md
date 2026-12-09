@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-09 21:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-09 21:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 165 roles (previous 7 days: 121)
+## Last 7 days: 164 roles (previous 7 days: 122)
 
 Plus **88 internships** (previous 7 days: 32), listed separately in OPEN_JOBS.md.
 
@@ -11,7 +11,7 @@ Plus **88 internships** (previous 7 days: 32), listed separately in OPEN_JOBS.md
 | 1 | General SWE / SDE | 72 | 44% | 55 | +17 |
 | 2 | Infra / cloud / DevOps / SRE | 29 | 18% | 19 | +10 |
 | 3 | ML / AI / applied science | 27 | 16% | 15 | +12 |
-| 4 | Security | 11 | 7% | 4 | +7 |
+| 4 | Security | 10 | 6% | 5 | +5 |
 | 5 | Embedded / firmware / hardware | 9 | 5% | 6 | +3 |
 | 6 | Frontend / mobile / XR | 5 | 3% | 7 | -2 |
 | 7 | Other | 4 | 2% | 3 | +1 |
@@ -25,7 +25,7 @@ Plus **88 internships** (previous 7 days: 32), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|
 | Data engineering / analytics | 1 | 6 | 6 | 5 |
 | ML / AI / applied science | 27 | 15 | 14 | 11 |
-| Security | 11 | 4 | 4 | 3 |
+| Security | 10 | 5 | 4 | 3 |
 | QA / test automation | 3 | 4 | 2 | 3 |
 | Embedded / firmware / hardware | 9 | 6 | 4 | 1 |
 | Infra / cloud / DevOps / SRE | 29 | 19 | 9 | 9 |
@@ -33,13 +33,13 @@ Plus **88 internships** (previous 7 days: 32), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 4 | 2 | 2 | 2 |
 | General SWE / SDE | 72 | 55 | 33 | 35 |
 | Other | 4 | 3 | 3 | 1 |
-| **Total full-time** | 165 | 121 | 82 | 70 |
+| **Total full-time** | 164 | 122 | 82 | 70 |
 | Internships | 88 | 32 | 46 | 36 |
 
 ## Most active companies, last 7 days
 
 - Amazon: 34
-- SpaceX: 15
+- SpaceX: 14
 - Apple: 12
 - Blue Origin: 10
 - ByteDance: 8
