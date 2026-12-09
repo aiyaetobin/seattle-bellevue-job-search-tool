@@ -7054,7 +7054,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1796688021.0693235,
+   "last_seen": 1796774722.726601,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796083200,
@@ -14128,7 +14128,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1796688021.0693235,
+   "last_seen": 1796774722.726601,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796153716,
@@ -14142,7 +14142,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1796688021.0693235,
+   "last_seen": 1796774722.726601,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796153728,
@@ -17949,7 +17949,7 @@
    "entry": true,
    "first_seen": 1796341213,
    "intern": false,
-   "last_seen": 1796688021.0693235,
+   "last_seen": 1796774722.726601,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796256000.0,
@@ -24549,7 +24549,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1796688021.0693235,
+   "last_seen": 1796774722.726601,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1788270669,
@@ -29954,6 +29954,20 @@
    "title": "Forward Deployment Engineer",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Forward-Deployment-Engineer_REQ383003-1"
   },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605": {
+   "company": "T-Mobile",
+   "ct": "t mobile|product owner intern",
+   "entry": false,
+   "first_seen": 1796774722,
+   "intern": true,
+   "last_seen": 1796774722,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796688000,
+   "source": "simplify:internships",
+   "title": "Product Owner Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364": {
    "company": "T-Mobile",
    "ct": "t mobile|software engineering ai data intelligence intern",
@@ -31384,7 +31398,7 @@
    "entry": false,
    "first_seen": 1796168711,
    "intern": true,
-   "last_seen": 1796688021.0693235,
+   "last_seen": 1796774722.726601,
    "loc": "Seattle, WA",
    "new": true,
    "posted": null,
@@ -32638,8 +32652,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 1994,
- "saved_at": 1796774445,
+ "run_n": 1995,
+ "saved_at": 1796774820,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33025,14 +33039,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796774417.8631403,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796774417.8631403,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -33580,27 +33592,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796774722.726601,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796774722.726601,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796774722.726601,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796774722.726601,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796774722.726601,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
