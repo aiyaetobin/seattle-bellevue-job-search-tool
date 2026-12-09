@@ -29348,6 +29348,20 @@
    "title": "Intern - Software Engineer, AI User Experience",
    "url": "https://rakuten.wd1.myworkdayjobs.com/en-US/RakutenAmericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171?utm_source=aprameyak"
   },
+  "rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171": {
+   "company": "Rakuten",
+   "ct": "rakuten|intern software engineer ai user experience",
+   "entry": false,
+   "first_seen": 1796835910,
+   "intern": true,
+   "last_seen": 1796835910,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Intern - Software Engineer, AI User Experience",
+   "url": "https://rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171"
+  },
   "recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=15f57ffc-5a1e-4431-8c7b-b7177171d600": {
    "company": "Milliman",
    "ct": "milliman|client engineer 1",
@@ -32960,8 +32974,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2199,
- "saved_at": 1796835676,
+ "run_n": 2200,
+ "saved_at": 1796835941,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33347,13 +33361,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796835910.2247312,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796835618.589389,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
