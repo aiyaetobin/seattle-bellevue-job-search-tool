@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1119 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1121 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -488,6 +488,7 @@ _1119 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Baseten | Docs Engineer | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e) |
 |  | Boeing | Cybersecurity - Information System Security Officer | 2 Locations incl. Seattle-area WA | 2026-12-09 | 2026-12-09 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384) |
 |  | Robinhood | Software Engineer, AI Security | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185) |
 |  | Blue Origin | Engineer - Quality | Greater Seattle Area | 2026-12-09 | 2026-12-09 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Engineer---Quality_R73320) |
@@ -504,6 +505,7 @@ _1119 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Leo Telemetry Platform | Redmond, Washington, USA; US, WA, Redmond | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform) |
 |  | Amazon | Software Development Engineer, Leo Telemetry Platform | Redmond, Washington, USA; US, WA, Redmond | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624875/software-development-engineer-leo-telemetry-platform) |
 |  | Amazon | Software Development Engineer, Amazon Customer Service | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624585/software-development-engineer-amazon-customer-service) |
+|  | Amazon | Software Dev Engineer, Developer Experience | Redmond, Washington, USA; US, WA, Redmond | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience) |
 |  | Amazon | Software Development Engineer | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624601/software-development-engineer) |
 |  | Amazon | Security Engineer, Stores Security - Healthcare Security  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624577/security-engineer-stores-security-healthcare-security) |
 |  | Amazon | DC Robotics Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624751/dc-robotics-engineer-data-center-robotics) |
@@ -638,8 +640,8 @@ _1119 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Site Reliability Engineer - Compute Platform | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7494051296631752978) |
 |  | TikTok | Software Engineer, Recommendation Infrastructure (Seattle) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7329694180132489482) |
 |  | TikTok | Machine Learning Engineer - Global E-commerce Recommendation/Search | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7551574702218627335) |
-|  | TikTok | Applied Scientist, Search, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7257707071751620924) |
 |  | TikTok | Machine Learning Engineer - E-commerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7356377079648487731) |
+|  | TikTok | Applied Scientist, Search, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7257707071751620924) |
 |  | TikTok | Machine Learning Engineer - E-commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7112323775379343623) |
 |  | TikTok | Machine Learning Engineer (LLM)- E-commerce Risk Control  | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7538573630772726034) |
 |  | TikTok | Mobility Operation Specialist (AI & Automation) - HR Operation - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7649834146469038341) |
@@ -804,8 +806,6 @@ _1119 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Software engineer, generative AI | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1) |
 |  | Writer | Software engineer, agents | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6) |
 |  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
-|  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
-|  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
 
 ## Internships
 

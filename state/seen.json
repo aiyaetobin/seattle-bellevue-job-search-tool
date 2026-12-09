@@ -3567,6 +3567,20 @@
    "title": "Software Development Engineer, Leo Telemetry Platform",
    "url": "https://www.amazon.jobs/en/jobs/10624875/software-development-engineer-leo-telemetry-platform"
   },
+  "amazon.jobs/job/10624883": {
+   "company": "Amazon",
+   "ct": "amazon|software dev engineer developer experience",
+   "entry": false,
+   "first_seen": 1796846711,
+   "intern": false,
+   "last_seen": 1796846711,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Dev Engineer, Developer Experience",
+   "url": "https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -13194,7 +13208,7 @@
    "entry": false,
    "first_seen": 1796413512,
    "intern": false,
-   "last_seen": 1796760019.809435,
+   "last_seen": 1796846711.859291,
    "loc": "Kent, Washington",
    "new": true,
    "posted": 1762394882.0,
@@ -18775,7 +18789,7 @@
    "entry": true,
    "first_seen": 1796240417,
    "intern": false,
-   "last_seen": 1796760019.809435,
+   "last_seen": 1796846711.859291,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796169600.0,
@@ -20756,6 +20770,20 @@
    "source": "ashby:Baseten",
    "title": "Software Engineer - Inference Platform",
    "url": "https://jobs.ashbyhq.com/baseten/14c4a663-0b1f-4c11-93ff-1359741ee456"
+  },
+  "jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e": {
+   "company": "Baseten",
+   "ct": "baseten|docs engineer",
+   "entry": false,
+   "first_seen": 1796846711,
+   "intern": false,
+   "last_seen": 1796846711,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1796846686.997,
+   "source": "ashby:Baseten",
+   "title": "Docs Engineer",
+   "url": "https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e"
   },
   "jobs.ashbyhq.com/baseten/1f7d7fda-5540-4205-890b-cdbf774f0814": {
    "company": "Baseten",
@@ -33170,8 +33198,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2236,
- "saved_at": 1796846456,
+ "run_n": 2237,
+ "saved_at": 1796846771,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33557,8 +33585,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796846416.6689973,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
