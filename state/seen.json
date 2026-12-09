@@ -4554,7 +4554,7 @@
    "entry": false,
    "first_seen": 1796674211,
    "intern": true,
-   "last_seen": 1796760619.599406,
+   "last_seen": 1796847312.457679,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796660280.0,
@@ -11868,7 +11868,7 @@
    "entry": false,
    "first_seen": 1796414718,
    "intern": true,
-   "last_seen": 1796760912.3553371,
+   "last_seen": 1796847312.457679,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796414555.0,
@@ -16491,6 +16491,20 @@
    "title": "Software Engineering Intern - 2027 Summer Term",
    "url": "https://grnh.se/bbtj7od12us"
   },
+  "grnh.se/fppa0l1i1us": {
+   "company": "SingleStore",
+   "ct": "singlestore|software engineer intern engine",
+   "entry": false,
+   "first_seen": 1796847312,
+   "intern": true,
+   "last_seen": 1796847312,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796364000.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineer Intern- Engine-2027",
+   "url": "https://grnh.se/fppa0l1i1us"
+  },
   "grnh.se/fy86eafu9us": {
    "company": "Karman Space & Defense",
    "ct": "karman space defense|systems engineer i",
@@ -16502,6 +16516,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Systems Engineer I",
    "url": "https://grnh.se/fy86eafu9us"
+  },
+  "grnh.se/qc2k08m61us": {
+   "company": "SingleStore",
+   "ct": "singlestore|software engineer intern helios",
+   "entry": false,
+   "first_seen": 1796847312,
+   "intern": true,
+   "last_seen": 1796847312,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796364000.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineer Intern- Helios- 2027",
+   "url": "https://grnh.se/qc2k08m61us"
   },
   "h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer": {
    "company": "H2O.ai",
@@ -28292,7 +28320,7 @@
    "entry": false,
    "first_seen": 1796587814,
    "intern": true,
-   "last_seen": 1796760912.3553371,
+   "last_seen": 1796847312.457679,
    "loc": "Seattle metropolitan area, WA",
    "new": true,
    "posted": 1796419260.0,
@@ -33212,8 +33240,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2238,
- "saved_at": 1796847053,
+ "run_n": 2239,
+ "saved_at": 1796847364,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
