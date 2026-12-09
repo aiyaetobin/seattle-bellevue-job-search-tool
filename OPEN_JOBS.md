@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1132 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1131 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -255,7 +255,6 @@ _1132 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Aurelian | Software Engineer (New Grad) | Seattle, WA, US | 2026-10-31 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/aurelian/jobs/yGDonoZ-software-engineer-new-grad) |
 | 🎓 | Aurelian | Forward Deployed Engineer | Seattle, WA, US | 2026-10-31 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/aurelian/jobs/iyUFNiC-forward-deployed-engineer) |
 | 🎓 | NVIDIA | Research Scientist - Robotics Research - PhD New College Grad 2026 | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473) |
-| 🎓 | Network Rail Consulting | Data Analyst Rail/Transit | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://isw.changeworknow.co.uk/network_rail_consulting/vms/e/careers/positions/aqlnZOTX1dz7bqnteca6OG) |
 | 🎓 | Amazon | Applied Scientist, Special Projects | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4459169760/) |
 | 🎓 | Fireworks AI | Member of Technical Staff, Research (2026 PhD New Grad) - Seattle | Seattle, WA | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/fireworks/82b41f4a-a945-4aee-a1fd-1ef9ab513e58/application?utm_source=aprameyak) |
 | 🎓 | Blueprint Technologies | Junior Azure DevOps Engineer | Redmond, WA | 2026-10-31 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/bpcs/jobs/8315115?utm_source=aprameyak) |
@@ -806,6 +805,7 @@ _1132 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Cohere | Software Engineer, GPU Infrastructure | Seattle | 2026-11-06 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics (DIDD) | Seattle, WA | 2026-11-06 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics--DIDD-_REQ-0000138141-1) |
 |  | Apple | Security Engineer - Developer Experience | Seattle | 2026-11-06 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690608/security-engineer-developer-experience) |
+|  | Apple | Technical Enablement Engineer  | Seattle | 2026-11-06 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690606/technical-enablement-engineer) |
 
 ## Internships
 
