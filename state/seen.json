@@ -17764,7 +17764,7 @@
    "ct": "leidos|quality assurance engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796723112.6860807,
+   "last_seen": 1796812812.5437806,
    "loc": "Lynnwood, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -17836,6 +17836,20 @@
    "source": "markdown:jobright-interns",
    "title": "Software Development Engineer Intern, Amazon Leo - Summer 2027 (USA)",
    "url": "https://jobright.ai/jobs/info/6adbdb4a5dc7953215a351f6?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6adfe9bb5dc7953215a44316": {
+   "company": "Atlassian",
+   "ct": "atlassian|software engineer graduate u s",
+   "entry": true,
+   "first_seen": 1796812812,
+   "intern": false,
+   "last_seen": 1796812812,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer, 2027 Graduate U.S.",
+   "url": "https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6ae8f491fb2cd420ace6a780": {
    "company": "SpaceX",
@@ -32848,8 +32862,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2122,
- "saved_at": 1796812549,
+ "run_n": 2123,
+ "saved_at": 1796812865,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
