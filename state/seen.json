@@ -3539,6 +3539,34 @@
    "title": "Software Development Engineer, Amazon MSK",
    "url": "https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk"
   },
+  "amazon.jobs/job/10624874": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer leo telemetry platform",
+   "entry": false,
+   "first_seen": 1796846416,
+   "intern": false,
+   "last_seen": 1796846416,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Leo Telemetry Platform",
+   "url": "https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform"
+  },
+  "amazon.jobs/job/10624875": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer leo telemetry platform",
+   "entry": false,
+   "first_seen": 1796846416,
+   "intern": false,
+   "last_seen": 1796846416,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Leo Telemetry Platform",
+   "url": "https://www.amazon.jobs/en/jobs/10624875/software-development-engineer-leo-telemetry-platform"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -33142,8 +33170,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2235,
- "saved_at": 1796846152,
+ "run_n": 2236,
+ "saved_at": 1796846456,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33529,7 +33557,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796846416.6689973,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
