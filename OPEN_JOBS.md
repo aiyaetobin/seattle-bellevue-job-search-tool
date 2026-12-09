@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1131 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1130 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -589,7 +589,6 @@ _1131 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Database and Software Developer - Temporary | Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Database-and-Software-Developer---Temporary_REQ-0000137336) |
 |  | Salesforce | Software Engineering MTS- Public Cloud | Washington - Bellevue | 2026-12-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528) |
 |  | Echodyne | Military Standards Qualification Test Engineer (Contractor) | Kirkland, WA | 2026-12-02 | 2026-12-02 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4665117006) |
-|  | Coupang | Data Governance Operations Analyst | Seattle, USA | 2026-12-02 | 2026-12-02 | [apply](https://www.coupang.jobs/en/jobs/?gh_jid=8416349) |
 |  | Apple | iOS Software Engineer - Video Applications | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications) |
 |  | Apple | ML Engineer - Creator Studio | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697458/ml-engineer-creator-studio) |
 |  | SpaceX | Vehicle Engineer, Aviation (Starlink) | Woodinville, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8967528002?gh_jid=8967528002) |
@@ -806,6 +805,7 @@ _1131 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Security Engineer - Developer Experience | Seattle | 2026-11-06 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690608/security-engineer-developer-experience) |
 |  | Apple | Technical Enablement Engineer  | Seattle | 2026-11-06 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690606/technical-enablement-engineer) |
 |  | SpaceX | Site Reliability Engineer (Starlink) | Redmond, WA | 2026-11-05 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002) |
+|  | SpaceX | Infrastructure Engineer (Enterprise Products) | Redmond, WA | 2026-11-05 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927289002?gh_jid=8927289002) |
 
 ## Internships
 
