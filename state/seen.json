@@ -3581,6 +3581,20 @@
    "title": "Software Dev Engineer, Developer Experience",
    "url": "https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience"
   },
+  "amazon.jobs/job/10625030": {
+   "company": "Amazon",
+   "ct": "amazon|software engineer dynamodb performance",
+   "entry": false,
+   "first_seen": 1796852111,
+   "intern": false,
+   "last_seen": 1796852111,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Engineer, DynamoDB Performance",
+   "url": "https://www.amazon.jobs/en/jobs/10625030/software-engineer-dynamodb-performance"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -33296,8 +33310,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2254,
- "saved_at": 1796851873,
+ "run_n": 2255,
+ "saved_at": 1796852147,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
