@@ -348,7 +348,7 @@
    "entry": false,
    "first_seen": 1796312713,
    "intern": false,
-   "last_seen": 1796745620.5088708,
+   "last_seen": 1796832030.836628,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1788393600.0,
@@ -17737,7 +17737,7 @@
    "entry": false,
    "first_seen": 1796661623,
    "intern": true,
-   "last_seen": 1796661623,
+   "last_seen": 1796832030.836628,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796601600.0,
@@ -17758,6 +17758,20 @@
    "source": "markdown:jobright-interns",
    "title": "Software Engineering Intern - CTJ - TS",
    "url": "https://jobright.ai/jobs/info/6ac12f568ff3fb9b3bc7d2ce?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6ac5aa25372c01f6cd73ae4a": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer embedded systems intern amazon leo summer",
+   "entry": false,
+   "first_seen": 1796832030,
+   "intern": true,
+   "last_seen": 1796832030,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
+   "url": "https://jobright.ai/jobs/info/6ac5aa25372c01f6cd73ae4a?utm_campaign=1079&utm_source=git"
   },
   "jobright.ai/jobs/info/6acd0d11002e496d4bef03f5": {
    "company": "Databricks",
@@ -29768,7 +29782,7 @@
    "entry": false,
    "first_seen": 1796485817,
    "intern": true,
-   "last_seen": 1796745620.5088708,
+   "last_seen": 1796832030.836628,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796428800.0,
@@ -32066,7 +32080,7 @@
    "entry": false,
    "first_seen": 1796139016,
    "intern": true,
-   "last_seen": 1796745620.5088708,
+   "last_seen": 1796832030.836628,
    "loc": "Redmond, Washington, United States",
    "new": true,
    "posted": null,
@@ -32932,8 +32946,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2186,
- "saved_at": 1796831815,
+ "run_n": 2187,
+ "saved_at": 1796832128,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33319,7 +33333,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796832030.836628,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -33872,31 +33887,31 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796831718.6581202,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796831718.6581202,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796831718.6581202,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796831718.6581202,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796831718.6581202,
    "sig": "8e18d8a60a36"
   },
