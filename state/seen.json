@@ -3307,7 +3307,7 @@
    "entry": false,
    "first_seen": 1796402711,
    "intern": false,
-   "last_seen": 1796748911.2047727,
+   "last_seen": 1796835618.589389,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796342400.0,
@@ -3321,7 +3321,7 @@
    "entry": false,
    "first_seen": 1796402711,
    "intern": false,
-   "last_seen": 1796748911.2047727,
+   "last_seen": 1796835618.589389,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796342400.0,
@@ -12146,6 +12146,20 @@
    "title": "Special Projects Engineer",
    "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4734039006"
   },
+  "greenhouse.io/job/4734118006": {
+   "company": "CoreWeave",
+   "ct": "coreweave|software engineer infrastructure execute",
+   "entry": false,
+   "first_seen": 1796835618,
+   "intern": false,
+   "last_seen": 1796835618,
+   "loc": "New York, NY / San Francisco, CA / Bellevue, WA",
+   "new": true,
+   "posted": 1796835584.0,
+   "source": "greenhouse:CoreWeave",
+   "title": "Software Engineer, Infrastructure Execute",
+   "url": "https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006"
+  },
   "greenhouse.io/job/4734524006": {
    "company": "CoreWeave",
    "ct": "coreweave|firmware engineer",
@@ -19777,7 +19791,7 @@
    "entry": false,
    "first_seen": 1796142911,
    "intern": false,
-   "last_seen": 1796748911.2047727,
+   "last_seen": 1796835618.589389,
    "loc": "Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -32946,8 +32960,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2198,
- "saved_at": 1796835351,
+ "run_n": 2199,
+ "saved_at": 1796835676,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33338,7 +33352,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796835618.589389,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
