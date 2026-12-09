@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-09 19:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-09 19:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 161 roles (previous 7 days: 116)
+## Last 7 days: 162 roles (previous 7 days: 116)
 
 Plus **85 internships** (previous 7 days: 33), listed separately in OPEN_JOBS.md.
 
@@ -10,7 +10,7 @@ Plus **85 internships** (previous 7 days: 33), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 70 | 43% | 52 | +18 |
 | 2 | Infra / cloud / DevOps / SRE | 28 | 17% | 19 | +9 |
-| 3 | ML / AI / applied science | 25 | 16% | 15 | +10 |
+| 3 | ML / AI / applied science | 26 | 16% | 15 | +11 |
 | 4 | Embedded / firmware / hardware | 10 | 6% | 5 | +5 |
 | 5 | Security | 10 | 6% | 4 | +6 |
 | 6 | Frontend / mobile / XR | 5 | 3% | 7 | -2 |
@@ -24,7 +24,7 @@ Plus **85 internships** (previous 7 days: 33), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 1 | 6 | 6 | 5 |
-| ML / AI / applied science | 25 | 15 | 14 | 11 |
+| ML / AI / applied science | 26 | 15 | 14 | 11 |
 | Security | 10 | 4 | 4 | 3 |
 | QA / test automation | 3 | 4 | 2 | 3 |
 | Embedded / firmware / hardware | 10 | 5 | 4 | 1 |
@@ -33,14 +33,14 @@ Plus **85 internships** (previous 7 days: 33), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 5 | 1 | 2 | 2 |
 | General SWE / SDE | 70 | 52 | 34 | 33 |
 | Other | 4 | 3 | 3 | 1 |
-| **Total full-time** | 161 | 116 | 83 | 68 |
+| **Total full-time** | 162 | 116 | 83 | 68 |
 | Internships | 85 | 33 | 47 | 37 |
 
 ## Most active companies, last 7 days
 
 - Amazon: 31
 - SpaceX: 15
-- Apple: 11
+- Apple: 12
 - Blue Origin: 9
 - ByteDance: 8
 - Anthropic: 6
