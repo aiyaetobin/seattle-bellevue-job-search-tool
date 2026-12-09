@@ -9046,7 +9046,7 @@
    "entry": false,
    "first_seen": 1796127318,
    "intern": true,
-   "last_seen": 1796733620.106505,
+   "last_seen": 1796820311.5501647,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796122898,
@@ -20040,6 +20040,20 @@
    "source": "ashby:Lambda",
    "title": "Software Engineer - Data Center Tooling",
    "url": "https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97"
+  },
+  "jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd": {
+   "company": "Lambda",
+   "ct": "lambda|software engineer fleet orchestration data platform",
+   "entry": false,
+   "first_seen": 1796820311,
+   "intern": false,
+   "last_seen": 1796820311,
+   "loc": "Bellevue Office",
+   "new": true,
+   "posted": 1796820110.118,
+   "source": "ashby:Lambda",
+   "title": "Software Engineer - Fleet Orchestration Data Platform",
+   "url": "https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd"
   },
   "jobs.ashbyhq.com/Perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941": {
    "company": "Perplexity",
@@ -32890,8 +32904,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2147,
- "saved_at": 1796820047,
+ "run_n": 2148,
+ "saved_at": 1796820352,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33277,8 +33291,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796820015.4327557,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
