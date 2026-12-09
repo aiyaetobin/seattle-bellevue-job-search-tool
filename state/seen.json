@@ -28104,6 +28104,34 @@
    "title": "Software Engineering Intern",
    "url": "https://www.linkedin.com/jobs/view/4498940810/"
   },
+  "linkedin.com/jobs/view/4499095511": {
+   "company": "Anthropic",
+   "ct": "anthropic|integrations engineer gtm systems",
+   "entry": true,
+   "first_seen": 1796793314,
+   "intern": false,
+   "last_seen": 1796793314,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796791260.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Integrations Engineer, GTM Systems",
+   "url": "https://www.linkedin.com/jobs/view/4499095511/"
+  },
+  "linkedin.com/jobs/view/4499096516": {
+   "company": "Anthropic",
+   "ct": "anthropic|research engineer scientist pretraining alignment",
+   "entry": true,
+   "first_seen": 1796793314,
+   "intern": false,
+   "last_seen": 1796793314,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796791260.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Research Engineer / Scientist, Pretraining Alignment",
+   "url": "https://www.linkedin.com/jobs/view/4499096516/"
+  },
   "linkedin.com/jobs/view/4499277279": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern opportunities for university students coreai redmond wa",
@@ -32806,8 +32834,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2057,
- "saved_at": 1796793049,
+ "run_n": 2058,
+ "saved_at": 1796793355,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33771,7 +33799,7 @@
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
-   "fail": 15,
+   "fail": 16,
    "fail_since": 1796789109.950543,
    "sig": "416a3a6004a7"
   },
