@@ -13532,7 +13532,7 @@
    "entry": false,
    "first_seen": 1796232310,
    "intern": false,
-   "last_seen": 1796751311.2384322,
+   "last_seen": 1796838016.1873739,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1786739142.0,
@@ -17674,7 +17674,7 @@
    "ct": "amazon|applied scientist amazon cryptographic libraries",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796352017.7679286,
+   "last_seen": 1796838016.1873739,
    "loc": "Seattle, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -17701,7 +17701,7 @@
    "entry": true,
    "first_seen": 1796751612,
    "intern": false,
-   "last_seen": 1796751612,
+   "last_seen": 1796838016.1873739,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796688000.0,
@@ -33044,8 +33044,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2206,
- "saved_at": 1796837741,
+ "run_n": 2207,
+ "saved_at": 1796838113,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33431,8 +33431,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796837414.6750267,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -33985,27 +33984,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796838016.1873739,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796838016.1873739,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796838016.1873739,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796838016.1873739,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796838016.1873739,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
