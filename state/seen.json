@@ -3595,6 +3595,20 @@
    "title": "Software Engineer, DynamoDB Performance",
    "url": "https://www.amazon.jobs/en/jobs/10625030/software-engineer-dynamodb-performance"
   },
+  "amazon.jobs/job/10625105": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer aws context",
+   "entry": false,
+   "first_seen": 1796856317,
+   "intern": false,
+   "last_seen": 1796856317,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, AWS Context",
+   "url": "https://www.amazon.jobs/en/jobs/10625105/software-development-engineer-aws-context"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -13184,7 +13198,7 @@
    "entry": false,
    "first_seen": 1796683468,
    "intern": false,
-   "last_seen": 1796769913.5997732,
+   "last_seen": 1796856317.4185166,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796683391.0,
@@ -18238,7 +18252,7 @@
    "ct": "amazon|software development engineer amazon leo early career",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796352017.7679286,
+   "last_seen": 1796856317.4185166,
    "loc": "Redmond, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -18554,7 +18568,7 @@
    "ct": "amazon|front end engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796178910.7346294,
+   "last_seen": 1796856317.4185166,
    "loc": "Seattle, WA, United States",
    "posted": 1795564800.0,
    "source": "markdown:jobright-newgrad",
@@ -33380,8 +33394,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2268,
- "saved_at": 1796856065,
+ "run_n": 2269,
+ "saved_at": 1796856415,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34320,27 +34334,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796856317.4185166,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796856317.4185166,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796856317.4185166,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796856317.4185166,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796856317.4185166,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
