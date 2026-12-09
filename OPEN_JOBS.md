@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1119 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1120 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -584,6 +584,7 @@ _1119 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Flight Software Engineer (Starlink Mobile)  | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002) |
 |  | Plaid | Integrations Operations Engineer | Seattle Office | 2026-12-01 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07) |
 |  | Salesforce | Slack Solution Engineer - Consumer Business Services | 14 Locations incl. Seattle-area WA | 2026-12-01 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384) |
+|  | Blue Origin | Hardware-in-the-Loop Software Engineer - Blue Ring (TS/SCI Desired) | Greater Seattle Area | 2026-12-01 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Software-Emulation-Engineer---Blue-Ring--TS-SCI-Desired-_R66406) |
 |  | SpaceX | Infrastructure Security Engineer, Bare Metal & Platform | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002) |
 |  | SpaceX | Wireless Software Engineer (Starlink) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) |
 |  | Amazon | Front-End Engineer, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10618399/front-end-engineer-amazon-leo) |
@@ -805,7 +806,6 @@ _1119 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
 |  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
-|  | Shield AI | Mission Systems Software Engineer (R5888) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/ad864afa-eb47-4f0e-8f0a-fea72f6b1fe3) |
 
 ## Internships
 

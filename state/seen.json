@@ -2985,7 +2985,7 @@
    "entry": false,
    "first_seen": 1796160625,
    "intern": false,
-   "last_seen": 1796766909.538758,
+   "last_seen": 1796853311.07021,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796083200.0,
@@ -23083,7 +23083,7 @@
    "entry": false,
    "first_seen": 1796334012,
    "intern": false,
-   "last_seen": 1796766909.538758,
+   "last_seen": 1796853311.07021,
    "loc": "US-WA-Bellevue",
    "new": true,
    "posted": 1796333951.406,
@@ -23323,7 +23323,7 @@
    "entry": false,
    "first_seen": 1796420710,
    "intern": false,
-   "last_seen": 1796766909.538758,
+   "last_seen": 1796853311.07021,
    "loc": "Tukwila, Washington",
    "new": true,
    "posted": 1796420627.408,
@@ -33324,8 +33324,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2258,
- "saved_at": 1796853043,
+ "run_n": 2259,
+ "saved_at": 1796853341,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
