@@ -3405,7 +3405,7 @@
    "entry": false,
    "first_seen": 1796758212,
    "intern": false,
-   "last_seen": 1796758212,
+   "last_seen": 1796844614.6853225,
    "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
    "new": true,
    "posted": 1796688000.0,
@@ -14797,6 +14797,20 @@
    "source": "simplify:internships",
    "title": "Software Engineering Intern - Subscriptions Team",
    "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"
+  },
+  "greenhouse.io/job/8458185": {
+   "company": "Robinhood",
+   "ct": "robinhood|software engineer ai security",
+   "entry": false,
+   "first_seen": 1796844614,
+   "intern": false,
+   "last_seen": 1796844614,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796844472.0,
+   "source": "greenhouse:Robinhood",
+   "title": "Software Engineer, AI Security",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185"
   },
   "greenhouse.io/job/8460665": {
    "company": "Smartsheet",
@@ -33128,8 +33142,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2229,
- "saved_at": 1796844346,
+ "run_n": 2230,
+ "saved_at": 1796844656,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33515,7 +33529,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796844614.6853225,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
