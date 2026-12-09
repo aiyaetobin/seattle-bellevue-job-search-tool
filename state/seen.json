@@ -22695,6 +22695,20 @@
    "title": "Software Engineer - Backend",
    "url": "https://jobs.ashbyhq.com/snowflake/3eb872af-0ab1-4986-8f72-e7321fcd1538"
   },
+  "jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457": {
+   "company": "Snowflake",
+   "ct": "snowflake|software development engineer",
+   "entry": false,
+   "first_seen": 1796778310,
+   "intern": false,
+   "last_seen": 1796778310,
+   "loc": "US-WA-Bellevue",
+   "new": true,
+   "posted": 1796778014.709,
+   "source": "ashby:Snowflake",
+   "title": "Software Development Engineer",
+   "url": "https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457"
+  },
   "jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594": {
    "company": "Snowflake",
    "ct": "snowflake|software engineer engineering systems continuous integration",
@@ -24035,7 +24049,7 @@
    "entry": false,
    "first_seen": 1796259012,
    "intern": false,
-   "last_seen": 1796691627.6481123,
+   "last_seen": 1796778310.2779675,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796257756.546,
@@ -32722,8 +32736,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2006,
- "saved_at": 1796778070,
+ "run_n": 2007,
+ "saved_at": 1796778351,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33109,7 +33123,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796778017.0478299,
    "sig": "a11139fa2cd9"
   },
