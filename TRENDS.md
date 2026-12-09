@@ -1,6 +1,6 @@
 # Job-type trends
 
-_Updated 2026-12-09 16:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-09 16:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
 ## Last 7 days: 156 roles (previous 7 days: 115)
 
