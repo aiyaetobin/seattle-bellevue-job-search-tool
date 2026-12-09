@@ -17882,7 +17882,7 @@
    "ct": "amazon|quality assurance engineer prime video ads",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796005593,
+   "last_seen": 1796848812.0289028,
    "loc": "Seattle, WA, United States",
    "posted": 1795392000.0,
    "source": "markdown:jobright-newgrad",
@@ -33240,8 +33240,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2243,
- "saved_at": 1796848548,
+ "run_n": 2244,
+ "saved_at": 1796848864,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
