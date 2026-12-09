@@ -3377,7 +3377,7 @@
    "entry": false,
    "first_seen": 1796676909,
    "intern": false,
-   "last_seen": 1796763310.8441987,
+   "last_seen": 1796849718.7785282,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796601600.0,
@@ -13477,6 +13477,20 @@
    "source": "greenhouse:DAT Freight & Analytics",
    "title": "Engineering Manger",
    "url": "https://careers.dat.com/jobs/6252227004?gh_jid=6252227004"
+  },
+  "greenhouse.io/job/6261765004": {
+   "company": "NexHealth",
+   "ct": "nexhealth|software engineer api",
+   "entry": false,
+   "first_seen": 1796849718,
+   "intern": false,
+   "last_seen": 1796849718,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1794876429.0,
+   "source": "greenhouse:NexHealth",
+   "title": "Software Engineer - API",
+   "url": "https://www.nexhealth.com/careers/open-positions?gh_jid=6261765004"
   },
   "greenhouse.io/job/6268596004": {
    "company": "Truveta",
@@ -33240,8 +33254,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2246,
- "saved_at": 1796849453,
+ "run_n": 2247,
+ "saved_at": 1796849816,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34180,27 +34194,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796849718.7785282,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796849718.7785282,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796849718.7785282,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796849718.7785282,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796849718.7785282,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
