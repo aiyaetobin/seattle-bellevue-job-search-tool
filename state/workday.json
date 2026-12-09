@@ -1344,6 +1344,20 @@
    "title": "Security Engineer, Level 5, Detection & Response",
    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6"
   },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-2": {
+   "company": "Snap",
+   "ct": "snap|software engineer ml infrastructure level 4 ml platform experience",
+   "entry": false,
+   "first_seen": 1796840510,
+   "intern": false,
+   "last_seen": 1796840510,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796840617.9381294,
+   "source": "workday:Snap",
+   "title": "Software Engineer, ML Infrastructure, Level 4, ML Platform Experience",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-2"
+  },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics_REQ-0000138240-1": {
    "company": "University of Washington",
    "ct": "university of washington|medical laboratory scientist trainee 1 division of infectious disease diagnostics",
@@ -1709,7 +1723,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796839727,
+ "saved_at": 1796840661,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -1799,7 +1813,8 @@
   },
   "workday:Remitly": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796840510.117606,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
