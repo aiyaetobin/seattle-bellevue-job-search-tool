@@ -3497,6 +3497,20 @@
    "title": "Software Development Engineer, Amazon Customer Service",
    "url": "https://www.amazon.jobs/en/jobs/10624585/software-development-engineer-amazon-customer-service"
   },
+  "amazon.jobs/job/10624601": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer",
+   "entry": false,
+   "first_seen": 1796840985,
+   "intern": false,
+   "last_seen": 1796840985,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10624601/software-development-engineer"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -33072,8 +33086,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2216,
- "saved_at": 1796840753,
+ "run_n": 2217,
+ "saved_at": 1796841022,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
