@@ -490,6 +490,20 @@
    "title": "Business Intelligence Analyst (BI Analysis)",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Business-Intelligence-Analyst--BI-Analysis-_JR2026528966-1"
   },
+  "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384": {
+   "company": "Boeing",
+   "ct": "boeing|cybersecurity information system security officer",
+   "entry": false,
+   "first_seen": 1796845010,
+   "intern": false,
+   "last_seen": 1796845010,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796845020.3997514,
+   "source": "workday:Boeing",
+   "title": "Cybersecurity - Information System Security Officer",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384"
+  },
   "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Wire-Installation-Engineer_JR2026500059-1": {
    "company": "Boeing",
    "ct": "boeing|wire installation engineer",
@@ -1737,7 +1751,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796844224,
+ "saved_at": 1796845124,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
