@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1120 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1121 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -34,6 +34,7 @@ _1120 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Applied Scientist - Automated Vehicle Testing | Redmond, WA | 2026-12-04 | 2026-12-05 | [apply](https://www.amazon.jobs/jobs/10621352/apply) |
 | 🎓 | American Express GBT | Software Development Engineer III | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://travelhrportal.wd1.myworkdayjobs.com/en-US/jobs/job/Bellevue-Washington-United-States/Software-Development-Engineer-III_J-87069) |
 | 🎓 | Electroimpact | Software Programmer | Mukilteo, WA | 2026-12-04 | 2026-12-06 | [apply](https://portal.dynamicsats.com/JobListing/Details/06afd8b2-ca70-435a-80d3-55ecefe3b361/cb80f2d9-d744-f111-88b5-0022480923be) |
+| 🎓 | SingleStore | Software Engineer-Helios-New Grad 2027 | Seattle, WA | 2026-12-04 | 2026-12-09 | [apply](https://grnh.se/kn03vnhi1us) |
 | 🎓 | Tommy Bahama | Associate Front End Web Developer | Seattle, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6ad8f0bd39284cd524281d1c?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Boeing | Associate Software Engineer–Embedded | Kent, WA | 2026-12-04 | 2026-12-04 | [apply](https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1) |
 | 🎓 | Microsoft | Data and Applied Scientist | Redmond, WA | 2026-12-03 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114664) |
@@ -805,7 +806,6 @@ _1120 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Software engineer, generative AI | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1) |
 |  | Writer | Software engineer, agents | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6) |
 |  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
-|  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
 
 ## Internships
 
@@ -818,6 +818,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Amazon | Front-End Engineer Internship – 2027 (US) | Seattle, WA; Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://www.linkedin.com/jobs/view/4494637178/) |
 | 🏫 | Amazon | Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA) | Redmond, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6ac5aa25372c01f6cd73ae4a?utm_campaign=1079&utm_source=git) |
 | 🏫 | Rakuten | Intern - Software Engineer, AI User Experience | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171) |
+| 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Knowledge Graph | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://go.vansh.nyc/1V5) |
 | 🏫 | Amazon.com Services LLC | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test, Vehicle... | Seattle, WA | 2026-12-08 | 2026-12-09 | [apply](https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-new-grad-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test, Vehicle... | Seattle, WA | 2026-12-08 | 2026-12-09 | [apply](https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-internships-2027) |

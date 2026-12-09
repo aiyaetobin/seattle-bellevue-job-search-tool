@@ -14804,7 +14804,7 @@
    "entry": false,
    "first_seen": 1796677811,
    "intern": true,
-   "last_seen": 1796764212.7679775,
+   "last_seen": 1796850612.785473,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796601600.0,
@@ -14832,7 +14832,7 @@
    "entry": false,
    "first_seen": 1796677811,
    "intern": true,
-   "last_seen": 1796764212.7679775,
+   "last_seen": 1796850612.785473,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796601600.0,
@@ -14923,6 +14923,20 @@
    "source": "greenhouse:Stripe",
    "title": "Android Engineer, Terminal, US",
    "url": "https://stripe.com/jobs/search?gh_jid=8465328"
+  },
+  "greenhouse.io/job/8469895": {
+   "company": "Smartsheet Job Ads",
+   "ct": "smartsheet job ads|software engineering internship agent engineering",
+   "entry": false,
+   "first_seen": 1796850612,
+   "intern": true,
+   "last_seen": 1796850612,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Software Engineering Internship - Agent Engineering ",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"
   },
   "greenhouse.io/job/8482086002": {
    "company": "Databricks",
@@ -16099,7 +16113,7 @@
    "ct": "spacex|software engineer network c",
    "entry": false,
    "first_seen": 1796071513,
-   "last_seen": 1796764212.7679775,
+   "last_seen": 1796850612.785473,
    "loc": "Seattle, WA",
    "posted": 1796071417.0,
    "source": "greenhouse:SpaceX",
@@ -16530,6 +16544,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Systems Engineer I",
    "url": "https://grnh.se/fy86eafu9us"
+  },
+  "grnh.se/kn03vnhi1us": {
+   "company": "SingleStore",
+   "ct": "singlestore|software engineer helios new grad",
+   "entry": true,
+   "first_seen": 1796850612,
+   "intern": false,
+   "last_seen": 1796850612,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796364000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer-Helios-New Grad 2027",
+   "url": "https://grnh.se/kn03vnhi1us"
   },
   "grnh.se/qc2k08m61us": {
    "company": "SingleStore",
@@ -17491,7 +17519,7 @@
    "entry": true,
    "first_seen": 1796157622,
    "intern": false,
-   "last_seen": 1796764212.7679775,
+   "last_seen": 1796850612.785473,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796083200.0,
@@ -21297,7 +21325,7 @@
    "entry": false,
    "first_seen": 1796244619,
    "intern": false,
-   "last_seen": 1796764212.7679775,
+   "last_seen": 1796850612.785473,
    "loc": "Seattle",
    "new": true,
    "posted": 1788883718.113,
@@ -33254,8 +33282,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2249,
- "saved_at": 1796850417,
+ "run_n": 2250,
+ "saved_at": 1796850642,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33641,7 +33669,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796850612.785473,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -34194,32 +34223,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796850320.1609564,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796850320.1609564,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796850320.1609564,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796850320.1609564,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796850320.1609564,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
