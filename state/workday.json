@@ -238,6 +238,20 @@
    "title": "Blue Ring Emulation Engineer - (TS/SCI Desired)",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Blue-Ring-Emulation-Engineer----TS-SCI-Desired-_R70508"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Engineer---Quality_R73320": {
+   "company": "Blue Origin",
+   "ct": "blue origin|engineer quality",
+   "entry": false,
+   "first_seen": 1796844110,
+   "intern": false,
+   "last_seen": 1796844110,
+   "loc": "Greater Seattle Area",
+   "new": true,
+   "posted": 1796844132.978958,
+   "source": "workday:Blue Origin",
+   "title": "Engineer - Quality",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Engineer---Quality_R73320"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Flight-Operations-Engineer---Lunar-Permanence_R72434": {
    "company": "Blue Origin",
    "ct": "blue origin|flight operations engineer lunar permanence",
@@ -1723,7 +1737,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796843324,
+ "saved_at": 1796844224,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
