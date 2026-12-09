@@ -28174,6 +28174,20 @@
    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
    "url": "https://www.linkedin.com/jobs/view/4499277279/"
   },
+  "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
+   "company": "LTM Limited",
+   "ct": "ltm limited|cloud engineer",
+   "entry": true,
+   "first_seen": 1796814618,
+   "intern": false,
+   "last_seen": 1796814618,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Cloud Engineer",
+   "url": "https://ltm.ripplehire.com/candidate/?token=f9vUr0UMypUS4tK1whPG&lang=en"
+  },
   "metacareers.com/jobs/1023154190171838": {
    "company": "Meta",
    "ct": "meta|research scientist intern meta recommendation systems core ml",
@@ -28437,6 +28451,20 @@
    "source": "simplify:internships",
    "title": "Research Scientist Intern - LLM Memory and Skills",
    "url": "https://www.metacareers.com/jobs/1676116714093186"
+  },
+  "metacareers.com/jobs/1683780993156127": {
+   "company": "Meta",
+   "ct": "meta|ai research scientist robotics loco manipulation",
+   "entry": true,
+   "first_seen": 1796814618,
+   "intern": false,
+   "last_seen": 1796814618,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796623200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI Research Scientist, Robotics - Loco-Manipulation",
+   "url": "https://www.metacareers.com/jobs/1683780993156127/"
   },
   "metacareers.com/jobs/1751935042548465": {
    "company": "Meta",
@@ -32862,8 +32890,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2128,
- "saved_at": 1796814343,
+ "run_n": 2129,
+ "saved_at": 1796815175,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33802,27 +33830,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796814618.68179,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796814618.68179,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796814618.68179,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796814618.68179,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796814618.68179,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
