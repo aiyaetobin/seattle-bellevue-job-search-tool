@@ -17533,7 +17533,7 @@
    "entry": false,
    "first_seen": 1796403013,
    "intern": true,
-   "last_seen": 1796662511.3213341,
+   "last_seen": 1796856012.8309782,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796342400.0,
@@ -18572,6 +18572,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer I (entry level)",
    "url": "https://jobright.ai/jobs/info/6b067de508cc74812e5e90bd?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b06de2de9f77ff31f6cf3a4": {
+   "company": "Amazon",
+   "ct": "amazon|front end engineer internship",
+   "entry": false,
+   "first_seen": 1796856012,
+   "intern": true,
+   "last_seen": 1796856012,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-interns",
+   "title": "Front-End Engineer Internship \u2013 2027 (US)",
+   "url": "https://jobright.ai/jobs/info/6b06de2de9f77ff31f6cf3a4?utm_campaign=1079&utm_source=git"
   },
   "jobright.ai/jobs/info/6b074aa520135524ca72b98f": {
    "company": "Atlassian",
@@ -21355,7 +21369,7 @@
    "entry": false,
    "first_seen": 1796250013,
    "intern": false,
-   "last_seen": 1796769312.0500743,
+   "last_seen": 1796856012.8309782,
    "loc": "Seattle",
    "new": true,
    "posted": 1787658143.562,
@@ -33366,8 +33380,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2267,
- "saved_at": 1796855755,
+ "run_n": 2268,
+ "saved_at": 1796856065,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
