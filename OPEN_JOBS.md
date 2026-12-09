@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1131 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1132 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -515,6 +515,7 @@ _1131 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Anthropic | Research Engineer / Scientist,  Pretraining Alignment | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
 |  | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://stripe.com/jobs/search?gh_jid=8465328) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Molecular Hematopathology Lab | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Molecular-Hematopathology-Lab_REQ-0000139266-2) |
 |  | Cisco | AI Governance Compliance Specialist | 5 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/AI-Governance-Compliance-Specialist_2032680) |
@@ -805,7 +806,6 @@ _1131 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Cohere | Software Engineer, GPU Infrastructure | Seattle | 2026-11-06 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics (DIDD) | Seattle, WA | 2026-11-06 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics--DIDD-_REQ-0000138141-1) |
 |  | Apple | Security Engineer - Developer Experience | Seattle | 2026-11-06 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690608/security-engineer-developer-experience) |
-|  | Apple | Technical Enablement Engineer  | Seattle | 2026-11-06 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200690606/technical-enablement-engineer) |
 
 ## Internships
 

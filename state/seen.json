@@ -9060,7 +9060,7 @@
    "entry": false,
    "first_seen": 1796170512,
    "intern": true,
-   "last_seen": 1796690112.4041698,
+   "last_seen": 1796776520.4501033,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793923200,
@@ -12982,6 +12982,20 @@
    "title": "Product Engineer, Finetuning ",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503755008"
   },
+  "greenhouse.io/job/5506000008": {
+   "company": "Anthropic",
+   "ct": "anthropic|research engineer scientist pretraining alignment",
+   "entry": false,
+   "first_seen": 1796776520,
+   "intern": false,
+   "last_seen": 1796776520,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796776224.0,
+   "source": "greenhouse:Anthropic",
+   "title": "Research Engineer / Scientist,  Pretraining Alignment",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008"
+  },
   "greenhouse.io/job/5555819004": {
    "company": "Stoke Space",
    "ct": "stoke space|information security systems engineer",
@@ -13260,7 +13274,7 @@
    "entry": false,
    "first_seen": 1796257512,
    "intern": false,
-   "last_seen": 1796690112.4041698,
+   "last_seen": 1796776520.4501033,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1794156122.0,
@@ -14526,7 +14540,7 @@
    "entry": false,
    "first_seen": 1796171110,
    "intern": false,
-   "last_seen": 1796690112.4041698,
+   "last_seen": 1796776520.4501033,
    "loc": "Seattle, USA",
    "new": true,
    "posted": 1796170991.0,
@@ -15897,7 +15911,7 @@
    "ct": "spacex|infrastructure security engineer bare metal platform",
    "entry": false,
    "first_seen": 1796084418,
-   "last_seen": 1796690112.4041698,
+   "last_seen": 1796776520.4501033,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796084219.0,
@@ -16035,7 +16049,7 @@
    "ct": "spacex|wireless software engineer starlink",
    "entry": false,
    "first_seen": 1796084112,
-   "last_seen": 1796690112.4041698,
+   "last_seen": 1796776520.4501033,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796083923.0,
@@ -24549,7 +24563,7 @@
    "entry": false,
    "first_seen": 1796343924,
    "intern": true,
-   "last_seen": 1796690112.4041698,
+   "last_seen": 1796776520.4501033,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796256000.0,
@@ -32708,8 +32722,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2000,
- "saved_at": 1796776268,
+ "run_n": 2001,
+ "saved_at": 1796776617,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33648,27 +33662,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796776520.4501033,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796776520.4501033,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796776520.4501033,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796776520.4501033,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796776520.4501033,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
