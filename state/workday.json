@@ -98,6 +98,20 @@
    "title": "Computer Vision Engineer \u2013 Lunar Permanence",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Computer-Vision-Engineer_R76266"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Cyber-Defense-Analyst_R72065": {
+   "company": "Blue Origin",
+   "ct": "blue origin|cyber defense analyst",
+   "entry": false,
+   "first_seen": 1796780127,
+   "intern": false,
+   "last_seen": 1796780127,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796780150.1961179,
+   "source": "workday:Blue Origin",
+   "title": "Cyber Defense Analyst",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Cyber-Defense-Analyst_R72065"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Design-Engineer---Platform-Project-Sunrise_R75751": {
    "company": "Blue Origin",
    "ct": "blue origin|design engineer platform project sunrise",
@@ -237,6 +251,20 @@
    "source": "workday:Blue Origin",
    "title": "Flight Operations Engineer - Lunar Permanence",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Flight-Operations-Engineer---Lunar-Permanence_R72434"
+  },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Liquid-System-Responsible-Engineer_R71921-1": {
+   "company": "Blue Origin",
+   "ct": "blue origin|liquid system responsible engineer",
+   "entry": false,
+   "first_seen": 1796780127,
+   "intern": false,
+   "last_seen": 1796780127,
+   "loc": "5 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796780150.1961327,
+   "source": "workday:Blue Origin",
+   "title": "Liquid System Responsible Engineer",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Liquid-System-Responsible-Engineer_R71921-1"
   },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156": {
    "company": "Blue Origin",
@@ -1653,7 +1681,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796761426,
+ "saved_at": 1796780240,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
