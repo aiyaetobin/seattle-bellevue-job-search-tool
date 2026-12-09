@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1116 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1116 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -915,8 +915,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | UX Engineer Intern | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1Nr) |
 | 🏫 | Amazon.com Services LLC | Data Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Business Intelligence Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-77138031-9cd1-4d1c-9c7e-781282d3b2ee?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
@@ -1248,7 +1248,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Amazon | Business Intelligence Engineer Intern | Seattle, WA | 2026-10-08 | 2026-12-01 | [apply](https://go.vansh.nyc/PX) |
 | 🏫 | Amazon | Systems Development Engineer Intern, (US) 2027 | Bellevue, WA | 2026-10-08 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-07 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30484?icims=1) |
-| 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-07 | 2026-12-01 | [apply](https://go.vansh.nyc/FX) |
 | 🏫 | Microsoft | Applied Scientist Intern | Redmond, WA | 2026-10-07 | 2026-12-01 | [apply](https://go.vansh.nyc/FW) |
 | 🏫 | Salesforce | Tableau Research Intern | Seattle, WA | 2026-10-07 | 2026-12-01 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252-1) |
 | 🏫 | Salesforce | Tableau Research Intern | Seattle, WA | 2026-10-07 | 2026-12-01 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---Tableau-Research_JR363252) |
