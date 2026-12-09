@@ -11872,6 +11872,20 @@
    "title": "Operations Technical Data Intern",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009"
   },
+  "greenhouse.io/job/4544466009": {
+   "company": "TerraPower",
+   "ct": "terrapower|program engineer rim tedev",
+   "entry": false,
+   "first_seen": 1796831114,
+   "intern": false,
+   "last_seen": 1796831114,
+   "loc": "Bellevue, Washington, United States; Everett, Washington, United States",
+   "new": true,
+   "posted": 1796830946.0,
+   "source": "greenhouse:TerraPower",
+   "title": "Program Engineer, RIM & TEDEV",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4544466009"
+  },
   "greenhouse.io/job/4577764006": {
    "company": "CoreWeave",
    "ct": "coreweave|software engineer kubernetes",
@@ -17593,7 +17607,7 @@
    "entry": true,
    "first_seen": 1796485212,
    "intern": false,
-   "last_seen": 1796744711.9320083,
+   "last_seen": 1796831114.214468,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796428800.0,
@@ -17789,7 +17803,7 @@
    "entry": true,
    "first_seen": 1796312111,
    "intern": false,
-   "last_seen": 1796744711.9320083,
+   "last_seen": 1796831114.214468,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1796256000.0,
@@ -32918,8 +32932,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2183,
- "saved_at": 1796830922,
+ "run_n": 2184,
+ "saved_at": 1796831149,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33858,32 +33872,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796830823.3983643,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796830823.3983643,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796830823.3983643,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796830823.3983643,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796830823.3983643,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
