@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1114 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1115 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -487,6 +487,7 @@ _1114 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Blue Origin | Engineer - Quality | Greater Seattle Area | 2026-12-09 | 2026-12-09 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Engineer---Quality_R73320) |
 |  | Snap | Software Engineer, ML Infrastructure, Level 4, ML Platform Experience | 3 Locations incl. Seattle-area WA | 2026-12-09 | 2026-12-09 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-2) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, UWMC – Montlake Transfusion Services | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000139431-1) |
 |  | CoreWeave | Software Engineer, Infrastructure Execute | New York, NY / San Francisco, CA / Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006) |
@@ -805,7 +806,6 @@ _1114 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Shield AI | FPGA Design Engineer (R5347) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0) |
 |  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
-|  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
 
 ## Internships
 
