@@ -1,10 +1,10 @@
 # Job-type trends
 
-_Updated 2026-12-09 17:05 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-09 17:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 157 roles (previous 7 days: 114)
+## Last 7 days: 158 roles (previous 7 days: 114)
 
-Plus **83 internships** (previous 7 days: 33), listed separately in OPEN_JOBS.md.
+Plus **85 internships** (previous 7 days: 33), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Plus **83 internships** (previous 7 days: 33), listed separately in OPEN_JOBS.md
 | 3 | ML / AI / applied science | 25 | 16% | 14 | +11 |
 | 4 | Embedded / firmware / hardware | 9 | 6% | 5 | +4 |
 | 5 | Security | 9 | 6% | 4 | +5 |
-| 6 | Frontend / mobile / XR | 4 | 3% | 7 | -3 |
+| 6 | Frontend / mobile / XR | 5 | 3% | 7 | -2 |
 | 7 | Solutions / support / sales eng | 4 | 3% | 1 | +3 |
 | 8 | Other | 3 | 2% | 3 | +0 |
 | 9 | QA / test automation | 3 | 2% | 4 | -1 |
@@ -29,16 +29,16 @@ Plus **83 internships** (previous 7 days: 33), listed separately in OPEN_JOBS.md
 | QA / test automation | 3 | 4 | 2 | 3 |
 | Embedded / firmware / hardware | 9 | 5 | 4 | 1 |
 | Infra / cloud / DevOps / SRE | 28 | 19 | 9 | 9 |
-| Frontend / mobile / XR | 4 | 7 | 5 | 0 |
+| Frontend / mobile / XR | 5 | 7 | 5 | 0 |
 | Solutions / support / sales eng | 4 | 1 | 2 | 2 |
 | General SWE / SDE | 71 | 51 | 34 | 35 |
 | Other | 3 | 3 | 3 | 1 |
-| **Total full-time** | 157 | 114 | 83 | 70 |
-| Internships | 83 | 33 | 48 | 37 |
+| **Total full-time** | 158 | 114 | 83 | 70 |
+| Internships | 85 | 33 | 48 | 37 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 27
+- Amazon: 28
 - SpaceX: 15
 - Apple: 11
 - Blue Origin: 9
