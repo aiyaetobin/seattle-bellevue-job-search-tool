@@ -2687,7 +2687,7 @@
    "ct": "amazon|network development engineer aws adc networking",
    "entry": false,
    "first_seen": 1796058310,
-   "last_seen": 1796751016.258254,
+   "last_seen": 1796837710.6580386,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "posted": 1795996800.0,
    "source": "amazon:seattle-area",
@@ -11337,7 +11337,7 @@
    "ct": "terrapower|reactor dfma engineer",
    "entry": false,
    "first_seen": 1796051111,
-   "last_seen": 1796751016.258254,
+   "last_seen": 1796837710.6580386,
    "loc": "Bellevue, Washington, United States",
    "posted": 1778702720.0,
    "source": "greenhouse:TerraPower",
@@ -13311,6 +13311,20 @@
    "source": "greenhouse:Stoke Space",
    "title": "Flight System Safety Responsible Engineer",
    "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6233629004"
+  },
+  "greenhouse.io/job/6239630004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|stage responsible engineer re",
+   "entry": false,
+   "first_seen": 1796837710,
+   "intern": false,
+   "last_seen": 1796837710,
+   "loc": "Kent, Washington",
+   "new": true,
+   "posted": 1793399488.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Stage Responsible Engineer (RE) ",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004"
   },
   "greenhouse.io/job/6240727004": {
    "company": "Truveta",
@@ -33030,8 +33044,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2205,
- "saved_at": 1796837443,
+ "run_n": 2206,
+ "saved_at": 1796837741,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33417,7 +33431,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796837414.6750267,
    "sig": "a11139fa2cd9"
   },
