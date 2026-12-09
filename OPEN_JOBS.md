@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1131 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1131 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1085,7 +1085,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | ByteDance | Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/15E) |
 | 🏫 | ByteDance | Machine Learning Engineer Intern, AML-Engine-Orchestration | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/17K) |
 | 🏫 | Annapurna Labs | Software Development Engineer Intern, Annapurna Labs - 2027 | Seattle, WA | 2026-10-31 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4460336386/) |
-| 🏫 | Microsoft | Applied Scientist: Internship Opportunities, Turing | Redmond, WA | 2026-10-31 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4485359288/) |
 | 🏫 | USAFacts | AI & Software Engineering Intern | Bellevue, WA | 2026-10-31 | 2026-12-01 | [apply](https://go.vansh.nyc/13s) |
 | 🏫 | Integrate | Software Engineering Intern (Summer 2027) | Seattle, WA | 2026-10-31 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3/application?utm_source=aprameyak) |
 | 🏫 | Qumulo | Software Development Engineer (Seattle) - Internship 2027 | Seattle, WA | 2026-10-31 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/qumulo/43855947-3a85-4d1c-8b8e-e0c0ddcaf183/application?utm_source=aprameyak) |
