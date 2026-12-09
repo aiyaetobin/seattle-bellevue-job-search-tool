@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1137 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1137 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -860,6 +860,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SM) |
 | 🏫 | Crane Company | Software Engineering Intern | Lynnwood, WA | 2026-12-04 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4497577625/) |
 | 🏫 | TerraPower | Project Engineering Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535490009) |
+| 🏫 | Crane Co. | Software Engineering Intern | Lynnwood, Washington |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-internships-2027) |
+| 🏫 | Crane Co. | Software Engineering Intern | Lynnwood, Washington |  | 2026-12-04 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-new-grad-jobs-2027) |
 | 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
 | 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SY) |
 | 🏫 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
