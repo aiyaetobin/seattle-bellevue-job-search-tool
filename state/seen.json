@@ -31714,6 +31714,20 @@
    "title": "Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)",
    "url": "https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/bytedance-7717151597931776309?s=gh-new-grad-jobs-2027": {
+   "company": "ByteDance",
+   "ct": "bytedance|software engineer graduate gpu resource efficiency",
+   "entry": true,
+   "first_seen": 1796792422,
+   "intern": false,
+   "last_seen": 1796792422,
+   "loc": "Seattle, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start",
+   "url": "https://zapply.jobs/l/d/bytedance-7717151597931776309?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/greenhouse-sonyinteractiveentertainmentglobal-6260713004?s=gh-new-grad-it-jobs-2027": {
    "company": "Sony Interactive Entertainment",
    "ct": "sony interactive entertainment|contract it support specialist",
@@ -32792,8 +32806,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2054,
- "saved_at": 1796792214,
+ "run_n": 2055,
+ "saved_at": 1796792519,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33732,37 +33746,37 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796792117.3444955,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796792117.3444955,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796792117.3444955,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796792117.3444955,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796792117.3444955,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
-   "fail": 12,
+   "fail": 13,
    "fail_since": 1796789109.950543,
    "sig": "416a3a6004a7"
   },
