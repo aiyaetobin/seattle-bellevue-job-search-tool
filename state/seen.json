@@ -3013,7 +3013,7 @@
    "entry": true,
    "first_seen": 1796167212,
    "intern": false,
-   "last_seen": 1796773213.6524413,
+   "last_seen": 1796859613.9688897,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -3538,6 +3538,34 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer, Amazon MSK",
    "url": "https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk"
+  },
+  "amazon.jobs/job/10624863": {
+   "company": "Amazon",
+   "ct": "amazon|forward deployed engineer aws sde early career",
+   "entry": true,
+   "first_seen": 1796859613,
+   "intern": false,
+   "last_seen": 1796859613,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796858594,
+   "source": "simplify:newgrad",
+   "title": "Forward Deployed Engineer - AWS SDE Early Career",
+   "url": "https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027"
+  },
+  "amazon.jobs/job/10624864": {
+   "company": "Amazon",
+   "ct": "amazon|forward deployed engineer software engineer early career",
+   "entry": true,
+   "first_seen": 1796859613,
+   "intern": false,
+   "last_seen": 1796859613,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796858594,
+   "source": "simplify:newgrad",
+   "title": "Forward Deployed Engineer \u2013 Software Engineer Early Career",
+   "url": "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027"
   },
   "amazon.jobs/job/10624874": {
    "company": "Amazon",
@@ -18401,6 +18429,20 @@
    "title": "Software Engineer (Associate or Experienced)",
    "url": "https://jobright.ai/jobs/info/6af6465c79862a378dcf2a30?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6afc520007bef169f50006a0": {
+   "company": "Arup",
+   "ct": "arup|its engineer",
+   "entry": true,
+   "first_seen": 1796859613,
+   "intern": false,
+   "last_seen": 1796859613,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "ITS Engineer",
+   "url": "https://jobright.ai/jobs/info/6afc520007bef169f50006a0?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6afcec6fe8a9612f4e0dd04a": {
    "company": "Microsoft",
    "ct": "microsoft|research intern firmware security",
@@ -19391,7 +19433,7 @@
    "entry": true,
    "first_seen": 1796773213,
    "intern": false,
-   "last_seen": 1796773213,
+   "last_seen": 1796859613.9688897,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796688000.0,
@@ -33408,8 +33450,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2279,
- "saved_at": 1796859347,
+ "run_n": 2280,
+ "saved_at": 1796859644,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
