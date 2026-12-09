@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1115 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1113 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -282,7 +282,6 @@ _1115 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Atlassian | Security Engineer, 2027 Graduate U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-20 | 2026-11-30 | [apply](https://www.atlassian.com/company/careers/details/25997) |
 | 🎓 | Amazon | Software Engineer – Early Career | Seattle, WA | 2026-10-19 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) |
 | 🎓 | Amazon Web Services | SDE Verification & Monitoring, AWS Governance | Seattle, WA | 2026-10-19 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10587873/sde-verification--monitoring-aws-governance?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon Web Services | Software Development Engineer - AgentCore, AWS Agentic AI | Seattle, WA | 2026-10-19 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10591991/software-development-engineer--agentcore-aws-agentic-ai?cmpid=DA_INAD200785B) |
 | 🎓 | SpaceX | New Grad 2027: Engineer, GNC | Redmond, WA | 2026-10-19 | 2026-11-30 | [apply](https://go.vansh.nyc/Uj) |
 | 🎓 | SpaceX | New Grad 2027: Engineer, Software, Starlink | Redmond, WA | 2026-10-19 | 2026-11-30 | [apply](https://go.vansh.nyc/Uo) |
 | 🎓 | SpaceX | New Grad 2027: Engineer, Software Security, Starlink | Redmond, WA | 2026-10-19 | 2026-11-30 | [apply](https://go.vansh.nyc/Uq) |
@@ -704,7 +703,6 @@ _1115 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 |  | OpenAI | Data Engineer, Core Experimentation | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/2796d32a-9f7c-4008-a2c5-50dd53b0f2fe) |
 |  | OpenAI | AI Systems Engineer, Codex Agents | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588) |
 |  | OpenAI | Software Engineer, API Multicloud | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/4070d52e-0263-4cd5-9107-052b4ecc1209) |
-|  | OpenAI | Forward Deployed Engineer (FDE), Healthcare - Seattle | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/a4332746-163e-4506-b62a-90758fb7a950) |
 |  | OpenAI | Machine Learning Engineer, Core Experimentation | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/9d4d2727-27f3-4a63-857c-a96466130645) |
 |  | OpenAI | Forward Deployed Engineer (FDE) - Seattle | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9) |
 |  | OpenAI | Physical Network & Structured Cabling Engineer | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/9eb3a6a6-adff-4e82-83b6-97df514ba9bd) |
@@ -806,6 +804,8 @@ _1115 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 |  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
+|  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
+|  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
 
 ## Internships
 
