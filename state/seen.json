@@ -13740,6 +13740,20 @@
    "title": "Cloud Security Engineer",
    "url": "https://stripe.com/jobs/search?gh_jid=7867389"
   },
+  "greenhouse.io/job/7899565": {
+   "company": "Allen Institute for AI",
+   "ct": "allen institute for ai|research engineer asta",
+   "entry": false,
+   "first_seen": 1796853013,
+   "intern": false,
+   "last_seen": 1796853013,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1778705409.0,
+   "source": "greenhouse:Allen Institute for AI",
+   "title": "Research Engineer, Asta",
+   "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/7899565"
+  },
   "greenhouse.io/job/7904219003": {
    "company": "Axon",
    "ct": "axon|unified communications integration engineer public safety",
@@ -33310,8 +33324,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2257,
- "saved_at": 1796852743,
+ "run_n": 2258,
+ "saved_at": 1796853043,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
