@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1117 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1117 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1027,7 +1027,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Meta | Research Scientist Intern - Computational Photography & Computer Vision | Redmond, WA | 2026-11-09 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1670489511324528) |
 | 🏫 | DoorDash | Machine Learning Intern (Masters) - Summer 2027 | Seattle, WA | 2026-11-07 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4470193563/) |
 | 🏫 | Shield AI | 2027 Summer Intern - Hardware Test, Software Engineering #6342 | Seattle, WA, US | 2026-11-06 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29) |
-| 🏫 | DataRobot | Software Design Engineer Intern | Seattle, WA | 2026-11-06 | 2026-12-01 | [apply](https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764) |
 | 🏫 | Shield AI | Perception Software Engineering Intern - Hardware Test - Software Engineering | Seattle, WA | 2026-11-06 | 2026-12-02 | [apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true) |
 | 🏫 | Shield | Perception Software Engineering Intern, Hardware Test | Seattle, WA | 2026-11-06 | 2026-12-02 | [apply](https://go.vansh.nyc/1Ou) |
 | 🏫 | T-Mobile | Summer 2027 Business Development, Physical & Edge AI Internship | Bellevue, WA | 2026-11-06 | 2026-12-01 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Business-Development--Physical---Edge-AI-Internship_REQ380654?utm_source=aprameyak) |
@@ -1040,6 +1039,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | T-Mobile | Summer 2027 Software Engineering Internship | Bellevue, WA | 2026-11-06 | 2026-12-01 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380768?utm_source=aprameyak) |
 | 🏫 | T-Mobile | Summer 2027 Software Engineer HR Data Products Internship | Bellevue, WA | 2026-11-06 | 2026-12-01 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineer-HR-Data-Products-Internship_REQ380916?utm_source=aprameyak) |
 | 🏫 | T-Mobile | Summer 2027 AI Strategist Internship | Bellevue, WA | 2026-11-06 | 2026-12-01 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-AI-Strategist-Internship_REQ381279?utm_source=aprameyak) |
+| 🏫 | DataRobot | Software Design Engineer Intern | Seattle, WA | 2026-11-06 | 2026-12-01 | [apply](https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764) |
 | 🏫 | Microsoft | Research Intern - Research in Software Engineering - ML Systems - Agents | Redmond, WA | 2026-11-05 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557054069) |
 | 🏫 | Meta | Research Scientist Intern - Generative AI & Computational Photography | Redmond, WA | 2026-11-05 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2862704290847533) |
 | 🏫 | Meta | Research Scientist Intern - Generative AI & Computational Photography | Redmond, WA | 2026-11-05 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2572072169967580) |
@@ -1382,7 +1382,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Blue Origin | Aerospace Software Applications Engineer 1 Intern - Aerospace Software Apps | Seattle, WA | 2026-08-11 | 2026-12-01 | [apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306) |
 | 🏫 | TikTok | Software Engineer Intern - Global E-commerce-Search | Seattle, WA | 2026-08-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670839727059339525) |
 | 🏫 | TikTok | Software Engineer Intern - Global E-commerce-Search | Seattle, WA | 2026-08-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670839752644233525) |
-| 🏫 | Axon | Software Engineer Intern | Seattle, WA | 2026-08-07 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003) |
 | 🏫 | ByteDance | Machine Learning Research Scientist Intern - Seed AI for Science - Atomistic AI | Seattle, WA | 2026-08-07 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7670855041951795509/detail) |
 | 🏫 | Microsoft | Software Engineer Intern, Cloud & Distributed Backend | Redmond, WA | 2026-08-07 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0) |
 | 🏫 | Microsoft | Software Engineer Intern, AI/ML & LLM | Redmond, WA | 2026-08-07 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922929&query=intern&sort_by=relevance&start=0) |
