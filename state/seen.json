@@ -3223,7 +3223,7 @@
    "entry": false,
    "first_seen": 1796346469,
    "intern": false,
-   "last_seen": 1796779219.238146,
+   "last_seen": 1796865910.7996364,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796342400.0,
@@ -3237,7 +3237,7 @@
    "entry": false,
    "first_seen": 1796346469,
    "intern": false,
-   "last_seen": 1796779219.238146,
+   "last_seen": 1796865910.7996364,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796342400.0,
@@ -15106,6 +15106,20 @@
    "title": "Android Engineer, Terminal, US",
    "url": "https://stripe.com/jobs/search?gh_jid=8465328"
   },
+  "greenhouse.io/job/8466522": {
+   "company": "Amperity",
+   "ct": "amperity|it systems engineer",
+   "entry": false,
+   "first_seen": 1796865910,
+   "intern": false,
+   "last_seen": 1796865910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796865701.0,
+   "source": "greenhouse:Amperity",
+   "title": "IT Systems Engineer",
+   "url": "https://amperity.com/careers?gh_jid=8466522#openpositions"
+  },
   "greenhouse.io/job/8469895": {
    "company": "Smartsheet Job Ads",
    "ct": "smartsheet job ads|software engineering internship agent engineering",
@@ -21549,7 +21563,7 @@
    "entry": false,
    "first_seen": 1796692819,
    "intern": false,
-   "last_seen": 1796779219.238146,
+   "last_seen": 1796865910.7996364,
    "loc": "Seattle",
    "new": true,
    "posted": 1796692663.194,
@@ -33136,6 +33150,62 @@
    "title": "Intern Data Analytics - IT programs",
    "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|test engineering intern",
+   "entry": false,
+   "first_seen": 1796865910,
+   "intern": true,
+   "last_seen": 1796865910,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Test Engineering Intern",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027"
+  },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-new-grad-jobs-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|test engineering intern",
+   "entry": false,
+   "first_seen": 1796865910,
+   "intern": true,
+   "last_seen": 1796865910,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Test Engineering Intern",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-new-grad-jobs-2027"
+  },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|systems engineering intern",
+   "entry": false,
+   "first_seen": 1796865910,
+   "intern": true,
+   "last_seen": 1796865910,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Systems Engineering Intern",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027"
+  },
+  "zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-new-grad-jobs-2027": {
+   "company": "Crane Co.",
+   "ct": "crane|systems engineering intern",
+   "entry": false,
+   "first_seen": 1796865910,
+   "intern": true,
+   "last_seen": 1796865910,
+   "loc": "Lynnwood, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Systems Engineering Intern",
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-internships-2027": {
    "company": "Crane Co.",
    "ct": "crane|software engineering intern",
@@ -33576,8 +33646,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2300,
- "saved_at": 1796865643,
+ "run_n": 2301,
+ "saved_at": 1796865941,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33963,8 +34033,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796865315.2183058,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
