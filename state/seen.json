@@ -18846,7 +18846,7 @@
    "ct": "identity digital|software engineer i entry level",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796092217.6262708,
+   "last_seen": 1796906110.3971663,
    "loc": "Bellevue, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -33954,8 +33954,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2435,
- "saved_at": 1796905856,
+ "run_n": 2436,
+ "saved_at": 1796906141,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34341,8 +34341,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796905815.199798,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
