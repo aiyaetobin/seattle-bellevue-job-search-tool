@@ -18458,7 +18458,7 @@
    "ct": "overland ai|software engineer behaviors planning",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796438711.110938,
+   "last_seen": 1796874012.4891691,
    "loc": "Seattle, WA, United States",
    "posted": 1795824000.0,
    "source": "markdown:jobright-newgrad",
@@ -19580,6 +19580,34 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer- CTJ - POLY",
    "url": "https://jobright.ai/jobs/info/6b187fb7cba916cb1a637f35?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd": {
+   "company": "Atlassian",
+   "ct": "atlassian|data scientist graduate u s",
+   "entry": true,
+   "first_seen": 1796874012,
+   "intern": false,
+   "last_seen": 1796874012,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-data",
+   "title": "Data Scientist, 2027 Graduate U.S.",
+   "url": "https://jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b1a098d04b7a4c0cd6a213f": {
+   "company": "Microsoft",
+   "ct": "microsoft|firmware engineer schie",
+   "entry": true,
+   "first_seen": 1796874012,
+   "intern": false,
+   "last_seen": 1796874012,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Firmware Engineer (SCHIE)",
+   "url": "https://jobright.ai/jobs/info/6b1a098d04b7a4c0cd6a213f?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -33702,8 +33730,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2327,
- "saved_at": 1796873739,
+ "run_n": 2328,
+ "saved_at": 1796874043,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
