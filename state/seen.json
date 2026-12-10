@@ -9522,7 +9522,7 @@
    "entry": false,
    "first_seen": 1796667311,
    "intern": true,
-   "last_seen": 1796840412.3302908,
+   "last_seen": 1796926815.157692,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796663845,
@@ -18319,6 +18319,20 @@
    "title": "Software Engineering Intern - CTJ - TS",
    "url": "https://jobright.ai/jobs/info/6ac12f568ff3fb9b3bc7d2ce?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6ac5387e0e027c0f3b3ad915": {
+   "company": "Meta",
+   "ct": "meta|software engineering intern",
+   "entry": false,
+   "first_seen": 1796926815,
+   "intern": true,
+   "last_seen": 1796926815,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineering Intern",
+   "url": "https://jobright.ai/jobs/info/6ac5387e0e027c0f3b3ad915?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6ac54a344ac55253f5d75c3d": {
    "company": "Overland AI",
    "ct": "overland ai|internship software engineering",
@@ -18778,6 +18792,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer I, Commerce",
    "url": "https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6afe0b818cffea7c97c8fa26": {
+   "company": "Truveta",
+   "ct": "truveta|winter software engineering intern",
+   "entry": false,
+   "first_seen": 1796926815,
+   "intern": true,
+   "last_seen": 1796926815,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "markdown:jobright-interns",
+   "title": "Winter Software Engineering Intern",
+   "url": "https://jobright.ai/jobs/info/6afe0b818cffea7c97c8fa26?utm_campaign=1079&utm_source=git"
   },
   "jobright.ai/jobs/info/6afe4baf8cffea7c97c91eca": {
    "company": "SpaceX",
@@ -29118,7 +29146,7 @@
    "entry": false,
    "first_seen": 1796580911,
    "intern": true,
-   "last_seen": 1796840412.3302908,
+   "last_seen": 1796926815.157692,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796429820.0,
@@ -32365,7 +32393,7 @@
    "ct": "copycat ai|founding product engineer ai",
    "entry": false,
    "first_seen": 1796061615,
-   "last_seen": 1796840412.3302908,
+   "last_seen": 1796926815.157692,
    "loc": "Seattle, WA, US",
    "posted": 1795888815.7403257,
    "source": "yc:seattle",
@@ -33894,7 +33922,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1796836211.7034268,
+   "last_seen": 1796926815.157692,
    "loc": "Washington-Bellevue",
    "new": false,
    "posted": 1793524213.5121646,
@@ -34108,8 +34136,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2504,
- "saved_at": 1796926543,
+ "run_n": 2505,
+ "saved_at": 1796926853,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34495,8 +34523,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796926212.4170413,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
