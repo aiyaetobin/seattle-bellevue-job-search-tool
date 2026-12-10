@@ -823,8 +823,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Truveta | Winter Software Engineering Intern | Seattle, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6afe0b818cffea7c97c8fa26?utm_campaign=1079&utm_source=git) |
 | 🏫 | Meta | Software Engineering Intern | Bellevue, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ac5387e0e027c0f3b3ad915?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, Platform Security (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27b851f9d9308370b28ac?utm_campaign=1079&utm_source=git) |
-| 🏫 | Nintendo | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27697829a3bada160545f?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae277c3829a3bada1605503?utm_campaign=1079&utm_source=git) |
+| 🏫 | Nintendo | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27697829a3bada160545f?utm_campaign=1079&utm_source=git) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Agent Engineering | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1Wc) |
 | 🏫 | Smartsheet | Software Engineering Internship, Table Team | Bellevue, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a5080cb7d2a9b3f64e89a?utm_campaign=1079&utm_source=git) |
