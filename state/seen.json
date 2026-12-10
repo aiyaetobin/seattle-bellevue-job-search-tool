@@ -11464,6 +11464,20 @@
    "title": "Quality Assurance Engineer",
    "url": "https://www.governmentjobs.com/careers/kingcounty/jobs/5528922/quality-assurance-engineer"
   },
+  "governmentjobs.com/careers/seattle/jobs/5575463/application-developer-itp-b-bu": {
+   "company": "City of Seattle",
+   "ct": "city of seattle|application developer itp b bu",
+   "entry": false,
+   "first_seen": 1796861111,
+   "intern": false,
+   "last_seen": 1796861111,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": null,
+   "source": "neogov:City of Seattle",
+   "title": "Application Developer (ITP-B, BU)",
+   "url": "https://www.governmentjobs.com/careers/seattle/jobs/5575463/application-developer-itp-b-bu"
+  },
   "greenhouse.io/job/4010025201": {
    "company": "Appen",
    "ct": "appen|data collection moderator ai projects",
@@ -13773,6 +13787,20 @@
    "source": "greenhouse:MORSE Corp",
    "title": "Machine Learning Engineer",
    "url": "https://boards.greenhouse.io/morsecorp/jobs/7834009003?gh_jid=7834009003"
+  },
+  "greenhouse.io/job/7837133003": {
+   "company": "Axon",
+   "ct": "axon|software engineer intern",
+   "entry": false,
+   "first_seen": 1796861111,
+   "intern": true,
+   "last_seen": 1796861111,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1786141805,
+   "source": "simplify:internships",
+   "title": "Software Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003"
   },
   "greenhouse.io/job/7848623": {
    "company": "Allen Institute for AI",
@@ -33450,8 +33478,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2284,
- "saved_at": 1796860865,
+ "run_n": 2285,
+ "saved_at": 1796861147,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33837,7 +33865,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1796860516.791735,
    "sig": "a11139fa2cd9"
   },
