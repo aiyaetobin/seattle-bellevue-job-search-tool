@@ -3665,6 +3665,34 @@
    "title": "Software Development Engineer, AWS Context",
    "url": "https://www.amazon.jobs/en/jobs/10625105/software-development-engineer-aws-context"
   },
+  "amazon.jobs/job/10626281": {
+   "company": "Amazon",
+   "ct": "amazon|software engineer dynamodb performance",
+   "entry": false,
+   "first_seen": 1796931614,
+   "intern": false,
+   "last_seen": 1796931614,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Engineer, DynamoDB Performance",
+   "url": "https://www.amazon.jobs/en/jobs/10626281/software-engineer-dynamodb-performance"
+  },
+  "amazon.jobs/job/10626282": {
+   "company": "Amazon",
+   "ct": "amazon|software engineer dynamodb performance",
+   "entry": false,
+   "first_seen": 1796931614,
+   "intern": false,
+   "last_seen": 1796931614,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Engineer, DynamoDB Performance",
+   "url": "https://www.amazon.jobs/en/jobs/10626282/software-engineer-dynamodb-performance"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -20771,7 +20799,7 @@
    "entry": false,
    "first_seen": 1796325613,
    "intern": false,
-   "last_seen": 1796844916.006119,
+   "last_seen": 1796931614.512437,
    "loc": "Seattle",
    "new": true,
    "posted": 1796256000.0,
@@ -31638,7 +31666,7 @@
    "entry": false,
    "first_seen": 1796411416,
    "intern": true,
-   "last_seen": 1796844916.006119,
+   "last_seen": 1796931614.512437,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796342400.0,
@@ -34192,8 +34220,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2520,
- "saved_at": 1796931361,
+ "run_n": 2521,
+ "saved_at": 1796931662,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34584,7 +34612,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796931614.512437,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
