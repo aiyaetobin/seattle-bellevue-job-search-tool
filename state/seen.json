@@ -16825,6 +16825,20 @@
    "title": "Software Engineer Intern- Helios- 2027",
    "url": "https://grnh.se/qc2k08m61us"
   },
+  "grnh.se/v7u1aibk7us": {
+   "company": "Anduril",
+   "ct": "anduril|early career systems engineer",
+   "entry": true,
+   "first_seen": 1796901012,
+   "intern": false,
+   "last_seen": 1796901012,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796277600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "2027 Early Career Systems Engineer",
+   "url": "https://grnh.se/v7u1aibk7us"
+  },
   "h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer": {
    "company": "H2O.ai",
    "ct": "h2o ai|software engineer",
@@ -33898,8 +33912,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2418,
- "saved_at": 1796900747,
+ "run_n": 2419,
+ "saved_at": 1796901048,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
