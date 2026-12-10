@@ -3707,6 +3707,20 @@
    "title": "Software Engineer, DynamoDB Performance",
    "url": "https://www.amazon.jobs/en/jobs/10626282/software-engineer-dynamodb-performance"
   },
+  "amazon.jobs/job/10626449": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer aws simple storage service s3",
+   "entry": false,
+   "first_seen": 1796940615,
+   "intern": false,
+   "last_seen": 1796940615,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, AWS Simple Storage Service, S3 ",
+   "url": "https://www.amazon.jobs/en/jobs/10626449/software-development-engineer-aws-simple-storage-service-s3"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -31050,6 +31064,20 @@
    "title": "AI Labs Summer Internship, Emerging Talent",
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248-2?utm_source=aprameyak"
   },
+  "salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1": {
+   "company": "Salesforce",
+   "ct": "salesforce|summer intern devops engineer security government",
+   "entry": false,
+   "first_seen": 1796940615,
+   "intern": true,
+   "last_seen": 1796940615,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "jsonfeed:aprameyak-interns-2027",
+   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1?utm_source=aprameyak"
+  },
   "salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911": {
    "company": "Salesforce",
    "ct": "salesforce|summer intern software engineer security government",
@@ -34416,8 +34444,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2550,
- "saved_at": 1796940415,
+ "run_n": 2551,
+ "saved_at": 1796940657,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35356,32 +35384,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796940318.172576,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796940318.172576,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796940318.172576,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796940318.172576,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796940318.172576,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
