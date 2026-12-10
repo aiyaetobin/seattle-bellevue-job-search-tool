@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1120 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1120 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -823,6 +823,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Agent Engineering | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1Wc) |
 | 🏫 | Fluke Corporation | Verification and Validation Intern | Everett, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a075f3323ac5e829eae8c?utm_campaign=1079&utm_source=git) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ac54a344ac55253f5d75c3d?utm_campaign=1079&utm_source=git) |
+| 🏫 | Coding Mind Academy | 3D Unity Game Developer/Instructor | Redmond, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a1273488581ad6430dced?utm_campaign=1079&utm_source=git) |
 | 🏫 | Microsoft | Research Intern - Firmware Security | Redmond, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6afcec6fe8a9612f4e0dd04a?utm_campaign=1079&utm_source=git) |
 | 🏫 | Amazon | Front-End Engineer Internship – 2027 (US) | Seattle, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6b06de2de9f77ff31f6cf3a4?utm_campaign=1079&utm_source=git) |
 | 🏫 | Amazon | Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA) | Redmond, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6ac5aa25372c01f6cd73ae4a?utm_campaign=1079&utm_source=git) |

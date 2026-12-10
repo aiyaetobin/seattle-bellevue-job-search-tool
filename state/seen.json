@@ -19651,6 +19651,20 @@
    "title": "Firmware Engineer (SCHIE)",
    "url": "https://jobright.ai/jobs/info/6b1a098d04b7a4c0cd6a213f?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b1a1273488581ad6430dced": {
+   "company": "Coding Mind Academy",
+   "ct": "coding mind academy|3d unity game developer instructor",
+   "entry": false,
+   "first_seen": 1796879111,
+   "intern": true,
+   "last_seen": 1796879111,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-interns",
+   "title": "3D Unity Game Developer/Instructor",
+   "url": "https://jobright.ai/jobs/info/6b1a1273488581ad6430dced?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -32588,7 +32602,7 @@
    "entry": true,
    "first_seen": 1796792422,
    "intern": false,
-   "last_seen": 1796792422,
+   "last_seen": 1796879111.2352264,
    "loc": "Seattle, Washington",
    "new": true,
    "posted": null,
@@ -33772,8 +33786,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2344,
- "saved_at": 1796878856,
+ "run_n": 2345,
+ "saved_at": 1796879156,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34159,8 +34173,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796878815.1301136,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
