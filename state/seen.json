@@ -19559,7 +19559,7 @@
    "entry": true,
    "first_seen": 1796708413,
    "intern": false,
-   "last_seen": 1796794818.2562451,
+   "last_seen": 1796881512.829226,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796601600.0,
@@ -19664,6 +19664,20 @@
    "source": "markdown:jobright-interns",
    "title": "3D Unity Game Developer/Instructor",
    "url": "https://jobright.ai/jobs/info/6b1a1273488581ad6430dced?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b1a22bdcb7d2a9b3f64dca3": {
+   "company": "Sinclair Inc.",
+   "ct": "sinclair|associate engineer software development",
+   "entry": true,
+   "first_seen": 1796881512,
+   "intern": false,
+   "last_seen": 1796881512,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Associate Engineer, Software Development",
+   "url": "https://jobright.ai/jobs/info/6b1a22bdcb7d2a9b3f64dca3?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -33786,8 +33800,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2352,
- "saved_at": 1796881253,
+ "run_n": 2353,
+ "saved_at": 1796881543,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34173,7 +34187,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796881512.829226,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
