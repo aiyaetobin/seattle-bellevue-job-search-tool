@@ -12446,7 +12446,7 @@
    "entry": false,
    "first_seen": 1796701512,
    "intern": false,
-   "last_seen": 1796788213.8766437,
+   "last_seen": 1796874911.2094755,
    "loc": "Kirkland, WA",
    "new": true,
    "posted": 1796701372.0,
@@ -33730,8 +33730,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2330,
- "saved_at": 1796874647,
+ "run_n": 2331,
+ "saved_at": 1796874962,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
