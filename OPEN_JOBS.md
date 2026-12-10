@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1118 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1119 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -479,6 +479,7 @@ _1118 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Worldscape Technology | AFSIM Software Engineer, Forward Deployed | Redmond, Washington | 2026-12-10 | 2026-12-10 | [apply](https://jobs.lever.co/worldscape-technology/a4c4b6e4-daf6-4123-97c1-0e877a2c0b7a) |
 |  | Starbucks | decision scientist, Business Planning & Analysis | Seattle, WA, US | 2026-12-10 | 2026-12-10 | [apply](https://starbucks.eightfold.ai/careers/job/481082104039) |
 |  | Salesforce | Data Scientist - MTS | Washington - Bellevue | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953) |
 |  | Amperity | IT Systems Engineer | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://amperity.com/careers?gh_jid=8466522#openpositions) |
@@ -805,7 +806,6 @@ _1118 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
 |  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
 |  | Shield AI | Mission Systems Software Engineer (R5888) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/ad864afa-eb47-4f0e-8f0a-fea72f6b1fe3) |
-|  | Shield AI | FPGA Design Engineer (R5347) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0) |
 
 ## Internships
 

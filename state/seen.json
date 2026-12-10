@@ -12538,6 +12538,20 @@
    "title": "Firmware Engineer",
    "url": "https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006"
   },
+  "greenhouse.io/job/4800373007": {
+   "company": "Anduril",
+   "ct": "anduril|mission software engineer air vehicle autonomy genswe",
+   "entry": false,
+   "first_seen": 1796928611,
+   "intern": false,
+   "last_seen": 1796928611,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1753478479.0,
+   "source": "greenhouse:Anduril",
+   "title": "Mission Software Engineer, Air Vehicle Autonomy, GenSWE",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4800373007?gh_jid=4800373007"
+  },
   "greenhouse.io/job/4802146007": {
    "company": "Anduril",
    "ct": "anduril|early career software engineer",
@@ -25005,6 +25019,20 @@
    "title": "Game Engine Engineer - Platform",
    "url": "https://jobs.lever.co/worldscape-technology/599859f7-02f1-45f8-ae01-ff9a412d5743/apply"
   },
+  "jobs.lever.co/worldscape-technology/a4c4b6e4-daf6-4123-97c1-0e877a2c0b7a": {
+   "company": "Worldscape Technology",
+   "ct": "worldscape technology|afsim software engineer forward deployed",
+   "entry": false,
+   "first_seen": 1796928611,
+   "intern": false,
+   "last_seen": 1796928611,
+   "loc": "Redmond, Washington",
+   "new": true,
+   "posted": 1796928430.151,
+   "source": "lever:Worldscape Technology",
+   "title": "AFSIM Software Engineer, Forward Deployed",
+   "url": "https://jobs.lever.co/worldscape-technology/a4c4b6e4-daf6-4123-97c1-0e877a2c0b7a"
+  },
   "jobs.lever.co/worldscape-technology/a50f83c7-63d7-4df9-b5da-a6944d933e58": {
    "company": "Worldscape Technology",
    "ct": "worldscape technology|software engineer full stack backend",
@@ -34150,8 +34178,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2510,
- "saved_at": 1796928364,
+ "run_n": 2511,
+ "saved_at": 1796928657,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
