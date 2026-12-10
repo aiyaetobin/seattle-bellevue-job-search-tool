@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1119 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1116 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -191,16 +191,13 @@ _1119 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer - Platform Engineering & Emerging Technology | Seattle, WA | 2026-11-05 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10597677/apply) |
 | 🎓 | Amazon | Software Developer Engineer 1 - Security Platform | Seattle, WA | 2026-11-05 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform) |
 | 🎓 | Russell Investments | Quantitative Performance Analyst | Seattle, WA | 2026-11-05 | 2026-11-30 | [apply](https://russell.wd5.myworkdayjobs.com/russellinvestments/job/Seattle/Quantitative-Performance-Analyst_R-04179) |
-| 🎓 | ByLabs | AI Blockchain Security Engineer | Seattle, WA | 2026-11-04 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4464166851/) |
 | 🎓 | Twitch | Software Development Engineer 1 - Security Platform | Seattle, WA | 2026-11-04 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/twitch/jobs/8931345002) |
 | 🎓 | Twitch | Software Development Engineer 1 - Security Platform | Seattle, WA | 2026-11-04 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/twitch/jobs/8931343002) |
 | 🎓 | Nuance Labs | New Grad: Member of Technical Staff — Model Optimization and Inference | Seattle, WA | 2026-11-04 | 2026-11-30 | [apply](https://go.vansh.nyc/1g7) |
 | 🎓 | Apple | Software Engineer - Visual Intelligence | Seattle, WA | 2026-11-04 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200693087-3337) |
 | 🎓 | Nooks | Software Engineer | Seattle, WA | 2026-11-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/nooks/6cdc7c9c-d782-415c-91c5-12bdcc31a7b0/application?embed=true) |
 | 🎓 | Nooks | Software Engineer | Seattle, WA | 2026-11-04 | 2026-11-30 | [apply](https://go.vansh.nyc/1g9) |
-| 🎓 | General Motors | Software Systems Engineer, Data Labeling Engineering - Early Career | Seattle, Washington, United States; Greater Seattle Area | 2026-11-04 | 2026-11-30 | [apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer (Embedded Systems) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://go.vansh.nyc/1ec) |
-| 🎓 | TikTok USDS JV | Software Engineer Graduate (Search) - 2027 Start | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://careers.tiktokusds.com/usds/position/7692944776280443141/detail) |
 | 🎓 | Microsoft | Software Engineering IC2 | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://go.vansh.nyc/19Q) |
 | 🎓 | Truveta | Software Engineer - Data Fulfillment | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6240727004) |
 | 🎓 | Amazon | Software Development Engineer, Robotics | Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://go.vansh.nyc/19D) |
@@ -806,6 +803,9 @@ _1119 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
 |  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
 |  | Shield AI | Mission Systems Software Engineer (R5888) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/ad864afa-eb47-4f0e-8f0a-fea72f6b1fe3) |
+|  | Shield AI | FPGA Design Engineer (R5347) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0) |
+|  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
+|  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 
 ## Internships
 
@@ -1054,7 +1054,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Stoke Space | Software Intern | Kent, WA | 2026-11-04 | 2026-12-01 | [apply](https://go.vansh.nyc/1m5) |
 | 🏫 | USAFacts | AI Product Intern | Bellevue, WA | 2026-11-04 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4478239009?utm_source=aprameyak) |
 | 🏫 | Microsoft | Software Engineer Intern, Teamwork Experiences | Redmond, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1dY) |
-| 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA, United States | 2026-11-03 | 2026-12-01 | [apply](https://zapply.jobs/l/d/oracle-wsp-97952?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | CWAN | Gen AI Intern | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1cn) |
 | 🏫 | Sonos | Data Engineering Intern (Seattle) | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://sonos.wd1.myworkdayjobs.com/en-US/Sonos/job/Seattle-WA/Data-Engineering-Intern--Seattle-_R2897-1?utm_source=aprameyak) |
 | 🏫 | Meta | Research Scientist Intern - Robotic Control Policy | Redmond, WA | 2026-11-02 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1872420890835857) |
