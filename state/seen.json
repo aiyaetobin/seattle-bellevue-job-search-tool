@@ -12650,6 +12650,20 @@
    "title": "Firmware Engineer",
    "url": "https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006"
   },
+  "greenhouse.io/job/4734795006": {
+   "company": "CoreWeave",
+   "ct": "coreweave|cloud infrastructure engineer",
+   "entry": false,
+   "first_seen": 1796944212,
+   "intern": false,
+   "last_seen": 1796944212,
+   "loc": "Dallas, TX / Bellevue, WA / Sunnyvale, CA",
+   "new": true,
+   "posted": 1796850375.0,
+   "source": "greenhouse:CoreWeave",
+   "title": "Cloud Infrastructure Engineer",
+   "url": "https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006"
+  },
   "greenhouse.io/job/4800373007": {
    "company": "Anduril",
    "ct": "anduril|mission software engineer air vehicle autonomy genswe",
@@ -34444,8 +34458,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2562,
- "saved_at": 1796943964,
+ "run_n": 2563,
+ "saved_at": 1796944263,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
