@@ -33710,6 +33710,20 @@
    "title": "Cybersecurity - Information System Security Officer",
    "url": "https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026521384?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-boeing-external-careers-JR2026524469?s=gh-new-grad-jobs-2027": {
+   "company": "Boeing",
+   "ct": "boeing|entry level or associate airworthiness regulatory engineer",
+   "entry": true,
+   "first_seen": 1796937912,
+   "intern": false,
+   "last_seen": 1796937912,
+   "loc": "USA - Tukwila, WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Entry Level or Associate Airworthiness & Regulatory Engineer",
+   "url": "https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026524469?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-boeing-external-careers-JR2026527166?s=gh-new-grad-jobs-2027": {
    "company": "Boeing",
    "ct": "boeing|cybersecurity information system security officer isso",
@@ -34332,8 +34346,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2541,
- "saved_at": 1796937644,
+ "run_n": 2542,
+ "saved_at": 1796937953,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
