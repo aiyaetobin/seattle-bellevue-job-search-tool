@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1120 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1120 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -64,10 +64,10 @@ _1120 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Milliman | Healthcare Data Analyst (MedInsight) | Seattle, Washington, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 🎓 | Microsoft | Firmware Engineer II | Redmond, WA | 2026-12-02 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114219) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
+| 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) |
 | 🎓 | Boeing (subsidiaries) | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498) |
 | 🎓 | Boeing | Associate Instrumentation Engineer | USA - Seattle, WA | 2026-12-02 | 2026-12-02 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556972217) |
-| 🎓 | Adobe | Applied Scientist | Seattle, WA | 2026-12-02 | 2026-12-03 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6b105e9c311724ec505f8cb2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
@@ -813,6 +813,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | Microsoft | Research Intern - Quantum Error Correction | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
 | 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027) |
 | 🏫 | Crane Co. | Systems Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027) |
 | 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-new-grad-jobs-2027) |
@@ -864,7 +865,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Cranecompany | Software Engineering Intern | Lynnwood, WA | 2026-12-05 | 2026-12-05 | [apply](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
 | 🏫 | Salesforce | AI Labs Summer Internship, Emerging Talent | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248-2?utm_source=aprameyak) |
 | 🏫 | Salesforce | Summer 2027 Intern - Software Engineer (Security/Government) | Bellevue, WA | 2026-12-05 | 2026-12-05 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911?utm_source=aprameyak) |
-| 🏫 | McKinstry | AI Software Development Intern | Seattle, WA | 2026-12-04 | 2026-12-04 | [apply](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) |
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-04 | 2026-12-04 | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SM) |
 | 🏫 | Crane Company | Software Engineering Intern | Lynnwood, WA | 2026-12-04 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4497577625/) |
@@ -1054,6 +1054,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Rippling | Software Engineer Intern - Backend Focused - Summer 2027 | Seattle, WA | 2026-11-04 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4470491426/) |
 | 🏫 | USAFacts | AI Product Intern | Bellevue, WA | 2026-11-04 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4478239009?utm_source=aprameyak) |
 | 🏫 | Microsoft | Software Engineer Intern, Teamwork Experiences | Redmond, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1dY) |
+| 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA, United States | 2026-11-03 | 2026-12-01 | [apply](https://zapply.jobs/l/d/oracle-wsp-97952?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | CWAN | Gen AI Intern | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://go.vansh.nyc/1cn) |
 | 🏫 | Sonos | Data Engineering Intern (Seattle) | Seattle, WA | 2026-11-03 | 2026-12-01 | [apply](https://sonos.wd1.myworkdayjobs.com/en-US/Sonos/job/Seattle-WA/Data-Engineering-Intern--Seattle-_R2897-1?utm_source=aprameyak) |
 | 🏫 | Meta | Research Scientist Intern - Robotic Control Policy | Redmond, WA | 2026-11-02 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1872420890835857) |
