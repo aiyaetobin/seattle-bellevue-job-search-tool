@@ -819,8 +819,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-new-grad-jobs-2027) |
 | 🏫 | Crane Co. | Systems Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-new-grad-jobs-2027) |
 | 🏫 | Nintendo | Intern - Software Engineer, Platform Security (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27b851f9d9308370b28ac?utm_campaign=1079&utm_source=git) |
-| 🏫 | Nintendo | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae277c3829a3bada1605503?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27697829a3bada160545f?utm_campaign=1079&utm_source=git) |
+| 🏫 | Nintendo | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae277c3829a3bada1605503?utm_campaign=1079&utm_source=git) |
 | 🏫 | Philips | Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027 | Bothell, Washington, United States |  | 2026-12-09 | [apply](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596983?s=gh-internships-2027) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Agent Engineering | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1Wc) |
