@@ -29098,6 +29098,20 @@
    "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
    "url": "https://www.linkedin.com/jobs/view/4500600666/"
   },
+  "linkedin.com/jobs/view/4500812334": {
+   "company": "Amazon Science",
+   "ct": "amazon science|applied scientist customer experience and business trends customer experience and business trends",
+   "entry": true,
+   "first_seen": 1796908511,
+   "intern": false,
+   "last_seen": 1796908511,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796903700.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Customer Experience and Business Trends, Customer Experience and Business Trends",
+   "url": "https://www.linkedin.com/jobs/view/4500812334/"
+  },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
    "ct": "ltm limited|cloud engineer",
@@ -33954,8 +33968,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2443,
- "saved_at": 1796908316,
+ "run_n": 2444,
+ "saved_at": 1796908572,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34346,8 +34360,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 3,
-   "fail_since": 1796907627.889667,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -34895,32 +34908,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796908218.623513,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796908218.623513,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796908218.623513,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796908218.623513,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796908218.623513,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
