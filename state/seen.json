@@ -3629,7 +3629,7 @@
    "entry": false,
    "first_seen": 1796846711,
    "intern": false,
-   "last_seen": 1796846711,
+   "last_seen": 1796933413.3610291,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796774400.0,
@@ -7383,6 +7383,20 @@
    "source": "jsonfeed:kevin-interns-2027",
    "title": "Software Engineering Intern",
    "url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
+  },
+  "cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033": {
+   "company": "Crane Aerospace & Electronics",
+   "ct": "crane aerospace electronics|systems engineering intern",
+   "entry": false,
+   "first_seen": 1796933413,
+   "intern": true,
+   "last_seen": 1796933413,
+   "loc": "Lynnwood, WA",
+   "new": true,
+   "posted": 1796796000.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Systems Engineering Intern",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033"
   },
   "cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977": {
    "company": "Crane Co.",
@@ -13516,7 +13530,7 @@
    "entry": false,
    "first_seen": 1796413512,
    "intern": false,
-   "last_seen": 1796846711.859291,
+   "last_seen": 1796933413.3610291,
    "loc": "Kent, Washington",
    "new": true,
    "posted": 1762394882.0,
@@ -19405,7 +19419,7 @@
    "entry": true,
    "first_seen": 1796240417,
    "intern": false,
-   "last_seen": 1796846711.859291,
+   "last_seen": 1796933413.3610291,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796169600.0,
@@ -21575,7 +21589,7 @@
    "entry": false,
    "first_seen": 1796846711,
    "intern": false,
-   "last_seen": 1796846711,
+   "last_seen": 1796933413.3610291,
    "loc": "Seattle",
    "new": true,
    "posted": 1796846686.997,
@@ -23981,7 +23995,7 @@
    "entry": false,
    "first_seen": 1796327711,
    "intern": true,
-   "last_seen": 1796847012.275231,
+   "last_seen": 1796933413.3610291,
    "loc": "Tukwila, Washington",
    "new": true,
    "posted": 1796327477.692,
@@ -29336,6 +29350,20 @@
    "title": "Applied Scientist, Customer Experience and Business Trends, Customer Experience and Business Trends",
    "url": "https://www.linkedin.com/jobs/view/4500812334/"
   },
+  "linkedin.com/jobs/view/4500894269": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer robotics manipulation and automation",
+   "entry": true,
+   "first_seen": 1796933413,
+   "intern": false,
+   "last_seen": 1796933413,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796929620.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
+   "url": "https://www.linkedin.com/jobs/view/4500894269/"
+  },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
    "ct": "ltm limited|cloud engineer",
@@ -32528,7 +32556,7 @@
    "entry": true,
    "first_seen": 1796587509,
    "intern": false,
-   "last_seen": 1796847012.275231,
+   "last_seen": 1796933413.3610291,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": null,
@@ -34220,8 +34248,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2526,
- "saved_at": 1796933145,
+ "run_n": 2527,
+ "saved_at": 1796933444,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34607,8 +34635,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
-   "fail_since": 1796932510.193833,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
