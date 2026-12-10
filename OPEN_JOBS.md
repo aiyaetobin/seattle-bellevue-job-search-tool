@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1121 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1120 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -32,7 +32,6 @@ _1121 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | CoreWeave | Software Engineer, Infrastructure Execute | Bellevue, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Atlassian | Data Scientist, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd?utm_campaign=Data%20Analysis&utm_source=1103) |
-| 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Microsoft | Research Scientist - Economist | Redmond, WA +2 | 2026-12-08 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557130912) |
 | 🎓 | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/greenhouse-spacex-8975263002?s=gh-new-grad-it-jobs-2027) |
@@ -806,6 +805,7 @@ _1121 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
 |  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
+|  | Shield AI | Mission Systems Software Engineer (R5888) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/ad864afa-eb47-4f0e-8f0a-fea72f6b1fe3) |
 
 ## Internships
 
@@ -822,6 +822,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Crane Co. | Systems Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027) |
 | 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-new-grad-jobs-2027) |
 | 🏫 | Crane Co. | Systems Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-new-grad-jobs-2027) |
+| 🏫 | Smartsheet Job Ads | Software Engineering Intern, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://go.vansh.nyc/1X9) |
 | 🏫 | Smartsheet | Software Engineering Internship, Resource Management Team | Bellevue, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1afcb68a4d453428afec33?utm_campaign=1079&utm_source=git) |
 | 🏫 | Rakuten International | Intern - Software Engineer, AI User Experience | Bellevue, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1af2cb62673928271bb18a?utm_campaign=1079&utm_source=git) |
 | 🏫 | Truveta | Winter Software Engineering Intern | Seattle, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6afe0b818cffea7c97c8fa26?utm_campaign=1079&utm_source=git) |
@@ -830,6 +831,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Nintendo | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27697829a3bada160545f?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae277c3829a3bada1605503?utm_campaign=1079&utm_source=git) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
+| 🏫 | Philips | Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027 | Bothell, Washington, United States |  | 2026-12-09 | [apply](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596983?s=gh-internships-2027) |
 | 🏫 | Crane Aerospace & Electronics | Systems Engineering Intern | Lynnwood, WA | 2026-12-09 | 2026-12-10 | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Agent Engineering | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1Wc) |

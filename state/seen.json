@@ -9726,6 +9726,20 @@
    "title": "DevOps Engineer Intern, Security & Government",
    "url": "https://go.vansh.nyc/1X0"
   },
+  "go.vansh.nyc/1X9": {
+   "company": "Smartsheet Job Ads",
+   "ct": "smartsheet job ads|software engineering intern resource management team",
+   "entry": false,
+   "first_seen": 1796939417,
+   "intern": true,
+   "last_seen": 1796939417,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796860800,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Software Engineering Intern, Resource Management Team",
+   "url": "https://go.vansh.nyc/1X9"
+  },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -14096,7 +14110,7 @@
    "entry": false,
    "first_seen": 1796853013,
    "intern": false,
-   "last_seen": 1796853013,
+   "last_seen": 1796939417.3141084,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1778705409.0,
@@ -34374,8 +34388,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2546,
- "saved_at": 1796939141,
+ "run_n": 2547,
+ "saved_at": 1796939453,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34761,8 +34775,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796939111.2965431,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
