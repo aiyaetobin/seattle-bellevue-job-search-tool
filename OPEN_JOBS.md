@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1118 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1116 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -18,7 +18,6 @@ _1118 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Dev Engineer II - AMZ27736.1 | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://www.amazon.jobs/jobs/10623945/apply) |
 | 🎓 | FS Studio | Robot Teleoperator | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Microsoft | Research Scientist - Economist | Redmond, WA +2 | 2026-12-08 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557130912) |
 | 🎓 | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/greenhouse-spacex-8975263002?s=gh-new-grad-it-jobs-2027) |
@@ -52,7 +51,6 @@ _1118 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027) |
 | 🎓 | ByteDance | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington |  | 2026-12-03 | [apply](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | SpaceX | RF Front-End Module Design Engineer - RFIC Engineering | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) |
-| 🎓 | Microsoft | Software Engineer - Red Team | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557045558) |
 | 🎓 | Twitch | Software Engineer I, Commerce | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Palantir Technologies | Software Engineer - Apollo Platform | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a557daaae07d60a8d0119c6?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok | Software Engineer Graduate (Global E-commerce-Search) - 2027 Start | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a73f26c1ce9647cdbcaa9c2?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -806,6 +804,8 @@ _1118 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
 |  | Shield AI | Mission Systems Software Engineer (R5888) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/ad864afa-eb47-4f0e-8f0a-fea72f6b1fe3) |
 |  | Shield AI | FPGA Design Engineer (R5347) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0) |
+|  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
+|  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 
 ## Internships
 
