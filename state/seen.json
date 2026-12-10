@@ -13366,7 +13366,7 @@
    "entry": false,
    "first_seen": 1796655625,
    "intern": false,
-   "last_seen": 1796828710.9225764,
+   "last_seen": 1796915113.0101533,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796655435.0,
@@ -22948,6 +22948,20 @@
    "source": "ashby:Perplexity",
    "title": "Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)",
    "url": "https://jobs.ashbyhq.com/Perplexity/f3814af2-55a3-49a5-b0cb-67199a2a45fb"
+  },
+  "jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9": {
+   "company": "Plaid",
+   "ct": "plaid|software engineer",
+   "entry": false,
+   "first_seen": 1796915113,
+   "intern": false,
+   "last_seen": 1796915113,
+   "loc": "Seattle Office",
+   "new": true,
+   "posted": 1796915056.46,
+   "source": "ashby:Plaid",
+   "title": "Software Engineer",
+   "url": "https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9"
   },
   "jobs.ashbyhq.com/plaid/664df3be-6be0-432f-8a35-ec7af986fd0d": {
    "company": "Plaid",
@@ -33982,8 +33996,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2465,
- "saved_at": 1796914926,
+ "run_n": 2466,
+ "saved_at": 1796915143,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34369,7 +34383,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796914827.979191,
    "sig": "a11139fa2cd9"
   },
@@ -34923,32 +34937,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796914514.264333,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796914514.264333,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796914514.264333,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796914514.264333,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796914514.264333,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
