@@ -9558,6 +9558,20 @@
    "title": "Software Engineering Intern, Agent Engineering",
    "url": "https://go.vansh.nyc/1Wc"
   },
+  "go.vansh.nyc/1Wn": {
+   "company": "Sinclair",
+   "ct": "sinclair|associate engineer software development",
+   "entry": true,
+   "first_seen": 1796861715,
+   "intern": false,
+   "last_seen": 1796861715,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796860171,
+   "source": "simplify:vanshb03-2027",
+   "title": "Associate Engineer - Software Development",
+   "url": "https://go.vansh.nyc/1Wn"
+  },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -33492,8 +33506,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2286,
- "saved_at": 1796861446,
+ "run_n": 2287,
+ "saved_at": 1796861744,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33879,7 +33893,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 4,
+   "fail": 5,
    "fail_since": 1796860516.791735,
    "sig": "a11139fa2cd9"
   },
