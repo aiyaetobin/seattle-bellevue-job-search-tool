@@ -12102,7 +12102,7 @@
    "entry": false,
    "first_seen": 1796434509,
    "intern": true,
-   "last_seen": 1796780712.5735178,
+   "last_seen": 1796867413.4079964,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796434371.0,
@@ -18616,7 +18616,7 @@
    "ct": "ust|junior full stack developer data coe",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796780712.5735178,
+   "last_seen": 1796867413.4079964,
    "loc": "Bellevue, WA, United States",
    "posted": 1795392000.0,
    "source": "markdown:jobright-newgrad",
@@ -33646,8 +33646,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2305,
- "saved_at": 1796867158,
+ "run_n": 2306,
+ "saved_at": 1796867454,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
