@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1116 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1115 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -254,7 +254,6 @@ _1116 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Applied Scientist - North America Sort Centers - Amazon Transportation Services | Bellevue, WA | 2026-10-29 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10592906/applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services) |
 | 🎓 | Amazon.com | Lab Engineer, LEO - Plexus Lab | Redmond, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10603824/lab-engineer-leo--plexus-lab?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | Software Developer Engineer - Product Knowledge Store | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store) |
-| 🎓 | Amazon Web Services | Software Engineer, AWS Applied AI Solutions | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10599517/software-engineer-aws-applied-ai-solutions?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | ADC Engineer I - Amazon Dedicated Cloud Engineering - Support Engineering | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10592209/apply) |
 | 🎓 | Databricks | Software Engineer - New Grad (2027 Start) | Bellevue, WA | 2026-10-27 | 2026-11-30 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002) |
 | 🎓 | Databricks | Software Engineer - New Grad, Distributed Data Systems (2027 Start) | Bellevue, WA | 2026-10-27 | 2026-11-30 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002) |
@@ -806,6 +805,7 @@ _1116 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Shield AI | FPGA Design Engineer (R5347) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0) |
 |  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
+|  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
 
 ## Internships
 
@@ -1028,8 +1028,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - Next-Generation AI Agents | Redmond, WA | 2026-11-09 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557070079) |
 | 🏫 | Meta | Research Scientist Intern - Computational Photography & Computer Vision | Redmond, WA | 2026-11-09 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1670489511324528) |
 | 🏫 | DoorDash | Machine Learning Intern (Masters) - Summer 2027 | Seattle, WA | 2026-11-07 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4470193563/) |
-| 🏫 | T-Mobile | Summer 2027 Software Engineer HR Data Products Internship | Bellevue, WA | 2026-11-07 | 2026-12-01 | [apply](https://careers.t-mobile.com/summer-2027-software-engineer-hr-data-products-internship/job/0E6A1B5A2FFE7163DD8D9BDCDEC8033B) |
-| 🏫 | T-Mobile | Summer 2027 AI Strategist Internship | Bellevue, WA | 2026-11-06 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4488458077/) |
 | 🏫 | Shield AI | 2027 Summer Intern - Hardware Test, Software Engineering #6342 | Seattle, WA, US | 2026-11-06 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29) |
 | 🏫 | DataRobot | Software Design Engineer Intern | Seattle, WA | 2026-11-06 | 2026-12-01 | [apply](https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764) |
 | 🏫 | Shield AI | Perception Software Engineering Intern - Hardware Test - Software Engineering | Seattle, WA | 2026-11-06 | 2026-12-02 | [apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true) |
