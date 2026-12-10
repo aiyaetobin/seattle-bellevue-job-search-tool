@@ -686,6 +686,20 @@
    "title": "Software Engineer, Backend \u2013 Webex Signaling",
    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041"
   },
+  "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035": {
+   "company": "CrowdStrike",
+   "ct": "crowdstrike|it launch intern summer",
+   "entry": false,
+   "first_seen": 1796944909,
+   "intern": true,
+   "last_seen": 1796944909,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796944993.9247718,
+   "source": "workday:CrowdStrike",
+   "title": "IT Launch Intern (Summer 2027)",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035"
+  },
   "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046": {
    "company": "CrowdStrike",
    "ct": "crowdstrike|it launch intern summer",
@@ -1835,7 +1849,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796944122,
+ "saved_at": 1796945035,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -1885,7 +1899,8 @@
   },
   "workday:Chewy": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796944909.961233,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
