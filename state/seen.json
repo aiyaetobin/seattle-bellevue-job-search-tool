@@ -17999,6 +17999,20 @@
    "title": "Software Engineer Graduate (E-Commerce) - 2027 Start",
    "url": "https://jobright.ai/jobs/info/6a798c5bb17cba5690362eeb?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a79bf4bbb6ca93ae5617fd4": {
+   "company": "Second Order Effects",
+   "ct": "second order effects|embedded engineer",
+   "entry": true,
+   "first_seen": 1796913310,
+   "intern": false,
+   "last_seen": 1796913310,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Embedded Engineer",
+   "url": "https://jobright.ai/jobs/info/6a79bf4bbb6ca93ae5617fd4?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6a79c504a26ccc369f83abed": {
    "company": "TikTok",
    "ct": "tiktok|software engineer intern global e commerce search fall",
@@ -33968,8 +33982,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2459,
- "saved_at": 1796913120,
+ "run_n": 2460,
+ "saved_at": 1796913361,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34355,8 +34369,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796913023.3400087,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -34909,32 +34922,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796913023.3400087,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796913023.3400087,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796913023.3400087,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796913023.3400087,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796913023.3400087,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
