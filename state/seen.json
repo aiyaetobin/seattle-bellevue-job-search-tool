@@ -3657,7 +3657,7 @@
    "entry": false,
    "first_seen": 1796852111,
    "intern": false,
-   "last_seen": 1796852111,
+   "last_seen": 1796938811.369966,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -20071,6 +20071,34 @@
    "title": "Sr Specialist Wireless Cloud Engineer",
    "url": "https://jobright.ai/jobs/info/6b1ac49ab24cbc6d68329e52?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b1af2cb62673928271bb18a": {
+   "company": "Rakuten International",
+   "ct": "rakuten international|intern software engineer ai user experience",
+   "entry": false,
+   "first_seen": 1796938811,
+   "intern": true,
+   "last_seen": 1796938811,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Software Engineer, AI User Experience",
+   "url": "https://jobright.ai/jobs/info/6b1af2cb62673928271bb18a?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b1afcb68a4d453428afec33": {
+   "company": "Smartsheet",
+   "ct": "smartsheet|software engineering internship resource management team",
+   "entry": false,
+   "first_seen": 1796938811,
+   "intern": true,
+   "last_seen": 1796938811,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineering Internship, Resource Management Team",
+   "url": "https://jobright.ai/jobs/info/6b1afcb68a4d453428afec33?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -34346,8 +34374,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2544,
- "saved_at": 1796938540,
+ "run_n": 2545,
+ "saved_at": 1796938852,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
