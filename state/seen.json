@@ -7382,6 +7382,20 @@
    "title": "Software Design Engineer Intern",
    "url": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764"
   },
+  "edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/17757": {
+   "company": "Sinclair Broadcast Group",
+   "ct": "sinclair broadcast|associate engineer software development",
+   "entry": true,
+   "first_seen": 1796865612,
+   "intern": false,
+   "last_seen": 1796865612,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796796000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Associate Engineer, Software Development",
+   "url": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/17757"
+  },
   "edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/16722": {
    "company": "Sinclair",
    "ct": "sinclair|contract associate engineer software development",
@@ -28664,6 +28678,20 @@
    "title": "Confluent Entry Level Software Engineer 2027 - Bellevue",
    "url": "https://www.linkedin.com/jobs/view/4498319879/"
   },
+  "linkedin.com/jobs/view/4498331132": {
+   "company": "Amazon Science",
+   "ct": "amazon science|applied scientist amazon devices",
+   "entry": true,
+   "first_seen": 1796865612,
+   "intern": false,
+   "last_seen": 1796865612,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796861580.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist, Amazon Devices",
+   "url": "https://www.linkedin.com/jobs/view/4498331132/"
+  },
   "linkedin.com/jobs/view/4498827219": {
    "company": "T-Mobile",
    "ct": "t mobile|summer software engineering ai data intelligence internship",
@@ -28747,6 +28775,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Software Engineer, Privacy Infrastructure",
    "url": "https://www.linkedin.com/jobs/view/4500453916/"
+  },
+  "linkedin.com/jobs/view/4500600666": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|forward deployed engineer aws sde early career",
+   "entry": true,
+   "first_seen": 1796865612,
+   "intern": false,
+   "last_seen": 1796865612,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796862660.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
+   "url": "https://www.linkedin.com/jobs/view/4500600666/"
   },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
@@ -33534,8 +33576,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2299,
- "saved_at": 1796865345,
+ "run_n": 2300,
+ "saved_at": 1796865643,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -33921,7 +33963,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796865315.2183058,
    "sig": "a11139fa2cd9"
   },

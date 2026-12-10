@@ -1,11 +1,13 @@
 # Open matching jobs
 
-_1124 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1126 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Amazon Web Services (AWS) | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://www.linkedin.com/jobs/view/4500600666/) |
+| 🎓 | Amazon Science | Applied Scientist, Amazon Devices | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://www.linkedin.com/jobs/view/4498331132/) |
 | 🎓 | Sinclair | Associate Engineer - Software Development | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
 | 🎓 | Sinclair | Associate Engineer - Software Development | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://go.vansh.nyc/1Wn) |
 | 🎓 | Amazon | Forward Deployed Engineer - AWS SDE Early Career | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
@@ -13,6 +15,7 @@ _1124 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | IBM | Confluent Entry Level Software Engineer 2027 - Bellevue | Bellevue, WA | 2026-12-09 | 2026-12-10 | [apply](https://www.linkedin.com/jobs/view/4498319879/) |
 | 🎓 | Amazon | Front-End Engineer – 2027 (US) | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://www.linkedin.com/jobs/view/4494637210/) |
 | 🎓 | Quindar | Forward Deployed Product Engineer | Seattle, WA |  | 2026-12-09 | [apply](https://www.ycombinator.com/companies/quindar/jobs/StwGp7U-forward-deployed-product-engineer) |
+| 🎓 | Sinclair Broadcast Group | Associate Engineer, Software Development | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/17757) |
 | 🎓 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1VF) |
 | 🎓 | ByteDance | Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start | Seattle, Washington |  | 2026-12-09 | [apply](https://zapply.jobs/l/d/bytedance-7717151597931776309?s=gh-new-grad-jobs-2027) |
 | 🎓 | FS Studio | Robot Teleoperator | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
@@ -202,7 +205,6 @@ _1124 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | TikTok USDS JV | Software Engineer Graduate (Search) - 2027 Start | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://careers.tiktokusds.com/usds/position/7692944776280443141/detail) |
 | 🎓 | Microsoft | Software Engineering IC2 | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://go.vansh.nyc/19Q) |
 | 🎓 | Truveta | Software Engineer - Data Fulfillment | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6240727004) |
-| 🎓 | Puget Sound Energy | Engineer In Training - Customer and System Projects | Kent, WA | 2026-11-02 | 2026-11-30 | [apply](https://jobs.pse.com/job/Kent-Engineer-In-Training-Customer-and-System-Projects-WA-98032/1447076200/?feedId=291300) |
 | 🎓 | Amazon | Software Development Engineer, Robotics | Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://go.vansh.nyc/19D) |
 | 🎓 | Amazon | Software Development Engineer, AWS Data Services | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://go.vansh.nyc/19E) |
 | 🎓 | Google | Software Engineer II, Early Career | Kirkland, WA; Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career) |
@@ -804,8 +806,6 @@ _1124 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | Superhuman | Product Security Engineer | Hub - Seattle | 2026-11-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/02c04fe5-783c-4011-b730-96d53db6f863) |
 |  | Crusoe | People Research Scientist | Bellevue, WA - US | 2026-11-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Crusoe/2601c3ec-318b-42f8-ab43-793bb7c4d2ba) |
 |  | Salesforce | Product Security Engineer | 4 Locations incl. Seattle-area WA | 2026-11-04 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Product-Security_JR358978) |
-|  | Writer | AI deployment engineer (West) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/dcf1819e-6890-434f-8b72-8493bc35a7d2) |
-|  | Writer | Software engineer, generative AI | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1) |
 
 ## Internships
 
