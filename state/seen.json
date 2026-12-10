@@ -3385,6 +3385,20 @@
    "title": "Software Development Engineer, Fleet Telematics and Traceability",
    "url": "https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability"
   },
+  "amazon.jobs/job/10622545": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer l7 ddos shield advanced",
+   "entry": false,
+   "first_seen": 1796935513,
+   "intern": false,
+   "last_seen": 1796935513,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, L7 DDoS (Shield Advanced)",
+   "url": "https://www.amazon.jobs/en/jobs/10622545/software-development-engineer-l7-ddos-shield-advanced"
+  },
   "amazon.jobs/job/10622642": {
    "company": "Amazon",
    "ct": "amazon|software development engineer checkout applications team",
@@ -13825,6 +13839,20 @@
    "source": "greenhouse:Truveta",
    "title": "Real World Data Analyst",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6268596004"
+  },
+  "greenhouse.io/job/6288815004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|integration responsible engineer",
+   "entry": false,
+   "first_seen": 1796935513,
+   "intern": false,
+   "last_seen": 1796935513,
+   "loc": "Kent, Washington",
+   "new": true,
+   "posted": 1796935246.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Integration Responsible Engineer",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6288815004"
   },
   "greenhouse.io/job/6620672003": {
    "company": "MORSE Corp",
@@ -34276,8 +34304,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2533,
- "saved_at": 1796935276,
+ "run_n": 2534,
+ "saved_at": 1796935564,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34668,8 +34696,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796935215.048783,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
