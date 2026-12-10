@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1121 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1122 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Boeing | Cybersecurity - Information System Security Officer | USA - Kent, WA |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527862?s=gh-new-grad-jobs-2027) |
 | 🎓 | Boeing | Entry Level or Associate Airworthiness & Regulatory Engineer | USA - Tukwila, WA | 2026-12-10 | 2026-12-10 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Entry-Level-or-Associate-Airworthiness---Regulatory-Engineer_JR2026524469-1) |
 | 🎓 | Amazon | Software Development Engineer, Robotics Manipulation and Automation - 2027 | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://www.linkedin.com/jobs/view/4500894269/) |
 | 🎓 | Harvey Nash | UI/UX Developer | Washington, United States | 2026-12-10 | 2026-12-10 | [apply](https://www.linkedin.com/jobs/view/4489848694/) |
@@ -805,7 +806,6 @@ _1121 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
 |  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
-|  | Shield AI | Mission Systems Software Engineer (R5888) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/ad864afa-eb47-4f0e-8f0a-fea72f6b1fe3) |
 
 ## Internships
 

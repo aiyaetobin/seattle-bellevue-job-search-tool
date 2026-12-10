@@ -33794,6 +33794,20 @@
    "title": "Cybersecurity - Information System Security Officer (ISSO)",
    "url": "https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527166?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-boeing-external-careers-JR2026527862?s=gh-new-grad-jobs-2027": {
+   "company": "Boeing",
+   "ct": "boeing|cybersecurity information system security officer",
+   "entry": true,
+   "first_seen": 1796940017,
+   "intern": false,
+   "last_seen": 1796940017,
+   "loc": "USA - Kent, WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Cybersecurity - Information System Security Officer",
+   "url": "https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527862?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608870?s=gh-new-grad-jobs-2027": {
    "company": "Bristol Myers Squibb",
    "ct": "bristol myers squibb|specialist msat cell therapy engineering services process support",
@@ -34402,8 +34416,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2548,
- "saved_at": 1796939743,
+ "run_n": 2549,
+ "saved_at": 1796940053,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34789,13 +34803,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796939714.0063813,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796940017.5888748,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
