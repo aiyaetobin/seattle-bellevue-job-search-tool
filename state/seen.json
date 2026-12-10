@@ -9656,6 +9656,20 @@
    "title": "Associate Engineer - Software Development",
    "url": "https://go.vansh.nyc/1Wn"
   },
+  "go.vansh.nyc/1X0": {
+   "company": "Salesforce",
+   "ct": "salesforce|devops engineer intern security government",
+   "entry": false,
+   "first_seen": 1796922912,
+   "intern": true,
+   "last_seen": 1796922912,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796921715,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "DevOps Engineer Intern, Security & Government",
+   "url": "https://go.vansh.nyc/1X0"
+  },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -34052,8 +34066,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2491,
- "saved_at": 1796922717,
+ "run_n": 2492,
+ "saved_at": 1796922943,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34992,32 +35006,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796922619.648881,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796922619.648881,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796922619.648881,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796922619.648881,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796922619.648881,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
