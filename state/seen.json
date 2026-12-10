@@ -6962,6 +6962,20 @@
    "title": "Design Engineer I (2026 New Grads Welcome!)",
    "url": "https://careers.leidos.com/jobs/18538004-design-engineer-i-2026-new-grads-welcome?tm_job=R-00198167&tm_event=view&tm_company=2502"
   },
+  "careers.snowflake.com/us/en/job/SNCOUS36D4A57105CC4B6E99858F01AA3A708BEXTERNALENUS4869759FE75D408BB747A81FD48BD898": {
+   "company": "Snowflake",
+   "ct": "snowflake|analytics engineer",
+   "entry": true,
+   "first_seen": 1796876411,
+   "intern": false,
+   "last_seen": 1796876411,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796797200.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Analytics Engineer",
+   "url": "https://careers.snowflake.com/us/en/job/SNCOUS36D4A57105CC4B6E99858F01AA3A708BEXTERNALENUS4869759FE75D408BB747A81FD48BD898"
+  },
   "careers.t-mobile.com/embedded-software-engineer-broadband-cpe/job/A8C4C0B4771F37B0D2E280962F98F9BF": {
    "company": "T-Mobile",
    "ct": "t mobile|embedded software engineer broadband cpe",
@@ -33758,8 +33772,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2335,
- "saved_at": 1796876143,
+ "run_n": 2336,
+ "saved_at": 1796876442,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34145,7 +34159,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796876411.8162465,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
