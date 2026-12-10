@@ -164,7 +164,7 @@
    "entry": true,
    "first_seen": 1796697311,
    "intern": false,
-   "last_seen": 1796784012.6702392,
+   "last_seen": 1796870713.3094838,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796601600,
@@ -2212,7 +2212,7 @@
    "entry": true,
    "first_seen": 1796207711,
    "intern": false,
-   "last_seen": 1796726712.1304176,
+   "last_seen": 1796870713.3094838,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1794825311.9756026,
@@ -3455,6 +3455,20 @@
    "title": "Software Development Engineer, Prime Offers Tech",
    "url": "https://www.amazon.jobs/en/jobs/10623855/software-development-engineer-prime-offers-tech"
   },
+  "amazon.jobs/job/10623945": {
+   "company": "Amazon",
+   "ct": "amazon|software dev engineer ii amz27736 1",
+   "entry": true,
+   "first_seen": 1796870713,
+   "intern": false,
+   "last_seen": 1796870713,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796784313.7161093,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Dev Engineer II - AMZ27736.1",
+   "url": "https://www.amazon.jobs/jobs/10623945/apply"
+  },
   "amazon.jobs/job/10623992": {
    "company": "Amazon",
    "ct": "amazon|applied scientist intern prime air flight sciences vehicle design modeling test vehicle design test prime air dev",
@@ -4659,6 +4673,20 @@
    "source": "markdown:speedyapply-ai-interns-2027",
    "title": "Research Intern - AI System Architecture Modeling and Performance",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557130912": {
+   "company": "Microsoft",
+   "ct": "microsoft|research scientist economist",
+   "entry": true,
+   "first_seen": 1796870713,
+   "intern": false,
+   "last_seen": 1796870713,
+   "loc": "Redmond, WA +2",
+   "new": true,
+   "posted": 1796697913.4517915,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - Economist",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557130912"
   },
   "apply.careers.microsoft.com/careers/job/1970393557132215": {
    "company": "Microsoft",
@@ -15070,7 +15098,7 @@
    "entry": false,
    "first_seen": 1796697311,
    "intern": true,
-   "last_seen": 1796784012.6702392,
+   "last_seen": 1796870713.3094838,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796686226,
@@ -15084,7 +15112,7 @@
    "entry": false,
    "first_seen": 1796697311,
    "intern": true,
-   "last_seen": 1796784012.6702392,
+   "last_seen": 1796870713.3094838,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796688194,
@@ -19461,7 +19489,7 @@
    "entry": true,
    "first_seen": 1796697613,
    "intern": false,
-   "last_seen": 1796784312.1143985,
+   "last_seen": 1796870713.3094838,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796601600.0,
@@ -19475,7 +19503,7 @@
    "entry": true,
    "first_seen": 1796697613,
    "intern": false,
-   "last_seen": 1796784312.1143985,
+   "last_seen": 1796870713.3094838,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796601600.0,
@@ -19821,7 +19849,7 @@
    "entry": false,
    "first_seen": 1796265013,
    "intern": false,
-   "last_seen": 1796784312.1143985,
+   "last_seen": 1796870713.3094838,
    "loc": "Seattle",
    "new": true,
    "posted": 1796256000.0,
@@ -33660,8 +33688,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2316,
- "saved_at": 1796870443,
+ "run_n": 2317,
+ "saved_at": 1796870749,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34047,8 +34075,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796870411.7491524,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
