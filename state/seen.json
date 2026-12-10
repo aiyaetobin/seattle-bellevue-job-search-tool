@@ -18383,6 +18383,48 @@
    "title": "Software Engineer, 2027 Graduate U.S.",
    "url": "https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6ae27697829a3bada160545f": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern software engineer cpu debugger ntd",
+   "entry": false,
+   "first_seen": 1796903413,
+   "intern": true,
+   "last_seen": 1796903413,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Software Engineer, CPU Debugger (NTD)",
+   "url": "https://jobright.ai/jobs/info/6ae27697829a3bada160545f?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6ae277c3829a3bada1605503": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern software engineer cpu profiler ntd",
+   "entry": false,
+   "first_seen": 1796903413,
+   "intern": true,
+   "last_seen": 1796903413,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Software Engineer, CPU Profiler (NTD)",
+   "url": "https://jobright.ai/jobs/info/6ae277c3829a3bada1605503?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6ae27b851f9d9308370b28ac": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern software engineer platform security ntd",
+   "entry": false,
+   "first_seen": 1796903413,
+   "intern": true,
+   "last_seen": 1796903413,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Software Engineer, Platform Security (NTD)",
+   "url": "https://jobright.ai/jobs/info/6ae27b851f9d9308370b28ac?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6ae8f491fb2cd420ace6a780": {
    "company": "SpaceX",
    "ct": "spacex|software engineer starlink",
@@ -33116,7 +33158,7 @@
    "entry": false,
    "first_seen": 1796632510,
    "intern": true,
-   "last_seen": 1796805312.5592148,
+   "last_seen": 1796903413.9178472,
    "loc": "Redmond, Washington, United States",
    "new": true,
    "posted": null,
@@ -33912,8 +33954,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2426,
- "saved_at": 1796903141,
+ "run_n": 2427,
+ "saved_at": 1796903465,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
