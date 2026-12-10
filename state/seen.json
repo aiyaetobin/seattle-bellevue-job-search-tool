@@ -4638,7 +4638,7 @@
    "entry": true,
    "first_seen": 1796772614,
    "intern": false,
-   "last_seen": 1796859022.8629143,
+   "last_seen": 1796945711.0667467,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796254215.167199,
@@ -4666,7 +4666,7 @@
    "entry": true,
    "first_seen": 1796772317,
    "intern": false,
-   "last_seen": 1796859022.8629143,
+   "last_seen": 1796945711.0667467,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796340317.8401732,
@@ -4771,6 +4771,20 @@
    "source": "simplify:internships",
    "title": "Research Intern - Quantum Error Correction",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557132582": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern compiler and runtime optimization of llm inference",
+   "entry": false,
+   "first_seen": 1796945711,
+   "intern": true,
+   "last_seen": 1796945711,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796944252,
+   "source": "simplify:internships",
+   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582"
   },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
@@ -6515,7 +6529,7 @@
    "entry": false,
    "first_seen": 1796772317,
    "intern": true,
-   "last_seen": 1796859022.8629143,
+   "last_seen": 1796945711.0667467,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796685917.903987,
@@ -33204,7 +33218,7 @@
    "entry": true,
    "first_seen": 1796334909,
    "intern": false,
-   "last_seen": 1796859022.8629143,
+   "last_seen": 1796945711.0667467,
    "loc": "Seattle, Washington",
    "new": true,
    "posted": null,
@@ -34458,8 +34472,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2567,
- "saved_at": 1796945476,
+ "run_n": 2568,
+ "saved_at": 1796945768,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
