@@ -28860,6 +28860,20 @@
    "title": "Applied Scientist, Amazon Devices",
    "url": "https://www.linkedin.com/jobs/view/4498331132/"
   },
+  "linkedin.com/jobs/view/4498390030": {
+   "company": "Sinclair Inc.",
+   "ct": "sinclair|associate engineer software development",
+   "entry": true,
+   "first_seen": 1796890513,
+   "intern": false,
+   "last_seen": 1796890513,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796886900.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Associate Engineer, Software Development",
+   "url": "https://www.linkedin.com/jobs/view/4498390030/"
+  },
   "linkedin.com/jobs/view/4498827219": {
    "company": "T-Mobile",
    "ct": "t mobile|summer software engineering ai data intelligence internship",
@@ -33814,8 +33828,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2383,
- "saved_at": 1796890241,
+ "run_n": 2384,
+ "saved_at": 1796890545,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34201,8 +34215,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796890212.532249,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
