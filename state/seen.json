@@ -18294,7 +18294,7 @@
    "ct": "leidos|quality assurance engineer",
    "entry": true,
    "first_seen": 1796007647,
-   "last_seen": 1796805611.6272523,
+   "last_seen": 1796892013.1837122,
    "loc": "Lynnwood, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -19692,6 +19692,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer, Infrastructure Execute",
    "url": "https://jobright.ai/jobs/info/6b1a2eb83f510bd6ac4e8974?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d": {
+   "company": "CoreWeave",
+   "ct": "coreweave|software engineer infrastructure execute",
+   "entry": true,
+   "first_seen": 1796892013,
+   "intern": false,
+   "last_seen": 1796892013,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer, Infrastructure Execute",
+   "url": "https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -33828,8 +33842,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2388,
- "saved_at": 1796891815,
+ "run_n": 2389,
+ "saved_at": 1796892054,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34220,7 +34234,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796892013.1837122,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -34768,32 +34783,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796891718.1196742,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796891718.1196742,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796891718.1196742,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796891718.1196742,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796891718.1196742,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
