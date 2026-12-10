@@ -18418,7 +18418,7 @@
    "ct": "twitch|software engineer i engagement growth",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796838613.0244353,
+   "last_seen": 1796925310.9919586,
    "loc": "Seattle, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -20757,7 +20757,7 @@
    "entry": false,
    "first_seen": 1796665511,
    "intern": false,
-   "last_seen": 1796838613.0244353,
+   "last_seen": 1796925310.9919586,
    "loc": "Seattle",
    "new": true,
    "posted": 1796601600.0,
@@ -34108,8 +34108,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2499,
- "saved_at": 1796925063,
+ "run_n": 2500,
+ "saved_at": 1796925346,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34495,7 +34495,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796925310.9919586,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
