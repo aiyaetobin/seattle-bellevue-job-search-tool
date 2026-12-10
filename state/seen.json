@@ -19847,6 +19847,20 @@
    "title": "Software Engineer, Infrastructure Execute",
    "url": "https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b1ac49ab24cbc6d68329e52": {
+   "company": "AT&T",
+   "ct": "at t|sr specialist wireless cloud engineer",
+   "entry": true,
+   "first_seen": 1796921112,
+   "intern": false,
+   "last_seen": 1796921112,
+   "loc": "Bothell, WA, United States",
+   "new": true,
+   "posted": 1796688000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Sr Specialist Wireless Cloud Engineer",
+   "url": "https://jobright.ai/jobs/info/6b1ac49ab24cbc6d68329e52?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -34038,8 +34052,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2485,
- "saved_at": 1796920852,
+ "run_n": 2486,
+ "saved_at": 1796921154,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34425,8 +34439,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796920812.1575077,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
