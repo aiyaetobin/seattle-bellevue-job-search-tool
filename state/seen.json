@@ -12214,7 +12214,7 @@
    "entry": false,
    "first_seen": 1796421019,
    "intern": true,
-   "last_seen": 1796853912.6716368,
+   "last_seen": 1796940318.172576,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796420948.0,
@@ -16735,7 +16735,7 @@
    "entry": false,
    "first_seen": 1796161215,
    "intern": false,
-   "last_seen": 1796853912.6716368,
+   "last_seen": 1796940318.172576,
    "loc": "Woodinville, WA",
    "new": true,
    "posted": 1796161185.0,
@@ -34416,8 +34416,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2549,
- "saved_at": 1796940053,
+ "run_n": 2550,
+ "saved_at": 1796940415,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34808,8 +34808,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796940017.5888748,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -35357,27 +35356,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796940318.172576,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796940318.172576,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796940318.172576,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796940318.172576,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796940318.172576,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
