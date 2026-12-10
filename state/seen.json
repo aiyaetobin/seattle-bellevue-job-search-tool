@@ -12308,6 +12308,20 @@
    "title": "Mission Software Engineer, Vehicle Software, Frontend",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4672911007?gh_jid=4672911007"
   },
+  "greenhouse.io/job/4673939007": {
+   "company": "Anduril",
+   "ct": "anduril|robotics software engineer air vehicle autonomy",
+   "entry": false,
+   "first_seen": 1796927112,
+   "intern": false,
+   "last_seen": 1796927112,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1741969963.0,
+   "source": "greenhouse:Anduril",
+   "title": "Robotics Software Engineer, Air Vehicle Autonomy",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4673939007?gh_jid=4673939007"
+  },
   "greenhouse.io/job/4673956006": {
    "company": "CoreWeave",
    "ct": "coreweave|systems engineer legal systems",
@@ -34136,8 +34150,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2505,
- "saved_at": 1796926853,
+ "run_n": 2506,
+ "saved_at": 1796927158,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
