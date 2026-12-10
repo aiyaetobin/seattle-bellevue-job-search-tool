@@ -1,12 +1,11 @@
 # Open matching jobs
 
-_1115 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1114 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
-| 🎓 | Amazon Science | Applied Scientist, Customer Experience and Business Trends, Customer Experience and Business Trends | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://www.linkedin.com/jobs/view/4500812334/) |
 | 🎓 | Sinclair Inc. | Associate Engineer, Software Development | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://www.linkedin.com/jobs/view/4498390030/) |
 | 🎓 | Sinclair | Associate Engineer - Software Development | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
 | 🎓 | Sinclair | Associate Engineer - Software Development | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://go.vansh.nyc/1Wn) |
@@ -24,6 +23,7 @@ _1115 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | CoreWeave | Software Engineer, Infrastructure Execute | Bellevue, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Atlassian | Data Scientist, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd?utm_campaign=Data%20Analysis&utm_source=1103) |
+| 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Microsoft | Research Scientist - Economist | Redmond, WA +2 | 2026-12-08 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557130912) |
 | 🎓 | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/greenhouse-spacex-8975263002?s=gh-new-grad-it-jobs-2027) |
@@ -252,7 +252,6 @@ _1115 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA | 2026-10-29 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10592045/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
 | 🎓 | Amazon | Applied Scientist - North America Sort Centers - Amazon Transportation Services | Bellevue, WA | 2026-10-29 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10592906/applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services) |
 | 🎓 | Amazon.com | Lab Engineer, LEO - Plexus Lab | Redmond, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10603824/lab-engineer-leo--plexus-lab?cmpid=DA_INAD200785B) |
-| 🎓 | Amazon.com | Network Development Engineer, Amazon Customer Service | Seattle, WA | 2026-10-29 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10596649/network-development-engineer-amazon-customer-service-?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | Software Developer Engineer - Product Knowledge Store | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store) |
 | 🎓 | Amazon Web Services | Software Engineer, AWS Applied AI Solutions | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10599517/software-engineer-aws-applied-ai-solutions?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | ADC Engineer I - Amazon Dedicated Cloud Engineering - Support Engineering | Seattle, WA | 2026-10-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10592209/apply) |
@@ -806,6 +805,7 @@ _1115 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 |  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
+|  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
 
 ## Internships
 
