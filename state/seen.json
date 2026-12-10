@@ -2985,7 +2985,7 @@
    "entry": false,
    "first_seen": 1796160625,
    "intern": false,
-   "last_seen": 1796853311.07021,
+   "last_seen": 1796939714.0063813,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796083200.0,
@@ -12303,6 +12303,20 @@
    "source": "greenhouse:CoreWeave",
    "title": "Software Engineer, Kubernetes",
    "url": "https://coreweave.com/careers/job?4577764006&board=coreweave&gh_jid=4577764006"
+  },
+  "greenhouse.io/job/4595463008": {
+   "company": "Anthropic",
+   "ct": "anthropic|security software engineer detection response platform",
+   "entry": false,
+   "first_seen": 1796939714,
+   "intern": false,
+   "last_seen": 1796939714,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1742857526.0,
+   "source": "greenhouse:Anthropic",
+   "title": "Security Software Engineer, Detection & Response Platform",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/4595463008"
   },
   "greenhouse.io/job/4613592008": {
    "company": "Anthropic",
@@ -23881,7 +23895,7 @@
    "entry": false,
    "first_seen": 1796334012,
    "intern": false,
-   "last_seen": 1796853311.07021,
+   "last_seen": 1796939714.0063813,
    "loc": "US-WA-Bellevue",
    "new": true,
    "posted": 1796333951.406,
@@ -24121,7 +24135,7 @@
    "entry": false,
    "first_seen": 1796420710,
    "intern": false,
-   "last_seen": 1796853311.07021,
+   "last_seen": 1796939714.0063813,
    "loc": "Tukwila, Washington",
    "new": true,
    "posted": 1796420627.408,
@@ -34388,8 +34402,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2547,
- "saved_at": 1796939453,
+ "run_n": 2548,
+ "saved_at": 1796939743,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34775,7 +34789,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796939714.0063813,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
