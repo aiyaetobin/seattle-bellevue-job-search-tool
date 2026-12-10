@@ -328,7 +328,7 @@
    "entry": false,
    "first_seen": 1796193416,
    "intern": false,
-   "last_seen": 1796853110.2044811,
+   "last_seen": 1796939510.2451777,
    "loc": "Greater Seattle Area",
    "new": false,
    "posted": 1796107035.833159,
@@ -685,6 +685,20 @@
    "source": "workday:Cisco",
    "title": "Software Engineer, Backend \u2013 Webex Signaling",
    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041"
+  },
+  "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046": {
+   "company": "CrowdStrike",
+   "ct": "crowdstrike|it launch intern summer",
+   "entry": false,
+   "first_seen": 1796939510,
+   "intern": true,
+   "last_seen": 1796939510,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1796939614.65985,
+   "source": "workday:CrowdStrike",
+   "title": "IT Launch Intern (Summer 2027)",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046"
   },
   "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622": {
    "company": "CrowdStrike",
@@ -1821,7 +1835,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796938634,
+ "saved_at": 1796939656,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -1856,8 +1870,7 @@
   },
   "workday:Blue Origin": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796937622.266153,
+   "fail": 0,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
@@ -1947,8 +1960,7 @@
   },
   "workday:T-Mobile": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796938617.5711625,
+   "fail": 0,
    "sig": "839032252b99"
   },
   "workday:University of Washington": {
