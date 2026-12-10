@@ -13559,7 +13559,7 @@
    "ct": "storable|software development engineer",
    "entry": true,
    "first_seen": 1796015145,
-   "last_seen": 1796781618.6039724,
+   "last_seen": 1796868309.8286996,
    "loc": "Seattle, WA",
    "posted": 1792563304,
    "source": "simplify:newgrad",
@@ -33646,8 +33646,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2308,
- "saved_at": 1796868047,
+ "run_n": 2309,
+ "saved_at": 1796868358,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34033,7 +34033,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796868017.1378224,
    "sig": "a11139fa2cd9"
   },
