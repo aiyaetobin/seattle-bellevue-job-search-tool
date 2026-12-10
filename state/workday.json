@@ -1106,6 +1106,20 @@
    "title": "GovCloud Distributed Systems Software Engineer",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/GovCloud-Distributed-Systems-Software-Engineer_JR358776"
   },
+  "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953": {
+   "company": "Salesforce",
+   "ct": "salesforce|data scientist mts",
+   "entry": false,
+   "first_seen": 1796868412,
+   "intern": false,
+   "last_seen": 1796868412,
+   "loc": "Washington - Bellevue",
+   "new": true,
+   "posted": 1796868450.8920045,
+   "source": "workday:Salesforce",
+   "title": "Data Scientist - MTS",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953"
+  },
   "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Product-Security_JR358978": {
    "company": "Salesforce",
    "ct": "salesforce|product security engineer",
@@ -1751,7 +1765,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796855027,
+ "saved_at": 1796868538,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
