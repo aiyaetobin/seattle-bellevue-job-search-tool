@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1115 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1115 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -821,8 +821,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-new-grad-jobs-2027) |
 | 🏫 | Crane Co. | Systems Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-new-grad-jobs-2027) |
 | 🏫 | Nintendo | Intern - Software Engineer, Platform Security (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27b851f9d9308370b28ac?utm_campaign=1079&utm_source=git) |
-| 🏫 | Nintendo | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae277c3829a3bada1605503?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27697829a3bada160545f?utm_campaign=1079&utm_source=git) |
+| 🏫 | Nintendo | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae277c3829a3bada1605503?utm_campaign=1079&utm_source=git) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Agent Engineering | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1Wc) |
 | 🏫 | Smartsheet | Software Engineering Internship, Table Team | Bellevue, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a5080cb7d2a9b3f64e89a?utm_campaign=1079&utm_source=git) |
@@ -833,8 +833,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ac54a344ac55253f5d75c3d?utm_campaign=1079&utm_source=git) |
 | 🏫 | Coding Mind Academy | 3D Unity Game Developer/Instructor | Redmond, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a1273488581ad6430dced?utm_campaign=1079&utm_source=git) |
 | 🏫 | Microsoft | Research Intern - Firmware Security | Redmond, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6afcec6fe8a9612f4e0dd04a?utm_campaign=1079&utm_source=git) |
-| 🏫 | Amazon | Front-End Engineer Internship – 2027 (US) | Seattle, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6b06de2de9f77ff31f6cf3a4?utm_campaign=1079&utm_source=git) |
-| 🏫 | Amazon | Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA) | Redmond, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6ac5aa25372c01f6cd73ae4a?utm_campaign=1079&utm_source=git) |
 | 🏫 | Rakuten | Intern - Software Engineer, AI User Experience | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Knowledge Graph | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://go.vansh.nyc/1V5) |
 | 🏫 | Amazon.com Services LLC | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test, Vehicle... | Seattle, WA | 2026-12-08 | 2026-12-09 | [apply](https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-new-grad-jobs-2027) |
@@ -859,7 +857,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship, Table Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Table Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1Ue) |
 | 🏫 | Smartsheet Job Ads | Product Management Internship - AI Experiences Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
-| 🏫 | Amazon | Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA) | Seattle, WA, United States | 2026-12-07 | 2026-12-07 | [apply](https://jobright.ai/jobs/info/6abfd6ab0e027c0f3b39e2a3?utm_campaign=1079&utm_source=git) |
 | 🏫 | EngRadar | Software Engineering Intern | Tukwila, WA | 2026-12-06 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4498940810/) |
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf) |
 | 🏫 | Microsoft | Research Intern - AI System Architecture Modeling and Performance | Redmond, WA +1 | 2026-12-05 | 2026-12-05 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115280) |
@@ -893,7 +890,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | T-Mobile | Software Engineering AI & Data Intelligence Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | 🏫 | Snap | Research Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
 | 🏫 | Crane Co. | Software Engineer Intern | Lynnwood, WA | 2026-12-04 | 2026-12-06 | [apply](https://go.vansh.nyc/1Tp) |
-| 🏫 | Amazon | Software Development Engineer Apprentice - Military Veterans | Bellevue, WA, United States | 2026-12-04 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a550e634119652ff3862f49?utm_campaign=1079&utm_source=git) |
 | 🏫 | Tmobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | 🏫 | Microsoft | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, WA | 2026-12-03 | 2026-12-04 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114605) |
 | 🏫 | Pacific Defense | Software Engineering Intern- Mukilteo, WA | Mukilteo, WA | 2026-12-03 | 2026-12-06 | [apply](https://apply.workable.com/j/C366B12CAE) |
