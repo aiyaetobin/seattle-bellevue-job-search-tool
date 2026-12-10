@@ -3357,6 +3357,20 @@
    "title": "Applied Scientist - Automated Vehicle Testing",
    "url": "https://www.amazon.jobs/jobs/10621352/apply"
   },
+  "amazon.jobs/job/10621557": {
+   "company": "Amazon",
+   "ct": "amazon|software dev engineer universal brand catalog",
+   "entry": false,
+   "first_seen": 1796919312,
+   "intern": false,
+   "last_seen": 1796919312,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Dev Engineer, Universal Brand Catalog",
+   "url": "https://www.amazon.jobs/en/jobs/10621557/software-dev-engineer-universal-brand-catalog"
+  },
   "amazon.jobs/job/10622229": {
    "company": "Amazon",
    "ct": "amazon|software development engineer fleet telematics and traceability",
@@ -34024,8 +34038,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2479,
- "saved_at": 1796919121,
+ "run_n": 2480,
+ "saved_at": 1796919365,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34964,32 +34978,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796919023.8665774,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796919023.8665774,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796919023.8665774,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796919023.8665774,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796919023.8665774,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
