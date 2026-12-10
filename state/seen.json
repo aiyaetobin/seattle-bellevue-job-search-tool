@@ -4135,7 +4135,7 @@
    "entry": true,
    "first_seen": 1796267413,
    "intern": false,
-   "last_seen": 1796773816.3935215,
+   "last_seen": 1796862616.6015713,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796265600,
@@ -12259,6 +12259,20 @@
    "source": "greenhouse:CoreWeave",
    "title": "Technical Support Engineer (Bare Metal)",
    "url": "https://coreweave.com/careers/job?4715039006&board=coreweave&gh_jid=4715039006"
+  },
+  "greenhouse.io/job/4718129006": {
+   "company": "CoreWeave",
+   "ct": "coreweave|software engineer weave w b",
+   "entry": false,
+   "first_seen": 1796862616,
+   "intern": false,
+   "last_seen": 1796862616,
+   "loc": "San Francisco, CA / Bellevue, WA",
+   "new": true,
+   "posted": 1796862331.0,
+   "source": "greenhouse:CoreWeave",
+   "title": "Software Engineer, Weave - W&B",
+   "url": "https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006"
   },
   "greenhouse.io/job/4719916006": {
    "company": "CoreWeave",
@@ -33520,8 +33534,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2289,
- "saved_at": 1796862361,
+ "run_n": 2290,
+ "saved_at": 1796862662,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
