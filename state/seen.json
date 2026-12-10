@@ -3545,7 +3545,7 @@
    "entry": false,
    "first_seen": 1796842212,
    "intern": false,
-   "last_seen": 1796842212,
+   "last_seen": 1796928910.7496085,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -12308,6 +12308,20 @@
    "title": "Mission Software Engineer, Vehicle Software, Frontend",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4672911007?gh_jid=4672911007"
   },
+  "greenhouse.io/job/4673932007": {
+   "company": "Anduril",
+   "ct": "anduril|mission software engineer air vehicle autonomy c",
+   "entry": false,
+   "first_seen": 1796928910,
+   "intern": false,
+   "last_seen": 1796928910,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1741969833.0,
+   "source": "greenhouse:Anduril",
+   "title": "Mission Software Engineer, Air Vehicle Autonomy, C++",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4673932007?gh_jid=4673932007"
+  },
   "greenhouse.io/job/4673939007": {
    "company": "Anduril",
    "ct": "anduril|robotics software engineer air vehicle autonomy",
@@ -20715,7 +20729,7 @@
    "entry": false,
    "first_seen": 1796236219,
    "intern": false,
-   "last_seen": 1796842212.1026385,
+   "last_seen": 1796928910.7496085,
    "loc": "Seattle",
    "new": true,
    "posted": 1796169600.0,
@@ -34178,8 +34192,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2511,
- "saved_at": 1796928657,
+ "run_n": 2512,
+ "saved_at": 1796928949,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
