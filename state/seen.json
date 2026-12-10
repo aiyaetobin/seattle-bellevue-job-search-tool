@@ -3433,7 +3433,7 @@
    "entry": false,
    "first_seen": 1796762111,
    "intern": false,
-   "last_seen": 1796848512.0519047,
+   "last_seen": 1796935215.048783,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796688000.0,
@@ -18344,7 +18344,7 @@
    "ct": "amazon|quality assurance engineer prime video ads",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796848812.0289028,
+   "last_seen": 1796935215.048783,
    "loc": "Seattle, WA, United States",
    "posted": 1795392000.0,
    "source": "markdown:jobright-newgrad",
@@ -34276,8 +34276,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2532,
- "saved_at": 1796934952,
+ "run_n": 2533,
+ "saved_at": 1796935276,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34663,13 +34663,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1796934613.7376368,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796935215.048783,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
