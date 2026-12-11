@@ -3475,7 +3475,7 @@
    "entry": true,
    "first_seen": 1796765110,
    "intern": false,
-   "last_seen": 1796938215.1869864,
+   "last_seen": 1797024619.579175,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796688000.0,
@@ -6548,7 +6548,7 @@
    "entry": true,
    "first_seen": 1796418911,
    "intern": false,
-   "last_seen": 1796938215.1869864,
+   "last_seen": 1797024619.579175,
    "loc": "Kent, WA",
    "new": true,
    "posted": 1796342400.0,
@@ -15366,6 +15366,20 @@
    "title": "Machine Learning Engineer Intern",
    "url": "https://stripe.com/jobs/search?gh_jid=8333074"
   },
+  "greenhouse.io/job/8351049": {
+   "company": "DigitalOcean",
+   "ct": "digitalocean|associate cloud support engineer",
+   "entry": true,
+   "first_seen": 1797024619,
+   "intern": false,
+   "last_seen": 1797024619,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1797024373.0,
+   "source": "greenhouse:DigitalOcean",
+   "title": "Associate Cloud Support Engineer",
+   "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049"
+  },
   "greenhouse.io/job/8357323": {
    "company": "Allen Institute for AI",
    "ct": "allen institute for ai|research engineer robotics roboticist",
@@ -16781,7 +16795,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1796938215.1869864,
+   "last_seen": 1797024619.579175,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -16853,7 +16867,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1796938215.1869864,
+   "last_seen": 1797024619.579175,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -35088,8 +35102,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2832,
- "saved_at": 1797024413,
+ "run_n": 2833,
+ "saved_at": 1797024717,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36028,31 +36042,31 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797024316.068919,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797024316.068919,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797024316.068919,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797024316.068919,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797024316.068919,
    "sig": "8e18d8a60a36"
   },
