@@ -3769,7 +3769,7 @@
    "entry": false,
    "first_seen": 1796940615,
    "intern": false,
-   "last_seen": 1796940615,
+   "last_seen": 1797027312.8289742,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796860800.0,
@@ -10005,6 +10005,20 @@
    "source": "simplify:vanshb03-interns-2027",
    "title": "Software Engineering Intern, AI Experience Team",
    "url": "https://go.vansh.nyc/1Ym"
+  },
+  "go.vansh.nyc/1Ys": {
+   "company": "Amazon",
+   "ct": "amazon|new grad systems development engineer",
+   "entry": true,
+   "first_seen": 1797027312,
+   "intern": false,
+   "last_seen": 1797027312,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797027023,
+   "source": "simplify:vanshb03-2027",
+   "title": "New Grad 2027: Systems Development Engineer",
+   "url": "https://go.vansh.nyc/1Ys"
   },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
@@ -31658,7 +31672,7 @@
    "entry": false,
    "first_seen": 1796940615,
    "intern": true,
-   "last_seen": 1796940615,
+   "last_seen": 1797027312.8289742,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796860800.0,
@@ -35116,8 +35130,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2840,
- "saved_at": 1797027073,
+ "run_n": 2841,
+ "saved_at": 1797027364,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35503,8 +35517,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797027012.4219303,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
