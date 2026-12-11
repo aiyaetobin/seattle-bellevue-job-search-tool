@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-11 01:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-11 01:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 147 roles (previous 7 days: 160)
+## Last 7 days: 146 roles (previous 7 days: 161)
 
 Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md.
 
@@ -10,7 +10,7 @@ Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 73 | 50% | 63 | +10 |
 | 2 | Infra / cloud / DevOps / SRE | 20 | 14% | 29 | -9 |
-| 3 | ML / AI / applied science | 20 | 14% | 26 | -6 |
+| 3 | ML / AI / applied science | 19 | 13% | 27 | -8 |
 | 4 | Embedded / firmware / hardware | 8 | 5% | 9 | -1 |
 | 5 | Security | 7 | 5% | 7 | +0 |
 | 6 | Data engineering / analytics | 4 | 3% | 7 | -3 |
@@ -24,7 +24,7 @@ Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 4 | 7 | 5 | 4 |
-| ML / AI / applied science | 20 | 26 | 14 | 12 |
+| ML / AI / applied science | 19 | 27 | 14 | 12 |
 | Security | 7 | 7 | 5 | 2 |
 | QA / test automation | 4 | 4 | 3 | 3 |
 | Embedded / firmware / hardware | 8 | 9 | 5 | 1 |
@@ -33,12 +33,12 @@ Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 3 | 3 | 1 | 3 |
 | General SWE / SDE | 73 | 63 | 37 | 37 |
 | Other | 4 | 4 | 3 | 0 |
-| **Total full-time** | 147 | 160 | 88 | 72 |
+| **Total full-time** | 146 | 161 | 88 | 72 |
 | Internships | 85 | 63 | 39 | 36 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 33
+- Amazon: 32
 - Blue Origin: 9
 - Anthropic: 6
 - Microsoft: 6
