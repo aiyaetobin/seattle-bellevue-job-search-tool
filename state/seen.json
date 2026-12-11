@@ -3833,6 +3833,20 @@
    "title": "SDE, Constellation Operations, Amazon Leo",
    "url": "https://www.amazon.jobs/en/jobs/10627195/sde-constellation-operations-amazon-leo"
   },
+  "amazon.jobs/job/10627336": {
+   "company": "Amazon",
+   "ct": "amazon|systems development engineer early career",
+   "entry": true,
+   "first_seen": 1797027012,
+   "intern": false,
+   "last_seen": 1797027012,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "amazon:seattle-area",
+   "title": "Systems Development Engineer, Early Career \u2013 2027 (US)",
+   "url": "https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -12466,7 +12480,7 @@
    "entry": false,
    "first_seen": 1796421019,
    "intern": true,
-   "last_seen": 1796940318.172576,
+   "last_seen": 1797027012.4219303,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796420948.0,
@@ -17043,7 +17057,7 @@
    "entry": false,
    "first_seen": 1796161215,
    "intern": false,
-   "last_seen": 1796940318.172576,
+   "last_seen": 1797027012.4219303,
    "loc": "Woodinville, WA",
    "new": true,
    "posted": 1796161185.0,
@@ -35102,8 +35116,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2839,
- "saved_at": 1797026815,
+ "run_n": 2840,
+ "saved_at": 1797027073,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35489,7 +35503,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797027012.4219303,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -36042,32 +36057,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797026718.0277767,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797026718.0277767,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797026718.0277767,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797026718.0277767,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797026718.0277767,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
