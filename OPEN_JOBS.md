@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1108 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1107 full-time roles and 605 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -461,7 +461,6 @@ _1108 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer - AWS Data Services | Seattle, WA | 2026-05-07 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10414316/software-development-engineer-aws-data-services-2026-us) |
 | 🎓 | ByteDance | Software Development Engineer - Multiple Teams | Seattle, WA | 2026-04-27 | 2026-11-30 | [apply](https://jobs.bytedance.com/en/position/7631372899367340293/detail) |
 | 🎓 | Collaborative Robotics | Robotics Assistant | Seattle, WA | 2026-04-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/cobot/80ce0222-0e42-4479-8e49-a484cc6126a5/application?embed=true) |
-| 🎓 | TikTok | Research Scientist - Multiple Teams | Seattle, WA | 2026-04-17 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7629243930022267189) |
 | 🎓 | DoorDash | New Grad: Software Engineer I | Seattle, WA | 2025-10-06 | 2026-11-30 | [apply](https://go.vansh.nyc/uG) |
 | 🎓 | SoFi | New Grad 2025: Fullstack Software Engineer | Seattle, WA | 2025-08-16 | 2026-11-30 | [apply](https://go.vansh.nyc/pQ) |
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
@@ -806,6 +805,7 @@ _1108 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 |  | Aurelian | Forward Deployed Engineer | Seattle | 2026-11-02 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20) |
 |  | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1) |
 |  | University of Washington | Workday Integration Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Integration-Engineer_REQ-0000137078) |
+|  | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232) |
 
 ## Internships
 
@@ -822,6 +822,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Salesforce | DevOps Engineer Intern, Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://go.vansh.nyc/1X0) |
 | 🏫 | GE Vernova | GE Vernova- Grid Engineering Internship - Summer 2026 | Bellevue |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056822?s=gh-internships-2027) |
 | 🏫 | Microsoft | Research Intern - Quantum Error Correction | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
+| 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027) |
+| 🏫 | Crane Co. | Systems Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027) |
 | 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-new-grad-jobs-2027) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://go.vansh.nyc/1X9) |
@@ -910,6 +912,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NT) |
 | 🏫 | Moloco | Machine Learning Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
+| 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-internships-2027) |
 | 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Crane Co. | Data Analytics Intern, IT Programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NJ) |
 | 🏫 | Microsoft | UX Engineer: Intern Opportunities for University Students | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496761586/) |
@@ -1357,8 +1360,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | GE Vernova | Project Engineer Intern - Summer 2027 | Bellevue, WA | 2026-08-21 | 2026-12-01 | [apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-1) |
 | 🏫 | GE Vernova | Project Engineer Intern - Summer 2027 | Bellevue, WA | 2026-08-21 | 2026-12-01 | [apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2) |
 | 🏫 | TikTok | Machine Learning Engineer Intern | Seattle, WA | 2026-08-20 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7675847556668295429) |
-| 🏫 | TikTok | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | 2026-08-20 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7672926068681951493) |
 | 🏫 | TikTok | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | 2026-08-20 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7674029284224092421) |
+| 🏫 | TikTok | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA | 2026-08-20 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7672926068681951493) |
 | 🏫 | Docugami | Software Engineering Intern | Kirkland, WA | 2026-08-17 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/docugami/jobs/4014838003?utm_source=aprameyak) |
 | 🏫 | ByteDance | Self-Built Engineer Intern - CDN Platform | Seattle, WA | 2026-08-14 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7673608499872827701/detail) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation Foundation | Seattle, WA | 2026-08-12 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7672881840860940597) |
