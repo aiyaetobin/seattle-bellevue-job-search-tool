@@ -9760,7 +9760,7 @@
    "entry": true,
    "first_seen": 1796793611,
    "intern": false,
-   "last_seen": 1796880011.6816807,
+   "last_seen": 1796966411.906859,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796793102,
@@ -34654,8 +34654,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2637,
- "saved_at": 1796966142,
+ "run_n": 2638,
+ "saved_at": 1796966469,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35041,8 +35041,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796966112.853692,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
