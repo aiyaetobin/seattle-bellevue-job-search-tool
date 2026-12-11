@@ -350,6 +350,20 @@
    "title": "Software Engineer",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Software-Engineer_R73434"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Transfer-Stage-Requirements-and-Verification-Engineer----Lunar-Permanence_R76739-1": {
+   "company": "Blue Origin",
+   "ct": "blue origin|transfer stage requirements and verification engineer lunar permanence",
+   "entry": false,
+   "first_seen": 1797009354,
+   "intern": false,
+   "last_seen": 1797009354,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1797009384.0452275,
+   "source": "workday:Blue Origin",
+   "title": "Transfer Stage Requirements and Verification Engineer  - Lunar Permanence",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Transfer-Stage-Requirements-and-Verification-Engineer----Lunar-Permanence_R76739-1"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447": {
    "company": "Blue Origin",
    "ct": "blue origin|cnc machining and cam automation engineer",
@@ -433,6 +447,20 @@
    "source": "workday:Boeing",
    "title": "Associate Software Engineer\u2013Embedded",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1"
+  },
+  "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709-1": {
+   "company": "Boeing",
+   "ct": "boeing|associate software test engineer",
+   "entry": true,
+   "first_seen": 1797009354,
+   "intern": false,
+   "last_seen": 1797009354,
+   "loc": "USA - Kent, WA",
+   "new": true,
+   "posted": 1797009365.4523087,
+   "source": "workday:Boeing",
+   "title": "Associate Software Test Engineer",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709-1"
   },
   "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-2": {
    "company": "Boeing",
@@ -574,6 +602,20 @@
    "title": "Associate Software Engineer\u2013Embedded",
    "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176"
   },
+  "boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709": {
+   "company": "Boeing (subsidiaries)",
+   "ct": "boeing subsidiaries|associate software test engineer",
+   "entry": true,
+   "first_seen": 1797009354,
+   "intern": false,
+   "last_seen": 1797009354,
+   "loc": "USA - Kent, WA",
+   "new": true,
+   "posted": 1797009375.5399132,
+   "source": "workday:Boeing (subsidiaries)",
+   "title": "Associate Software Test Engineer",
+   "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709"
+  },
   "boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1": {
    "company": "Boeing (subsidiaries)",
    "ct": "boeing subsidiaries|software engineer associate or experienced",
@@ -615,6 +657,20 @@
    "source": "workday:Boeing (subsidiaries)",
    "title": "Experienced Product Security Event Detection Engineer",
    "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Seattle-WA/Experienced-Product-Security-Event-Detection-Engineer_JR2026530834"
+  },
+  "boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715": {
+   "company": "Boeing (subsidiaries)",
+   "ct": "boeing subsidiaries|product data configuration management specialist engineering",
+   "entry": false,
+   "first_seen": 1797009354,
+   "intern": false,
+   "last_seen": 1797009354,
+   "loc": "USA - Tukwila, WA",
+   "new": true,
+   "posted": 1797009375.539908,
+   "source": "workday:Boeing (subsidiaries)",
+   "title": "Product Data Configuration Management Specialist - Engineering",
+   "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715"
   },
   "chewy.wd5.myworkdayjobs.com/external/job/Bellevue-WA/Software-Engineer-I_R30985-1": {
    "company": "Chewy",
@@ -853,6 +909,20 @@
    "source": "workday:Nordstrom",
    "title": "Identity Security Engineer 1 - HYBRID",
    "url": "https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-1---HYBRID_R-900375"
+  },
+  "nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Project-Specialist---Quality-Assurance---Product-Integrity--Hybrid--Seattle--WA-_R-876641": {
+   "company": "Nordstrom",
+   "ct": "nordstrom|project specialist quality assurance product integrity seattle wa",
+   "entry": false,
+   "first_seen": 1797009354,
+   "intern": false,
+   "last_seen": 1797009354,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797009413.8885329,
+   "source": "workday:Nordstrom",
+   "title": "Project Specialist - Quality Assurance & Product Integrity, Hybrid (Seattle, WA)",
+   "url": "https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Project-Specialist---Quality-Assurance---Product-Integrity--Hybrid--Seattle--WA-_R-876641"
   },
   "nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/United-States/Nordstrom-Made---Pattern-Engineer---Remote_R-902360": {
    "company": "Nordstrom",
@@ -1147,6 +1217,20 @@
    "source": "workday:Salesforce",
    "title": "Forward Deployed Engineer (FDE) - Data 360",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Forward-Deployed-Engineer--FDE----Data-360_JR357428"
+  },
+  "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273": {
+   "company": "Salesforce",
+   "ct": "salesforce|site reliability engineer gov cloud",
+   "entry": false,
+   "first_seen": 1797009354,
+   "intern": false,
+   "last_seen": 1797009354,
+   "loc": "5 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1797009394.7253191,
+   "source": "workday:Salesforce",
+   "title": "Site Reliability Engineer - Gov Cloud",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273"
   },
   "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Product-Vulnerability-Engineer_JR355838": {
    "company": "Salesforce",
@@ -1708,6 +1792,20 @@
    "title": "Network Operations Engineer",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511"
   },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist 1 uw virology lab temporary",
+   "entry": true,
+   "first_seen": 1797009354,
+   "intern": false,
+   "last_seen": 1797009354,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797009460.1841059,
+   "source": "workday:University of Washington",
+   "title": "Research Scientist 1, UW Virology Lab (Temporary)",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297"
+  },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138108": {
    "company": "University of Washington",
    "ct": "university of washington|research scientist engineer 1",
@@ -1863,7 +1961,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1796981924,
+ "saved_at": 1797009475,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
