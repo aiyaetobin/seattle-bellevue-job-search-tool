@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1113 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1112 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -777,7 +777,6 @@ _1113 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694378/applied-ai-scientist-multimodal-intelligence) |
-|  | Apple | Applied AI Scientist - Multimodal Intelligence | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694377/applied-ai-scientist-multimodal-intelligence) |
 |  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
 |  | Salesforce | Applied Research Engineer | 8 Locations incl. Seattle-area WA | 2026-11-09 | 2026-12-09 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-Research-Engineer_JR345672-1) |
 |  | Apple | Software Engineer, Deployment Platform MultiDev | Seattle | 2026-11-09 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694167/software-engineer-deployment-platform-multidev) |
@@ -806,6 +805,7 @@ _1113 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 |  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
 |  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
+|  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
 
 ## Internships
 
