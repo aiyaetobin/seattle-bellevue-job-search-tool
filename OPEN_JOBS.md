@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1112 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1113 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -466,6 +466,7 @@ _1112 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | DocuSign | Software Engineer | Seattle, Washington | 2026-12-11 | 2026-12-11 | [apply](https://careers.docusign.com/jobs/34357) |
 |  | Nordstrom | Project Specialist - Quality Assurance & Product Integrity, Hybrid (Seattle, WA) | Seattle, WA | 2026-12-11 | 2026-12-11 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Project-Specialist---Quality-Assurance---Product-Integrity--Hybrid--Seattle--WA-_R-876641) |
 |  | Salesforce | Site Reliability Engineer - Gov Cloud | 5 Locations incl. Seattle-area WA | 2026-12-11 | 2026-12-11 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273) |
 |  | Blue Origin | Transfer Stage Requirements and Verification Engineer  - Lunar Permanence | 3 Locations incl. Seattle-area WA | 2026-12-11 | 2026-12-11 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Transfer-Stage-Requirements-and-Verification-Engineer----Lunar-Permanence_R76739-1) |
@@ -805,7 +806,6 @@ _1112 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. 
 |  | Shield AI | FPGA Design Engineer (R5347) | Seattle, WA, US | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0) |
 |  | Snowflake | Account Engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/720f9903-f7bf-49a8-a0f2-c8906aba8262) |
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
-|  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
 
 ## Internships
 
