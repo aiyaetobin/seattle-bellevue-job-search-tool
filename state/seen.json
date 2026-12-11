@@ -4702,6 +4702,20 @@
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557098591": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer ctj ts sci",
+   "entry": true,
+   "first_seen": 1797023422,
+   "intern": false,
+   "last_seen": 1797023422,
+   "loc": "Reston, VA \u00b7 Redmond, WA \u00b7 MD",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Software Engineer - CTJ - TS/SCI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557109488": {
    "company": "Microsoft",
    "ct": "microsoft|ai model security researcher",
@@ -15476,7 +15490,7 @@
    "entry": false,
    "first_seen": 1796677811,
    "intern": true,
-   "last_seen": 1796937015.105224,
+   "last_seen": 1797023422.6085138,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796601600.0,
@@ -15504,7 +15518,7 @@
    "entry": false,
    "first_seen": 1796677811,
    "intern": true,
-   "last_seen": 1796937015.105224,
+   "last_seen": 1797023422.6085138,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796601600.0,
@@ -15616,7 +15630,7 @@
    "entry": false,
    "first_seen": 1796850612,
    "intern": true,
-   "last_seen": 1796937015.105224,
+   "last_seen": 1797023422.6085138,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796774400.0,
@@ -15630,7 +15644,7 @@
    "entry": false,
    "first_seen": 1796937015,
    "intern": true,
-   "last_seen": 1796937015,
+   "last_seen": 1797023422.6085138,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796860800.0,
@@ -16813,7 +16827,7 @@
    "ct": "spacex|software engineer network c",
    "entry": false,
    "first_seen": 1796071513,
-   "last_seen": 1796937015.105224,
+   "last_seen": 1797023422.6085138,
    "loc": "Seattle, WA",
    "posted": 1796071417.0,
    "source": "greenhouse:SpaceX",
@@ -17265,7 +17279,7 @@
    "entry": true,
    "first_seen": 1796850612,
    "intern": false,
-   "last_seen": 1796937015.105224,
+   "last_seen": 1797023422.6085138,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -18247,7 +18261,7 @@
    "entry": true,
    "first_seen": 1796157622,
    "intern": false,
-   "last_seen": 1796937015.105224,
+   "last_seen": 1797023422.6085138,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796083200.0,
@@ -22571,7 +22585,7 @@
    "entry": false,
    "first_seen": 1796244619,
    "intern": false,
-   "last_seen": 1796937015.105224,
+   "last_seen": 1797023422.6085138,
    "loc": "Seattle",
    "new": true,
    "posted": 1788883718.113,
@@ -24142,7 +24156,7 @@
    "ct": "shield ai|modeling simulation engineer r4869",
    "entry": false,
    "first_seen": 1796005593,
-   "last_seen": 1796937015.105224,
+   "last_seen": 1797023422.6085138,
    "loc": "Seattle, WA, US",
    "posted": 1793325642.56,
    "source": "ashby:Shield AI",
@@ -29966,6 +29980,20 @@
    "title": "Test Operations Engineer (Starlink)",
    "url": "https://www.linkedin.com/jobs/view/4501304459/"
   },
+  "linkedin.com/jobs/view/4501504948": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist amazon amazon",
+   "entry": true,
+   "first_seen": 1797023422,
+   "intern": false,
+   "last_seen": 1797023422,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797019020.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist Amazon, Amazon",
+   "url": "https://www.linkedin.com/jobs/view/4501504948/"
+  },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
    "ct": "ltm limited|cloud engineer",
@@ -35046,8 +35074,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2828,
- "saved_at": 1797023141,
+ "run_n": 2829,
+ "saved_at": 1797023520,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35433,8 +35461,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797023109.8703687,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -35987,27 +36014,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797023422.6085138,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797023422.6085138,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797023422.6085138,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797023422.6085138,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797023422.6085138,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
