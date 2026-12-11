@@ -3735,6 +3735,20 @@
    "title": "Software Engineer, DynamoDB Performance",
    "url": "https://www.amazon.jobs/en/jobs/10626282/software-engineer-dynamodb-performance"
   },
+  "amazon.jobs/job/10626301": {
+   "company": "Amazon.com",
+   "ct": "amazon com|applied scientist i amazon lists",
+   "entry": true,
+   "first_seen": 1796966112,
+   "intern": false,
+   "last_seen": 1796966112,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796709600.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist I, Amazon Lists",
+   "url": "https://www.amazon.jobs/jobs/10626301/applied-scientist-i-amazon-lists?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10626380": {
    "company": "Amazon",
    "ct": "amazon|software development engineer aws quick",
@@ -24375,6 +24389,20 @@
    "title": "Software Engineer Intern",
    "url": "https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd/application?embed=true"
   },
+  "jobs.boeing.com/job/tukwila/data-scientist/185/104443024368": {
+   "company": "Boeing",
+   "ct": "boeing|data scientist",
+   "entry": true,
+   "first_seen": 1796966112,
+   "intern": false,
+   "last_seen": 1796966112,
+   "loc": "Tukwila, WA",
+   "new": true,
+   "posted": 1796882400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Data Scientist",
+   "url": "https://jobs.boeing.com/job/tukwila/data-scientist/185/104443024368"
+  },
   "jobs.bytedance.com/en/position/7509248845324273938/detail": {
    "company": "ByteDance",
    "ct": "bytedance|ai/llm network software development engineer graduate - high speed network - phd",
@@ -29644,6 +29672,20 @@
    "title": "Backend Platform Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4501026908/"
   },
+  "linkedin.com/jobs/view/4501304459": {
+   "company": "SpaceX",
+   "ct": "spacex|test operations engineer starlink",
+   "entry": true,
+   "first_seen": 1796966112,
+   "intern": false,
+   "last_seen": 1796966112,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796964360.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Test Operations Engineer (Starlink)",
+   "url": "https://www.linkedin.com/jobs/view/4501304459/"
+  },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
    "ct": "ltm limited|cloud engineer",
@@ -31210,7 +31252,7 @@
    "entry": false,
    "first_seen": 1796446826,
    "intern": true,
-   "last_seen": 1796879415.1526747,
+   "last_seen": 1796966112.853692,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796428800.0,
@@ -34612,8 +34654,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2636,
- "saved_at": 1796965848,
+ "run_n": 2637,
+ "saved_at": 1796966142,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34999,7 +35041,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796966112.853692,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
