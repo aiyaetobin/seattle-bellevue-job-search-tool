@@ -3559,7 +3559,7 @@
    "entry": false,
    "first_seen": 1796840985,
    "intern": false,
-   "last_seen": 1796927420.8761458,
+   "last_seen": 1797014110.5883818,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -3804,6 +3804,20 @@
    "source": "amazon:seattle-area",
    "title": "Data Engineer",
    "url": "https://www.amazon.jobs/en/jobs/10627022/data-engineer"
+  },
+  "amazon.jobs/job/10627161": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer",
+   "entry": false,
+   "first_seen": 1797014110,
+   "intern": false,
+   "last_seen": 1797014110,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10627161/software-development-engineer"
   },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
@@ -34920,8 +34934,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2797,
- "saved_at": 1797013857,
+ "run_n": 2798,
+ "saved_at": 1797014146,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35307,8 +35321,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797013814.2692873,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
