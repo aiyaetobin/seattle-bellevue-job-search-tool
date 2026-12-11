@@ -15644,7 +15644,7 @@
    "entry": false,
    "first_seen": 1796769015,
    "intern": false,
-   "last_seen": 1796942112.5802774,
+   "last_seen": 1797028811.8863177,
    "loc": "San Francisco, Seattle",
    "new": true,
    "posted": 1796768888.0,
@@ -23812,7 +23812,7 @@
    "ct": "plaid|software engineer security engineering",
    "entry": false,
    "first_seen": 1796051111,
-   "last_seen": 1796942112.5802774,
+   "last_seen": 1797028811.8863177,
    "loc": "Seattle Office",
    "posted": 1792543066.534,
    "source": "ashby:Plaid",
@@ -35130,8 +35130,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2845,
- "saved_at": 1797028557,
+ "run_n": 2846,
+ "saved_at": 1797028852,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35517,7 +35517,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797028811.8863177,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
