@@ -4792,7 +4792,7 @@
    "entry": false,
    "first_seen": 1796870116,
    "intern": true,
-   "last_seen": 1796870116,
+   "last_seen": 1796956813.999365,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796868998,
@@ -20225,6 +20225,20 @@
    "title": "Software Engineering Internship, Resource Management Team",
    "url": "https://jobright.ai/jobs/info/6b1afcb68a4d453428afec33?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b1b49b333da2cbc90ec7172": {
+   "company": "Sinclair Inc.",
+   "ct": "sinclair|associate engineer software development",
+   "entry": true,
+   "first_seen": 1796956813,
+   "intern": false,
+   "last_seen": 1796956813,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Associate Engineer, Software Development",
+   "url": "https://jobright.ai/jobs/info/6b1b49b333da2cbc90ec7172?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -34556,8 +34570,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2605,
- "saved_at": 1796956542,
+ "run_n": 2606,
+ "saved_at": 1796956844,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
