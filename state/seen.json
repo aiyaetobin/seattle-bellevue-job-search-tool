@@ -3735,6 +3735,20 @@
    "title": "Software Engineer, DynamoDB Performance",
    "url": "https://www.amazon.jobs/en/jobs/10626282/software-engineer-dynamodb-performance"
   },
+  "amazon.jobs/job/10626380": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer aws quick",
+   "entry": false,
+   "first_seen": 1796959814,
+   "intern": false,
+   "last_seen": 1796959814,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796860800.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, AWS Quick",
+   "url": "https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick"
+  },
   "amazon.jobs/job/10626449": {
    "company": "Amazon",
    "ct": "amazon|software development engineer aws simple storage service s3",
@@ -9620,7 +9634,7 @@
    "entry": false,
    "first_seen": 1796440511,
    "intern": true,
-   "last_seen": 1796873112.1962352,
+   "last_seen": 1796959814.4485343,
    "loc": "Tukwila, WA",
    "new": true,
    "posted": 1796428800,
@@ -34584,8 +34598,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2615,
- "saved_at": 1796959546,
+ "run_n": 2616,
+ "saved_at": 1796959876,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34971,8 +34985,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796959510.7468445,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
