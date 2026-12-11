@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1120 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1120 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1101,7 +1101,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | RenderATL | 2027 US Software Engineering Internship (Dedrone) | Seattle, WA | 2026-10-30 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/8037922003?utm_source=aprameyak) |
 | 🏫 | Overland AI | Software Engineering Intern | Seattle, WA | 2026-10-29 | 2026-12-01 | [apply](https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e) |
 | 🏫 | Microsoft | Applied Scientist Intern | Redmond, WA | 2026-10-29 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557050150) |
-| 🏫 | Meta | Research Scientist Intern - Multiple Teams | Seattle, WA; Bellevue, WA | 2026-10-29 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1105933535765181) |
 | 🏫 | Nintendo | Software Engineer Intern - Connectivity | Redmond, WA | 2026-10-29 | 2026-12-01 | [apply](https://careers.nintendo.com/?gh_jid=4472147009) |
 | 🏫 | Microsoft | Applied Scientist Intern, Turing | Redmond, WA | 2026-10-29 | 2026-12-01 | [apply](https://go.vansh.nyc/Z4) |
 | 🏫 | General Motors | AI/ML Engineer Intern - Autonomous Vehicles | Seattle, WA | 2026-10-29 | 2026-12-01 | [apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439) |
