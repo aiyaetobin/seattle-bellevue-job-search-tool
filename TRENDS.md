@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-11 02:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-11 02:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 146 roles (previous 7 days: 161)
+## Last 7 days: 147 roles (previous 7 days: 161)
 
 Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md.
 
@@ -12,7 +12,7 @@ Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md
 | 2 | Infra / cloud / DevOps / SRE | 20 | 14% | 29 | -9 |
 | 3 | ML / AI / applied science | 19 | 13% | 27 | -8 |
 | 4 | Embedded / firmware / hardware | 8 | 5% | 9 | -1 |
-| 5 | Security | 7 | 5% | 7 | +0 |
+| 5 | Security | 8 | 5% | 7 | +1 |
 | 6 | Data engineering / analytics | 4 | 3% | 7 | -3 |
 | 7 | Frontend / mobile / XR | 4 | 3% | 8 | -4 |
 | 8 | Other | 4 | 3% | 4 | +0 |
@@ -25,7 +25,7 @@ Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|
 | Data engineering / analytics | 4 | 7 | 5 | 4 |
 | ML / AI / applied science | 19 | 27 | 14 | 12 |
-| Security | 7 | 7 | 5 | 2 |
+| Security | 8 | 7 | 5 | 2 |
 | QA / test automation | 4 | 4 | 3 | 3 |
 | Embedded / firmware / hardware | 8 | 9 | 5 | 1 |
 | Infra / cloud / DevOps / SRE | 20 | 29 | 10 | 10 |
@@ -33,7 +33,7 @@ Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 3 | 3 | 1 | 3 |
 | General SWE / SDE | 73 | 63 | 37 | 37 |
 | Other | 4 | 4 | 3 | 0 |
-| **Total full-time** | 146 | 161 | 88 | 72 |
+| **Total full-time** | 147 | 161 | 88 | 72 |
 | Internships | 85 | 63 | 39 | 36 |
 
 ## Most active companies, last 7 days
@@ -43,8 +43,8 @@ Plus **85 internships** (previous 7 days: 63), listed separately in OPEN_JOBS.md
 - Anthropic: 6
 - Microsoft: 6
 - SpaceX: 6
+- Apple: 5
 - ByteDance: 5
-- Apple: 4
 - Boeing: 4
 - CoreWeave: 4
 - Adobe: 3
