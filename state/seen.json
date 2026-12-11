@@ -4646,6 +4646,20 @@
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557109488": {
+   "company": "Microsoft",
+   "ct": "microsoft|ai model security researcher",
+   "entry": true,
+   "first_seen": 1796967613,
+   "intern": false,
+   "last_seen": 1796967613,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796103613.382771,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "AI Model Security Researcher",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109488"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557109739": {
    "company": "Microsoft",
    "ct": "microsoft|research intern mind gliders",
@@ -4813,6 +4827,20 @@
    "source": "markdown:speedyapply-ai-2027",
    "title": "Research Scientist - Economist",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557130912"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557131473": {
+   "company": "Microsoft",
+   "ct": "microsoft|firmware engineer",
+   "entry": true,
+   "first_seen": 1796967613,
+   "intern": false,
+   "last_seen": 1796967613,
+   "loc": "Redmond, WA +4",
+   "new": true,
+   "posted": 1796794813.3606126,
+   "source": "markdown:speedyapply-2027",
+   "title": "Firmware Engineer",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131473"
   },
   "apply.careers.microsoft.com/careers/job/1970393557132215": {
    "company": "Microsoft",
@@ -29742,6 +29770,20 @@
    "title": "Research Scientist Intern - Multiple Teams",
    "url": "https://www.metacareers.com/jobs/1105933535765181"
   },
+  "metacareers.com/jobs/1109736028124254": {
+   "company": "Meta",
+   "ct": "meta|software engineer",
+   "entry": true,
+   "first_seen": 1796967613,
+   "intern": false,
+   "last_seen": 1796967613,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1792042813.3716252,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Engineer",
+   "url": "https://www.metacareers.com/jobs/1109736028124254"
+  },
   "metacareers.com/jobs/1139865145249047": {
    "company": "Meta",
    "ct": "meta|research scientist intern multimodal generative ai and robotics",
@@ -29811,6 +29853,20 @@
    "source": "simplify:internships",
    "title": "Research Scientist Intern - Photorealistic Telepresence",
    "url": "https://www.metacareers.com/jobs/1358944629494375"
+  },
+  "metacareers.com/jobs/1411980221041400": {
+   "company": "Meta",
+   "ct": "meta|software engineer machine learning",
+   "entry": true,
+   "first_seen": 1796967613,
+   "intern": false,
+   "last_seen": 1796967613,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1790660413.3719883,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Engineer - Machine Learning",
+   "url": "https://www.metacareers.com/jobs/1411980221041400"
   },
   "metacareers.com/jobs/1416472113892601": {
    "company": "Meta",
@@ -34654,8 +34710,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2641,
- "saved_at": 1796967413,
+ "run_n": 2642,
+ "saved_at": 1796967658,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35594,32 +35650,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796967316.2141035,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796967316.2141035,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796967316.2141035,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796967316.2141035,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796967316.2141035,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
