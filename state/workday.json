@@ -560,6 +560,20 @@
    "title": "Entry Level or Associate Airworthiness & Regulatory Engineer",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Entry-Level-or-Associate-Airworthiness---Regulatory-Engineer_JR2026524469-1"
   },
+  "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715-1": {
+   "company": "Boeing",
+   "ct": "boeing|product data configuration management specialist engineering",
+   "entry": false,
+   "first_seen": 1797012410,
+   "intern": false,
+   "last_seen": 1797012410,
+   "loc": "USA - Tukwila, WA",
+   "new": true,
+   "posted": 1797012421.0948215,
+   "source": "workday:Boeing",
+   "title": "Product Data Configuration Management Specialist - Engineering",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715-1"
+  },
   "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Wire-Installation-Engineer_JR2026500059-1": {
    "company": "Boeing",
    "ct": "boeing|wire installation engineer",
@@ -1196,7 +1210,7 @@
    "entry": false,
    "first_seen": 1796460710,
    "intern": false,
-   "last_seen": 1796846810.1527348,
+   "last_seen": 1797012410.2949362,
    "loc": "11 Locations incl. Seattle-area WA",
    "new": true,
    "posted": 1793868720.4824016,
@@ -1961,7 +1975,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1797011630,
+ "saved_at": 1797012526,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
