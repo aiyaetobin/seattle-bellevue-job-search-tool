@@ -19171,6 +19171,20 @@
    "title": "Summer Internship - IT Applications (JDA) Job Details / PACCAR",
    "url": "https://jobright.ai/jobs/info/6aff27551c42ea8f6b9fd9fe?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6aff32821c42ea8f6b9fe4d2": {
+   "company": "Amperity",
+   "ct": "amperity|intern software development engineer",
+   "entry": false,
+   "first_seen": 1797003015,
+   "intern": true,
+   "last_seen": 1797003015,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Software Development Engineer",
+   "url": "https://jobright.ai/jobs/info/6aff32821c42ea8f6b9fe4d2?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6affc4da1126e09fee09255a": {
    "company": "Atlassian",
    "ct": "atlassian|data scientist intern summer u s",
@@ -19245,7 +19259,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1796802911.1816907,
+   "last_seen": 1797003015.1532946,
    "loc": "Bellevue, WA, United States",
    "new": false,
    "posted": 1795996800.0,
@@ -20077,7 +20091,7 @@
    "entry": false,
    "first_seen": 1796782216,
    "intern": true,
-   "last_seen": 1796868911.0887957,
+   "last_seen": 1797003015.1532946,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796688000.0,
@@ -34808,8 +34822,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2759,
- "saved_at": 1797002747,
+ "run_n": 2760,
+ "saved_at": 1797003045,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35195,7 +35209,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797003015.1532946,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
