@@ -3693,6 +3693,20 @@
    "title": "Software Development Engineer, AWS Context",
    "url": "https://www.amazon.jobs/en/jobs/10625105/software-development-engineer-aws-context"
   },
+  "amazon.jobs/job/10625889": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer robotics manipulation and automation",
+   "entry": true,
+   "first_seen": 1796951714,
+   "intern": false,
+   "last_seen": 1796951714,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796882400.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
+   "url": "https://www.amazon.jobs/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation--?cmpid=DA_INAD200785B"
+  },
   "amazon.jobs/job/10626281": {
    "company": "Amazon",
    "ct": "amazon|software engineer dynamodb performance",
@@ -7059,6 +7073,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Design Engineer I (2026 New Grads Welcome!)",
    "url": "https://careers.leidos.com/jobs/18538004-design-engineer-i-2026-new-grads-welcome?tm_job=R-00198167&tm_event=view&tm_company=2502"
+  },
+  "careers.rocket.com/us/en/job/R-084963/Full-Stack-Software-Developer-Hybrid-OR-Remote": {
+   "company": "Rocket",
+   "ct": "rocket|full stack software developer or",
+   "entry": true,
+   "first_seen": 1796951714,
+   "intern": false,
+   "last_seen": 1796951714,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796796000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Full Stack Software Developer - Hybrid OR Remote",
+   "url": "https://careers.rocket.com/us/en/job/R-084963/Full-Stack-Software-Developer-Hybrid-OR-Remote"
   },
   "careers.snowflake.com/us/en/job/SNCOUS36D4A57105CC4B6E99858F01AA3A708BEXTERNALENUS4869759FE75D408BB747A81FD48BD898": {
    "company": "Snowflake",
@@ -34514,8 +34542,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2588,
- "saved_at": 1796951465,
+ "run_n": 2589,
+ "saved_at": 1796951770,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
