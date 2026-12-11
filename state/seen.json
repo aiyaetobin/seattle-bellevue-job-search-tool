@@ -28020,6 +28020,20 @@
    "title": "Software Engineering Intern - CTJ - TS",
    "url": "https://www.linkedin.com/jobs/view/4466490278/"
   },
+  "linkedin.com/jobs/view/4467200806": {
+   "company": "Costco Wholesale",
+   "ct": "costco wholesale|devops engineer costco travel",
+   "entry": true,
+   "first_seen": 1796998511,
+   "intern": false,
+   "last_seen": 1796998511,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796990220.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "DevOps Engineer - Costco Travel",
+   "url": "https://www.linkedin.com/jobs/view/4467200806/"
+  },
   "linkedin.com/jobs/view/4467401654": {
    "company": "Amazon",
    "ct": "amazon|software development engineer inventory genealogy",
@@ -34794,8 +34808,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2744,
- "saved_at": 1796998270,
+ "run_n": 2745,
+ "saved_at": 1796998551,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35181,8 +35195,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1796997310.0607228,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
