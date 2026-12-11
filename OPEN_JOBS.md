@@ -110,7 +110,6 @@ _1109 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Serko | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
 | 🎓 | Nordstrom | Identity Security Engineer 1 - HYBRID | Seattle, WA | 2026-11-24 | 2026-12-02 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-1---HYBRID_R-900375) |
 | 🎓 | Identity Digital Inc. | Software Engineer I (entry level) | Bellevue, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b067de508cc74812e5e90bd?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Twitch | Software Engineer I - Engagement Growth | Seattle, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6ad92836950ef68d5184eb4f?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Serko Ltd | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd) |
 | 🎓 | Ryan | Full Stack AI Engineer - May 2027 Grads | Washington | 2026-11-24 | 2026-11-30 | [apply](https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Apple | New Grad 2027: Engineer Evolve Services Rotation Program | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://go.vansh.nyc/1Kc) |
@@ -469,6 +468,7 @@ _1109 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
 |  | Cisco | AI Security Engineer (Remote) | 6 Locations incl. Seattle-area WA | 2026-12-11 | 2026-12-11 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/New-York-New-York-US/AI-Security-Engineer--Remote-_2032659) |
 |  | SpaceX | Test Operations Engineer (Starlink) | Redmond, WA | 2026-12-11 | 2026-12-11 | [apply](https://boards.greenhouse.io/spacex/jobs/8980096002?gh_jid=8980096002) |
+|  | Amazon | Software Development Engineer, Data Center Life Cycle (DCLC) | Seattle, Washington, USA; US, WA, Seattle | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10626605/software-development-engineer-data-center-life-cycle-dclc) |
 |  | Apple | Software Developer Platform SRE | Seattle | 2026-12-11 | 2026-12-11 | [apply](https://jobs.apple.com/en-us/details/200698625/software-developer-platform-sre) |
 |  | Stoke Space | Integration Responsible Engineer | Kent, Washington | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6288815004) |
 |  | Boeing | Data Scientist | USA - Tukwila, WA | 2026-12-10 | 2026-12-10 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Data-Scientist_JR2026530371-1) |

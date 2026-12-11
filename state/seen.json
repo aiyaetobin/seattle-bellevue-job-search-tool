@@ -3777,6 +3777,20 @@
    "title": "Software Development Engineer, AWS Simple Storage Service, S3 ",
    "url": "https://www.amazon.jobs/en/jobs/10626449/software-development-engineer-aws-simple-storage-service-s3"
   },
+  "amazon.jobs/job/10626605": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer data center life cycle dclc",
+   "entry": false,
+   "first_seen": 1796978412,
+   "intern": false,
+   "last_seen": 1796978412,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Data Center Life Cycle (DCLC)",
+   "url": "https://www.amazon.jobs/en/jobs/10626605/software-development-engineer-data-center-life-cycle-dclc"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -4750,7 +4764,7 @@
    "entry": false,
    "first_seen": 1796632216,
    "intern": true,
-   "last_seen": 1796891718.1196742,
+   "last_seen": 1796978412.081668,
    "loc": "United States, Washington, Redmond",
    "new": true,
    "posted": 1796601600.0,
@@ -9536,7 +9550,7 @@
    "entry": false,
    "first_seen": 1796286013,
    "intern": true,
-   "last_seen": 1796891718.1196742,
+   "last_seen": 1796978412.081668,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1794434011,
@@ -27736,7 +27750,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1796891718.1196742,
+   "last_seen": 1796978412.081668,
    "loc": "Seattle, WA",
    "new": false,
    "posted": 1794365507,
@@ -34738,8 +34752,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2677,
- "saved_at": 1796978140,
+ "run_n": 2678,
+ "saved_at": 1796978454,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
