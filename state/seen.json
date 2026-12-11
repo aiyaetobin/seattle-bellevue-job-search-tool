@@ -1692,6 +1692,20 @@
    "title": "Software Developer Engineer 1 - Security Platform",
    "url": "https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform"
   },
+  "amazon.jobs/job/10597127": {
+   "company": "Amazon",
+   "ct": "amazon|applied scientist intern",
+   "entry": false,
+   "first_seen": 1796947509,
+   "intern": true,
+   "last_seen": 1796947509,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796945864,
+   "source": "simplify:internships",
+   "title": "Applied Scientist Intern",
+   "url": "https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting"
+  },
   "amazon.jobs/job/10597379": {
    "company": "Amazon",
    "ct": "amazon|software development engineer intern summer",
@@ -34472,8 +34486,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2573,
- "saved_at": 1796947247,
+ "run_n": 2574,
+ "saved_at": 1796947540,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34859,7 +34873,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796947217.2488015,
    "sig": "a11139fa2cd9"
   },
