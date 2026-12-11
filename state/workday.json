@@ -238,6 +238,20 @@
    "title": "Blue Ring Emulation Engineer - (TS/SCI Desired)",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Blue-Ring-Emulation-Engineer----TS-SCI-Desired-_R70508"
   },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/EEE-Parts-Engineer---Satellite---Payloads---TeraWave_R77169": {
+   "company": "Blue Origin",
+   "ct": "blue origin|eee parts engineer satellite payloads terawave",
+   "entry": false,
+   "first_seen": 1797017809,
+   "intern": false,
+   "last_seen": 1797017809,
+   "loc": "Greater Seattle Area",
+   "new": true,
+   "posted": 1797017829.439232,
+   "source": "workday:Blue Origin",
+   "title": "EEE Parts Engineer \u2014 Satellite & Payloads - TeraWave",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/EEE-Parts-Engineer---Satellite---Payloads---TeraWave_R77169"
+  },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Engineer---Quality_R73320": {
    "company": "Blue Origin",
    "ct": "blue origin|engineer quality",
@@ -307,6 +321,20 @@
    "source": "workday:Blue Origin",
    "title": "Principle Systems Engineer - Project Sunrise",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Principle-Systems-Engineer---Project-Sunrise_R76539"
+  },
+  "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Reliability-Engineer---Satellite---Payloads---TeraWave_R77168": {
+   "company": "Blue Origin",
+   "ct": "blue origin|reliability engineer satellite payloads terawave",
+   "entry": false,
+   "first_seen": 1797017809,
+   "intern": false,
+   "last_seen": 1797017809,
+   "loc": "Greater Seattle Area",
+   "new": true,
+   "posted": 1797017829.439239,
+   "source": "workday:Blue Origin",
+   "title": "Reliability Engineer - Satellite & Payloads - TeraWave",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Reliability-Engineer---Satellite---Payloads---TeraWave_R77168"
   },
   "blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Software-Development-Engineer_R61479": {
    "company": "Blue Origin",
@@ -2003,7 +2031,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1797017030,
+ "saved_at": 1797017925,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
