@@ -45,6 +45,7 @@ _1121 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | CoreWeave | Software Engineer, Infrastructure Execute | Bellevue, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a5246cb7d2a9b3f64e91d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Atlassian | Data Scientist, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd?utm_campaign=Data%20Analysis&utm_source=1103) |
+| 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Amazon.com | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-08 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10626301/applied-scientist-i-amazon-lists?cmpid=DA_INAD200785B) |
 | 🎓 | Microsoft | Research Scientist - Economist | Redmond, WA +2 | 2026-12-08 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557130912) |
@@ -481,7 +482,6 @@ _1121 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 |  | DocuSign | Software Engineer | Seattle, Washington | 2026-12-11 | 2026-12-11 | [apply](https://careers.docusign.com/jobs/34356) |
 |  | Cisco | AI Security Engineer (Remote) | 6 Locations incl. Seattle-area WA | 2026-12-11 | 2026-12-11 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/New-York-New-York-US/AI-Security-Engineer--Remote-_2032659) |
 |  | SpaceX | Test Operations Engineer (Starlink) | Redmond, WA | 2026-12-11 | 2026-12-11 | [apply](https://boards.greenhouse.io/spacex/jobs/8980096002?gh_jid=8980096002) |
-|  | Amazon | Software Development Engineer | Seattle, Washington, USA; US, WA, Seattle | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10627161/software-development-engineer) |
 |  | Amazon | Data Engineer | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10627022/data-engineer) |
 |  | Amazon | Software Development Engineer, Data Center Life Cycle (DCLC) | Seattle, Washington, USA; US, WA, Seattle | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10626605/software-development-engineer-data-center-life-cycle-dclc) |
 |  | Apple | Software Developer Platform SRE | Seattle | 2026-12-11 | 2026-12-11 | [apply](https://jobs.apple.com/en-us/details/200698625/software-developer-platform-sre) |
