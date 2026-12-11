@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1110 full-time roles and 605 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1110 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -831,6 +831,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Rakuten International | Intern - Software Engineer, AI User Experience | Bellevue, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1af2cb62673928271bb18a?utm_campaign=1079&utm_source=git) |
 | 🏫 | Truveta | Winter Software Engineering Intern | Seattle, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6afe0b818cffea7c97c8fa26?utm_campaign=1079&utm_source=git) |
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1?utm_source=aprameyak) |
+| 🏫 | Philips | Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027 | Bothell, Washington, United States |  | 2026-12-09 | [apply](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596983?s=gh-internships-2027) |
 | 🏫 | Crane Aerospace & Electronics | Systems Engineering Intern | Lynnwood, WA | 2026-12-09 | 2026-12-10 | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Agent Engineering | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1Wc) |
