@@ -574,6 +574,20 @@
    "title": "Product Data Configuration Management Specialist - Engineering",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715-1"
   },
+  "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Structures---Payloads-Design-Engineer_JR2026500197-1": {
+   "company": "Boeing",
+   "ct": "boeing|structures payloads design engineer",
+   "entry": false,
+   "first_seen": 1797014209,
+   "intern": false,
+   "last_seen": 1797014209,
+   "loc": "USA - Tukwila, WA",
+   "new": true,
+   "posted": 1797014223.2037349,
+   "source": "workday:Boeing",
+   "title": "Structures & Payloads Design Engineer",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Structures---Payloads-Design-Engineer_JR2026500197-1"
+  },
   "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Wire-Installation-Engineer_JR2026500059-1": {
    "company": "Boeing",
    "ct": "boeing|wire installation engineer",
@@ -1975,7 +1989,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1797013427,
+ "saved_at": 1797014324,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
