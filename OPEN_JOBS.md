@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1103 full-time roles and 607 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1104 full-time roles and 607 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -300,6 +300,7 @@ _1103 full-time roles and 607 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer - Robotics | Seattle, WA; Bellevue, WA | 2026-10-01 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Robotics | Seattle, WA; Bellevue, WA | 2026-10-01 | 2026-11-30 | [apply](https://go.vansh.nyc/HB) |
 | 🎓 | Pinterest | New Grad 2027: Machine Learning Engineer (Master's) | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://go.vansh.nyc/1uk) |
+| 🎓 | Whatnot | Machine Learning Platform Engineer | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/zG7UlQq-machine-learning-platform-engineer) |
 | 🎓 | Whatnot | Security Engineer (GRC) | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/g26Ltld-security-engineer-grc) |
 | 🎓 | Whatnot | Software Engineer, 2027 New Grad | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/0hr76hr-software-engineer-2027-new-grad) |
 | 🎓 | Whatnot | Software Engineer, Data Developer Platform | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/qqW5amq-software-engineer-data-developer-platform) |
@@ -805,7 +806,6 @@ _1103 full-time roles and 607 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000138232) |
 |  | University of Washington | Systems Analyst - GHX | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Analyst---GHX_REQ-0000138395-1) |
 |  | University of Washington | Workday Finance Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Finance-Engineer_REQ-0000129735) |
-|  | University of Washington | AI Security Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000135281) |
 
 ## Internships
 
