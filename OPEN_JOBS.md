@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1110 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1111 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -670,6 +670,7 @@ _1110 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Systems Development Engineer, ADC2S - USACO | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10597783/systems-development-engineer-adc2s-usaco) |
 |  | Amazon | Systems Development Engineer, ADC - RAPP (Route 53 and Perimeter Protection) | Bellevue, Washington, USA; US, WA, Bellevue |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10587784/systems-development-engineer-adc-rapp-route-53-and-perimeter-protection) |
 |  | Amazon | Systems Development Engineer, OISL Test Automation | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10582075/systems-development-engineer-oisl-test-automation) |
+|  | Amazon | System Development Engineer, Controls Development Experience | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10591354/system-development-engineer-controls-development-experience) |
 |  | Amazon | Quality Assurance Engineer, Prime Video Ads | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10553843/quality-assurance-engineer-prime-video-ads) |
 |  | OpenAI | Software Engineer, Data Infrastructure | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156) |
 |  | OpenAI | Software Engineer, Developer Productivity | Seattle |  | 2026-11-30 | [apply](https://jobs.ashbyhq.com/openai/2cba0d45-7a4f-4f38-ac73-3f8633bf0349) |
@@ -805,7 +806,6 @@ _1110 full-time roles and 606 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
 |  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
 |  | SpaceX | Data Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002) |
-|  | Aurelian | Forward Deployed Engineer | Seattle | 2026-11-02 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20) |
 
 ## Internships
 
