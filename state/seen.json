@@ -18831,6 +18831,20 @@
    "title": "Intern - Software Engineer, Platform Security (NTD)",
    "url": "https://jobright.ai/jobs/info/6ae27b851f9d9308370b28ac?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6ae38eba77c09cb3bd4a6fd3": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern software engineer connectivity ntd",
+   "entry": false,
+   "first_seen": 1796994020,
+   "intern": true,
+   "last_seen": 1796994020,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Software Engineer, Connectivity (NTD)",
+   "url": "https://jobright.ai/jobs/info/6ae38eba77c09cb3bd4a6fd3?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6ae4d0eceab1f9673097d11a": {
    "company": "Identity Digital Inc.",
    "ct": "identity digital|software engineer i",
@@ -34780,8 +34794,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2729,
- "saved_at": 1796993740,
+ "run_n": 2730,
+ "saved_at": 1796994093,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35167,7 +35181,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1796993710.2691045,
    "sig": "a11139fa2cd9"
   },
