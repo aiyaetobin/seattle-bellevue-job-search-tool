@@ -20295,6 +20295,20 @@
    "title": "Associate Engineer, Software Development",
    "url": "https://jobright.ai/jobs/info/6b1b49b333da2cbc90ec7172?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b1b8292b035ba903038760e": {
+   "company": "Amazon",
+   "ct": "amazon|forward deployed engineer aws sde early career",
+   "entry": true,
+   "first_seen": 1796971211,
+   "intern": false,
+   "last_seen": 1796971211,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796601600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
+   "url": "https://jobright.ai/jobs/info/6b1b8292b035ba903038760e?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -34724,8 +34738,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2653,
- "saved_at": 1796971018,
+ "run_n": 2654,
+ "saved_at": 1796971243,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35664,32 +35678,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1796970021.5329485,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1796970021.5329485,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1796970021.5329485,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1796970021.5329485,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1796970021.5329485,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
