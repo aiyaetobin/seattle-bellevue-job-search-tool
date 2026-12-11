@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1110 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1109 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -296,7 +296,6 @@ _1110 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | TikTok | New Grad 2027: Machine Learning Engineer, E-Commerce Knowledge Graph | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://go.vansh.nyc/HR) |
 | 🎓 | Network Bio | AI Scientist | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/networkbio/jobs/5445891008) |
 | 🎓 | West Monroe | Data & Analytics Consultant | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://westmonroe.com/careers/job-details-students?gh_jid=6167522004) |
-| 🎓 | Aurora Innovation | Applied Researcher | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurora-operations-inc/eb7ed3f2-a8f5-416d-b880-4ed7c930f9c3/application?embed=true) |
 | 🎓 | Atlassian | Data Engineer New Grad | Seattle, WA | 2026-10-05 | 2026-11-30 | [apply](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job) |
 | 🎓 | Atlassian | New Grad 2027: Data Engineer | Seattle, WA | 2026-10-05 | 2026-11-30 | [apply](https://go.vansh.nyc/1u2) |
 | 🎓 | ExtraHop | Support Engineer I \| Seattle, WA | Seattle, WA | 2026-10-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/extrahopnetworks/jobs/6215921004) |
@@ -806,6 +805,7 @@ _1110 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
 |  | SpaceX | Data Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002) |
 |  | Aurelian | Forward Deployed Engineer | Seattle | 2026-11-02 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20) |
+|  | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1) |
 
 ## Internships
 
