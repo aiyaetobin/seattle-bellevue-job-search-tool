@@ -16995,6 +16995,20 @@
    "title": "Network Operations Engineer (Starlink Mobile)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002"
   },
+  "greenhouse.io/job/8980096002": {
+   "company": "SpaceX",
+   "ct": "spacex|test operations engineer starlink",
+   "entry": false,
+   "first_seen": 1796950213,
+   "intern": false,
+   "last_seen": 1796950213,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796950051.0,
+   "source": "greenhouse:SpaceX",
+   "title": "Test Operations Engineer (Starlink)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8980096002?gh_jid=8980096002"
+  },
   "grnh.se/bbtj7od12us": {
    "company": "Atoms",
    "ct": "atoms|software engineering intern summer term",
@@ -31570,7 +31584,7 @@
    "entry": false,
    "first_seen": 1796431211,
    "intern": true,
-   "last_seen": 1796863513.8664112,
+   "last_seen": 1796950213.92924,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796342400,
@@ -33326,7 +33340,7 @@
    "entry": true,
    "first_seen": 1796690412,
    "intern": false,
-   "last_seen": 1796863513.8664112,
+   "last_seen": 1796950213.92924,
    "loc": "Redmond, WA",
    "new": true,
    "posted": null,
@@ -34500,8 +34514,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2582,
- "saved_at": 1796949942,
+ "run_n": 2583,
+ "saved_at": 1796950265,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -34887,8 +34901,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1796949911.6604989,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
