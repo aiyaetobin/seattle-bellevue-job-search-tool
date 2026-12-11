@@ -3629,7 +3629,7 @@
    "entry": false,
    "first_seen": 1796846416,
    "intern": false,
-   "last_seen": 1796932818.388954,
+   "last_seen": 1797019226.0935645,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796774400.0,
@@ -3643,7 +3643,7 @@
    "entry": false,
    "first_seen": 1796846416,
    "intern": false,
-   "last_seen": 1796932818.388954,
+   "last_seen": 1797019226.0935645,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796774400.0,
@@ -9858,7 +9858,7 @@
    "entry": false,
    "first_seen": 1796759413,
    "intern": true,
-   "last_seen": 1796932818.388954,
+   "last_seen": 1797019226.0935645,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796757606,
@@ -35004,8 +35004,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2814,
- "saved_at": 1797018945,
+ "run_n": 2815,
+ "saved_at": 1797019323,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35391,7 +35391,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797019226.0935645,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -35944,27 +35945,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797019226.0935645,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797019226.0935645,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797019226.0935645,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797019226.0935645,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797019226.0935645,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
