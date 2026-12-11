@@ -14100,7 +14100,7 @@
    "entry": false,
    "first_seen": 1796849718,
    "intern": false,
-   "last_seen": 1796936415.9456043,
+   "last_seen": 1797022818.0385144,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1794876429.0,
@@ -14133,6 +14133,20 @@
    "source": "greenhouse:Stoke Space",
    "title": "Integration Responsible Engineer",
    "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6288815004"
+  },
+  "greenhouse.io/job/6290489004": {
+   "company": "Stoke Space",
+   "ct": "stoke space|hardware integration engineer",
+   "entry": false,
+   "first_seen": 1797022818,
+   "intern": false,
+   "last_seen": 1797022818,
+   "loc": "Kent, Washington",
+   "new": true,
+   "posted": 1797022794.0,
+   "source": "greenhouse:Stoke Space",
+   "title": "Hardware Integration Engineer ",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004"
   },
   "greenhouse.io/job/6620672003": {
    "company": "MORSE Corp",
@@ -35032,8 +35046,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2826,
- "saved_at": 1797022552,
+ "run_n": 2827,
+ "saved_at": 1797022865,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
