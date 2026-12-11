@@ -4610,7 +4610,7 @@
    "entry": false,
    "first_seen": 1796170212,
    "intern": true,
-   "last_seen": 1796862910.645238,
+   "last_seen": 1796949319.716252,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796167736,
@@ -9466,7 +9466,7 @@
    "entry": false,
    "first_seen": 1796343313,
    "intern": true,
-   "last_seen": 1796862910.645238,
+   "last_seen": 1796949319.716252,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796337687,
@@ -10464,7 +10464,7 @@
    "entry": false,
    "first_seen": 1796169912,
    "intern": true,
-   "last_seen": 1796862910.645238,
+   "last_seen": 1796949319.716252,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1785853275,
@@ -11020,7 +11020,7 @@
    "entry": false,
    "first_seen": 1796169912,
    "intern": true,
-   "last_seen": 1796862910.645238,
+   "last_seen": 1796949319.716252,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1792339604,
@@ -16987,7 +16987,7 @@
    "entry": false,
    "first_seen": 1796689510,
    "intern": false,
-   "last_seen": 1796862910.645238,
+   "last_seen": 1796949319.716252,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796689292.0,
@@ -23705,7 +23705,7 @@
    "entry": false,
    "first_seen": 1796170212,
    "intern": true,
-   "last_seen": 1796862910.645238,
+   "last_seen": 1796949319.716252,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793923200,
@@ -29678,7 +29678,7 @@
    "entry": false,
    "first_seen": 1796170212,
    "intern": true,
-   "last_seen": 1796862910.645238,
+   "last_seen": 1796949319.716252,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796169028,
@@ -34500,8 +34500,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2579,
- "saved_at": 1796949062,
+ "run_n": 2580,
+ "saved_at": 1796949416,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35440,27 +35440,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796949319.716252,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796949319.716252,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796949319.716252,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796949319.716252,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1796949319.716252,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
