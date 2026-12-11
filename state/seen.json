@@ -16762,7 +16762,7 @@
    "ct": "spacex|site reliability engineer observability starlink",
    "entry": false,
    "first_seen": 1796054710,
-   "last_seen": 1796919912.9067826,
+   "last_seen": 1797006616.679717,
    "loc": "Redmond, WA",
    "posted": 1796054458.0,
    "source": "greenhouse:SpaceX",
@@ -23527,7 +23527,7 @@
    "entry": false,
    "first_seen": 1796141110,
    "intern": false,
-   "last_seen": 1796919912.9067826,
+   "last_seen": 1797006616.679717,
    "loc": "Seattle Office",
    "new": true,
    "posted": 1796140976.143,
@@ -34822,8 +34822,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2772,
- "saved_at": 1797006351,
+ "run_n": 2773,
+ "saved_at": 1797006667,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35214,7 +35214,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797006616.679717,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
