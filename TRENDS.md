@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-11 06:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-11 06:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 148 roles (previous 7 days: 165)
+## Last 7 days: 149 roles (previous 7 days: 165)
 
 Plus **82 internships** (previous 7 days: 66), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 72 | 49% | 65 | +7 |
-| 2 | ML / AI / applied science | 21 | 14% | 28 | -7 |
-| 3 | Infra / cloud / DevOps / SRE | 20 | 14% | 29 | -9 |
+| 1 | General SWE / SDE | 72 | 48% | 65 | +7 |
+| 2 | Infra / cloud / DevOps / SRE | 21 | 14% | 29 | -8 |
+| 3 | ML / AI / applied science | 21 | 14% | 28 | -7 |
 | 4 | Embedded / firmware / hardware | 9 | 6% | 9 | +0 |
 | 5 | Security | 8 | 5% | 7 | +1 |
 | 6 | Data engineering / analytics | 4 | 3% | 7 | -3 |
@@ -28,12 +28,12 @@ Plus **82 internships** (previous 7 days: 66), listed separately in OPEN_JOBS.md
 | Security | 8 | 7 | 5 | 2 |
 | QA / test automation | 3 | 5 | 3 | 2 |
 | Embedded / firmware / hardware | 9 | 9 | 5 | 1 |
-| Infra / cloud / DevOps / SRE | 20 | 29 | 10 | 10 |
+| Infra / cloud / DevOps / SRE | 21 | 29 | 10 | 10 |
 | Frontend / mobile / XR | 4 | 8 | 5 | 0 |
 | Solutions / support / sales eng | 3 | 3 | 1 | 3 |
 | General SWE / SDE | 72 | 65 | 35 | 32 |
 | Other | 4 | 4 | 3 | 0 |
-| **Total full-time** | 148 | 165 | 84 | 68 |
+| **Total full-time** | 149 | 165 | 84 | 68 |
 | Internships | 82 | 66 | 39 | 36 |
 
 ## Most active companies, last 7 days
@@ -42,8 +42,8 @@ Plus **82 internships** (previous 7 days: 66), listed separately in OPEN_JOBS.md
 - Blue Origin: 9
 - Microsoft: 7
 - Anthropic: 6
+- Apple: 6
 - SpaceX: 6
-- Apple: 5
 - ByteDance: 5
 - Boeing: 4
 - CoreWeave: 4
