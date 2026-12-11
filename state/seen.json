@@ -15652,6 +15652,20 @@
    "title": "Software Engineering Internship, Resource Management Team",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"
   },
+  "greenhouse.io/job/8477285": {
+   "company": "Smartsheet Job Ads",
+   "ct": "smartsheet job ads|software engineering internship ai experience team",
+   "entry": false,
+   "first_seen": 1797024011,
+   "intern": true,
+   "last_seen": 1797024011,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "jsonfeed:applyguy-interns-2027",
+   "title": "Software Engineering Internship - AI Experience Team",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"
+  },
   "greenhouse.io/job/8482086002": {
    "company": "Databricks",
    "ct": "databricks|systems phd software engineer",
@@ -35074,8 +35088,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2830,
- "saved_at": 1797023817,
+ "run_n": 2831,
+ "saved_at": 1797024042,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35461,7 +35475,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797024011.797336,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -36014,32 +36029,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797023422.6085138,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797023422.6085138,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797023422.6085138,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797023422.6085138,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797023422.6085138,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {

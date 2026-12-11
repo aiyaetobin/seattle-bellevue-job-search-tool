@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1123 full-time roles and 607 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1123 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -818,6 +818,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | GE Vernova | GE Vernova GridOS Software Test Engineer - Intern - Summer 2027 | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://careers.gevernova.com/ge-vernova-gridos-software-test-engineer-intern-summer-2027/job/R5049907) |
 | 🏫 | Amperity | Intern - Software Development Engineer | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aff32821c42ea8f6b9fe4d2?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, Connectivity (NTD) | Redmond, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6ae38eba77c09cb3bd4a6fd3?utm_campaign=1079&utm_source=git) |
+| 🏫 | Smartsheet Job Ads | Software Engineering Internship - AI Experience Team | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | 🏫 | Amazon | Applied Scientist Intern | Seattle, WA | 2026-12-10 | 2026-12-11 | [apply](https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) |
 | 🏫 | CrowdStrike | IT Launch Intern (Summer 2027) | 3 Locations incl. Seattle-area WA | 2026-12-10 | 2026-12-10 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035) |
 | 🏫 | Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
@@ -926,8 +927,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | UX Engineer Intern | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1Nr) |
 | 🏫 | Amazon.com Services LLC | Data Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Business Intelligence Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-77138031-9cd1-4d1c-9c7e-781282d3b2ee?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
