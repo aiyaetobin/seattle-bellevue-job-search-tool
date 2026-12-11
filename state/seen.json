@@ -31358,6 +31358,20 @@
    "title": "Software Engineer New Grad",
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047"
   },
+  "salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2": {
+   "company": "Salesforce",
+   "ct": "salesforce|summer intern devops engineer security government",
+   "entry": false,
+   "first_seen": 1796984114,
+   "intern": true,
+   "last_seen": 1796984114,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796882400.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
+  },
   "salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248-2": {
    "company": "Salesforce",
    "ct": "salesforce|ai labs summer internship emerging talent",
@@ -34766,8 +34780,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2696,
- "saved_at": 1796983859,
+ "run_n": 2697,
+ "saved_at": 1796984159,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
