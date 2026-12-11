@@ -4792,7 +4792,7 @@
    "entry": true,
    "first_seen": 1796772614,
    "intern": false,
-   "last_seen": 1796945711.0667467,
+   "last_seen": 1797032411.628652,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796254215.167199,
@@ -4820,7 +4820,7 @@
    "entry": true,
    "first_seen": 1796772317,
    "intern": false,
-   "last_seen": 1796945711.0667467,
+   "last_seen": 1797032411.628652,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796340317.8401732,
@@ -4946,7 +4946,7 @@
    "entry": false,
    "first_seen": 1796945711,
    "intern": true,
-   "last_seen": 1796945711,
+   "last_seen": 1797032411.628652,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796944252,
@@ -6697,7 +6697,7 @@
    "entry": false,
    "first_seen": 1796772317,
    "intern": true,
-   "last_seen": 1796945711.0667467,
+   "last_seen": 1797032411.628652,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796685917.903987,
@@ -20574,6 +20574,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
    "url": "https://jobright.ai/jobs/info/6b1b8292b035ba903038760e?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b1c6fff75a7562d0085cef0": {
+   "company": "DigitalOcean",
+   "ct": "digitalocean|associate cloud support engineer",
+   "entry": true,
+   "first_seen": 1797032411,
+   "intern": false,
+   "last_seen": 1797032411,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Associate Cloud Support Engineer",
+   "url": "https://jobright.ai/jobs/info/6b1c6fff75a7562d0085cef0?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -35130,8 +35144,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2857,
- "saved_at": 1797032144,
+ "run_n": 2858,
+ "saved_at": 1797032446,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35517,7 +35531,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1797031815.5479913,
    "sig": "a11139fa2cd9"
   },
