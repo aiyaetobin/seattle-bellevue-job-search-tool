@@ -3657,7 +3657,7 @@
    "entry": false,
    "first_seen": 1796846711,
    "intern": false,
-   "last_seen": 1796933413.3610291,
+   "last_seen": 1797020113.0476,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796774400.0,
@@ -7186,6 +7186,20 @@
    "title": "Software Engineer",
    "url": "https://careers.docusign.com/jobs/34357"
   },
+  "careers.gevernova.com/ge-vernova-gridos-software-test-engineer-intern-summer-2027/job/R5049907": {
+   "company": "GE Vernova",
+   "ct": "ge vernova|ge vernova gridos software test engineer intern summer",
+   "entry": false,
+   "first_seen": 1797020113,
+   "intern": true,
+   "last_seen": 1797020113,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796976840.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027",
+   "url": "https://careers.gevernova.com/ge-vernova-gridos-software-test-engineer-intern-summer-2027/job/R5049907"
+  },
   "careers.ibm.com/en_US/careers/JobDetail/Software-Developer-Intern-2027/128497": {
    "company": "IBM",
    "ct": "ibm|software developer intern",
@@ -7614,7 +7628,7 @@
    "entry": false,
    "first_seen": 1796933413,
    "intern": true,
-   "last_seen": 1796933413,
+   "last_seen": 1797020113.0476,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796796000.0,
@@ -9949,6 +9963,20 @@
    "source": "simplify:vanshb03-interns-2027",
    "title": "Software Engineering Intern, Resource Management Team",
    "url": "https://go.vansh.nyc/1X9"
+  },
+  "go.vansh.nyc/1Ym": {
+   "company": "Smartsheet Job Ads",
+   "ct": "smartsheet job ads|software engineering intern ai experience team",
+   "entry": false,
+   "first_seen": 1797020113,
+   "intern": true,
+   "last_seen": 1797020113,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797016627,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Software Engineering Intern, AI Experience Team",
+   "url": "https://go.vansh.nyc/1Ym"
   },
   "go.vansh.nyc/1b8": {
    "company": "Tesla",
@@ -13796,7 +13824,7 @@
    "entry": false,
    "first_seen": 1796413512,
    "intern": false,
-   "last_seen": 1796933413.3610291,
+   "last_seen": 1797020113.0476,
    "loc": "Kent, Washington",
    "new": true,
    "posted": 1762394882.0,
@@ -19797,7 +19825,7 @@
    "entry": true,
    "first_seen": 1796240417,
    "intern": false,
-   "last_seen": 1796933413.3610291,
+   "last_seen": 1797020113.0476,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796169600.0,
@@ -22051,7 +22079,7 @@
    "entry": false,
    "first_seen": 1796846711,
    "intern": false,
-   "last_seen": 1796933413.3610291,
+   "last_seen": 1797020113.0476,
    "loc": "Seattle",
    "new": true,
    "posted": 1796846686.997,
@@ -24457,7 +24485,7 @@
    "entry": false,
    "first_seen": 1796327711,
    "intern": true,
-   "last_seen": 1796933413.3610291,
+   "last_seen": 1797020113.0476,
    "loc": "Tukwila, Washington",
    "new": true,
    "posted": 1796327477.692,
@@ -33214,7 +33242,7 @@
    "entry": true,
    "first_seen": 1796587509,
    "intern": false,
-   "last_seen": 1796933413.3610291,
+   "last_seen": 1797020113.0476,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": null,
@@ -35004,8 +35032,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2817,
- "saved_at": 1797019847,
+ "run_n": 2818,
+ "saved_at": 1797020147,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35391,7 +35419,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797020113.0476,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {

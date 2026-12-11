@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1120 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1120 full-time roles and 607 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -813,8 +813,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | Smartsheet Job Ads | Software Engineering Intern, AI Experience Team | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://go.vansh.nyc/1Ym) |
 | 🏫 | Constellation Space | Machine Learning Intern (Winter/Spring) | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/uNNvl6i-machine-learning-intern-winter-spring) |
-| 🏫 | GE Vernova | GE Vernova GridOS Software Test Engineer - Intern - Summer 2027 | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://www.linkedin.com/jobs/view/4499798630/) |
+| 🏫 | GE Vernova | GE Vernova GridOS Software Test Engineer - Intern - Summer 2027 | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://careers.gevernova.com/ge-vernova-gridos-software-test-engineer-intern-summer-2027/job/R5049907) |
 | 🏫 | Amperity | Intern - Software Development Engineer | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aff32821c42ea8f6b9fe4d2?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, Connectivity (NTD) | Redmond, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6ae38eba77c09cb3bd4a6fd3?utm_campaign=1079&utm_source=git) |
 | 🏫 | Amazon | Applied Scientist Intern | Seattle, WA | 2026-12-10 | 2026-12-11 | [apply](https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) |
@@ -1014,12 +1015,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Meta | Research Scientist Intern - LLM Memory and Skills | Seattle, WA; Bellevue, WA | 2026-11-11 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1676116714093186) |
 | 🏫 | Zoox | Contract Student Worker  – Firmware Engineer (FW Core System Services) | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68) |
 | 🏫 | Zoox | Firmware Engineer Intern, FW Core System Services | Seattle, WA | 2026-11-11 | 2026-12-03 | [apply](https://go.vansh.nyc/1QB) |
-| 🏫 | Meta | Research Intern — Neural Network Training and Hardware–Software Co-Design | Redmond, WA | 2026-11-11 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4488248124/) |
-| 🏫 | Zillow | Applied Scientist (Economics) Intern | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4482024753/) |
 | 🏫 | TRC Companies | GIS Intern | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us) |
 | 🏫 | TikTok | Platform Campaign Project Intern | Seattle, WA | 2026-11-11 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7706422460086159669) |
 | 🏫 | Meta | Research Intern - Neural Network Training and Hardware-Software Co-Design | Redmond, WA | 2026-11-10 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1560905132724186) |
-| 🏫 | Itron | Intern - Data Analytics and Automation, Finance | WA | 2026-11-10 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | UiPath | AI Engineer Intern | Bellevue, WA | 2026-11-10 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/uipath/f6857594-645c-4833-aa5b-763e9759b555/application?utm_source=aprameyak) |
 | 🏫 | UiPath | Software Engineer Intern | Bellevue, WA | 2026-11-10 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/uipath/4983eab7-099d-4c77-9a5a-8dde72084c04/application?utm_source=aprameyak) |
 | 🏫 | Amazon | Software Development Engineer Intern - Summer 2027 | Seattle, WA | 2026-11-10 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10597379/software-development-engineer-intern-summer-2027) |
