@@ -29560,6 +29560,20 @@
    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
    "url": "https://www.linkedin.com/jobs/view/4499277279/"
   },
+  "linkedin.com/jobs/view/4499779919": {
+   "company": "Precognition Labs",
+   "ct": "precognition labs|ai researcher phd",
+   "entry": true,
+   "first_seen": 1796962514,
+   "intern": false,
+   "last_seen": 1796962514,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1796959740.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "AI Researcher (PhD)",
+   "url": "https://www.linkedin.com/jobs/view/4499779919/"
+  },
   "linkedin.com/jobs/view/4500453916": {
    "company": "TikTok USDS Joint Venture",
    "ct": "tiktok usds joint venture|software engineer privacy infrastructure",
@@ -34598,8 +34612,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2624,
- "saved_at": 1796962253,
+ "run_n": 2625,
+ "saved_at": 1796962551,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
