@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1109 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1112 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -9,6 +9,9 @@ _1109 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | University of Washington | Research Scientist 1, UW Virology Lab (Temporary) | Seattle, WA | 2026-12-11 | 2026-12-11 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297) |
 | 🎓 | Boeing (subsidiaries) | Associate Software Test Engineer | USA - Kent, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709) |
 | 🎓 | Boeing | Associate Software Test Engineer | USA - Kent, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709-1) |
+| 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aed7785a3da3840d4abb4f8?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6affa53c865dbcc3f26fe29d?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | UST | Junior Full Stack Developer (Data CoE) | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aff8a09865dbcc3f26fd891?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Boeing | Cybersecurity - Information System Security Officer | USA - Kent, WA |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527862?s=gh-new-grad-jobs-2027) |
 | 🎓 | Boeing | Entry Level or Associate Airworthiness & Regulatory Engineer | USA - Tukwila, WA | 2026-12-10 | 2026-12-10 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Entry-Level-or-Associate-Airworthiness---Regulatory-Engineer_JR2026524469-1) |
 | 🎓 | Sinclair Inc. | Associate Engineer, Software Development | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://www.linkedin.com/jobs/view/4498390030/) |
@@ -803,9 +806,6 @@ _1109 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 |  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
 |  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
-|  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
-|  | SpaceX | Data Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002) |
-|  | Aurelian | Forward Deployed Engineer | Seattle | 2026-11-02 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20) |
 
 ## Internships
 

@@ -18315,7 +18315,7 @@
    "entry": true,
    "first_seen": 1796924414,
    "intern": false,
-   "last_seen": 1796924414,
+   "last_seen": 1797010820.7696304,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796860800.0,
@@ -18569,7 +18569,7 @@
    "entry": true,
    "first_seen": 1796924414,
    "intern": false,
-   "last_seen": 1796924414,
+   "last_seen": 1797010820.7696304,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796774400.0,
@@ -18879,7 +18879,7 @@
    "entry": true,
    "first_seen": 1796924414,
    "intern": false,
-   "last_seen": 1796924414,
+   "last_seen": 1797010820.7696304,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796774400.0,
@@ -18998,6 +18998,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Infrastructure Engineer (Enterprise Products)",
    "url": "https://jobright.ai/jobs/info/6aed11d9a9ea762a04094b03?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6aed7785a3da3840d4abb4f8": {
+   "company": "Chewy",
+   "ct": "chewy|software engineer i",
+   "entry": true,
+   "first_seen": 1797010820,
+   "intern": false,
+   "last_seen": 1797010820,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer I",
+   "url": "https://jobright.ai/jobs/info/6aed7785a3da3840d4abb4f8?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6aee30d1c7498922fe0c9bcb": {
    "company": "Overland AI",
@@ -19212,6 +19226,34 @@
    "source": "markdown:jobright-interns",
    "title": "Intern - Software Development Engineer",
    "url": "https://jobright.ai/jobs/info/6aff32821c42ea8f6b9fe4d2?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6aff8a09865dbcc3f26fd891": {
+   "company": "UST",
+   "ct": "ust|junior full stack developer data coe",
+   "entry": true,
+   "first_seen": 1797010820,
+   "intern": false,
+   "last_seen": 1797010820,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Junior Full Stack Developer (Data CoE)",
+   "url": "https://jobright.ai/jobs/info/6aff8a09865dbcc3f26fd891?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6affa53c865dbcc3f26fe29d": {
+   "company": "Chewy",
+   "ct": "chewy|software engineer i",
+   "entry": true,
+   "first_seen": 1797010820,
+   "intern": false,
+   "last_seen": 1797010820,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer I",
+   "url": "https://jobright.ai/jobs/info/6affa53c865dbcc3f26fe29d?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobright.ai/jobs/info/6affc4da1126e09fee09255a": {
    "company": "Atlassian",
@@ -34850,8 +34892,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2786,
- "saved_at": 1797010542,
+ "run_n": 2787,
+ "saved_at": 1797010918,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35790,27 +35832,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797010820.7696304,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797010820.7696304,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797010820.7696304,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797010820.7696304,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797010820.7696304,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
