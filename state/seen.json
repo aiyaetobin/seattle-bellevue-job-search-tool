@@ -29672,6 +29672,20 @@
    "title": "AI Researcher (PhD)",
    "url": "https://www.linkedin.com/jobs/view/4499779919/"
   },
+  "linkedin.com/jobs/view/4499798630": {
+   "company": "GE Vernova",
+   "ct": "ge vernova|ge vernova gridos software test engineer intern summer",
+   "entry": false,
+   "first_seen": 1796980514,
+   "intern": true,
+   "last_seen": 1796980514,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796976840.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027",
+   "url": "https://www.linkedin.com/jobs/view/4499798630/"
+  },
   "linkedin.com/jobs/view/4500453916": {
    "company": "TikTok USDS Joint Venture",
    "ct": "tiktok usds joint venture|software engineer privacy infrastructure",
@@ -34752,8 +34766,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2684,
- "saved_at": 1796980242,
+ "run_n": 2685,
+ "saved_at": 1796980555,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
