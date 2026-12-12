@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1110 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1110 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -641,8 +641,8 @@ _1110 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Applied Scientist- TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7417952726062139698) |
 |  | TikTok | Machine Learning Engineer - Search Recommendation, E-commerce Search Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7278068779270408508) |
 |  | TikTok | Applied Scientist, Search, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7257707071751620924) |
-|  | TikTok | Site Reliability Engineer - Compute Platform | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7494051296631752978) |
 |  | TikTok | Research Scientist, TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7145349048839457031) |
+|  | TikTok | Site Reliability Engineer - Compute Platform | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7494051296631752978) |
 |  | TikTok | Software Engineer, Recommendation Infrastructure (Seattle) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7329694180132489482) |
 |  | TikTok | LLM AIOps Development Engineer - Data Center Networking | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7605333525314685237) |
 |  | TikTok | Machine Learning Engineer - Global E-commerce Recommendation/Search | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7551574702218627335) |
@@ -814,6 +814,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🏫 | Omnidya | Full Stack Software Engineer Internship | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://www.linkedin.com/jobs/view/4500520897/) |
+| 🏫 | Docusign | Software Engineer Intern | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6ae6009377c09cb3bd4b4ce2?utm_campaign=1079&utm_source=git) |
 | 🏫 | Meta | Research Scientist Intern - Machine Perception for Input and Interaction | Redmond, WA | 2026-12-11 | 2026-12-12 | [apply](https://www.metacareers.com/jobs/1129574636745960) |
 | 🏫 | Microsoft | Research Intern - OneDrive - SharePoint | Redmond, WA | 2026-12-11 | 2026-12-12 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557136624) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, AI Experience Team | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://go.vansh.nyc/1Ym) |
