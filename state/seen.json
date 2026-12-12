@@ -3839,7 +3839,7 @@
    "entry": true,
    "first_seen": 1797027012,
    "intern": false,
-   "last_seen": 1797027012,
+   "last_seen": 1797113416.3641584,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796947200.0,
@@ -12508,7 +12508,7 @@
    "entry": false,
    "first_seen": 1796421019,
    "intern": true,
-   "last_seen": 1797027012.4219303,
+   "last_seen": 1797113416.3641584,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796420948.0,
@@ -17211,7 +17211,7 @@
    "entry": false,
    "first_seen": 1796161215,
    "intern": false,
-   "last_seen": 1797027012.4219303,
+   "last_seen": 1797113416.3641584,
    "loc": "Woodinville, WA",
    "new": true,
    "posted": 1796161185.0,
@@ -35452,8 +35452,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3128,
- "saved_at": 1797113158,
+ "run_n": 3129,
+ "saved_at": 1797113455,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35839,8 +35839,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797112815.251051,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
