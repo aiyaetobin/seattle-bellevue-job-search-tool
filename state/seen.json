@@ -9662,7 +9662,7 @@
    "entry": false,
    "first_seen": 1796170512,
    "intern": true,
-   "last_seen": 1796949911.6604989,
+   "last_seen": 1797036621.479015,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793923200,
@@ -13842,7 +13842,7 @@
    "entry": false,
    "first_seen": 1796776520,
    "intern": false,
-   "last_seen": 1796949911.6604989,
+   "last_seen": 1797036621.479015,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796776224.0,
@@ -14212,7 +14212,7 @@
    "entry": false,
    "first_seen": 1796257512,
    "intern": false,
-   "last_seen": 1796949911.6604989,
+   "last_seen": 1797036621.479015,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1794156122.0,
@@ -17003,7 +17003,7 @@
    "ct": "spacex|infrastructure security engineer bare metal platform",
    "entry": false,
    "first_seen": 1796084418,
-   "last_seen": 1796949911.6604989,
+   "last_seen": 1797036621.479015,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796084219.0,
@@ -17141,7 +17141,7 @@
    "ct": "spacex|wireless software engineer starlink",
    "entry": false,
    "first_seen": 1796084112,
-   "last_seen": 1796949911.6604989,
+   "last_seen": 1797036621.479015,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796083923.0,
@@ -17365,7 +17365,7 @@
    "entry": false,
    "first_seen": 1796950213,
    "intern": false,
-   "last_seen": 1796950213,
+   "last_seen": 1797036621.479015,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796950051.0,
@@ -26425,7 +26425,7 @@
    "entry": false,
    "first_seen": 1796343924,
    "intern": true,
-   "last_seen": 1796949911.6604989,
+   "last_seen": 1797036621.479015,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796256000.0,
@@ -34068,7 +34068,7 @@
    "entry": true,
    "first_seen": 1796690412,
    "intern": false,
-   "last_seen": 1796950213.92924,
+   "last_seen": 1797036621.479015,
    "loc": "Redmond, WA",
    "new": true,
    "posted": null,
@@ -35270,8 +35270,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2871,
- "saved_at": 1797036357,
+ "run_n": 2872,
+ "saved_at": 1797036718,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36210,33 +36210,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797036621.479015,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797036621.479015,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797036621.479015,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797036621.479015,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797036621.479015,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797034213.0762815,
-   "fail": 13,
+   "fail": 14,
    "fail_since": 1797032712.8150442,
    "sig": "416a3a6004a7"
   },
