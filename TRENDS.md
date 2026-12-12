@@ -1,10 +1,10 @@
 # Job-type trends
 
-_Updated 2026-12-12 20:55 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-12 21:00 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
 ## Last 7 days: 165 roles (previous 7 days: 184)
 
-Plus **75 internships** (previous 7 days: 82), listed separately in OPEN_JOBS.md.
+Plus **76 internships** (previous 7 days: 82), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Plus **75 internships** (previous 7 days: 82), listed separately in OPEN_JOBS.md
 | General SWE / SDE | 80 | 77 | 31 | 34 |
 | Other | 4 | 4 | 1 | 2 |
 | **Total full-time** | 165 | 184 | 78 | 66 |
-| Internships | 75 | 82 | 33 | 36 |
+| Internships | 76 | 82 | 33 | 36 |
 
 ## Most active companies, last 7 days
 
