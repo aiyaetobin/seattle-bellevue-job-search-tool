@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1113 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1121 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -122,7 +122,6 @@ _1113 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer, Amazon Leo, Early Career - 2027 (US) | Redmond, WA, United States | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aecc6b63a3fa7f03ea89079?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Leidos | Quality Assurance Engineer | Lynnwood, WA, United States | 2026-11-27 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6acfa8affe7a9bd5a6b99309?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | PitchBook | AI Enablement Specialist | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006) |
-| 🎓 | SpaceX | Software Engineer - Ground Network - Starlink | Redmond, WA | 2026-11-25 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
 | 🎓 | Sonos | Junior Software Development Engineer - Web | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) |
 | 🎓 | Amazon | Front-End Engineer – 2027 (US) | Seattle, WA, United States | 2026-11-25 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b060baa45a65b5da366dc2a?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
@@ -497,6 +496,7 @@ _1113 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 |  | Worldscape Technology | AFSIM Software Engineer, Forward Deployed | Redmond, Washington | 2026-12-10 | 2026-12-10 | [apply](https://jobs.lever.co/worldscape-technology/a4c4b6e4-daf6-4123-97c1-0e877a2c0b7a) |
 |  | Starbucks | decision scientist, Business Planning & Analysis | Seattle, WA, US | 2026-12-10 | 2026-12-10 | [apply](https://starbucks.eightfold.ai/careers/job/481082104039) |
 |  | Salesforce | Data Scientist - MTS | Washington - Bellevue | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953) |
+|  | Amperity | IT Systems Engineer | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://amperity.com/careers?gh_jid=8466522#openpositions) |
 |  | CoreWeave | Software Engineer, Weave - W&B | San Francisco, CA / Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006) |
 |  | City of Seattle | Application Developer (ITP-B, BU) | Seattle, WA |  | 2026-12-10 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5575463/application-developer-itp-b-bu) |
 |  | Amazon | Software Development Engineer, AWS Quick | Seattle, Washington, USA; US, WA, Seattle | 2026-12-10 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick) |
@@ -508,6 +508,7 @@ _1113 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 |  | CoreWeave | Cloud Infrastructure Engineer | Dallas, TX / Bellevue, WA / Sunnyvale, CA | 2026-12-09 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) |
 |  | Baseten | Docs Engineer | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e) |
 |  | Boeing | Cybersecurity - Information System Security Officer | 2 Locations incl. Seattle-area WA | 2026-12-09 | 2026-12-09 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384) |
+|  | Robinhood | Software Engineer, AI Security | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185) |
 |  | Blue Origin | Engineer - Quality | Greater Seattle Area | 2026-12-09 | 2026-12-09 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Engineer---Quality_R73320) |
 |  | Snap | Software Engineer, ML Infrastructure, Level 4, ML Platform Experience | 3 Locations incl. Seattle-area WA | 2026-12-09 | 2026-12-09 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-2) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, UWMC – Montlake Transfusion Services | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000139431-1) |
@@ -736,6 +737,7 @@ _1113 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Network Software Integration Engineer (Starlink)    | Redmond, WA | 2026-11-26 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002) |
 |  | Cisco | Leader, Software Engineering | 10 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Denver-Colorado-US/Leader--Software-Engineering_2032018) |
 |  | Blue Origin | Space Systems Security Engineer | 2 Locations incl. Seattle-area WA | 2026-11-25 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Space-Coast-FL/Space-Systems-Security-Engineer_R75956) |
+|  | Stripe | Infrastructure Engineer, Workflow Engine | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8414532) |
 |  | Braintrust | GRC Engineer | Seattle | 2026-11-24 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Braintrust/fe7f5626-265f-4f95-a190-4a774d4b275e) |
 |  | Nintex | Salesforce Developer | Bellevue, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://www.nintex.com/careers/jobs/?gh_jid=8222236) |
 |  | Snap | Security Engineer, Level 5, Detection & Response | 3 Locations incl. Seattle-area WA | 2026-11-24 | 2026-12-02 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6) |
@@ -804,8 +806,6 @@ _1113 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | AI deployment engineer (West) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/dcf1819e-6890-434f-8b72-8493bc35a7d2) |
 |  | Writer | Software engineer, generative AI | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1) |
 |  | Writer | Software engineer, agents | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6) |
-|  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
-|  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
 
 ## Internships
 
