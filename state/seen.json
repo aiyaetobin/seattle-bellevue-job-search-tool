@@ -17393,7 +17393,7 @@
    "entry": false,
    "first_seen": 1796669413,
    "intern": false,
-   "last_seen": 1797015910.9522293,
+   "last_seen": 1797102615.119804,
    "loc": "Woodinville, WA",
    "new": true,
    "posted": 1796669367.0,
@@ -24618,7 +24618,7 @@
    "ct": "snowflake|software engineer engineering systems continuous integration",
    "entry": false,
    "first_seen": 1796063710,
-   "last_seen": 1797015910.9522293,
+   "last_seen": 1797102615.119804,
    "loc": "US-WA-Bellevue",
    "posted": 1796063589.744,
    "source": "ashby:Snowflake",
@@ -35396,8 +35396,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3092,
- "saved_at": 1797102356,
+ "run_n": 3093,
+ "saved_at": 1797102677,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
