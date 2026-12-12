@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1118 full-time roles and 605 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1118 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -820,6 +820,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Constellation Space | Machine Learning Intern (Winter/Spring) | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/uNNvl6i-machine-learning-intern-winter-spring) |
 | 🏫 | GE Vernova | GE Vernova GridOS Software Test Engineer - Intern - Summer 2027 | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://careers.gevernova.com/ge-vernova-gridos-software-test-engineer-intern-summer-2027/job/R5049907) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - AI Experience Team | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
+| 🏫 | Omnidya | Full Stack Software Engineer Internship | Seattle, WA, United States | 2026-12-11 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b1ca31749b4975ff6bdf9b6?utm_campaign=1079&utm_source=git) |
+| 🏫 | Snohomish County PUD | Summer IT Intern Job Details / Snohomish PUD | Everett, WA, United States | 2026-12-11 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b1c980375a7562d0085d8f0?utm_campaign=1079&utm_source=git) |
 | 🏫 | Amperity | Intern - Software Development Engineer | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aff32821c42ea8f6b9fe4d2?utm_campaign=1079&utm_source=git) |
 | 🏫 | Amazon | Applied Scientist Intern | Seattle, WA | 2026-12-10 | 2026-12-11 | [apply](https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) |
 | 🏫 | CrowdStrike | IT Launch Intern (Summer 2027) | 3 Locations incl. Seattle-area WA | 2026-12-10 | 2026-12-10 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035) |
@@ -831,6 +833,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | GE Vernova | GE Vernova- Grid Engineering Internship - Summer 2026 | Bellevue |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056822?s=gh-internships-2027) |
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-11 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | 🏫 | Microsoft | Research Intern - Quantum Error Correction | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
+| 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027) |
+| 🏫 | Crane Co. | Systems Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027) |
+| 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-new-grad-jobs-2027) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://go.vansh.nyc/1X9) |
 | 🏫 | Meta | Software Engineering Intern | Bellevue, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ac5387e0e027c0f3b3ad915?utm_campaign=1079&utm_source=git) |
@@ -924,8 +929,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | UX Engineer Intern | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1Nr) |
 | 🏫 | Amazon.com Services LLC | Data Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Business Intelligence Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-77138031-9cd1-4d1c-9c7e-781282d3b2ee?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |

@@ -20687,6 +20687,34 @@
    "title": "Associate Cloud Support Engineer",
    "url": "https://jobright.ai/jobs/info/6b1c6fff75a7562d0085cef0?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b1c980375a7562d0085d8f0": {
+   "company": "Snohomish County PUD",
+   "ct": "snohomish county pud|summer it intern job details snohomish pud",
+   "entry": false,
+   "first_seen": 1797046812,
+   "intern": true,
+   "last_seen": 1797046812,
+   "loc": "Everett, WA, United States",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "markdown:jobright-interns",
+   "title": "Summer IT Intern Job Details / Snohomish PUD",
+   "url": "https://jobright.ai/jobs/info/6b1c980375a7562d0085d8f0?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b1ca31749b4975ff6bdf9b6": {
+   "company": "Omnidya",
+   "ct": "omnidya|full stack software engineer internship",
+   "entry": false,
+   "first_seen": 1797046812,
+   "intern": true,
+   "last_seen": 1797046812,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1796947200.0,
+   "source": "markdown:jobright-interns",
+   "title": "Full Stack Software Engineer Internship",
+   "url": "https://jobright.ai/jobs/info/6b1ca31749b4975ff6bdf9b6?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -35298,8 +35326,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2905,
- "saved_at": 1797046551,
+ "run_n": 2906,
+ "saved_at": 1797046847,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35685,7 +35713,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797046812.4382877,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -36264,7 +36293,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797034213.0762815,
-   "fail": 47,
+   "fail": 48,
    "fail_since": 1797032712.8150442,
    "sig": "416a3a6004a7"
   },
