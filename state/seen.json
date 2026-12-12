@@ -3391,7 +3391,7 @@
    "entry": false,
    "first_seen": 1796666109,
    "intern": false,
-   "last_seen": 1797012311.0848353,
+   "last_seen": 1797098717.1225827,
    "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
    "new": true,
    "posted": 1796601600.0,
@@ -3531,7 +3531,7 @@
    "entry": false,
    "first_seen": 1796839218,
    "intern": false,
-   "last_seen": 1797012311.0848353,
+   "last_seen": 1797098717.1225827,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -19471,7 +19471,7 @@
    "entry": true,
    "first_seen": 1796319620,
    "intern": false,
-   "last_seen": 1797012311.0848353,
+   "last_seen": 1797098717.1225827,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796256000.0,
@@ -35382,8 +35382,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3079,
- "saved_at": 1797098470,
+ "run_n": 3080,
+ "saved_at": 1797098814,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35774,8 +35774,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797098419.7642746,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -36323,27 +36322,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797098717.1225827,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797098717.1225827,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797098717.1225827,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797098717.1225827,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797098717.1225827,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
