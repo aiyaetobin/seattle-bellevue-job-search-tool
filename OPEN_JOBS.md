@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1114 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1114 full-time roles and 608 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -822,7 +822,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - AI Experience Team | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | 🏫 | Omnidya | Full Stack Software Engineer Internship | Seattle, WA, United States | 2026-12-11 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b1ca31749b4975ff6bdf9b6?utm_campaign=1079&utm_source=git) |
 | 🏫 | Snohomish County PUD | Summer IT Intern Job Details / Snohomish PUD | Everett, WA, United States | 2026-12-11 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b1c980375a7562d0085d8f0?utm_campaign=1079&utm_source=git) |
-| 🏫 | Amperity | Intern - Software Development Engineer | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aff32821c42ea8f6b9fe4d2?utm_campaign=1079&utm_source=git) |
 | 🏫 | Amazon | Applied Scientist Intern | Seattle, WA | 2026-12-10 | 2026-12-11 | [apply](https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) |
 | 🏫 | CrowdStrike | IT Launch Intern (Summer 2027) | 3 Locations incl. Seattle-area WA | 2026-12-10 | 2026-12-10 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035) |
 | 🏫 | Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
