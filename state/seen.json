@@ -3475,7 +3475,7 @@
    "entry": true,
    "first_seen": 1796765110,
    "intern": false,
-   "last_seen": 1797024619.579175,
+   "last_seen": 1797111316.0688336,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796688000.0,
@@ -15540,7 +15540,7 @@
    "entry": true,
    "first_seen": 1797024619,
    "intern": false,
-   "last_seen": 1797024619,
+   "last_seen": 1797111316.0688336,
    "loc": "Seattle",
    "new": true,
    "posted": 1797024373.0,
@@ -16963,7 +16963,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1797024619.579175,
+   "last_seen": 1797111316.0688336,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -17035,7 +17035,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1797024619.579175,
+   "last_seen": 1797111316.0688336,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -35452,8 +35452,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3121,
- "saved_at": 1797111056,
+ "run_n": 3122,
+ "saved_at": 1797111413,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35839,7 +35839,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797111316.0688336,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -36392,27 +36393,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797111316.0688336,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797111316.0688336,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797111316.0688336,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797111316.0688336,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797111316.0688336,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
