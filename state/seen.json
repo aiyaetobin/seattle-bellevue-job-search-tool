@@ -3825,7 +3825,7 @@
    "entry": false,
    "first_seen": 1797017710,
    "intern": false,
-   "last_seen": 1797017710,
+   "last_seen": 1797104110.3502827,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796947200.0,
@@ -35396,8 +35396,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3097,
- "saved_at": 1797103872,
+ "run_n": 3098,
+ "saved_at": 1797104151,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
