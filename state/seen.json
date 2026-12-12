@@ -13878,6 +13878,20 @@
    "title": "Entry Level Software Engineer - Mines Spring 2027",
    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
   },
+  "greenhouse.io/job/5509001008": {
+   "company": "DMC Engineering",
+   "ct": "dmc engineering|entry level software engineer nc state spring",
+   "entry": true,
+   "first_seen": 1797063316,
+   "intern": false,
+   "last_seen": 1797063316,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797033600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Entry Level Software Engineer (NC State Spring 2027)",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=aprameyak"
+  },
   "greenhouse.io/job/5509035008": {
    "company": "DMC Engineering",
    "ct": "dmc engineering|entry level software engineer",
@@ -13891,6 +13905,34 @@
    "source": "simplify:newgrad",
    "title": "Entry Level Software Engineer",
    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008"
+  },
+  "greenhouse.io/job/5509038008": {
+   "company": "DMC Engineering",
+   "ct": "dmc engineering|entry level software engineer washu spring",
+   "entry": true,
+   "first_seen": 1797063316,
+   "intern": false,
+   "last_seen": 1797063316,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797033600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Entry Level Software Engineer (WashU Spring 2027)",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008?utm_source=aprameyak"
+  },
+  "greenhouse.io/job/5509041008": {
+   "company": "DMC Engineering",
+   "ct": "dmc engineering|entry level software engineer missouri s t spring",
+   "entry": true,
+   "first_seen": 1797063316,
+   "intern": false,
+   "last_seen": 1797063316,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797033600.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Entry Level Software Engineer (Missouri S&T Spring 2027)",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008?utm_source=aprameyak"
   },
   "greenhouse.io/job/5509047008": {
    "company": "DMC Engineering",
@@ -30000,7 +30042,7 @@
    "entry": true,
    "first_seen": 1796890513,
    "intern": false,
-   "last_seen": 1796976913.426433,
+   "last_seen": 1797063316.8230622,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796886900.0,
@@ -35326,8 +35368,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2961,
- "saved_at": 1797063211,
+ "run_n": 2962,
+ "saved_at": 1797063413,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36266,27 +36308,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797063316.8230622,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797063316.8230622,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797063316.8230622,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797063316.8230622,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797063316.8230622,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
