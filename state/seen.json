@@ -19005,6 +19005,20 @@
    "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
    "url": "https://jobright.ai/jobs/info/6ac5aa25372c01f6cd73ae4a?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6ac8393d0e573df8adc769eb": {
+   "company": "Rocket",
+   "ct": "rocket|software developer i",
+   "entry": true,
+   "first_seen": 1797082812,
+   "intern": false,
+   "last_seen": 1797082812,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797033600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Developer I",
+   "url": "https://jobright.ai/jobs/info/6ac8393d0e573df8adc769eb?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6acd0d11002e496d4bef03f5": {
    "company": "Databricks",
    "ct": "databricks|software engineering intern",
@@ -35368,8 +35382,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3026,
- "saved_at": 1797082552,
+ "run_n": 3027,
+ "saved_at": 1797082888,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35755,8 +35769,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797082511.4243848,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
