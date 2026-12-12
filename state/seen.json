@@ -3237,7 +3237,7 @@
    "entry": false,
    "first_seen": 1796346469,
    "intern": false,
-   "last_seen": 1796952616.1971338,
+   "last_seen": 1797039310.1073632,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796342400.0,
@@ -3251,7 +3251,7 @@
    "entry": false,
    "first_seen": 1796346469,
    "intern": false,
-   "last_seen": 1796952616.1971338,
+   "last_seen": 1797039310.1073632,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796342400.0,
@@ -9830,7 +9830,7 @@
    "entry": false,
    "first_seen": 1796519713,
    "intern": true,
-   "last_seen": 1796952616.1971338,
+   "last_seen": 1797039310.1073632,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796342400,
@@ -22725,7 +22725,7 @@
    "entry": false,
    "first_seen": 1796692819,
    "intern": false,
-   "last_seen": 1796952616.1971338,
+   "last_seen": 1797039310.1073632,
    "loc": "Seattle",
    "new": true,
    "posted": 1796692663.194,
@@ -34570,7 +34570,7 @@
    "entry": true,
    "first_seen": 1796688912,
    "intern": false,
-   "last_seen": 1796952616.1971338,
+   "last_seen": 1797039310.1073632,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -34584,7 +34584,7 @@
    "entry": true,
    "first_seen": 1796688912,
    "intern": false,
-   "last_seen": 1796952616.1971338,
+   "last_seen": 1797039310.1073632,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -35270,8 +35270,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2880,
- "saved_at": 1797039048,
+ "run_n": 2881,
+ "saved_at": 1797039373,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35657,8 +35657,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797039013.6552553,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -36237,7 +36236,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797034213.0762815,
-   "fail": 22,
+   "fail": 23,
    "fail_since": 1797032712.8150442,
    "sig": "416a3a6004a7"
   },
