@@ -3545,7 +3545,7 @@
    "entry": false,
    "first_seen": 1796839511,
    "intern": false,
-   "last_seen": 1797012912.4378464,
+   "last_seen": 1797099312.7507615,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -30288,6 +30288,20 @@
    "title": "Applied Scientist Amazon, Amazon",
    "url": "https://www.linkedin.com/jobs/view/4501504948/"
   },
+  "linkedin.com/jobs/view/4501716965": {
+   "company": "Virtual Service Operations",
+   "ct": "virtual service operations|cleared aws platform and infrastructure automation engineer",
+   "entry": true,
+   "first_seen": 1797099312,
+   "intern": false,
+   "last_seen": 1797099312,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797097440.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Cleared AWS Platform and Infrastructure Automation Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501716965/"
+  },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
    "ct": "ltm limited|cloud engineer",
@@ -35382,8 +35396,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3081,
- "saved_at": 1797099056,
+ "run_n": 3082,
+ "saved_at": 1797099342,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35769,7 +35783,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797099312.7507615,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
