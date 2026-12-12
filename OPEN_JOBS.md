@@ -23,8 +23,8 @@ _1112 full-time roles and 607 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Cummins | Systems Engineering Product Specialist | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://zapply.jobs/l/d/oracle-cummins-2438627?s=gh-new-grad-jobs-2027) |
 | 🎓 | Microsoft | Software Engineer - CTJ - TS/SCI | Reston, VA · Redmond, WA · MD | 2026-12-11 | 2026-12-11 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |
 | 🎓 | DigitalOcean | Associate Cloud Support Engineer | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6b1c6fff75a7562d0085cef0?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aed7785a3da3840d4abb4f8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6affa53c865dbcc3f26fe29d?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aed7785a3da3840d4abb4f8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | UST | Junior Full Stack Developer (Data CoE) | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aff8a09865dbcc3f26fd891?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Systems Development Engineer, Early Career – 2027 (US) | Seattle, Washington, USA; US, WA, Seattle | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) |
 | 🎓 | Boeing | Cybersecurity - Information System Security Officer | USA - Kent, WA |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527862?s=gh-new-grad-jobs-2027) |
@@ -106,8 +106,8 @@ _1112 full-time roles and 607 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA) | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa) |
 | 🎓 | Amazon | Software Development Engineer Intern, AWS Database - 2027 (US) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) |
 | 🎓 | Amazon | Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa) |
-| 🎓 | Amazon | Software Development Engineer (Embedded Systems) Early Career - 2027 (US) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) |
 | 🎓 | Amazon | Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US) | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us) |
+| 🎓 | Amazon | Software Development Engineer (Embedded Systems) Early Career - 2027 (US) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) |
 | 🎓 | Amazon | Security Engineer Internship – 2027 (US) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us) |
 | 🎓 | Rivet Industries | Software Engineer, XR Team | Bellevue, WA | 2026-11-29 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) |
 | 🎓 | Rivet Industries | Software Engineer New Grad - XR Team | Bellevue, WA | 2026-11-29 | 2026-12-02 | [apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true) |
@@ -1071,6 +1071,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern, Recommendation Global E-Commerce | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18l) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18r) |
 | 🏫 | TikTok | Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/18A) |
+| 🏫 | Tencent | IT Operations Intern | Washington-Bellevue | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R107720?s=gh-new-grad-it-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027 | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-04fba0c4-1a5d-46d5-a69a-04bc82fec77e?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | ByteDance | Site Reliability Engineer Intern, Data Infra | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/145) |
 | 🏫 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US | Seattle, WA | 2026-11-01 | 2026-12-01 | [apply](https://go.vansh.nyc/147) |
@@ -1160,7 +1161,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/software-engineer-intern/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/job) |
-| 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/software-engineer-intern/job) |
 | 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952?utm_source=aprameyak) |
 | 🏫 | Meta | Research Scientist Intern, Low-Power Scene Reconstruction for AR/VR | Redmond, WA, United States | 2026-10-21 | 2026-12-01 | [apply](https://www.metacareers.com/profile/job_details/1075160338670575/) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-21 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30488?icims=1) |
