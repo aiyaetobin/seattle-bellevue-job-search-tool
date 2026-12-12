@@ -7684,7 +7684,7 @@
    "entry": false,
    "first_seen": 1796309710,
    "intern": true,
-   "last_seen": 1797002424.1369832,
+   "last_seen": 1797089112.1129045,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796136911.0095668,
@@ -17337,7 +17337,7 @@
    "entry": true,
    "first_seen": 1796310021,
    "intern": false,
-   "last_seen": 1797002424.1369832,
+   "last_seen": 1797089112.1129045,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796310021.760412,
@@ -30516,7 +30516,7 @@
    "entry": true,
    "first_seen": 1796310021,
    "intern": false,
-   "last_seen": 1797002424.1369832,
+   "last_seen": 1797089112.1129045,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1791644421.7241702,
@@ -33554,7 +33554,7 @@
    "entry": true,
    "first_seen": 1796829613,
    "intern": false,
-   "last_seen": 1797002424.1369832,
+   "last_seen": 1797089112.1129045,
    "loc": "Seattle, WA",
    "new": true,
    "posted": null,
@@ -35382,8 +35382,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3047,
- "saved_at": 1797088918,
+ "run_n": 3048,
+ "saved_at": 1797089140,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36322,32 +36322,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797088821.6264315,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797088821.6264315,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797088821.6264315,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797088821.6264315,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797088821.6264315,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
