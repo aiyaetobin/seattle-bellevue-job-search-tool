@@ -1698,7 +1698,7 @@
    "entry": false,
    "first_seen": 1796947509,
    "intern": true,
-   "last_seen": 1796947509,
+   "last_seen": 1797033910.6368086,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796945864,
@@ -3517,7 +3517,7 @@
    "entry": false,
    "first_seen": 1796774109,
    "intern": true,
-   "last_seen": 1796947217.2488015,
+   "last_seen": 1797033910.6368086,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796688000.0,
@@ -4764,7 +4764,7 @@
    "entry": true,
    "first_seen": 1796254510,
    "intern": false,
-   "last_seen": 1796947217.2488015,
+   "last_seen": 1797033910.6368086,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796253465,
@@ -4953,6 +4953,20 @@
    "source": "simplify:internships",
    "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557136624": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern onedrive sharepoint",
+   "entry": false,
+   "first_seen": 1797033910,
+   "intern": true,
+   "last_seen": 1797033910,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797032331,
+   "source": "simplify:internships",
+   "title": "Research Intern - OneDrive - SharePoint",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624"
   },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
@@ -13835,6 +13849,76 @@
    "source": "greenhouse:Anthropic",
    "title": "Research Engineer / Scientist,  Pretraining Alignment",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008"
+  },
+  "greenhouse.io/job/5508984008": {
+   "company": "DMC Engineering",
+   "ct": "dmc engineering|entry level software engineer mines spring",
+   "entry": true,
+   "first_seen": 1797033910,
+   "intern": false,
+   "last_seen": 1797033910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797014526,
+   "source": "simplify:newgrad",
+   "title": "Entry Level Software Engineer - Mines Spring 2027",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
+  },
+  "greenhouse.io/job/5509035008": {
+   "company": "DMC Engineering",
+   "ct": "dmc engineering|entry level software engineer",
+   "entry": true,
+   "first_seen": 1797033910,
+   "intern": false,
+   "last_seen": 1797033910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797016321,
+   "source": "simplify:newgrad",
+   "title": "Entry Level Software Engineer",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008"
+  },
+  "greenhouse.io/job/5509047008": {
+   "company": "DMC Engineering",
+   "ct": "dmc engineering|entry level software engineer",
+   "entry": true,
+   "first_seen": 1797033910,
+   "intern": false,
+   "last_seen": 1797033910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797016798,
+   "source": "simplify:newgrad",
+   "title": "Entry Level Software Engineer",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008"
+  },
+  "greenhouse.io/job/5509055008": {
+   "company": "DMC Engineering",
+   "ct": "dmc engineering|entry level software engineer",
+   "entry": true,
+   "first_seen": 1797033910,
+   "intern": false,
+   "last_seen": 1797033910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797016966,
+   "source": "simplify:newgrad",
+   "title": "Entry Level Software Engineer",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008"
+  },
+  "greenhouse.io/job/5509058008": {
+   "company": "DMC Engineering",
+   "ct": "dmc engineering|entry level software engineer university of dayton",
+   "entry": true,
+   "first_seen": 1797033910,
+   "intern": false,
+   "last_seen": 1797033910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797017178,
+   "source": "simplify:newgrad",
+   "title": "Entry Level Software Engineer - University of Dayton",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008"
   },
   "greenhouse.io/job/5555819004": {
    "company": "Stoke Space",
@@ -24125,7 +24209,7 @@
    "entry": false,
    "first_seen": 1796167513,
    "intern": true,
-   "last_seen": 1796947217.2488015,
+   "last_seen": 1797033910.6368086,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": 1793987247.355,
@@ -25377,7 +25461,7 @@
    "entry": false,
    "first_seen": 1796427310,
    "intern": true,
-   "last_seen": 1796947217.2488015,
+   "last_seen": 1797033910.6368086,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796426657,
@@ -30134,6 +30218,20 @@
    "title": "Software Engineer",
    "url": "https://www.metacareers.com/jobs/1109736028124254"
   },
+  "metacareers.com/jobs/1129574636745960": {
+   "company": "Meta",
+   "ct": "meta|research scientist intern machine perception for input and interaction",
+   "entry": false,
+   "first_seen": 1797033910,
+   "intern": true,
+   "last_seen": 1797033910,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797032834,
+   "source": "simplify:internships",
+   "title": "Research Scientist Intern - Machine Perception for Input and Interaction",
+   "url": "https://www.metacareers.com/jobs/1129574636745960"
+  },
   "metacareers.com/jobs/1139865145249047": {
    "company": "Meta",
    "ct": "meta|research scientist intern multimodal generative ai and robotics",
@@ -30516,7 +30614,7 @@
    "entry": false,
    "first_seen": 1796340916,
    "intern": true,
-   "last_seen": 1796947217.2488015,
+   "last_seen": 1797033910.6368086,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796340283,
@@ -35144,8 +35242,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2862,
- "saved_at": 1797033653,
+ "run_n": 2863,
+ "saved_at": 1797033940,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35531,14 +35629,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1797031815.5479913,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797033615.7925515,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -36111,7 +36208,7 @@
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
-   "fail": 4,
+   "fail": 5,
    "fail_since": 1797032712.8150442,
    "sig": "416a3a6004a7"
   },
