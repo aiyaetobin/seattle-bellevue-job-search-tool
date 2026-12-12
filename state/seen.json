@@ -35396,8 +35396,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3086,
- "saved_at": 1797100612,
+ "run_n": 3087,
+ "saved_at": 1797100848,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35803,116 +35803,97 @@
   },
   "greenhouse:2K": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "f5fa1c0f81bd"
   },
   "greenhouse:Airbnb": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "a95014b17dc0"
   },
   "greenhouse:Allen Institute for AI": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "3d0a5ce6bb40"
   },
   "greenhouse:Amperity": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "9e7747d258c3"
   },
   "greenhouse:Anduril": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "ca4aae918b8b"
   },
   "greenhouse:Anthropic": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "e67ce9c3388a"
   },
   "greenhouse:Appian": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "c0084f82b949"
   },
   "greenhouse:Armada": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "3b04d2631127"
   },
   "greenhouse:Axon": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "3778fb5afbbd"
   },
   "greenhouse:BlackSky": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "30063d485716"
   },
   "greenhouse:Brex": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "1f3426a334d2"
   },
   "greenhouse:Carta": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "6967de11ffaa"
   },
   "greenhouse:Carvana": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "6ad464e48fe8"
   },
   "greenhouse:CoreWeave": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "1ca87cec06af"
   },
   "greenhouse:Coupang": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "e9b37f450667"
   },
   "greenhouse:DAT Freight & Analytics": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "769d47b7c7b0"
   },
   "greenhouse:Databricks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "6b4020b69a30"
   },
   "greenhouse:DigitalOcean": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "1fe5a776b96f"
   },
   "greenhouse:DoorDash": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "4968e40c46f8"
   },
   "greenhouse:Dropbox": {
@@ -35921,350 +35902,292 @@
   },
   "greenhouse:Echodyne": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "03f2ed55784d"
   },
   "greenhouse:Elastic": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "929519f9fb90"
   },
   "greenhouse:Epic Games": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "a1c445228155"
   },
   "greenhouse:ExtraHop": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "c115212c16b0"
   },
   "greenhouse:Flexe": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "493fa72e1964"
   },
   "greenhouse:Flexport": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "8c4094a98ce8"
   },
   "greenhouse:Gusto": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "39aa300117d3"
   },
   "greenhouse:Hasbro / Wizards of the Coast": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "44e0b3326a6c"
   },
   "greenhouse:IonQ": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "0c3e9ea1d1d2"
   },
   "greenhouse:K2 Space": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "9708731fa084"
   },
   "greenhouse:Lyft": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "a66cadcf158a"
   },
   "greenhouse:MORSE Corp": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "41a0a50cfa0e"
   },
   "greenhouse:Metropolis": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "b67b0ec65908"
   },
   "greenhouse:MongoDB": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "3f37df673ef1"
   },
   "greenhouse:Motive": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "f435f067ab9c"
   },
   "greenhouse:Network Bio": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "bb9f97b9f3ac"
   },
   "greenhouse:New Relic": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "db85cd76a515"
   },
   "greenhouse:NexHealth": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "9f946d5b4f9d"
   },
   "greenhouse:Nintendo of America": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "f8f1a1cfc271"
   },
   "greenhouse:Nintex": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "74545cbe168a"
   },
   "greenhouse:Nuance Labs": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "130bd830af67"
   },
   "greenhouse:OfferUp": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "bb21d17fa698"
   },
   "greenhouse:Okta": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "a42c2666e7b8"
   },
   "greenhouse:Pinterest": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "7c0b342c6322"
   },
   "greenhouse:PitchBook": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "698af9e02e07"
   },
   "greenhouse:Pure Storage": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "ba164c897b87"
   },
   "greenhouse:Qualtrics": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "f077b6d2a714"
   },
   "greenhouse:Riot Games": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "37a012b5682d"
   },
   "greenhouse:Robinhood": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "f4137d95f7ab"
   },
   "greenhouse:Rubrik": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "9f788ed738fb"
   },
   "greenhouse:Samsara": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "ddede036e9ab"
   },
   "greenhouse:Scale AI": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "bb1c77f9f1a3"
   },
   "greenhouse:Scopely": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "6570f16ee0a9"
   },
   "greenhouse:SeekOut": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "61c021ae6475"
   },
   "greenhouse:Smartsheet": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "04c92a440027"
   },
   "greenhouse:SoFi": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "0407c2c4d889"
   },
   "greenhouse:SpaceX": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "31c3b68e7a12"
   },
   "greenhouse:Stackline": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "8796935a9225"
   },
   "greenhouse:Stoke Space": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "6336a0c2b1b8"
   },
   "greenhouse:Storable": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "c5b6e099a59b"
   },
   "greenhouse:Stripe": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "a0d746765a15"
   },
   "greenhouse:Tanium": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "0fe9198fb188"
   },
   "greenhouse:TerraPower": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "17ae3d86dfbf"
   },
   "greenhouse:The Pokemon Company": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "4010ed0d4604"
   },
   "greenhouse:The Trade Desk": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "c37bf0d75979"
   },
   "greenhouse:Truveta": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "b2a3b256e4fe"
   },
   "greenhouse:Turing": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "2c61ba7734cd"
   },
   "greenhouse:Twitch": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "624d4bd3f131"
   },
   "greenhouse:Typeface": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "f734c7cb94ed"
   },
   "greenhouse:USAFacts": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "c5f8f8846e8e"
   },
   "greenhouse:Verkada": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "50e8d09c71f1"
   },
   "greenhouse:Waymo": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "1960707ec549"
   },
   "greenhouse:Weee!": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "5c651611d760"
   },
   "greenhouse:Xaira Therapeutics": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "aa9736293899"
   },
   "greenhouse:Yoodli": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "faa6707f3ddf"
   },
   "greenhouse:Zscaler": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "5ab3d90287f2"
   },
   "greenhouse:iSpot.tv": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "e5c22e74f1bf"
   },
   "greenhouse:impact.com": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "620016f7d64c"
   },
   "greenhouse:xAI": {
@@ -36413,32 +36336,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797100515.4789524,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
