@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1115 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1114 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -174,7 +174,6 @@ _1115 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-11-12 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008) |
 | 🎓 | Amazon | Data Engineer I | Bellevue, WA | 2026-11-12 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10610327/apply) |
 | 🎓 | Amazon | Research Scientist - Special Projects | Seattle, WA | 2026-11-12 | 2026-12-02 | [apply](https://www.amazon.jobs/jobs/10617439/apply) |
-| 🎓 | TikTok | Machine Learning Engineer Graduate - Global E-commerce Recommendation/Search - 2026 Start (PhD) | Seattle, WA | 2026-11-12 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4299905975/) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ27726.1 | Bellevue, WA | 2026-11-12 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10602688/apply) |
 | 🎓 | The Boeing Company | Software Engineer (Associate or Experienced) | Kent, WA | 2026-11-12 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1?utm_source=aprameyak) |
 | 🎓 | Avante | Product Engineer - Agent Experience | Seattle, WA | 2026-11-11 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/avante/jobs/4502314009) |
@@ -806,6 +805,7 @@ _1115 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | AI deployment engineer (West) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/dcf1819e-6890-434f-8b72-8493bc35a7d2) |
 |  | Writer | Software engineer, generative AI | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1) |
 |  | Writer | Software engineer, agents | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6) |
+|  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
 
 ## Internships
 
@@ -930,8 +930,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | UX Engineer Intern | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1Nr) |
 | 🏫 | Amazon.com Services LLC | Data Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | Business Intelligence Engineer Internship - 2027 (US) | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-77138031-9cd1-4d1c-9c7e-781282d3b2ee?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Amazon.com Services LLC | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)... | Seattle, WA |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/amazon-85268e35-b1d2-47a1-b804-f7d1bd353eb0?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | TikTok | Software Development Engineer Intern (Global E-Commerce-Quality Platform & AI Test Automation) - 2027 Summer | Seattle, Washington |  | 2026-12-01 | [apply](https://lifeattiktok.com/search/7668837276597127477) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
