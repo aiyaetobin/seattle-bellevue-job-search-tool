@@ -3741,7 +3741,7 @@
    "entry": true,
    "first_seen": 1796966112,
    "intern": false,
-   "last_seen": 1796966112,
+   "last_seen": 1797052517.5690777,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796709600.0,
@@ -31854,7 +31854,7 @@
    "entry": false,
    "first_seen": 1796446826,
    "intern": true,
-   "last_seen": 1796966112.853692,
+   "last_seen": 1797052517.5690777,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796428800.0,
@@ -35326,8 +35326,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2924,
- "saved_at": 1797052317,
+ "run_n": 2925,
+ "saved_at": 1797052614,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36266,31 +36266,31 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797052220.0439758,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797052220.0439758,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797052220.0439758,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797052220.0439758,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797052220.0439758,
    "sig": "8e18d8a60a36"
   },
