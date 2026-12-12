@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1119 full-time roles and 602 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1119 full-time roles and 603 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -813,6 +813,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | Omnidya | Full Stack Software Engineer Internship | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://www.linkedin.com/jobs/view/4500520897/) |
 | 🏫 | Meta | Research Scientist Intern - Machine Perception for Input and Interaction | Redmond, WA | 2026-12-11 | 2026-12-12 | [apply](https://www.metacareers.com/jobs/1129574636745960) |
 | 🏫 | Microsoft | Research Intern - OneDrive - SharePoint | Redmond, WA | 2026-12-11 | 2026-12-12 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557136624) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, AI Experience Team | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://go.vansh.nyc/1Ym) |

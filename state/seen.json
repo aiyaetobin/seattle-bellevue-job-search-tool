@@ -30092,6 +30092,20 @@
    "title": "Product Engineer, Agent Experience",
    "url": "https://www.linkedin.com/jobs/view/4500510750/"
   },
+  "linkedin.com/jobs/view/4500520897": {
+   "company": "Omnidya",
+   "ct": "omnidya|full stack software engineer internship",
+   "entry": false,
+   "first_seen": 1797041713,
+   "intern": true,
+   "last_seen": 1797041713,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797036900.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Full Stack Software Engineer Internship",
+   "url": "https://www.linkedin.com/jobs/view/4500520897/"
+  },
   "linkedin.com/jobs/view/4500600666": {
    "company": "Amazon Web Services (AWS)",
    "ct": "amazon web services aws|forward deployed engineer aws sde early career",
@@ -35270,8 +35284,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2888,
- "saved_at": 1797041443,
+ "run_n": 2889,
+ "saved_at": 1797041750,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36236,7 +36250,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797034213.0762815,
-   "fail": 30,
+   "fail": 31,
    "fail_since": 1797032712.8150442,
    "sig": "416a3a6004a7"
   },
