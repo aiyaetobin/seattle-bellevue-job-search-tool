@@ -12894,7 +12894,7 @@
    "entry": false,
    "first_seen": 1796701512,
    "intern": false,
-   "last_seen": 1796961318.5329397,
+   "last_seen": 1797048018.4054585,
    "loc": "Kirkland, WA",
    "new": true,
    "posted": 1796701372.0,
@@ -35326,8 +35326,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2909,
- "saved_at": 1797047741,
+ "run_n": 2910,
+ "saved_at": 1797048074,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36292,7 +36292,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797034213.0762815,
-   "fail": 51,
+   "fail": 52,
    "fail_since": 1797032712.8150442,
    "sig": "416a3a6004a7"
   },
