@@ -14147,7 +14147,7 @@
    "ct": "storable|software development engineer",
    "entry": true,
    "first_seen": 1796015145,
-   "last_seen": 1796954711.7562304,
+   "last_seen": 1797041412.2054791,
    "loc": "Seattle, WA",
    "posted": 1792563304,
    "source": "simplify:newgrad",
@@ -35270,8 +35270,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2887,
- "saved_at": 1797041143,
+ "run_n": 2888,
+ "saved_at": 1797041443,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36236,7 +36236,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797034213.0762815,
-   "fail": 29,
+   "fail": 30,
    "fail_since": 1797032712.8150442,
    "sig": "416a3a6004a7"
   },
