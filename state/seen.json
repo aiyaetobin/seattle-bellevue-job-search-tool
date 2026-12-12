@@ -3433,7 +3433,7 @@
    "entry": false,
    "first_seen": 1796704216,
    "intern": false,
-   "last_seen": 1796963710.094813,
+   "last_seen": 1797050414.8458376,
    "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
    "new": true,
    "posted": 1796688000.0,
@@ -35326,8 +35326,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 2917,
- "saved_at": 1797050155,
+ "run_n": 2918,
+ "saved_at": 1797050465,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
