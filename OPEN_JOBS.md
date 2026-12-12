@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1113 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1112 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -786,7 +786,6 @@ _1113 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694379/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
-|  | Salesforce | Applied Research Engineer | 8 Locations incl. Seattle-area WA | 2026-11-09 | 2026-12-09 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-Research-Engineer_JR345672-1) |
 |  | Apple | Software Engineer, Deployment Platform MultiDev | Seattle | 2026-11-09 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694167/software-engineer-deployment-platform-multidev) |
 |  | Salesforce | Forward Deployed Engineer (FDE) - Data 360 | 11 Locations incl. Seattle-area WA | 2026-11-08 | 2026-12-08 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Forward-Deployed-Engineer--FDE----Data-360_JR357428) |
 |  | DAT Freight & Analytics | Engineering Manger | Seattle, Washington, United States | 2026-11-08 | 2026-12-03 | [apply](https://careers.dat.com/jobs/6252227004?gh_jid=6252227004) |
@@ -806,6 +805,7 @@ _1113 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. 
 |  | Writer | Software engineer, agents | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6) |
 |  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db) |
+|  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
 
 ## Internships
 
