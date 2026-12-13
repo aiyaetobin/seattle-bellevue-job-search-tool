@@ -3665,6 +3665,34 @@
    "title": "Software Dev Engineer, Developer Experience",
    "url": "https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience"
   },
+  "amazon.jobs/job/10624933": {
+   "company": "Amazon",
+   "ct": "amazon|front end engineer ii amz10587263",
+   "entry": true,
+   "first_seen": 1797135311,
+   "intern": false,
+   "last_seen": 1797135311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796876111.471997,
+   "source": "markdown:speedyapply-2027",
+   "title": "Front-End Engineer II - AMZ10587263",
+   "url": "https://www.amazon.jobs/jobs/10624933/apply"
+  },
+  "amazon.jobs/job/10624937": {
+   "company": "Amazon",
+   "ct": "amazon|software dev engineer iii amz10618419 api gateway workflows team",
+   "entry": true,
+   "first_seen": 1797135311,
+   "intern": false,
+   "last_seen": 1797135311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796876111.4721868,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Dev Engineer III - AMZ10618419 - API Gateway Workflows Team",
+   "url": "https://www.amazon.jobs/jobs/10624937/apply"
+  },
   "amazon.jobs/job/10625030": {
    "company": "Amazon",
    "ct": "amazon|software engineer dynamodb performance",
@@ -32996,7 +33024,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1797044425.5565097,
+   "last_seen": 1797135311.2044454,
    "loc": "Seattle, WA",
    "new": false,
    "posted": 1792660213.2180667,
@@ -35592,8 +35620,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3202,
- "saved_at": 1797135052,
+ "run_n": 3203,
+ "saved_at": 1797135357,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
