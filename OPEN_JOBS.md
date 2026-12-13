@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1102 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1102 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1418,6 +1418,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Palantir Technologies | Software Engineer Intern, Production Infrastructure | Seattle, WA | 2026-07-24 | 2026-12-01 | [apply](https://go.vansh.nyc/4t) |
 | 🏫 | Anduril | Software Engineer Intern | Seattle, WA | 2026-07-07 | 2026-12-01 | [apply](https://go.vansh.nyc/3h) |
 | 🏫 | TikTok | Applied Scientist Intern - Multiple Teams | Seattle, WA | 2026-06-15 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7633668456744503557) |
+| 🏫 | TikTok | Research Scientist Intern-E-commerce Recommendation - LLM Applications | Seattle, WA | 2026-06-15 | 2026-12-13 | [apply](https://lifeattiktok.com/search/7629188397976586501) |
 | 🏫 | Anduril | Software Engineer Intern | Seattle, WA | 2026-06-11 | 2026-12-01 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007) |
 | 🏫 | ByteDance | Student Researcher Intern - Seed Model - AI Foundation Model Infrastructure | Seattle, WA | 2026-06-04 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7623552847531493685/detail) |
 | 🏫 | ByteDance | Student Researcher Intern | Seattle, WA | 2026-06-04 | 2026-12-01 | [apply](https://jobs.bytedance.com/en/position/7623552947364317445/detail) |

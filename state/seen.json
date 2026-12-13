@@ -27313,6 +27313,20 @@
    "title": "TikTok Shop - Data Scientist - Measurement\uff08Governance & Experience\uff09",
    "url": "https://lifeattiktok.com/search/7629038970903644469"
   },
+  "lifeattiktok.com/search/7629188397976586501": {
+   "company": "TikTok",
+   "ct": "tiktok|research scientist intern e commerce recommendation llm applications",
+   "entry": false,
+   "first_seen": 1797145815,
+   "intern": true,
+   "last_seen": 1797145815,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1781503914,
+   "source": "simplify:internships",
+   "title": "Research Scientist Intern-E-commerce Recommendation - LLM Applications",
+   "url": "https://lifeattiktok.com/search/7629188397976586501"
+  },
   "lifeattiktok.com/search/7629243930022267189": {
    "company": "TikTok",
    "ct": "tiktok|research scientist - multiple teams",
@@ -35620,8 +35634,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3237,
- "saved_at": 1797145559,
+ "run_n": 3238,
+ "saved_at": 1797145912,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36560,27 +36574,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797145815.4453566,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797145815.4453566,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797145815.4453566,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797145815.4453566,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797145815.4453566,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
