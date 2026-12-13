@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1099 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1100 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -20,6 +20,7 @@ _1099 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-11 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-11 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008) |
 | 🎓 | Seattle Children's | Research Scientist I - Heczey Lab | Seattle, WA | 2026-12-11 | 2026-12-11 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Research-Scientist-I---Heczey-Lab_R265531) |
+| 🎓 | Boeing | Product Data Configuration Management Specialist - Engineering | USA - Tukwila, WA |  | 2026-12-11 | [apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026531715?s=gh-new-grad-jobs-2027) |
 | 🎓 | Constellation Space | Research Scientist (PhD) | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/5wOLMow-research-scientist-phd) |
 | 🎓 | Constellation Space | Founding Engineer | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/45bmSUg-founding-engineer) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer - Mines Spring 2027 | Seattle, WA | 2026-12-11 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008) |
@@ -805,7 +806,6 @@ _1099 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 |  | Aurelian | Forward Deployed Engineer | Seattle | 2026-11-02 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20) |
 |  | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1) |
 |  | University of Washington | Workday Integration Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Integration-Engineer_REQ-0000137078) |
-|  | University of Washington | Systems Analyst - GHX | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Analyst---GHX_REQ-0000138395-1) |
 
 ## Internships
 
