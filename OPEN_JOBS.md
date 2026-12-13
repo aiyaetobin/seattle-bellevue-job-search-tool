@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1103 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1103 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1013,7 +1013,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | ServiceNow | AI Identity Intern | Kirkland, Washington, United States | 2026-11-13 | 2026-12-01 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000161594249-ai-identity-intern) |
 | 🏫 | ServiceNow | Security Engineer Intern | Kirkland, Washington, United States | 2026-11-13 | 2026-12-01 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000161592679-security-engineer-intern) |
 | 🏫 | ServiceNow | Security Engineering & Automation Intern | Kirkland, Washington, United States | 2026-11-13 | 2026-12-01 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000161548528-security-engineering-automation-intern-) |
-| 🏫 | Zillow | Software Development Engineer - Intern | Seattle, WA | 2026-11-13 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4482165698/) |
 | 🏫 | ServiceNow | Security Engineer Intern | Kirkland, WA | 2026-11-13 | 2026-12-01 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000161592679?utm_source=aprameyak) |
 | 🏫 | ServiceNow | Security Engineering & Automation Intern  | Kirkland, WA | 2026-11-13 | 2026-12-01 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000161548528?utm_source=aprameyak) |
 | 🏫 | Shield AI | Summer 2027 - Software Engineer Intern | Seattle, WA, US | 2026-11-12 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a) |
