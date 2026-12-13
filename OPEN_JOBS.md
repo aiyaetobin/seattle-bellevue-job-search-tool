@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1100 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1100 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -828,7 +828,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Constellation Space | Machine Learning Intern (Winter/Spring) | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/uNNvl6i-machine-learning-intern-winter-spring) |
 | 🏫 | GE Vernova | GE Vernova GridOS Software Test Engineer - Intern - Summer 2027 | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://careers.gevernova.com/ge-vernova-gridos-software-test-engineer-intern-summer-2027/job/R5049907) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - AI Experience Team | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
-| 🏫 | Omnidya | Full Stack Software Engineer Internship | Seattle, WA, United States | 2026-12-11 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b1ca31749b4975ff6bdf9b6?utm_campaign=1079&utm_source=git) |
 | 🏫 | Amazon | Applied Scientist Intern | Seattle, WA | 2026-12-10 | 2026-12-11 | [apply](https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) |
 | 🏫 | CrowdStrike | IT Launch Intern (Summer 2027) | 3 Locations incl. Seattle-area WA | 2026-12-10 | 2026-12-10 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035) |
 | 🏫 | Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
