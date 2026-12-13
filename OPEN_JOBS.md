@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1106 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1103 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -531,7 +531,6 @@ _1106 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Blue Origin | Mechanisms Engineer — Radiator Deployment-Project Sunrise | 6 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mechanisms-Engineer---Radiator-Deployment-Project-Sunrise_R76868-1) |
 |  | Blue Origin | Mechanisms Engineer — Solar Array-Project Sunrise | 6 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mechanisms-Engineer---Solar-Array-Project-Sunrise_R76869-1) |
 |  | Nordstrom | Nordstrom Made - Pattern Engineer - Remote | 8 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/United-States/Nordstrom-Made---Pattern-Engineer---Remote_R-902360) |
-|  | Blue Origin | Flight Operations Engineer - Lunar Permanence | Greater Seattle Area | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Flight-Operations-Engineer---Lunar-Permanence_R72434) |
 |  | Echodyne | Special Projects Engineer | Kirkland, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4734039006) |
 |  | ClickHouse | Offensive Security Engineer - AMER | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6) |
 |  | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002) |
@@ -775,7 +774,6 @@ _1106 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | F5 | Forward Deployed Engineer - AI Security | 6 Locations incl. Seattle-area WA | 2026-11-12 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/Forward-Deployed-Engineer---AI-Security_RP1039456-1) |
 |  | Snap | Research Scientist, Research | 2 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935) |
 |  | Salesforce | Software Engineering MTS | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316) |
-|  | T-Mobile | Systems Reliability Engineer | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2) |
 |  | SpaceX | Server Hardware Systems Engineer (Starlink) | Redmond, WA | 2026-11-10 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8934139002?gh_jid=8934139002) |
 |  | Anthropic | Security Risk & Compliance, SOX IT  | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5477464008) |
 |  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
@@ -806,6 +804,8 @@ _1106 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | iOS Engineer - Apple, Inc. | Seattle | 2026-11-03 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) |
 |  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
 |  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
+|  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
+|  | SpaceX | Data Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002) |
 
 ## Internships
 
