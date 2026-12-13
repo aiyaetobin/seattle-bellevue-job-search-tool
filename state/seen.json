@@ -6572,6 +6572,20 @@
    "title": "Associate Software Test Engineer (P-8 Mission Systems)",
    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240?utm_source=aprameyak"
   },
+  "boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709": {
+   "company": "The Boeing Company",
+   "ct": "boeing|associate software test engineer",
+   "entry": true,
+   "first_seen": 1797129611,
+   "intern": false,
+   "last_seen": 1797129611,
+   "loc": "Kent, WA",
+   "new": true,
+   "posted": 1797120000.0,
+   "source": "jsonfeed:aprameyak-2027",
+   "title": "Associate Software Test Engineer",
+   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak"
+  },
   "boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1": {
    "company": "The Boeing Company",
    "ct": "boeing|software engineer associate or experienced",
@@ -35536,8 +35550,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3183,
- "saved_at": 1797129344,
+ "run_n": 3184,
+ "saved_at": 1797129657,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
