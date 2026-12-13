@@ -9676,7 +9676,7 @@
    "entry": false,
    "first_seen": 1796156712,
    "intern": true,
-   "last_seen": 1797109216.956103,
+   "last_seen": 1797195624.9491057,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796154123,
@@ -9690,7 +9690,7 @@
    "entry": false,
    "first_seen": 1796156712,
    "intern": true,
-   "last_seen": 1797109216.956103,
+   "last_seen": 1797195624.9491057,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796154183,
@@ -16867,7 +16867,7 @@
    "ct": "spacex|data engineer starlink",
    "entry": false,
    "first_seen": 1796005593,
-   "last_seen": 1797109216.956103,
+   "last_seen": 1797195624.9491057,
    "loc": "Redmond, WA",
    "posted": 1793651592.0,
    "source": "greenhouse:SpaceX",
@@ -17131,7 +17131,7 @@
    "ct": "spacex|software engineer training inference c",
    "entry": false,
    "first_seen": 1796070312,
-   "last_seen": 1797109216.956103,
+   "last_seen": 1797195624.9491057,
    "loc": "Seattle, WA",
    "posted": 1796070136.0,
    "source": "greenhouse:SpaceX",
@@ -17242,7 +17242,7 @@
    "ct": "spacex|wireless firmware engineer starlink mobile",
    "entry": false,
    "first_seen": 1796070614,
-   "last_seen": 1797109216.956103,
+   "last_seen": 1797195624.9491057,
    "loc": "Redmond, WA",
    "posted": 1796070531.0,
    "source": "greenhouse:SpaceX",
@@ -17268,7 +17268,7 @@
    "entry": false,
    "first_seen": 1796157016,
    "intern": false,
-   "last_seen": 1797109216.956103,
+   "last_seen": 1797195624.9491057,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796156754.0,
@@ -19907,7 +19907,7 @@
    "entry": false,
    "first_seen": 1797109216,
    "intern": true,
-   "last_seen": 1797109216,
+   "last_seen": 1797195624.9491057,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1797033600.0,
@@ -35732,8 +35732,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3404,
- "saved_at": 1797195346,
+ "run_n": 3405,
+ "saved_at": 1797195722,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36119,7 +36119,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797195310.5737355,
    "sig": "a11139fa2cd9"
   },
@@ -36673,27 +36673,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797195624.9491057,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797195624.9491057,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797195624.9491057,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797195624.9491057,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797195624.9491057,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
