@@ -19396,7 +19396,7 @@
    "ct": "overland ai|software engineer behaviors planning",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1797047110.9280877,
+   "last_seen": 1797133511.0799737,
    "loc": "Seattle, WA, United States",
    "posted": 1795824000.0,
    "source": "markdown:jobright-newgrad",
@@ -20637,7 +20637,7 @@
    "entry": true,
    "first_seen": 1796874012,
    "intern": false,
-   "last_seen": 1797047110.9280877,
+   "last_seen": 1797133511.0799737,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796774400.0,
@@ -20651,7 +20651,7 @@
    "entry": true,
    "first_seen": 1796874012,
    "intern": false,
-   "last_seen": 1797047110.9280877,
+   "last_seen": 1797133511.0799737,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796774400.0,
@@ -20861,7 +20861,7 @@
    "entry": false,
    "first_seen": 1797046812,
    "intern": true,
-   "last_seen": 1797046812,
+   "last_seen": 1797133511.0799737,
    "loc": "Everett, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -20875,7 +20875,7 @@
    "entry": false,
    "first_seen": 1797046812,
    "intern": true,
-   "last_seen": 1797046812,
+   "last_seen": 1797133511.0799737,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -35564,8 +35564,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3196,
- "saved_at": 1797133241,
+ "run_n": 3197,
+ "saved_at": 1797133541,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -35951,8 +35951,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797133210.943842,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
