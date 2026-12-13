@@ -26,6 +26,8 @@ _1107 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | University of Washington | Research Scientist 1, UW Virology Lab (Temporary) | Seattle, WA | 2026-12-11 | 2026-12-11 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297) |
 | 🎓 | Boeing (subsidiaries) | Associate Software Test Engineer | USA - Kent, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709) |
 | 🎓 | Boeing | Associate Software Test Engineer | USA - Kent, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709-1) |
+| 🎓 | University of Washington | Research Scientist 1 - UW Virology Lab - Temporary | Seattle, WA | 2026-12-11 | 2026-12-13 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297) |
+| 🎓 | Seattle Children's Hospital | Research Scientist I - Heczey Lab | Seattle, WA | 2026-12-11 | 2026-12-13 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/en-US/external/job/Seattle-WA/Research-Scientist-I---Heczey-Lab_R265531) |
 | 🎓 | Cummins | Systems Engineering Product Specialist | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://zapply.jobs/l/d/oracle-cummins-2438627?s=gh-new-grad-jobs-2027) |
 | 🎓 | Microsoft | Software Engineer - CTJ - TS/SCI | Reston, VA · Redmond, WA · MD | 2026-12-11 | 2026-12-11 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |
 | 🎓 | DigitalOcean | Associate Cloud Support Engineer | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6b1c6fff75a7562d0085cef0?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -157,7 +159,6 @@ _1107 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563969 | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10608026/apply) |
 | 🎓 | Walmart | Software Engineer 3 | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1) |
 | 🎓 | Amazon | Software Development Engineer - Test - Amazon Fuse and MBD | Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10608536/apply) |
-| 🎓 | Amazon | Data Engineer - Amazon Customer Service | Seattle, WA | 2026-11-16 | 2026-12-02 | [apply](https://www.amazon.jobs/jobs/10607219/apply) |
 | 🎓 | ByteDance | Software Development Engineer Graduate (SDN Traffic Intelligence & Control) - 2026 Start (PhD) | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4475061179/) |
 | 🎓 | ByteDance | RDMA Network Software Development Engineer Graduate (High Speed Network) - 2026 Start (PhD) | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4474555210/) |
 | 🎓 | ByteDance | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4474554282/) |
@@ -356,7 +357,6 @@ _1107 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA | 2026-09-12 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10538147/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
 | 🎓 | DoorDash | Software Engineer 1 - Entry-Level | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) |
 | 🎓 | DoorDash | New Grad 2027: Software Engineer I | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://go.vansh.nyc/Nh) |
-| 🎓 | Microsoft | Data Scientist - Product Analytics - XBOX Growth | Redmond, WA +1 | 2026-09-03 | 2026-12-05 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556988108) |
 | 🎓 | Stripe | Software Engineer New Grad | Seattle, WA | 2026-09-01 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8128744) |
 | 🎓 | Blue Origin | Avionics / Embedded Software Engineer I - Early Career - 2027 Starts | Seattle, WA +4 | 2026-09-01 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2027-Starts-_R71324) |
 | 🎓 | Blue Origin | Software Development Engineer I - Early Career - 2027 Starts | Seattle, WA +4 | 2026-09-01 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2027-Starts-_R71326) |

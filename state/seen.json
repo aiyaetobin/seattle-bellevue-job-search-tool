@@ -32278,6 +32278,20 @@
    "title": "Engineer - Research",
    "url": "https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Engineer---Research_R264876"
   },
+  "seattlechildrens.wd5.myworkdayjobs.com/en-US/external/job/Seattle-WA/Research-Scientist-I---Heczey-Lab_R265531": {
+   "company": "Seattle Children's Hospital",
+   "ct": "seattle children s hospital|research scientist i heczey lab",
+   "entry": true,
+   "first_seen": 1797135011,
+   "intern": false,
+   "last_seen": 1797135011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796962211.7388287,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist I - Heczey Lab",
+   "url": "https://seattlechildrens.wd5.myworkdayjobs.com/en-US/external/job/Seattle-WA/Research-Scientist-I---Heczey-Lab_R265531"
+  },
   "sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912": {
    "company": "Sonos",
    "ct": "sonos|junior software development engineer web",
@@ -33059,6 +33073,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "AI & Automation \u2013 Product Owner",
    "url": "https://usource.ripplehire.com/candidate/?token=gasDj4nlw9Sh20hx0maX&lang=en"
+  },
+  "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist 1 uw virology lab temporary",
+   "entry": true,
+   "first_seen": 1797135011,
+   "intern": false,
+   "last_seen": 1797135011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796962211.7389207,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist 1 - UW Virology Lab - Temporary",
+   "url": "https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297"
   },
   "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138108": {
    "company": "University of Washington",
@@ -35564,8 +35592,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3201,
- "saved_at": 1797134746,
+ "run_n": 3202,
+ "saved_at": 1797135052,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
