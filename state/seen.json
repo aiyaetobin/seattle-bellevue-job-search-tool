@@ -17573,7 +17573,7 @@
    "entry": true,
    "first_seen": 1796901012,
    "intern": false,
-   "last_seen": 1797073812.8861136,
+   "last_seen": 1797160512.8448596,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796277600.0,
@@ -19278,6 +19278,34 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer I",
    "url": "https://jobright.ai/jobs/info/6ae4d0eceab1f9673097d11a?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6ae4ec5777c09cb3bd4b0363": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern software engineer graphics ntd",
+   "entry": false,
+   "first_seen": 1797160512,
+   "intern": true,
+   "last_seen": 1797160512,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1797120000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Software Engineer, Graphics (NTD)",
+   "url": "https://jobright.ai/jobs/info/6ae4ec5777c09cb3bd4b0363?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6ae4f43dd7424a2a828ea54d": {
+   "company": "Nintendo",
+   "ct": "nintendo|intern software engineer performance tools ntd",
+   "entry": false,
+   "first_seen": 1797160512,
+   "intern": true,
+   "last_seen": 1797160512,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1797120000.0,
+   "source": "markdown:jobright-interns",
+   "title": "Intern - Software Engineer, Performance Tools (NTD)",
+   "url": "https://jobright.ai/jobs/info/6ae4f43dd7424a2a828ea54d?utm_campaign=1079&utm_source=git"
   },
   "jobright.ai/jobs/info/6ae6009377c09cb3bd4b4ce2": {
    "company": "Docusign",
@@ -35648,8 +35676,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3286,
- "saved_at": 1797160247,
+ "run_n": 3287,
+ "saved_at": 1797160544,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36040,7 +36068,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797160512.8448596,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
