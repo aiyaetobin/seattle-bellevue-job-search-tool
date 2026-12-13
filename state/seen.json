@@ -20847,7 +20847,7 @@
    "entry": true,
    "first_seen": 1796921112,
    "intern": false,
-   "last_seen": 1797094212.529098,
+   "last_seen": 1797180911.555119,
    "loc": "Bothell, WA, United States",
    "new": true,
    "posted": 1796688000.0,
@@ -35704,8 +35704,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3355,
- "saved_at": 1797180663,
+ "run_n": 3356,
+ "saved_at": 1797180955,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
