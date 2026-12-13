@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1099 full-time roles and 613 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1099 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -816,6 +816,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | United Imaging | AI Engineer Intern | Bellevue, WA | 2026-12-13 | 2026-12-13 | [apply](https://go.vansh.nyc/1Zg) |
 | 🏫 | United Imaging | AI Engineer Intern | 15400 SE 30th Pl, Bellevue, WA, 98007-6546, US | 2026-12-13 | 2026-12-13 | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450?listingId=d527ad39-680d-45fa-9178-38a81898aec2) |
 | 🏫 | United Imaging - North America | AI Engineer Intern | Bellevue, WA | 2026-12-13 | 2026-12-13 | [apply](https://www.linkedin.com/jobs/view/4501741645/) |
+| 🏫 | Docusign | Software Engineer Intern | Seattle, WA, United States | 2026-12-13 | 2026-12-13 | [apply](https://jobright.ai/jobs/info/6ae62612d7424a2a828eee24?utm_campaign=1079&utm_source=git) |
 | 🏫 | TikTok USDS Joint Venture | Software Engineer Intern (E-commerce) - 2027 Summer | Seattle, WA, United States | 2026-12-13 | 2026-12-13 | [apply](https://jobright.ai/jobs/info/6a863c902f4f0014cae29277?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, Graphics (NTD) | Redmond, WA, United States | 2026-12-13 | 2026-12-13 | [apply](https://jobright.ai/jobs/info/6ae4ec5777c09cb3bd4b0363?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, Performance Tools (NTD) | Redmond, WA, United States | 2026-12-13 | 2026-12-13 | [apply](https://jobright.ai/jobs/info/6ae4f43dd7424a2a828ea54d?utm_campaign=1079&utm_source=git) |
