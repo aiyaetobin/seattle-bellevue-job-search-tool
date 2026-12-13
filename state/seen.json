@@ -2999,7 +2999,7 @@
    "entry": false,
    "first_seen": 1796160625,
    "intern": false,
-   "last_seen": 1797113111.7286327,
+   "last_seen": 1797199514.6622674,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796083200.0,
@@ -12688,7 +12688,7 @@
    "entry": false,
    "first_seen": 1796939714,
    "intern": false,
-   "last_seen": 1797113111.7286327,
+   "last_seen": 1797199514.6622674,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1742857526.0,
@@ -24805,7 +24805,7 @@
    "entry": false,
    "first_seen": 1796334012,
    "intern": false,
-   "last_seen": 1797113111.7286327,
+   "last_seen": 1797199514.6622674,
    "loc": "US-WA-Bellevue",
    "new": true,
    "posted": 1796333951.406,
@@ -25045,7 +25045,7 @@
    "entry": false,
    "first_seen": 1796420710,
    "intern": false,
-   "last_seen": 1797113111.7286327,
+   "last_seen": 1797199514.6622674,
    "loc": "Tukwila, Washington",
    "new": true,
    "posted": 1796420627.408,
@@ -35130,7 +35130,7 @@
    "entry": true,
    "first_seen": 1796940017,
    "intern": false,
-   "last_seen": 1797113111.7286327,
+   "last_seen": 1797199514.6622674,
    "loc": "USA - Kent, WA",
    "new": true,
    "posted": null,
@@ -35760,8 +35760,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3417,
- "saved_at": 1797199264,
+ "run_n": 3418,
+ "saved_at": 1797199611,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36700,27 +36700,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797199514.6622674,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797199514.6622674,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797199514.6622674,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797199514.6622674,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797199514.6622674,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
