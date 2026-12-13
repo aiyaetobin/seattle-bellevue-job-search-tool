@@ -33808,7 +33808,7 @@
    "entry": true,
    "first_seen": 1797015910,
    "intern": false,
-   "last_seen": 1797102310.0148242,
+   "last_seen": 1797188720.429214,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -33822,7 +33822,7 @@
    "entry": true,
    "first_seen": 1797015910,
    "intern": false,
-   "last_seen": 1797102310.0148242,
+   "last_seen": 1797188720.429214,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -33836,7 +33836,7 @@
    "entry": false,
    "first_seen": 1797015910,
    "intern": true,
-   "last_seen": 1797102310.0148242,
+   "last_seen": 1797188720.429214,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -35732,8 +35732,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3381,
- "saved_at": 1797188518,
+ "run_n": 3382,
+ "saved_at": 1797188817,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36119,8 +36119,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797188420.7510521,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -36673,31 +36672,31 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797188420.7510521,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797188420.7510521,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797188420.7510521,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797188420.7510521,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797188420.7510521,
    "sig": "8e18d8a60a36"
   },
