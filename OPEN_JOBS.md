@@ -621,8 +621,8 @@ _1099 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Machine Learning Engineer, Search engine, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7153469045055523108) |
 |  | TikTok | Machine Learning Engineer, E-commerce Governance Algorithms | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7089494607713208607) |
 |  | TikTok | Backend Software Engineer, Global E-commerce - Seller Business - Global E-Commerce US | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694416687067777285) |
-|  | TikTok | Machine Learning Engineer - E-Commerce Recommendation Live | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694055448622647557) |
 |  | TikTok | Research Scientist (Generative AI) - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7374299956541196570) |
+|  | TikTok | Machine Learning Engineer - E-Commerce Recommendation Live | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694055448622647557) |
 |  | TikTok | Software Engineer - AI Governance - TikTok Privacy and Security | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7695058405471602997) |
 |  | TikTok | Software Engineer - E-commerce Recommendation Infrastructure - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7255824380130609445) |
 |  | TikTok | TikTok Shop - Forward Deployed Engineer, Apps and API | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7686030152061405445) |
@@ -632,8 +632,8 @@ _1099 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Machine Learning Engineer, E-commerce Feed Recommendation  | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7276262058998368572) |
 |  | TikTok | Machine Learning Engineer (Content Ecology & Creator) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7595416370108533045) |
 |  | TikTok | Network Engineer, Global BackBone | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7605339679789844789) |
-|  | TikTok | Applied Scientist- TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7417952726062139698) |
 |  | TikTok | Machine Learning Engineer - Search Recommendation, E-commerce Search Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7278068779270408508) |
+|  | TikTok | Applied Scientist- TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7417952726062139698) |
 |  | TikTok | Applied Scientist, Search, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7257707071751620924) |
 |  | TikTok | Site Reliability Engineer - Compute Platform | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7494051296631752978) |
 |  | TikTok | Research Scientist, TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7145349048839457031) |
