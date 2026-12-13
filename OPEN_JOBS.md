@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1109 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1109 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -817,6 +817,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Omnidya | Full Stack Software Engineer Internship | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://www.linkedin.com/jobs/view/4500520897/) |
 | 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b07637cfbcb892eea5e2b61?utm_campaign=1079&utm_source=git) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6ae6009377c09cb3bd4b4ce2?utm_campaign=1079&utm_source=git) |
+| 🏫 | Pinterest | Solutions Engineer Intern 2027 (USA) | Seattle, WA, United States | 2026-12-12 | 2026-12-13 | [apply](https://jobright.ai/jobs/info/6ac82f750e573df8adc7673f?utm_campaign=1079&utm_source=git) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://uscareers-docusign.icims.com/jobs/30508/software-engineer-intern/job?hub=9) |
 | 🏫 | Meta | Research Scientist Intern - Machine Perception for Input and Interaction | Redmond, WA | 2026-12-11 | 2026-12-12 | [apply](https://www.metacareers.com/jobs/1129574636745960) |
 | 🏫 | Microsoft | Research Intern - OneDrive - SharePoint | Redmond, WA | 2026-12-11 | 2026-12-12 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557136624) |
