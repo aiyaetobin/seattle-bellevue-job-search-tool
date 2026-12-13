@@ -3797,7 +3797,7 @@
    "entry": false,
    "first_seen": 1796940615,
    "intern": false,
-   "last_seen": 1797114019.7574646,
+   "last_seen": 1797200711.976257,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796860800.0,
@@ -7726,7 +7726,7 @@
    "entry": false,
    "first_seen": 1796595012,
    "intern": true,
-   "last_seen": 1797114019.7574646,
+   "last_seen": 1797200711.976257,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -10026,7 +10026,7 @@
    "entry": false,
    "first_seen": 1796854513,
    "intern": true,
-   "last_seen": 1797114019.7574646,
+   "last_seen": 1797200711.976257,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796774400,
@@ -10096,7 +10096,7 @@
    "entry": true,
    "first_seen": 1797027312,
    "intern": false,
-   "last_seen": 1797114019.7574646,
+   "last_seen": 1797200711.976257,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797027023,
@@ -12606,7 +12606,7 @@
    "entry": false,
    "first_seen": 1796421619,
    "intern": true,
-   "last_seen": 1797114019.7574646,
+   "last_seen": 1797200711.976257,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796421579.0,
@@ -21835,7 +21835,7 @@
    "entry": false,
    "first_seen": 1796421619,
    "intern": false,
-   "last_seen": 1797114019.7574646,
+   "last_seen": 1797200711.976257,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -32218,7 +32218,7 @@
    "entry": false,
    "first_seen": 1796940615,
    "intern": true,
-   "last_seen": 1797114019.7574646,
+   "last_seen": 1797200711.976257,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796860800.0,
@@ -35760,8 +35760,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3421,
- "saved_at": 1797200512,
+ "run_n": 3422,
+ "saved_at": 1797200752,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36152,7 +36152,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797200711.976257,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -36700,32 +36701,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797200121.0945816,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797200121.0945816,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797200121.0945816,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797200121.0945816,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797200121.0945816,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
