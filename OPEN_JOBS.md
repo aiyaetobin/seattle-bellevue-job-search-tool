@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1104 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1102 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -529,8 +529,6 @@ _1104 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 |  | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://stripe.com/jobs/search?gh_jid=8465328) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Molecular Hematopathology Lab | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Molecular-Hematopathology-Lab_REQ-0000139266-2) |
 |  | Cisco | AI Governance Compliance Specialist | 5 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/AI-Governance-Compliance-Specialist_2032680) |
-|  | Blue Origin | Mechanisms Engineer — Radiator Deployment-Project Sunrise | 6 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mechanisms-Engineer---Radiator-Deployment-Project-Sunrise_R76868-1) |
-|  | Blue Origin | Mechanisms Engineer — Solar Array-Project Sunrise | 6 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Mechanisms-Engineer---Solar-Array-Project-Sunrise_R76869-1) |
 |  | Nordstrom | Nordstrom Made - Pattern Engineer - Remote | 8 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/United-States/Nordstrom-Made---Pattern-Engineer---Remote_R-902360) |
 |  | Echodyne | Special Projects Engineer | Kirkland, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4734039006) |
 |  | ClickHouse | Offensive Security Engineer - AMER | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6) |
@@ -806,6 +804,8 @@ _1104 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. 
 |  | CoreWeave | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | 2026-11-02 | 2026-11-30 | [apply](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) |
 |  | SpaceX | Network Engineer (Starlink Community Gateway) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8927070002?gh_jid=8927070002) |
 |  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
+|  | SpaceX | Data Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002) |
+|  | Aurelian | Forward Deployed Engineer | Seattle | 2026-11-02 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20) |
 
 ## Internships
 
