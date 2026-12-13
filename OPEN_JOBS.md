@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1102 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1101 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -168,7 +168,6 @@ _1102 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4474554282/) |
 | 🎓 | PwC | Cybersecurity Consulting Associate - Winter 2027 | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4491032010/) |
 | 🎓 | Amazon | Data Engineer - Flex Analytics | Bellevue, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10612772/apply) |
-| 🎓 | ByteDance | Software Development Engineer-AI/LLM Network-Global Frontier Tech Research Program-2027 Start (PhD) | Seattle, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4474559119/) |
 | 🎓 | Google | Customer Solutions Engineer, Compute, Google Cloud | Kirkland, WA, USA | 2026-11-13 | 2026-11-30 | [apply](https://www.google.com/about/careers/applications/jobs/results/136480156033131206) |
 | 🎓 | Amazon | Software Dev Engineer in Test - Amazon Leo Payload | Redmond, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10610933/apply) |
 | 🎓 | Amazon | Software Dev Engineer III - AMZ10563967 | Seattle, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10603658/apply) |
@@ -806,6 +805,7 @@ _1102 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8922361002?gh_jid=8922361002) |
 |  | SpaceX | Data Engineer (Starlink) | Redmond, WA | 2026-11-02 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002) |
 |  | Aurelian | Forward Deployed Engineer | Seattle | 2026-11-02 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/834316d0-3eda-45c4-95d8-59385b83fd20) |
+|  | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1) |
 
 ## Internships
 
