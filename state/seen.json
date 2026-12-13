@@ -18583,7 +18583,7 @@
    "entry": true,
    "first_seen": 1796481911,
    "intern": false,
-   "last_seen": 1797087911.3203912,
+   "last_seen": 1797174612.2850835,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796428800.0,
@@ -31686,6 +31686,20 @@
    "title": "Intern - Software Engineer, AI User Experience",
    "url": "https://rakuten.wd1.myworkdayjobs.com/rakutenamericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171"
   },
+  "recruiting.paylocity.com/Recruiting/Jobs/Details/4730450?listingId=d527ad39-680d-45fa-9178-38a81898aec2": {
+   "company": "United Imaging",
+   "ct": "united imaging|ai engineer intern",
+   "entry": false,
+   "first_seen": 1797174612,
+   "intern": true,
+   "last_seen": 1797174612,
+   "loc": "15400 SE 30th Pl, Bellevue, WA, 98007-6546, US",
+   "new": true,
+   "posted": 1797130163.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "AI Engineer Intern",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450?listingId=d527ad39-680d-45fa-9178-38a81898aec2"
+  },
   "recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=15f57ffc-5a1e-4431-8c7b-b7177171d600": {
    "company": "Milliman",
    "ct": "milliman|client engineer 1",
@@ -35690,8 +35704,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3334,
- "saved_at": 1797174361,
+ "run_n": 3335,
+ "saved_at": 1797174664,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
