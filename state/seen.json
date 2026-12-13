@@ -12648,7 +12648,7 @@
    "entry": false,
    "first_seen": 1796831114,
    "intern": false,
-   "last_seen": 1797090911.1379757,
+   "last_seen": 1797177617.6116624,
    "loc": "Bellevue, Washington, United States; Everett, Washington, United States",
    "new": true,
    "posted": 1796830946.0,
@@ -19426,7 +19426,7 @@
    "ct": "amazon|software development engineer embedded systems amazon leo early career",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1797090911.1379757,
+   "last_seen": 1797177617.6116624,
    "loc": "Redmond, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -33924,7 +33924,7 @@
    "entry": true,
    "first_seen": 1796138412,
    "intern": false,
-   "last_seen": 1797090911.1379757,
+   "last_seen": 1797177617.6116624,
    "loc": "Seattle, WA",
    "new": true,
    "posted": null,
@@ -35704,8 +35704,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3344,
- "saved_at": 1797177363,
+ "run_n": 3345,
+ "saved_at": 1797177647,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36091,7 +36091,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797177617.6116624,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
