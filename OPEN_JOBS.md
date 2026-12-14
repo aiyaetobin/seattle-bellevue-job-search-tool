@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1084 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1083 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -68,7 +68,6 @@ _1084 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon.com | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-08 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10626301/applied-scientist-i-amazon-lists?cmpid=DA_INAD200785B) |
 | 🎓 | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-jobs-2027) |
 | 🎓 | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-data-science-jobs-2027) |
-| 🎓 | T-Mobile | Associate Software Engineer | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432) |
 | 🎓 | Amazon | Software Privacy Engineer, Trust Platform & Automation, Devices & Services Trust, Privacy, and Accessibility (TPA) | Bellevue, WA, United States | 2026-12-08 | 2026-12-08 | [apply](https://jobright.ai/jobs/info/6aa53440930bff471a29dadd?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Sinclair Inc. | Associate Engineer, Software Development | Seattle, WA, United States | 2026-12-08 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a22bdcb7d2a9b3f64dca3?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | AT&T | Sr Specialist Wireless Cloud Engineer | Bothell, WA, United States | 2026-12-08 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1ac49ab24cbc6d68329e52?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -806,6 +805,7 @@ _1084 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
+|  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 
 ## Internships
 
