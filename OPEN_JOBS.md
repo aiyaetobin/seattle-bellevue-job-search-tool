@@ -1,12 +1,11 @@
 # Open matching jobs
 
-_1087 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1085 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
-| 🎓 | Cowboy Space | Tooling Design Engineer (Early Career I) | Kent, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/ashby-cowboyspace-ecdf1819-cb0d-46f3-8b96-b34c89378fa4?s=gh-new-grad-jobs-2027) |
 | 🎓 | The Boeing Company | Associate Software Test Engineer | Kent, WA | 2026-12-13 | 2026-12-13 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I Job Details / Olympus Corporation of the Americas | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b0fde816aaa284d4e1fde16?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -546,7 +545,6 @@ _1087 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Amazon Leo Network Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-04 | 2026-12-04 | [apply](https://www.amazon.jobs/en/jobs/10620655/software-development-engineer-amazon-leo-network-services) |
 |  | Amazon | Embedded Software Engineer, Amazon Leo Government, ALG Software | Redmond, Washington, USA; US, WA, Redmond | 2026-12-04 | 2026-12-04 | [apply](https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software) |
 |  | Amazon | Software Development Engineer, Amazon Leo Network Services | Redmond, Washington, USA; US, WA, Redmond | 2026-12-04 | 2026-12-04 | [apply](https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services) |
-|  | Amazon | Embedded Software Engineer, Amazon Leo Government, ALG Software | Redmond, Washington, USA; US, WA, Redmond | 2026-12-04 | 2026-12-04 | [apply](https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software) |
 |  | Apple | Software Engineer, Apple Services Engineering | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697977/software-engineer-apple-services-engineering) |
 |  | Apple | Embedded Machine Learning Engineer, Wireless Technologies & Ecosystems | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems) |
 |  | Apple | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) |
@@ -806,6 +804,8 @@ _1087 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | F5 | SRE, AI Inference Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/AI-Inference-Engineer_RP1038660) |
 |  | F5 | Forward Deployed Engineer lll | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Senior-Forward-Deployed-Engineer_RP1038791) |
 |  | Adobe | Research Engineer | Seattle | 2026-11-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
+|  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
+|  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 
 ## Internships
 

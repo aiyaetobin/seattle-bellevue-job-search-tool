@@ -2701,7 +2701,7 @@
    "ct": "amazon|network development engineer aws adc networking",
    "entry": false,
    "first_seen": 1796058310,
-   "last_seen": 1797183612.3940175,
+   "last_seen": 1797270013.9284415,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "posted": 1795996800.0,
    "source": "amazon:seattle-area",
@@ -12135,7 +12135,7 @@
    "ct": "terrapower|reactor dfma engineer",
    "entry": false,
    "first_seen": 1796051111,
-   "last_seen": 1797183612.3940175,
+   "last_seen": 1797270013.9284415,
    "loc": "Bellevue, Washington, United States",
    "posted": 1778702720.0,
    "source": "greenhouse:TerraPower",
@@ -14326,7 +14326,7 @@
    "entry": false,
    "first_seen": 1796837710,
    "intern": false,
-   "last_seen": 1797183612.3940175,
+   "last_seen": 1797270013.9284415,
    "loc": "Kent, Washington",
    "new": true,
    "posted": 1793399488.0,
@@ -35886,8 +35886,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3653,
- "saved_at": 1797269756,
+ "run_n": 3654,
+ "saved_at": 1797270055,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
