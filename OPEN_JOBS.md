@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1094 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1095 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -522,6 +522,7 @@ _1094 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://stripe.com/jobs/search?gh_jid=8465328) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Molecular Hematopathology Lab | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Molecular-Hematopathology-Lab_REQ-0000139266-2) |
 |  | Cisco | AI Governance Compliance Specialist | 5 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/AI-Governance-Compliance-Specialist_2032680) |
+|  | Salesforce | Network Engineer, Automation | 3 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Network-Engineer--Automation_JR365620) |
 |  | Nordstrom | Nordstrom Made - Pattern Engineer - Remote | 8 Locations incl. Seattle-area WA | 2026-12-08 | 2026-12-08 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/United-States/Nordstrom-Made---Pattern-Engineer---Remote_R-902360) |
 |  | Echodyne | Special Projects Engineer | Kirkland, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4734039006) |
 |  | ClickHouse | Offensive Security Engineer - AMER | Seattle | 2026-12-08 | 2026-12-08 | [apply](https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6) |
@@ -805,7 +806,6 @@ _1094 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | AI Security Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000135281) |
 |  | University of Washington | Network Operations Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511) |
 |  | University of Washington | Software Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1) |
-|  | University of Washington | Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics | Renton, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics_REQ-0000138240-1) |
 
 ## Internships
 
