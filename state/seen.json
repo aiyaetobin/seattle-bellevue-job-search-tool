@@ -3699,7 +3699,7 @@
    "entry": false,
    "first_seen": 1796852111,
    "intern": false,
-   "last_seen": 1797198610.4901774,
+   "last_seen": 1797285011.562842,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -3958,6 +3958,20 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer, EGSE",
    "url": "https://www.amazon.jobs/en/jobs/10628846/software-development-engineer-egse"
+  },
+  "amazon.jobs/job/10628847": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer egse",
+   "entry": false,
+   "first_seen": 1797285011,
+   "intern": false,
+   "last_seen": 1797285011,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1797206400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, EGSE",
+   "url": "https://www.amazon.jobs/en/jobs/10628847/software-development-engineer-egse"
   },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
@@ -36054,8 +36068,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3704,
- "saved_at": 1797284743,
+ "run_n": 3705,
+ "saved_at": 1797285058,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36441,8 +36455,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797284714.4123826,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
