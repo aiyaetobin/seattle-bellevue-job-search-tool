@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1096 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1097 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -543,6 +543,7 @@ _1096 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. 
 |  | DoorDash | Software Engineer, Compute | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) |
 |  | Snap | Software Engineer, C++, Specs | 2 Locations incl. Seattle-area WA | 2026-12-05 | 2026-12-05 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693-1) |
 |  | Anthropic | Offensive Hardware Security Engineer, Platform Security | Seattle, WA | 2026-12-04 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5501536008) |
+|  | Blue Origin | Master Scheduler - Customer Deployment Engineer | 2 Locations incl. Seattle-area WA | 2026-12-04 | 2026-12-04 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Customer-Deployment-Engineer---Master-Scheduler_R69104) |
 |  | Starfish Space | Experienced Software Engineer | Tukwila, Washington | 2026-12-04 | 2026-12-04 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/fb0c28e5-abd5-462e-918c-5224f87695bc) |
 |  | SpaceX | Site Reliability Engineer (Silicon Engineering)    | Redmond, WA | 2026-12-04 | 2026-12-04 | [apply](https://boards.greenhouse.io/spacex/jobs/8973113002?gh_jid=8973113002) |
 |  | Baseten | Systems Engineer, Fleet Infrastructure | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
@@ -805,7 +806,6 @@ _1096 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Systems Analyst - GHX | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Analyst---GHX_REQ-0000138395-1) |
 |  | University of Washington | Workday Finance Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Finance-Engineer_REQ-0000129735) |
 |  | University of Washington | AI Security Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000135281) |
-|  | University of Washington | Network Operations Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511) |
 
 ## Internships
 
