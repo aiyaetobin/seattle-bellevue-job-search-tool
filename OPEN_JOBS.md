@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1090 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1090 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -846,7 +846,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Crane Co. | Systems Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://go.vansh.nyc/1X9) |
-| 🏫 | Meta | Software Engineering Intern | Bellevue, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ac5387e0e027c0f3b3ad915?utm_campaign=1079&utm_source=git) |
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1?utm_source=aprameyak) |
 | 🏫 | Crane Aerospace & Electronics | Systems Engineering Intern | Lynnwood, WA | 2026-12-09 | 2026-12-10 | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
