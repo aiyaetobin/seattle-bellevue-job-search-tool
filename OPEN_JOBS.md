@@ -1,14 +1,15 @@
 # Open matching jobs
 
-_1094 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1093 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | ByteDance | Backend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://jobright.ai/jobs/info/6b1fc8168c0267a4944618b8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | The Boeing Company | Associate Software Test Engineer | Kent, WA | 2026-12-13 | 2026-12-13 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) |
-| 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I Job Details / Olympus Corporation of the Americas | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b0fde816aaa284d4e1fde16?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Rocket | Software Developer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6ac8393d0e573df8adc769eb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer (Missouri S&T Spring 2027) | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008?utm_source=aprameyak) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer (NC State Spring 2027) | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=aprameyak) |
@@ -93,7 +94,6 @@ _1094 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | RF Front-End Module Design Engineer - RFIC Engineering | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) |
 | 🎓 | Anduril | 2027 Early Career Systems Engineer | Seattle, WA | 2026-12-03 | 2026-12-10 | [apply](https://grnh.se/v7u1aibk7us) |
 | 🎓 | Twitch | Software Engineer I, Commerce | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Palantir Technologies | Software Engineer - Apollo Platform | Seattle, WA, United States | 2026-12-03 | 2026-12-04 | [apply](https://jobright.ai/jobs/info/6a557daaae07d60a8d0119c6?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA, United States | 2026-12-02 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6b105e9c311724ec505f8cb2?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
@@ -101,7 +101,6 @@ _1094 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false) |
-| 🎓 | Palantir Technologies | Software Engineer, New Grad - Production Infrastructure | Seattle, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Quality Assurance Engineer, Summer US 2027 | Seattle, Washington, USA; US, WA, Seattle | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10618475/quality-assurance-engineer-summer-us-2027) |
 | 🎓 | TikTok | Self-Built Engineer Graduate (CDN Platform) - 2027 Start | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7670364202242427189) |
 | 🎓 | TikTok | Self-Built Engineer Graduate (CDN Platform) - 2027 Start | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7673612865722599733) |
@@ -806,6 +805,7 @@ _1094 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Network Operations Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511) |
 |  | University of Washington | Software Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics | Renton, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics_REQ-0000138240-1) |
+|  | University of Washington | ERC Citizen Developer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/ERC-Intelligent-Automation-Analyst_REQ-0000136936) |
 
 ## Internships
 

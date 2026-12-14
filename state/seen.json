@@ -19896,7 +19896,7 @@
    "ct": "identity digital|software engineer i entry level",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1797165611.0799427,
+   "last_seen": 1797252013.8979208,
    "loc": "Bellevue, WA, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -21036,6 +21036,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Confluent Entry Level Software Engineer 2027 - Bellevue",
    "url": "https://jobright.ai/jobs/info/6b1fb0b6a3e8a71b2c7dd6b7?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b1fc8168c0267a4944618b8": {
+   "company": "ByteDance",
+   "ct": "bytedance|backend software engineer multiple positions",
+   "entry": true,
+   "first_seen": 1797252013,
+   "intern": false,
+   "last_seen": 1797252013,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797206400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Backend Software Engineer (Multiple Positions)",
+   "url": "https://jobright.ai/jobs/info/6b1fc8168c0267a4944618b8?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -35788,8 +35802,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3593,
- "saved_at": 1797251756,
+ "run_n": 3594,
+ "saved_at": 1797252060,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
