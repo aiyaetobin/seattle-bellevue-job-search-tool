@@ -18611,7 +18611,7 @@
    "entry": true,
    "first_seen": 1796481911,
    "intern": false,
-   "last_seen": 1797174612.2850835,
+   "last_seen": 1797261013.582891,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796428800.0,
@@ -31790,7 +31790,7 @@
    "entry": false,
    "first_seen": 1797174612,
    "intern": true,
-   "last_seen": 1797174612,
+   "last_seen": 1797261013.582891,
    "loc": "15400 SE 30th Pl, Bellevue, WA, 98007-6546, US",
    "new": true,
    "posted": 1797130163.0,
@@ -35830,8 +35830,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3623,
- "saved_at": 1797260752,
+ "run_n": 3624,
+ "saved_at": 1797261060,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36217,7 +36217,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797261013.582891,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
