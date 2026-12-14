@@ -21572,7 +21572,7 @@
    "ct": "apple|applied ai scientist multimodal intelligence",
    "entry": false,
    "first_seen": 1796005593,
-   "last_seen": 1796957711.7115726,
+   "last_seen": 1797273612.5261886,
    "loc": "Seattle",
    "posted": 1794268800.0,
    "source": "apple:seattle",
@@ -35900,8 +35900,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3665,
- "saved_at": 1797273342,
+ "run_n": 3666,
+ "saved_at": 1797273644,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36287,7 +36287,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797273612.5261886,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
