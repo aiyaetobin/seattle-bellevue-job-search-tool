@@ -1,14 +1,14 @@
 # Open matching jobs
 
-_1094 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1093 full-time roles and 609 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🎓 | The Boeing Company | Associate Software Test Engineer | Kent, WA | 2026-12-13 | 2026-12-13 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) |
-| 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I Job Details / Olympus Corporation of the Americas | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b0fde816aaa284d4e1fde16?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Rocket | Software Developer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6ac8393d0e573df8adc769eb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer (Missouri S&T Spring 2027) | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008?utm_source=aprameyak) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer (NC State Spring 2027) | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=aprameyak) |
@@ -31,8 +31,8 @@ _1094 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Cummins | Systems Engineering Product Specialist | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://zapply.jobs/l/d/oracle-cummins-2438627?s=gh-new-grad-jobs-2027) |
 | 🎓 | Microsoft | Software Engineer - CTJ - TS/SCI | Reston, VA · Redmond, WA · MD | 2026-12-11 | 2026-12-11 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |
 | 🎓 | DigitalOcean | Associate Cloud Support Engineer | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6b1c6fff75a7562d0085cef0?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aed7785a3da3840d4abb4f8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6affa53c865dbcc3f26fe29d?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aed7785a3da3840d4abb4f8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | UST | Junior Full Stack Developer (Data CoE) | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6aff8a09865dbcc3f26fd891?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Systems Development Engineer, Early Career – 2027 (US) | Seattle, Washington, USA; US, WA, Seattle | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) |
 | 🎓 | Boeing | Cybersecurity - Information System Security Officer | USA - Kent, WA |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527862?s=gh-new-grad-jobs-2027) |
@@ -556,7 +556,6 @@ _1094 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Embedded Machine Learning Engineer, Wireless Technologies & Ecosystems | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems) |
 |  | Apple | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) |
 |  | Apple | Safety System Product FEM Engineer | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697974/safety-system-product-fem-engineer) |
-|  | Salesforce | Software Engineer: Customer Centric Engineering | 4 Locations incl. Seattle-area WA | 2026-12-03 | 2026-12-03 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681) |
 |  | Snowflake | AI Deployment Strategist  | US-WA-Bellevue | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) |
 |  | SpaceX | Build Engineer (Enterprise Products) | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8969606002?gh_jid=8969606002) |
 |  | SpaceX | Software Engineer (Starlink Transit) | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002) |
@@ -806,6 +805,7 @@ _1094 full-time roles and 610 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Network Operations Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511) |
 |  | University of Washington | Software Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics | Renton, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics_REQ-0000138240-1) |
+|  | University of Washington | ERC Citizen Developer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/ERC-Intelligent-Automation-Analyst_REQ-0000136936) |
 
 ## Internships
 
@@ -893,7 +893,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SY) |
 | 🏫 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
 | 🏫 | TerraPower | AI Developer Intern, Finance | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1T0) |
-| 🏫 | T-Mobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, Washington | 2026-12-04 | 2026-12-04 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | 🏫 | TerraPower | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
 | 🏫 | TerraPower | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SX) |
 | 🏫 | Omnidya | Data Engineer Intern | Seattle metropolitan area, WA | 2026-12-04 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4497581104/) |
