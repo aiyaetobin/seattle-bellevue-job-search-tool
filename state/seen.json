@@ -35040,6 +35040,20 @@
    "title": "Water Resources Engineering Intern - Summer 2027",
    "url": "https://zapply.jobs/l/d/oracle-wsp-99828?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-internships-2027": {
+   "company": "Overland AI",
+   "ct": "overland ai|internship software engineering",
+   "entry": false,
+   "first_seen": 1797257117,
+   "intern": true,
+   "last_seen": 1797257117,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Internship - Software Engineering",
+   "url": "https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-new-grad-jobs-2027": {
    "company": "Overland AI",
    "ct": "overland ai|internship software engineering",
@@ -35816,8 +35830,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3610,
- "saved_at": 1797256926,
+ "run_n": 3611,
+ "saved_at": 1797257215,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36203,14 +36217,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797256828.5164719,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797256828.5164719,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -36758,31 +36770,31 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797256828.5164719,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797256828.5164719,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797256828.5164719,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797256828.5164719,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797256828.5164719,
    "sig": "8e18d8a60a36"
   },

@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1090 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1090 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -813,6 +813,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-internships-2027) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-new-grad-jobs-2027) |
 | 🏫 | United Imaging | AI Engineer Intern | Bellevue, WA | 2026-12-13 | 2026-12-13 | [apply](https://go.vansh.nyc/1Zg) |
 | 🏫 | United Imaging | AI Engineer Intern | 15400 SE 30th Pl, Bellevue, WA, 98007-6546, US | 2026-12-13 | 2026-12-13 | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450?listingId=d527ad39-680d-45fa-9178-38a81898aec2) |
