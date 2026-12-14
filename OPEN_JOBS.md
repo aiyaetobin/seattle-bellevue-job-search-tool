@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1074 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1076 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -8,6 +8,7 @@ _1074 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |---|---|---|---|---|---|---|
 | 🎓 | Adobe | Software Development Engineer - 2027 University Graduate | Seattle |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173579?s=gh-new-grad-jobs-2027) |
 | 🎓 | ByteDance | Backend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://jobright.ai/jobs/info/6b2038938c0267a4944633ba?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Microsoft | Software Engineer - Red Team | Redmond, WA | 2026-12-13 | 2026-12-14 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557136543) |
 | 🎓 | The Boeing Company | Associate Software Test Engineer | Kent, WA | 2026-12-13 | 2026-12-13 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I Job Details / Olympus Corporation of the Americas | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b0fde816aaa284d4e1fde16?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -66,6 +67,7 @@ _1074 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | IBM | Confluent Entry Level Software Engineer 2027 - Bellevue | Bellevue, WA, United States | 2026-12-09 | 2026-12-14 | [apply](https://jobright.ai/jobs/info/6b1fb0b6a3e8a71b2c7dd6b7?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Atlassian | Data Scientist, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a096d3323ac5e829eafcd?utm_campaign=Data%20Analysis&utm_source=1103) |
+| 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Amazon.com | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-08 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10626301/applied-scientist-i-amazon-lists?cmpid=DA_INAD200785B) |
 | 🎓 | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-jobs-2027) |
@@ -804,8 +806,6 @@ _1074 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
-|  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
-|  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
 
 ## Internships
 
@@ -1242,7 +1242,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern - Conversational AI | Seattle, WA | 2026-10-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670689681491364101) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-10 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30499?icims=1) |
 | 🏫 | Microsoft | Research Intern - Document Intelligence and Content Understanding | Redmond, WA | 2026-10-09 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557037649) |
-| 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30499) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30508) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30509) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30513?icims=1) |
