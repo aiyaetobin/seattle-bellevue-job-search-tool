@@ -10068,7 +10068,7 @@
    "entry": false,
    "first_seen": 1796681713,
    "intern": true,
-   "last_seen": 1797201611.062164,
+   "last_seen": 1797288313.5576072,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796601600,
@@ -10779,6 +10779,34 @@
    "source": "simplify:vanshb03-interns-2027",
    "title": "Security Engineer Intern",
    "url": "https://go.vansh.nyc/1yo"
+  },
+  "go.vansh.nyc/20b": {
+   "company": "T-Mobile",
+   "ct": "t mobile|ai engineer intern",
+   "entry": false,
+   "first_seen": 1797288313,
+   "intern": true,
+   "last_seen": 1797288313,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797206400,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "AI Engineer Intern",
+   "url": "https://go.vansh.nyc/20b"
+  },
+  "go.vansh.nyc/20c": {
+   "company": "T-Mobile",
+   "ct": "t mobile|ai engineering intern intentcx ai agents team",
+   "entry": false,
+   "first_seen": 1797288313,
+   "intern": true,
+   "last_seen": 1797288313,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797206400,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "AI Engineering Intern, IntentCX AI Agents Team",
+   "url": "https://go.vansh.nyc/20c"
   },
   "go.vansh.nyc/36": {
    "company": "Stoke Space",
@@ -36194,8 +36222,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3715,
- "saved_at": 1797288041,
+ "run_n": 3716,
+ "saved_at": 1797288352,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
