@@ -3321,7 +3321,7 @@
    "entry": false,
    "first_seen": 1796402711,
    "intern": false,
-   "last_seen": 1797182424.446962,
+   "last_seen": 1797269111.4401166,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796342400.0,
@@ -3335,7 +3335,7 @@
    "entry": false,
    "first_seen": 1796402711,
    "intern": false,
-   "last_seen": 1797182424.446962,
+   "last_seen": 1797269111.4401166,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796342400.0,
@@ -3825,7 +3825,7 @@
    "entry": false,
    "first_seen": 1797009612,
    "intern": false,
-   "last_seen": 1797182424.446962,
+   "last_seen": 1797269111.4401166,
    "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
    "new": true,
    "posted": 1796947200.0,
@@ -7276,7 +7276,7 @@
    "entry": false,
    "first_seen": 1797009612,
    "intern": false,
-   "last_seen": 1797182424.446962,
+   "last_seen": 1797269111.4401166,
    "loc": "Seattle, Washington",
    "new": true,
    "posted": 1797009360.0,
@@ -10068,7 +10068,7 @@
    "entry": false,
    "first_seen": 1796922912,
    "intern": true,
-   "last_seen": 1797182424.446962,
+   "last_seen": 1797269111.4401166,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796921715,
@@ -21779,7 +21779,7 @@
    "entry": false,
    "first_seen": 1796142911,
    "intern": false,
-   "last_seen": 1797182424.446962,
+   "last_seen": 1797269111.4401166,
    "loc": "Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -34416,6 +34416,20 @@
    "title": "Security SRE",
    "url": "https://zapply.jobs/l/d/apple-200698625?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/ashby-cowboyspace-ecdf1819-cb0d-46f3-8b96-b34c89378fa4?s=gh-new-grad-jobs-2027": {
+   "company": "Cowboy Space",
+   "ct": "cowboy space|tooling design engineer early career i",
+   "entry": true,
+   "first_seen": 1797269111,
+   "intern": false,
+   "last_seen": 1797269111,
+   "loc": "Kent, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Tooling Design Engineer (Early Career I)",
+   "url": "https://zapply.jobs/l/d/ashby-cowboyspace-ecdf1819-cb0d-46f3-8b96-b34c89378fa4?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7?s=gh-internships-2027": {
    "company": "Shield AI",
    "ct": "shield ai|june co op engineering intern 6460 6466 6377",
@@ -35872,8 +35886,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3650,
- "saved_at": 1797268854,
+ "run_n": 3651,
+ "saved_at": 1797269171,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36259,7 +36273,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797269111.4401166,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
