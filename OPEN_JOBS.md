@@ -461,6 +461,7 @@ _1077 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Amazon | Software Development Engineer, Central Tracking OTA | Redmond, Washington, USA; US, WA, Redmond | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628145/software-development-engineer-central-tracking-ota) |
 |  | Amazon | Software Development Engineer, Ads AI Core Infra | Seattle, Washington, USA; US, WA, Seattle | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra) |
 |  | Stoke Space | Hardware Integration Engineer  | Kent, Washington | 2026-12-11 | 2026-12-11 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004) |
 |  | Blue Origin | Reliability Engineer - Satellite & Payloads - TeraWave | Greater Seattle Area | 2026-12-11 | 2026-12-11 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Reliability-Engineer---Satellite---Payloads---TeraWave_R77168) |
@@ -509,7 +510,6 @@ _1077 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Dev Engineer, Developer Experience | Redmond, Washington, USA; US, WA, Redmond | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience) |
 |  | Amazon | Software Development Engineer | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624601/software-development-engineer) |
 |  | Amazon | Software Engineer, DynamoDB Performance | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10625030/software-engineer-dynamodb-performance) |
-|  | Amazon | Software Development Engineer, L7 DDoS (Shield Advanced) | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-10 | [apply](https://www.amazon.jobs/en/jobs/10622545/software-development-engineer-l7-ddos-shield-advanced) |
 |  | Amazon | Security Engineer, Stores Security - Healthcare Security  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624577/security-engineer-stores-security-healthcare-security) |
 |  | Amazon | DC Robotics Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624751/dc-robotics-engineer-data-center-robotics) |
 |  | Apple | AIML - Machine Learning Researcher, MLR | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr) |
