@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1095 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1095 full-time roles and 611 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1001,7 +1001,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineering Intern - CTJ - TS | Redmond, WA | 2026-11-15 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4466490278/) |
 | 🏫 | Tesla | Internship, Software Engineer, Information Security (Winter/Spring 2027) | Bellevue, WA | 2026-11-15 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4491208392/) |
 | 🏫 | Docusign | Software Engineering Intern – Self-Service Directory Diagnostics | Seattle, WA | 2026-11-14 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4473373323/) |
-| 🏫 | ByteDance | Multi-Cloud CDN Scheduling Platform Engineer Intern (CDN Platform) - 2027 Summer | Seattle, WA | 2026-11-14 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4475058356/) |
 | 🏫 | The Allen Institute for Artificial Intelligence | Research Internship - AI for Neuroscience | Seattle, WA | 2026-11-14 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293636) |
 | 🏫 | Shield | June 2027 Co-op - Reliability Engineering #5953 | Seattle, WA | 2026-11-14 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/shield/0eb4a172-b6b9-4bda-85e5-fe566b342c0e) |
 | 🏫 | ServiceNow | AI Identity Intern | Kirkland, WA | 2026-11-14 | 2026-12-01 | [apply](https://jobs.smartrecruiters.com/ServiceNow/744000161594249?utm_source=aprameyak) |
