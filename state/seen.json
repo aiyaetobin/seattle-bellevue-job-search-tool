@@ -21205,6 +21205,20 @@
    "title": "Engineering Intern - MS Level",
    "url": "https://jobright.ai/jobs/info/6b203b89cc9b43b09beb46d4?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b204e7c4ae9a950287bca87": {
+   "company": "Allen Institute",
+   "ct": "allen institute|aspire data intern brain health mapping connections between open science resources and precision medicine programs in brain health",
+   "entry": false,
+   "first_seen": 1797287711,
+   "intern": true,
+   "last_seen": 1797287711,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797206400.0,
+   "source": "markdown:jobright-data-interns",
+   "title": "ASPIRE Data Intern \u2013 Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
+   "url": "https://jobright.ai/jobs/info/6b204e7c4ae9a950287bca87?utm_campaign=1066&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -35334,6 +35348,20 @@
    "title": "2027 University Graduate - Applied Scientist",
    "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173577?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-adobe-external-experienced-R173579?s=gh-new-grad-jobs-2027": {
+   "company": "Adobe",
+   "ct": "adobe|software development engineer university graduate",
+   "entry": true,
+   "first_seen": 1797287711,
+   "intern": false,
+   "last_seen": 1797287711,
+   "loc": "Seattle",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Development Engineer - 2027 University Graduate",
+   "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173579?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Adobe",
    "ct": "adobe|university graduate research scientist engineerr",
@@ -36166,8 +36194,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3713,
- "saved_at": 1797287471,
+ "run_n": 3714,
+ "saved_at": 1797287743,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36553,12 +36581,14 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797287711.3389714,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797287711.3389714,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
