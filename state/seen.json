@@ -32712,6 +32712,34 @@
    "title": "Forward Deployment Engineer",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Forward-Deployment-Engineer_REQ383003-1"
   },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639": {
+   "company": "T-Mobile",
+   "ct": "t mobile|ai engineering intern intentcx ai agents team",
+   "entry": false,
+   "first_seen": 1797267909,
+   "intern": true,
+   "last_seen": 1797267909,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797206400,
+   "source": "simplify:internships",
+   "title": "AI Engineering Intern - IntentCX AI Agents Team",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639"
+  },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737": {
+   "company": "T-Mobile",
+   "ct": "t mobile|ai engineer intern",
+   "entry": false,
+   "first_seen": 1797267909,
+   "intern": true,
+   "last_seen": 1797267909,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797206400,
+   "source": "simplify:internships",
+   "title": "AI Engineer Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605": {
    "company": "T-Mobile",
    "ct": "t mobile|product owner intern",
@@ -35844,8 +35872,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3646,
- "saved_at": 1797267675,
+ "run_n": 3647,
+ "saved_at": 1797267986,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36231,13 +36259,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797267909.6220279,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797267618.587478,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
