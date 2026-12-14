@@ -3735,6 +3735,20 @@
    "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
    "url": "https://www.amazon.jobs/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation--?cmpid=DA_INAD200785B"
   },
+  "amazon.jobs/job/10625956": {
+   "company": "Amazon",
+   "ct": "amazon|systems development engineer amazon leo government",
+   "entry": false,
+   "first_seen": 1797282017,
+   "intern": false,
+   "last_seen": 1797282017,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1797206400.0,
+   "source": "amazon:seattle-area",
+   "title": "Systems Development Engineer, Amazon Leo Government",
+   "url": "https://www.amazon.jobs/en/jobs/10625956/systems-development-engineer-amazon-leo-government"
+  },
   "amazon.jobs/job/10626281": {
    "company": "Amazon",
    "ct": "amazon|software engineer dynamodb performance",
@@ -35998,8 +36012,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3693,
- "saved_at": 1797281815,
+ "run_n": 3694,
+ "saved_at": 1797282047,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36385,7 +36399,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797281717.7467723,
    "sig": "a11139fa2cd9"
   },
@@ -36939,32 +36953,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797281717.7467723,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797281717.7467723,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797281717.7467723,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797281717.7467723,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797281717.7467723,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
