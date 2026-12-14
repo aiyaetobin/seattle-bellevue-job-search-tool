@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1096 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1095 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -161,7 +161,6 @@ _1096 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer - Test - Amazon Fuse and MBD | Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10608536/apply) |
 | 🎓 | ByteDance | Software Development Engineer Graduate (SDN Traffic Intelligence & Control) - 2026 Start (PhD) | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4475061179/) |
 | 🎓 | ByteDance | RDMA Network Software Development Engineer Graduate (High Speed Network) - 2026 Start (PhD) | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4474555210/) |
-| 🎓 | ByteDance | Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4474554282/) |
 | 🎓 | Amazon | Data Engineer - Flex Analytics | Bellevue, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10612772/apply) |
 | 🎓 | Google | Customer Solutions Engineer, Compute, Google Cloud | Kirkland, WA, USA | 2026-11-13 | 2026-11-30 | [apply](https://www.google.com/about/careers/applications/jobs/results/136480156033131206) |
 | 🎓 | Amazon | Software Dev Engineer in Test - Amazon Leo Payload | Redmond, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10610933/apply) |
@@ -806,6 +805,7 @@ _1096 full-time roles and 612 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Workday Finance Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Finance-Engineer_REQ-0000129735) |
 |  | University of Washington | AI Security Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000135281) |
 |  | University of Washington | Network Operations Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511) |
+|  | University of Washington | Software Engineer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1) |
 
 ## Internships
 
