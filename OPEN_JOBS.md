@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1076 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1076 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -820,7 +820,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384737?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384639?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Viavi Solutions | Engineering Intern - MS Level | Bothell, WA USA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027) |
-| 🏫 | Viavi Solutions | Engineering Intern - MS Level | Bothell, WA USA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-new-grad-jobs-2027) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-internships-2027) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-new-grad-jobs-2027) |
 | 🏫 | T-Mobile | AI Engineer Intern | Bellevue, WA | 2026-12-14 | 2026-12-14 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
