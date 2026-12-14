@@ -5170,7 +5170,7 @@
    "entry": false,
    "first_seen": 1796591417,
    "intern": true,
-   "last_seen": 1797197415.6616428,
+   "last_seen": 1797283815.6808813,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796340300.0,
@@ -15938,7 +15938,7 @@
    "entry": false,
    "first_seen": 1796764513,
    "intern": true,
-   "last_seen": 1797197415.6616428,
+   "last_seen": 1797283815.6808813,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796688000.0,
@@ -21197,7 +21197,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1797197415.6616428,
+   "last_seen": 1797283815.6808813,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -22815,7 +22815,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1797197415.6616428,
+   "last_seen": 1797283815.6808813,
    "loc": "Seattle",
    "new": true,
    "posted": 1796418350.769,
@@ -22937,7 +22937,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1797197415.6616428,
+   "last_seen": 1797283815.6808813,
    "loc": "Seattle",
    "new": true,
    "posted": 1796418302.28,
@@ -26387,7 +26387,7 @@
    "entry": false,
    "first_seen": 1796764513,
    "intern": false,
-   "last_seen": 1797197415.6616428,
+   "last_seen": 1797283815.6808813,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796675988.528,
@@ -35778,6 +35778,20 @@
    "title": "Software Engineering MTS- Public Cloud",
    "url": "https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR355528?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-salesforce-external-career-site-JR371481?s=gh-new-grad-jobs-2027": {
+   "company": "Salesforce",
+   "ct": "salesforce|software engineering mts identity access management mulesoft",
+   "entry": true,
+   "first_seen": 1797283815,
+   "intern": false,
+   "last_seen": 1797283815,
+   "loc": "Washington Bellevue",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Engineering, (MTS) Identity Access Management (Mulesoft)",
+   "url": "https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR371481?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-tencent-tencent-careers-R107720?s=gh-new-grad-it-jobs-2027": {
    "company": "Tencent",
    "ct": "tencent|it operations intern",
@@ -36026,8 +36040,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3699,
- "saved_at": 1797283548,
+ "run_n": 3700,
+ "saved_at": 1797283853,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36413,7 +36427,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797283815.6808813,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
