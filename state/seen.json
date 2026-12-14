@@ -19265,6 +19265,20 @@
    "title": "Software Engineer, 2027 Graduate U.S.",
    "url": "https://jobright.ai/jobs/info/6adfe9bb5dc7953215a44316?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6ae02f0d9e3e874dbfbb30c7": {
+   "company": "Docusign",
+   "ct": "docusign|software engineer intern",
+   "entry": false,
+   "first_seen": 1797266711,
+   "intern": true,
+   "last_seen": 1797266711,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797206400.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer Intern",
+   "url": "https://jobright.ai/jobs/info/6ae02f0d9e3e874dbfbb30c7?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6ae27697829a3bada160545f": {
    "company": "Nintendo",
    "ct": "nintendo|intern software engineer cpu debugger ntd",
@@ -35830,8 +35844,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3642,
- "saved_at": 1797266514,
+ "run_n": 3643,
+ "saved_at": 1797266753,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36217,7 +36231,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797266711.656756,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -36770,32 +36785,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797266416.8069274,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797266416.8069274,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797266416.8069274,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797266416.8069274,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797266416.8069274,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
