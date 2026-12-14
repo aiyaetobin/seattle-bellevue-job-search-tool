@@ -21023,6 +21023,20 @@
    "title": "Firmware Engineer (SCHIE)",
    "url": "https://jobright.ai/jobs/info/6b1efb4549b4975ff6be228c?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b1fb0b6a3e8a71b2c7dd6b7": {
+   "company": "IBM",
+   "ct": "ibm|confluent entry level software engineer bellevue",
+   "entry": true,
+   "first_seen": 1797244817,
+   "intern": false,
+   "last_seen": 1797244817,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1796774400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Confluent Entry Level Software Engineer 2027 - Bellevue",
+   "url": "https://jobright.ai/jobs/info/6b1fb0b6a3e8a71b2c7dd6b7?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -35774,8 +35788,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3569,
- "saved_at": 1797244565,
+ "run_n": 3570,
+ "saved_at": 1797244914,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36714,27 +36728,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797244817.3689194,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797244817.3689194,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797244817.3689194,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797244817.3689194,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797244817.3689194,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
