@@ -17505,7 +17505,7 @@
    "entry": false,
    "first_seen": 1796669413,
    "intern": false,
-   "last_seen": 1797189015.128194,
+   "last_seen": 1797275718.8423018,
    "loc": "Woodinville, WA",
    "new": true,
    "posted": 1796669367.0,
@@ -24940,7 +24940,7 @@
    "ct": "snowflake|software engineer engineering systems continuous integration",
    "entry": false,
    "first_seen": 1796063710,
-   "last_seen": 1797189015.128194,
+   "last_seen": 1797275718.8423018,
    "loc": "US-WA-Bellevue",
    "posted": 1796063589.744,
    "source": "ashby:Snowflake",
@@ -35942,8 +35942,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3672,
- "saved_at": 1797275434,
+ "run_n": 3673,
+ "saved_at": 1797275816,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36329,14 +36329,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797275412.0052233,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797275112.2416563,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -36884,27 +36882,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797275718.8423018,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797275718.8423018,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797275718.8423018,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797275718.8423018,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797275718.8423018,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
