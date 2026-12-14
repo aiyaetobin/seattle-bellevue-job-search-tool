@@ -3573,7 +3573,7 @@
    "entry": false,
    "first_seen": 1796842212,
    "intern": false,
-   "last_seen": 1797188420.7510521,
+   "last_seen": 1797275112.2416563,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -12790,7 +12790,7 @@
    "entry": false,
    "first_seen": 1796928910,
    "intern": false,
-   "last_seen": 1797188420.7510521,
+   "last_seen": 1797275112.2416563,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1741969833.0,
@@ -13062,7 +13062,7 @@
    "entry": false,
    "first_seen": 1796928611,
    "intern": false,
-   "last_seen": 1797188420.7510521,
+   "last_seen": 1797275112.2416563,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1753478479.0,
@@ -21821,7 +21821,7 @@
    "entry": false,
    "first_seen": 1796236219,
    "intern": false,
-   "last_seen": 1797188420.7510521,
+   "last_seen": 1797275112.2416563,
    "loc": "Seattle",
    "new": true,
    "posted": 1796169600.0,
@@ -26187,7 +26187,7 @@
    "entry": false,
    "first_seen": 1796928611,
    "intern": false,
-   "last_seen": 1797188420.7510521,
+   "last_seen": 1797275112.2416563,
    "loc": "Redmond, Washington",
    "new": true,
    "posted": 1796928430.151,
@@ -35820,6 +35820,34 @@
    "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
    "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384364?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027": {
+   "company": "Viavi Solutions",
+   "ct": "viavi solutions|engineering intern ms level",
+   "entry": false,
+   "first_seen": 1797275112,
+   "intern": true,
+   "last_seen": 1797275112,
+   "loc": "Bothell, WA USA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Engineering Intern - MS Level",
+   "url": "https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027"
+  },
+  "zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-new-grad-jobs-2027": {
+   "company": "Viavi Solutions",
+   "ct": "viavi solutions|engineering intern ms level",
+   "entry": false,
+   "first_seen": 1797275112,
+   "intern": true,
+   "last_seen": 1797275112,
+   "loc": "Bothell, WA USA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Engineering Intern - MS Level",
+   "url": "https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-new-grad-jobs-2027"
+  },
   "zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1": {
    "company": "Zillow",
    "ct": "zillow|av engineer",
@@ -35900,8 +35928,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3670,
- "saved_at": 1797274870,
+ "run_n": 3671,
+ "saved_at": 1797275164,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36292,7 +36320,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797275112.2416563,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
