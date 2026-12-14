@@ -35424,7 +35424,7 @@
    "entry": false,
    "first_seen": 1796918418,
    "intern": true,
-   "last_seen": 1797178212.7502265,
+   "last_seen": 1797264621.9627776,
    "loc": "Bellevue",
    "new": true,
    "posted": null,
@@ -35830,8 +35830,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3635,
- "saved_at": 1797264358,
+ "run_n": 3636,
+ "saved_at": 1797264719,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36217,14 +36217,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1797264024.9238439,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797264311.3610108,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -36772,27 +36771,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797264621.9627776,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797264621.9627776,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797264621.9627776,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797264621.9627776,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797264621.9627776,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
