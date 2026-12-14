@@ -6749,6 +6749,20 @@
    "title": "Software Engineer (Associate or Experienced)",
    "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1"
   },
+  "branom.bamboohr.com/careers/52?postedDate=2026-12-11": {
+   "company": "Branom Instrument Company",
+   "ct": "branom instrument|application engineer process heat",
+   "entry": true,
+   "first_seen": 1797207910,
+   "intern": false,
+   "last_seen": 1797207910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1796968800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Application Engineer - Process Heat",
+   "url": "https://branom.bamboohr.com/careers/52?postedDate=2026-12-11"
+  },
   "brex.com/careers/8606885002": {
    "company": "Brex",
    "ct": "brex|ai engineer ecosystem",
@@ -10040,7 +10054,7 @@
    "entry": true,
    "first_seen": 1796861715,
    "intern": false,
-   "last_seen": 1797121509.8215287,
+   "last_seen": 1797207910.9559176,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796860171,
@@ -35760,8 +35774,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3445,
- "saved_at": 1797207646,
+ "run_n": 3446,
+ "saved_at": 1797207952,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36147,8 +36161,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797207613.626856,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
