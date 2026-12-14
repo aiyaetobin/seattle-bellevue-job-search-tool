@@ -877,7 +877,7 @@
    "ct": "amazon|systems development engineer, oisl test automation",
    "entry": false,
    "first_seen": 1796003387,
-   "last_seen": 1796955912.202293,
+   "last_seen": 1797225621.27785,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "posted": null,
    "source": "amazon:seattle-area",
@@ -3769,7 +3769,7 @@
    "entry": true,
    "first_seen": 1796966112,
    "intern": false,
-   "last_seen": 1797139213.7986605,
+   "last_seen": 1797225621.27785,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796709600.0,
@@ -32218,7 +32218,7 @@
    "entry": false,
    "first_seen": 1796446826,
    "intern": true,
-   "last_seen": 1797139213.7986605,
+   "last_seen": 1797225621.27785,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796428800.0,
@@ -35774,8 +35774,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3505,
- "saved_at": 1797225349,
+ "run_n": 3506,
+ "saved_at": 1797225718,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36161,7 +36161,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797225621.27785,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -36714,27 +36715,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797225621.27785,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797225621.27785,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797225621.27785,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797225621.27785,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797225621.27785,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
