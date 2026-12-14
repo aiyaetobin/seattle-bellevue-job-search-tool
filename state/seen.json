@@ -144,6 +144,20 @@
    "title": "Research Engineer",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886"
   },
+  "adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Software-Development-Engineer---2027-University-Graduate_R173579": {
+   "company": "Adobe",
+   "ct": "adobe|software development engineer",
+   "entry": true,
+   "first_seen": 1797291611,
+   "intern": false,
+   "last_seen": 1797291611,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797206400,
+   "source": "simplify:newgrad",
+   "title": "Software Development Engineer",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Software-Development-Engineer---2027-University-Graduate_R173579"
+  },
   "adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577": {
    "company": "Adobe",
    "ct": "adobe|applied scientist",
@@ -21261,6 +21275,20 @@
    "title": "ASPIRE Data Intern \u2013 Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
    "url": "https://jobright.ai/jobs/info/6b204e7c4ae9a950287bca87?utm_campaign=1066&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b206f9bcc9b43b09beb5888": {
+   "company": "Adobe",
+   "ct": "adobe|software development engineer university graduate",
+   "entry": true,
+   "first_seen": 1797291611,
+   "intern": false,
+   "last_seen": 1797291611,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797120000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Development Engineer - 2027 University Graduate",
+   "url": "https://jobright.ai/jobs/info/6b206f9bcc9b43b09beb5888?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -31888,6 +31916,20 @@
    "title": "CDS Intern - Software Engineer - International Depot",
    "url": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10993"
   },
+  "phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?cws=41&org=COSTCO&rid=11053": {
+   "company": "Costco",
+   "ct": "costco|costco digital services intern payment services",
+   "entry": false,
+   "first_seen": 1797291611,
+   "intern": true,
+   "last_seen": 1797291611,
+   "loc": "Issaquah, WA",
+   "new": true,
+   "posted": 1797206400,
+   "source": "simplify:internships",
+   "title": "Costco Digital Services Intern - Payment Services",
+   "url": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053"
+  },
   "philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989": {
    "company": "Philips",
    "ct": "philips|intern ai agentic embedded software development bothell wa summer",
@@ -32991,6 +33033,20 @@
    "source": "simplify:internships",
    "title": "Software Engineer Intern",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382091"
+  },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1": {
+   "company": "T-Mobile",
+   "ct": "t mobile|associate engineer software mobile app development",
+   "entry": true,
+   "first_seen": 1797291611,
+   "intern": false,
+   "last_seen": 1797291611,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1792108800,
+   "source": "simplify:newgrad",
+   "title": "Associate Engineer - Software - Mobile App Development",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1"
   },
   "tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2": {
    "company": "T-Mobile",
@@ -36250,8 +36306,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3726,
- "saved_at": 1797291357,
+ "run_n": 3727,
+ "saved_at": 1797291641,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",

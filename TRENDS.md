@@ -1,14 +1,14 @@
 # Job-type trends
 
-_Updated 2026-12-14 23:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-14 23:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 163 roles (previous 7 days: 178)
+## Last 7 days: 164 roles (previous 7 days: 178)
 
-Plus **69 internships** (previous 7 days: 98), listed separately in OPEN_JOBS.md.
+Plus **70 internships** (previous 7 days: 98), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 84 | 52% | 75 | +9 |
+| 1 | General SWE / SDE | 85 | 52% | 75 | +10 |
 | 2 | Infra / cloud / DevOps / SRE | 25 | 15% | 27 | -2 |
 | 3 | ML / AI / applied science | 20 | 12% | 31 | -11 |
 | 4 | Embedded / firmware / hardware | 7 | 4% | 11 | -4 |
@@ -31,10 +31,10 @@ Plus **69 internships** (previous 7 days: 98), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 25 | 27 | 15 | 7 |
 | Frontend / mobile / XR | 4 | 7 | 7 | 0 |
 | Solutions / support / sales eng | 3 | 5 | 1 | 3 |
-| General SWE / SDE | 84 | 75 | 37 | 39 |
+| General SWE / SDE | 85 | 75 | 37 | 39 |
 | Other | 4 | 4 | 0 | 3 |
-| **Total full-time** | 163 | 178 | 90 | 77 |
-| Internships | 69 | 98 | 21 | 44 |
+| **Total full-time** | 164 | 178 | 90 | 77 |
+| Internships | 70 | 98 | 21 | 44 |
 
 ## Most active companies, last 7 days
 
@@ -44,7 +44,7 @@ Plus **69 internships** (previous 7 days: 98), listed separately in OPEN_JOBS.md
 - Boeing: 6
 - DMC Engineering: 6
 - Apple: 5
+- Adobe: 4
 - Salesforce: 4
-- Adobe: 3
 - ByteDance: 3
 - CoreWeave: 3
