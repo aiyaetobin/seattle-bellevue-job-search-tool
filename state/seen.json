@@ -19405,6 +19405,20 @@
    "title": "Software Engineer Intern",
    "url": "https://jobright.ai/jobs/info/6ae62612d7424a2a828eee24?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6ae62889c3139b475b5bc261": {
+   "company": "Docusign",
+   "ct": "docusign|software engineer intern",
+   "entry": false,
+   "first_seen": 1797270910,
+   "intern": true,
+   "last_seen": 1797270910,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797206400.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer Intern",
+   "url": "https://jobright.ai/jobs/info/6ae62889c3139b475b5bc261?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6ae8f491fb2cd420ace6a780": {
    "company": "SpaceX",
    "ct": "spacex|software engineer starlink",
@@ -35020,7 +35034,7 @@
    "entry": true,
    "first_seen": 1797011114,
    "intern": false,
-   "last_seen": 1797184509.250905,
+   "last_seen": 1797270910.4536695,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796949915.3852615,
@@ -35886,8 +35900,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3656,
- "saved_at": 1797270659,
+ "run_n": 3657,
+ "saved_at": 1797270951,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
