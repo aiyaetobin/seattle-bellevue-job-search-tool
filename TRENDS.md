@@ -1,17 +1,17 @@
 # Job-type trends
 
-_Updated 2026-12-14 23:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-14 23:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 164 roles (previous 7 days: 177)
+## Last 7 days: 163 roles (previous 7 days: 178)
 
-Plus **71 internships** (previous 7 days: 96), listed separately in OPEN_JOBS.md.
+Plus **69 internships** (previous 7 days: 98), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 84 | 51% | 75 | +9 |
+| 1 | General SWE / SDE | 84 | 52% | 75 | +9 |
 | 2 | Infra / cloud / DevOps / SRE | 25 | 15% | 27 | -2 |
 | 3 | ML / AI / applied science | 20 | 12% | 31 | -11 |
-| 4 | Embedded / firmware / hardware | 8 | 5% | 10 | -2 |
+| 4 | Embedded / firmware / hardware | 7 | 4% | 11 | -4 |
 | 5 | QA / test automation | 6 | 4% | 6 | +0 |
 | 6 | Data engineering / analytics | 5 | 3% | 4 | +1 |
 | 7 | Security | 5 | 3% | 8 | -3 |
@@ -27,14 +27,14 @@ Plus **71 internships** (previous 7 days: 96), listed separately in OPEN_JOBS.md
 | ML / AI / applied science | 20 | 31 | 13 | 12 |
 | Security | 5 | 8 | 6 | 3 |
 | QA / test automation | 6 | 6 | 1 | 4 |
-| Embedded / firmware / hardware | 8 | 10 | 6 | 1 |
+| Embedded / firmware / hardware | 7 | 11 | 6 | 1 |
 | Infra / cloud / DevOps / SRE | 25 | 27 | 15 | 7 |
 | Frontend / mobile / XR | 4 | 7 | 7 | 0 |
 | Solutions / support / sales eng | 3 | 5 | 1 | 3 |
 | General SWE / SDE | 84 | 75 | 37 | 39 |
 | Other | 4 | 4 | 0 | 3 |
-| **Total full-time** | 164 | 177 | 90 | 77 |
-| Internships | 71 | 96 | 21 | 44 |
+| **Total full-time** | 163 | 178 | 90 | 77 |
+| Internships | 69 | 98 | 21 | 44 |
 
 ## Most active companies, last 7 days
 
@@ -44,7 +44,7 @@ Plus **71 internships** (previous 7 days: 96), listed separately in OPEN_JOBS.md
 - Boeing: 6
 - DMC Engineering: 6
 - Apple: 5
-- CoreWeave: 4
 - Salesforce: 4
 - Adobe: 3
 - ByteDance: 3
+- CoreWeave: 3

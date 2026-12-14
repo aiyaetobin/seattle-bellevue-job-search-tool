@@ -35224,6 +35224,20 @@
    "title": "Research Intern - AI System Architecture Modeling and Performance",
    "url": "https://zapply.jobs/l/d/microsoft-200070031?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/oracle-cummins-2437067?s=gh-new-grad-jobs-2027": {
+   "company": "Cummins",
+   "ct": "cummins|systems engineering product specialist",
+   "entry": true,
+   "first_seen": 1797291310,
+   "intern": false,
+   "last_seen": 1797291310,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797208511.1222336,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Systems Engineering Product Specialist",
+   "url": "https://zapply.jobs/l/d/oracle-cummins-2437067?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/oracle-cummins-2438627?s=gh-new-grad-jobs-2027": {
    "company": "Cummins",
    "ct": "cummins|systems engineering product specialist",
@@ -36236,8 +36250,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3725,
- "saved_at": 1797291046,
+ "run_n": 3726,
+ "saved_at": 1797291357,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36623,8 +36637,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797291016.2832665,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
