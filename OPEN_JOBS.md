@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1076 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1075 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -656,7 +656,6 @@ _1076 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Systems Development Engineer, Region Services Corporate Infrastructure (Vector) Team | Bellevue, Washington, USA; US, WA, Bellevue |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596008/systems-development-engineer-region-services-corporate-infrastructure-vector-team) |
 |  | Amazon | Systems Development Engineer, Region Services Corporate Infrastructure (Vector) Team | Bellevue, Washington, USA; US, WA, Bellevue |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10596626/systems-development-engineer-region-services-corporate-infrastructure-vector-team) |
 |  | Amazon | System Development Engineer, AFT - Platform Engineering & Services | Bellevue, Washington, USA; US, WA, Bellevue |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10601546/system-development-engineer-aft-platform-engineering-services) |
-|  | Amazon | Aerospace Systems Development Service Engineer, Prime Air | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10615136/aerospace-systems-development-service-engineer-prime-air) |
 |  | Amazon | Systems Development Engineer, ADC2S - USACO | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10597783/systems-development-engineer-adc2s-usaco) |
 |  | Amazon | Systems Development Engineer, ADC - RAPP (Route 53 and Perimeter Protection) | Bellevue, Washington, USA; US, WA, Bellevue |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10587784/systems-development-engineer-adc-rapp-route-53-and-perimeter-protection) |
 |  | Amazon | Systems Development Engineer, OISL Test Automation | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10582075/systems-development-engineer-oisl-test-automation) |
@@ -806,6 +805,7 @@ _1076 full-time roles and 615 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
+|  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 
 ## Internships
 
