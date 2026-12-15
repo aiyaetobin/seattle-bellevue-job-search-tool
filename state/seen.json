@@ -21337,7 +21337,7 @@
    "entry": true,
    "first_seen": 1797244817,
    "intern": false,
-   "last_seen": 1797244817,
+   "last_seen": 1797331510.4061437,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796774400.0,
@@ -35644,6 +35644,20 @@
    "title": "Systems Engineering Product Specialist",
    "url": "https://zapply.jobs/l/d/oracle-cummins-2438627?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/oracle-cummins-2443741?s=gh-new-grad-jobs-2027": {
+   "company": "Cummins",
+   "ct": "cummins|product engineering advisor",
+   "entry": true,
+   "first_seen": 1797331510,
+   "intern": false,
+   "last_seen": 1797331510,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797295510.881784,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Product Engineering Advisor",
+   "url": "https://zapply.jobs/l/d/oracle-cummins-2443741?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/oracle-fortive-11064?s=gh-internships-2027": {
    "company": "Fortive",
    "ct": "fortive|service engineer intern",
@@ -36642,8 +36656,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3859,
- "saved_at": 1797331243,
+ "run_n": 3860,
+ "saved_at": 1797331552,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
