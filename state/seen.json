@@ -3973,6 +3973,20 @@
    "title": "Software Development Engineer, ACE RTX",
    "url": "https://www.amazon.jobs/en/jobs/10628282/software-development-engineer-ace-rtx"
   },
+  "amazon.jobs/job/10628702": {
+   "company": "Amazon",
+   "ct": "amazon|comms specialist ai chips quantum computing ai chips quantum computing",
+   "entry": true,
+   "first_seen": 1797328814,
+   "intern": false,
+   "last_seen": 1797328814,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797328814.9871037,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Comms Specialist - AI - Chips & Quantum Computing - AI - Chips & Quantum Computing",
+   "url": "https://www.amazon.jobs/jobs/10628702/apply"
+  },
   "amazon.jobs/job/10628771": {
    "company": "Amazon",
    "ct": "amazon|software development engineer cloudtrail",
@@ -36600,8 +36614,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3850,
- "saved_at": 1797328541,
+ "run_n": 3851,
+ "saved_at": 1797328846,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36987,7 +37001,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797328814.9014556,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
