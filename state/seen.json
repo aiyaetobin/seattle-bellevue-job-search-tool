@@ -9970,7 +9970,7 @@
    "entry": false,
    "first_seen": 1796156712,
    "intern": true,
-   "last_seen": 1797282313.7261627,
+   "last_seen": 1797369017.3962708,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796154123,
@@ -9984,7 +9984,7 @@
    "entry": false,
    "first_seen": 1796156712,
    "intern": true,
-   "last_seen": 1797282313.7261627,
+   "last_seen": 1797369017.3962708,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796154183,
@@ -17259,7 +17259,7 @@
    "ct": "spacex|data engineer starlink",
    "entry": false,
    "first_seen": 1796005593,
-   "last_seen": 1797282313.7261627,
+   "last_seen": 1797369017.3962708,
    "loc": "Redmond, WA",
    "posted": 1793651592.0,
    "source": "greenhouse:SpaceX",
@@ -17523,7 +17523,7 @@
    "ct": "spacex|software engineer training inference c",
    "entry": false,
    "first_seen": 1796070312,
-   "last_seen": 1797282313.7261627,
+   "last_seen": 1797369017.3962708,
    "loc": "Seattle, WA",
    "posted": 1796070136.0,
    "source": "greenhouse:SpaceX",
@@ -17634,7 +17634,7 @@
    "ct": "spacex|wireless firmware engineer starlink mobile",
    "entry": false,
    "first_seen": 1796070614,
-   "last_seen": 1797282313.7261627,
+   "last_seen": 1797369017.3962708,
    "loc": "Redmond, WA",
    "posted": 1796070531.0,
    "source": "greenhouse:SpaceX",
@@ -17660,7 +17660,7 @@
    "entry": false,
    "first_seen": 1796157016,
    "intern": false,
-   "last_seen": 1797282313.7261627,
+   "last_seen": 1797369017.3962708,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796156754.0,
@@ -31310,6 +31310,20 @@
    "title": "AI Engineer Intern",
    "url": "https://www.linkedin.com/jobs/view/4501741645/"
   },
+  "linkedin.com/jobs/view/4502719583": {
+   "company": "TikTok USDS Joint Venture",
+   "ct": "tiktok usds joint venture|machine learning engineer tiktok risk integrity",
+   "entry": true,
+   "first_seen": 1797369017,
+   "intern": false,
+   "last_seen": 1797369017,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797364920.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Machine Learning Engineer, TikTok Risk & Integrity",
+   "url": "https://www.linkedin.com/jobs/view/4502719583/"
+  },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
    "ct": "ltm limited|cloud engineer",
@@ -37006,8 +37020,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3984,
- "saved_at": 1797368764,
+ "run_n": 3985,
+ "saved_at": 1797369114,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37946,27 +37960,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797369017.3962708,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797369017.3962708,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797369017.3962708,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797369017.3962708,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797369017.3962708,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
