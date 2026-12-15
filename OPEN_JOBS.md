@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1078 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1078 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -185,7 +185,6 @@ _1078 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Embedded Systems | Redmond, WA | 2026-11-05 | 2026-11-30 | [apply](https://go.vansh.nyc/1jB) |
 | 🎓 | Amazon | Front End Engineer II - AWS Solutions | Seattle, WA | 2026-11-05 | 2026-12-05 | [apply](https://www.amazon.jobs/jobs/10612240/apply) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Amazon Leo | Redmond, WA | 2026-11-05 | 2026-11-30 | [apply](https://go.vansh.nyc/1iP) |
-| 🎓 | Amazon | Software Development Engineer - Platform Engineering & Emerging Technology | Seattle, WA | 2026-11-05 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10597677/apply) |
 | 🎓 | Amazon | Software Developer Engineer 1 - Security Platform | Seattle, WA | 2026-11-05 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform) |
 | 🎓 | Russell Investments | Quantitative Performance Analyst | Seattle, WA | 2026-11-05 | 2026-11-30 | [apply](https://russell.wd5.myworkdayjobs.com/russellinvestments/job/Seattle/Quantitative-Performance-Analyst_R-04179) |
 | 🎓 | Twitch | Software Development Engineer 1 - Security Platform | Seattle, WA | 2026-11-04 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/twitch/jobs/8931345002) |
@@ -318,6 +317,7 @@ _1078 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Adobe | New Grad 2027: Software Engineer | Seattle, WA | 2026-09-24 | 2026-11-30 | [apply](https://go.vansh.nyc/L7) |
 | 🎓 | Qumulo | Software Development Engineer New Grad | Seattle, WA | 2026-09-23 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc/application?embed=true) |
 | 🎓 | Qumulo | Software Development Engineer | Seattle, WA | 2026-09-23 | 2026-11-30 | [apply](https://go.vansh.nyc/L5) |
+| 🎓 | Meta | Software Engineer - Systems | Bellevue, WA | 2026-09-22 | 2026-12-15 | [apply](https://www.metacareers.com/jobs/1726922768424430) |
 | 🎓 | Amazon | Applied Scientist - Amazon Cryptographic Libraries | Seattle, WA | 2026-09-20 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10522632/applied-scientist-amazon-cryptographic-libraries) |
 | 🎓 | Amazon | Senior Applied Scientist - Amazon Cryptographic Libraries | Seattle, WA | 2026-09-20 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10524925/sr-applied-scientist-amazon-cryptographic-libraries) |
 | 🎓 | Rover | Entry Level Software Engineer, Recommendations | Seattle, WA | 2026-09-20 | 2026-11-30 | [apply](https://jobs.lever.co/rover/303b3b2f-9679-4a77-8908-456e29240486?utm_source=aprameyak) |
@@ -813,6 +813,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://uscareers-docusign.icims.com/jobs/30499/job) |
 | 🏫 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384737?s=gh-new-grad-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384639?s=gh-new-grad-jobs-2027) |
@@ -823,6 +824,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Viavi Solutions | Engineering Intern - MS Level | Bothell, WA USA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-internships-2027) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-new-grad-jobs-2027) |
+| 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
+| 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
+| 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-12-14 | 2026-12-15 | [apply](https://uscareers-docusign.icims.com/jobs/30499/software-engineer-intern/job) |
 | 🏫 | T-Mobile | AI Engineer Intern | Bellevue, WA | 2026-12-14 | 2026-12-14 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
 | 🏫 | T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | 2026-12-14 | 2026-12-14 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
 | 🏫 | Costco | Costco Digital Services Intern - Payment Services | Issaquah, WA | 2026-12-14 | 2026-12-14 | [apply](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) |
@@ -996,7 +1000,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Meta | Research Scientist Intern - AI Agents for Autonomous Laboratories | Redmond, WA | 2026-11-19 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/29481973694788756) |
 | 🏫 | Microsoft | Research Intern, AI/Machine Learning Numerics & Efficiency | Redmond, WA | 2026-11-19 | 2026-12-01 | [apply](https://go.vansh.nyc/1Dx) |
 | 🏫 | Amperity | Intern - Software Development Engineer | Seattle, WA | 2026-11-19 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4491647294/) |
-| 🏫 | Amperity | Software Development Engineer Intern | Seattle, WA | 2026-11-19 | 2026-12-01 | [apply](https://amperity.com/careers?gh_jid=8393990#openpositions) |
 | 🏫 | Meta | Research Scientist Intern - Physics-Grounded Multimodal Robot Learning | Redmond, WA | 2026-11-19 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/994911809842621) |
 | 🏫 | Carnival Corporation | BI Report Developer Intern, Crew Operations | Seattle, WA | 2026-11-19 | 2026-12-01 | [apply](https://go.vansh.nyc/1CV) |
 | 🏫 | Microsoft | Research Intern - Self-Improving & Secure AI Agents | Redmond, WA | 2026-11-18 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075136) |
@@ -1172,9 +1175,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Atlassian | Machine Learning Intern, 2027 Summer U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-12-01 | [apply](https://www.atlassian.com/company/careers/details/26268) |
 | 🏫 | Atlassian | Security Engineer Intern, 2027 Summer U.S. | Seattle - United States -   Seattle, Washington  United States | 2026-10-22 | 2026-12-01 | [apply](https://www.atlassian.com/company/careers/details/26267) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/job) |
-| 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/software-engineer-intern/job) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30496/job) |
-| 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://uscareers-docusign.icims.com/jobs/30488/software-engineer-intern/job) |
 | 🏫 | WSP | Transportation Data Analyst Intern - Summer 2027 | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952?utm_source=aprameyak) |
 | 🏫 | Meta | Research Scientist Intern, Low-Power Scene Reconstruction for AR/VR | Redmond, WA, United States | 2026-10-21 | 2026-12-01 | [apply](https://www.metacareers.com/profile/job_details/1075160338670575/) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-10-21 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30488?icims=1) |

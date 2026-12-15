@@ -31350,6 +31350,20 @@
    "title": "AI Research Scientist, Robotics - Loco-Manipulation",
    "url": "https://www.metacareers.com/jobs/1683780993156127/"
   },
+  "metacareers.com/jobs/1726922768424430": {
+   "company": "Meta",
+   "ct": "meta|software engineer systems",
+   "entry": true,
+   "first_seen": 1797328510,
+   "intern": false,
+   "last_seen": 1797328510,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1790070910.9142973,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Engineer - Systems",
+   "url": "https://www.metacareers.com/jobs/1726922768424430"
+  },
   "metacareers.com/jobs/1751935042548465": {
    "company": "Meta",
    "ct": "meta|research scientist intern user modeling and reinforcement learning",
@@ -33494,6 +33508,34 @@
    "title": "Summer 2027 Software Engineering Internship",
    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ383767?utm_source=aprameyak"
   },
+  "tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer ai engineering internship",
+   "entry": false,
+   "first_seen": 1797328510,
+   "intern": true,
+   "last_seen": 1797328510,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797242110.941143,
+   "source": "markdown:speedyapply-ai-interns-2027",
+   "title": "Summer 2027 AI Engineering Internship",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639"
+  },
+  "tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer ai engineering internship",
+   "entry": false,
+   "first_seen": 1797328510,
+   "intern": true,
+   "last_seen": 1797328510,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797242110.941188,
+   "source": "markdown:speedyapply-ai-interns-2027",
+   "title": "Summer 2027 AI Engineering Internship",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737"
+  },
   "tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364": {
    "company": "T-Mobile",
    "ct": "t mobile|summer software engineering ai data intelligence internship",
@@ -33745,6 +33787,34 @@
    "source": "markdown:speedyapply-interns-2027",
    "title": "Software Engineer Intern",
    "url": "https://uscareers-docusign.icims.com/jobs/30496/software-engineer-intern/job"
+  },
+  "uscareers-docusign.icims.com/jobs/30499/job": {
+   "company": "Docusign",
+   "ct": "docusign|software engineer intern",
+   "entry": false,
+   "first_seen": 1797328510,
+   "intern": true,
+   "last_seen": 1797328510,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797328510.73328,
+   "source": "markdown:speedyapply-interns-2027",
+   "title": "Software Engineer Intern",
+   "url": "https://uscareers-docusign.icims.com/jobs/30499/job"
+  },
+  "uscareers-docusign.icims.com/jobs/30499/software-engineer-intern/job": {
+   "company": "Docusign",
+   "ct": "docusign|software engineer intern",
+   "entry": false,
+   "first_seen": 1797328510,
+   "intern": true,
+   "last_seen": 1797328510,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797242110.733788,
+   "source": "markdown:speedyapply-interns-2027",
+   "title": "Software Engineer Intern",
+   "url": "https://uscareers-docusign.icims.com/jobs/30499/software-engineer-intern/job"
   },
   "uscareers-docusign.icims.com/jobs/30508/software-engineer-intern/job?hub=9": {
    "company": "Docusign",
@@ -36530,8 +36600,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3849,
- "saved_at": 1797328242,
+ "run_n": 3850,
+ "saved_at": 1797328541,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
