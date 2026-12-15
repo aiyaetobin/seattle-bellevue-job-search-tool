@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1080 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1079 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -9,7 +9,6 @@ _1080 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Experis | Infrastructure Engineer | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4501466484/) |
 | 🎓 | Amazon | Comms Specialist - AI - Chips & Quantum Computing - AI - Chips & Quantum Computing | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/jobs/10628702/apply) |
 | 🎓 | Google | Customer Solutions Engineer, AI Infrastructure, Google Cloud | Kirkland, WA, USA | 2026-12-15 | 2026-12-15 | [apply](https://www.google.com/about/careers/applications/jobs/results/134024962674434758) |
-| 🎓 | Cummins | Product Engineering Advisor | Seattle, WA, United States | 2026-12-15 | 2026-12-15 | [apply](https://zapply.jobs/l/d/oracle-cummins-2443741?s=gh-new-grad-jobs-2027) |
 | 🎓 | Ryan | Full Stack AI Engineer | Washington | 2026-12-14 | 2026-12-15 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Adobe | Software Development Engineer - 2027 University Graduate | Seattle, WA | 2026-12-14 | 2026-12-15 | [apply](https://careers.adobe.com/us/en/job/ADOBUSR173579EXTERNALENUS/Software-Development-Engineer-2027-University-Graduate) |
 | 🎓 | Cummins | Systems Engineering Product Specialist | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://zapply.jobs/l/d/oracle-cummins-2437067?s=gh-new-grad-jobs-2027) |
@@ -806,6 +805,7 @@ _1080 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
+|  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 
 ## Internships
 
@@ -1240,6 +1240,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern - Conversational AI | Seattle, WA | 2026-10-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670689681491364101) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-10 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30499?icims=1) |
 | 🏫 | Microsoft | Research Intern - Document Intelligence and Content Understanding | Redmond, WA | 2026-10-09 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557037649) |
+| 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30499) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30508) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30509) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30513?icims=1) |
