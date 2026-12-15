@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1076 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1074 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -609,8 +609,6 @@ _1076 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Machine Learning Engineer, Search engine, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7153469045055523108) |
 |  | TikTok | Machine Learning Engineer, E-commerce Governance Algorithms | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7089494607713208607) |
 |  | TikTok | Backend Software Engineer, Global E-commerce - Seller Business - Global E-Commerce US | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694416687067777285) |
-|  | TikTok | Research Scientist (Generative AI) - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7374299956541196570) |
-|  | TikTok | Machine Learning Engineer - E-Commerce Recommendation Live | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694055448622647557) |
 |  | TikTok | Software Engineer - AI Governance - TikTok Privacy and Security | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7695058405471602997) |
 |  | TikTok | Research Scientist - TikTok E-Commerce Recommendation Foundation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7642078230849194293) |
 |  | TikTok | Software Engineer - E-commerce Recommendation Infrastructure - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7255824380130609445) |
@@ -618,8 +616,8 @@ _1076 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Software Engineer – Global E-Commerce Search Infrastructure (TikTok Shop) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7576817735755516213) |
 |  | TikTok | TikTok Shop - Data Scientist -  User Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7475518289738156306) |
 |  | TikTok | Machine Learning Engineer, E-commerce Feed Recommendation  | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7276262058998368572) |
-|  | TikTok | Machine Learning Engineer (Content Ecology & Creator) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7595416370108533045) |
 |  | TikTok | Network Engineer, Global BackBone | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7605339679789844789) |
+|  | TikTok | Machine Learning Engineer (Content Ecology & Creator) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7595416370108533045) |
 |  | TikTok | Machine Learning Engineer - Search Recommendation, E-commerce Search Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7278068779270408508) |
 |  | TikTok | Applied Scientist, Search, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7257707071751620924) |
 |  | TikTok | Applied Scientist- TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7417952726062139698) |
@@ -638,8 +636,8 @@ _1076 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Machine Learning Engineer, Search - Local Services Team | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7525740914134272264) |
 |  | TikTok | Data Engineer, E-Commerce | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7184879550440950076) |
 |  | TikTok | Machine Learning Engineer, Ecommerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7176798113583024444) |
-|  | TikTok | Machine Learning Engineer (CV/NLP/Multimodal/LLM) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7089491336675838244) |
 |  | TikTok | Algorithm Engineer, TikTok E-Commerce (Conversational AI) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7106759764545456398) |
+|  | TikTok | Machine Learning Engineer (CV/NLP/Multimodal/LLM) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7089491336675838244) |
 |  | TikTok | Research Engineer, AI/LLM/HPC Network | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7684190028438571269) |
 |  | TikTok | Machine Learning Engineer, Recommendation, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7177066013757638970) |
 |  | TikTok | Data Scientist - TikTok Ads,  Ads Measurement   | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7099881617283680519) |
@@ -806,6 +804,8 @@ _1076 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
+|  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
+|  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 
 ## Internships
 
@@ -912,9 +912,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
 | 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SY) |
 | 🏫 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
-| 🏫 | TerraPower | AI Developer Intern, Finance | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1T0) |
 | 🏫 | TerraPower | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
-| 🏫 | TerraPower | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SX) |
 | 🏫 | Omnidya | Data Engineer Intern | Seattle metropolitan area, WA | 2026-12-04 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4497581104/) |
 | 🏫 | Crane Co. | Software Engineering Intern | Lynnwood, WA | 2026-12-04 | 2026-12-05 | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
 | 🏫 | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) |
