@@ -3027,7 +3027,7 @@
    "entry": false,
    "first_seen": 1796160625,
    "intern": false,
-   "last_seen": 1797286213.6153524,
+   "last_seen": 1797372618.8907747,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796083200.0,
@@ -13038,7 +13038,7 @@
    "entry": false,
    "first_seen": 1796939714,
    "intern": false,
-   "last_seen": 1797286213.6153524,
+   "last_seen": 1797372618.8907747,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1742857526.0,
@@ -25505,7 +25505,7 @@
    "entry": false,
    "first_seen": 1796334012,
    "intern": false,
-   "last_seen": 1797286213.6153524,
+   "last_seen": 1797372618.8907747,
    "loc": "US-WA-Bellevue",
    "new": true,
    "posted": 1796333951.406,
@@ -25745,7 +25745,7 @@
    "entry": false,
    "first_seen": 1796420710,
    "intern": false,
-   "last_seen": 1797286213.6153524,
+   "last_seen": 1797372618.8907747,
    "loc": "Tukwila, Washington",
    "new": true,
    "posted": 1796420627.408,
@@ -36334,7 +36334,7 @@
    "entry": true,
    "first_seen": 1796940017,
    "intern": false,
-   "last_seen": 1797286213.6153524,
+   "last_seen": 1797372618.8907747,
    "loc": "USA - Kent, WA",
    "new": true,
    "posted": null,
@@ -36904,7 +36904,7 @@
    "entry": false,
    "first_seen": 1797286213,
    "intern": true,
-   "last_seen": 1797286213,
+   "last_seen": 1797372618.8907747,
    "loc": "Bellevue, Washington",
    "new": true,
    "posted": null,
@@ -36918,7 +36918,7 @@
    "entry": false,
    "first_seen": 1797286213,
    "intern": true,
-   "last_seen": 1797286213,
+   "last_seen": 1797372618.8907747,
    "loc": "Bellevue, Washington",
    "new": true,
    "posted": null,
@@ -36946,7 +36946,7 @@
    "entry": false,
    "first_seen": 1797286213,
    "intern": true,
-   "last_seen": 1797286213,
+   "last_seen": 1797372618.8907747,
    "loc": "Bellevue, Washington",
    "new": true,
    "posted": null,
@@ -36960,7 +36960,7 @@
    "entry": false,
    "first_seen": 1797286213,
    "intern": true,
-   "last_seen": 1797286213,
+   "last_seen": 1797372618.8907747,
    "loc": "Bellevue, Washington",
    "new": true,
    "posted": null,
@@ -37090,8 +37090,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3996,
- "saved_at": 1797372413,
+ "run_n": 3997,
+ "saved_at": 1797372716,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37477,14 +37477,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797372022.2069275,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797372316.352763,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -38032,31 +38030,31 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797371718.0374222,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797371718.0374222,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797371718.0374222,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797371718.0374222,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797371718.0374222,
    "sig": "8e18d8a60a36"
   },
