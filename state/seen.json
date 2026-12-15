@@ -2690,7 +2690,7 @@
    "entry": true,
    "first_seen": 1796501710,
    "intern": false,
-   "last_seen": 1797280811.9177504,
+   "last_seen": 1797367519.323461,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793909710.4938295,
@@ -5156,7 +5156,7 @@
    "entry": false,
    "first_seen": 1796502011,
    "intern": true,
-   "last_seen": 1797280811.9177504,
+   "last_seen": 1797367519.323461,
    "loc": "Redmond, WA +1",
    "new": true,
    "posted": 1796502011.6072328,
@@ -5226,7 +5226,7 @@
    "entry": true,
    "first_seen": 1797275412,
    "intern": false,
-   "last_seen": 1797275412,
+   "last_seen": 1797367519.323461,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797120000.0,
@@ -8048,7 +8048,7 @@
    "entry": false,
    "first_seen": 1796502011,
    "intern": true,
-   "last_seen": 1797280811.9177504,
+   "last_seen": 1797367519.323461,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796415611.3726203,
@@ -10989,6 +10989,20 @@
    "source": "simplify:vanshb03-interns-2027",
    "title": "AI Engineering Intern, IntentCX AI Agents Team",
    "url": "https://go.vansh.nyc/20c"
+  },
+  "go.vansh.nyc/21D": {
+   "company": "Shield",
+   "ct": "shield|software engineer co op hardware test",
+   "entry": false,
+   "first_seen": 1797367519,
+   "intern": true,
+   "last_seen": 1797367519,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797354782,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Software Engineer Co-op, Hardware Test",
+   "url": "https://go.vansh.nyc/21D"
   },
   "go.vansh.nyc/36": {
    "company": "Stoke Space",
@@ -20239,7 +20253,7 @@
    "entry": true,
    "first_seen": 1797108020,
    "intern": false,
-   "last_seen": 1797281111.5888042,
+   "last_seen": 1797367519.323461,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1797033600.0,
@@ -20651,7 +20665,7 @@
    "entry": true,
    "first_seen": 1797108020,
    "intern": false,
-   "last_seen": 1797281111.5888042,
+   "last_seen": 1797367519.323461,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1797033600.0,
@@ -21477,7 +21491,7 @@
    "entry": true,
    "first_seen": 1797280811,
    "intern": false,
-   "last_seen": 1797280811,
+   "last_seen": 1797367519.323461,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1797206400.0,
@@ -26455,7 +26469,7 @@
    "entry": false,
    "first_seen": 1796502011,
    "intern": true,
-   "last_seen": 1797280811.9177504,
+   "last_seen": 1797367519.323461,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796502011.660278,
@@ -35136,7 +35150,7 @@
    "entry": true,
    "first_seen": 1796934313,
    "intern": false,
-   "last_seen": 1797280811.9177504,
+   "last_seen": 1797367519.323461,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796862313.720709,
@@ -35150,7 +35164,7 @@
    "entry": true,
    "first_seen": 1796934313,
    "intern": false,
-   "last_seen": 1797280811.9177504,
+   "last_seen": 1797367519.323461,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796862313.7619195,
@@ -36992,8 +37006,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3979,
- "saved_at": 1797367247,
+ "run_n": 3980,
+ "saved_at": 1797367616,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37379,7 +37393,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797367519.323461,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -37932,27 +37947,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797367519.323461,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797367519.323461,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797367519.323461,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797367519.323461,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797367519.323461,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
