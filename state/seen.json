@@ -13748,6 +13748,20 @@
    "title": "Offensive Hardware Security Engineer, Platform Security",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5316565008"
   },
+  "greenhouse.io/job/5327008007": {
+   "company": "Anduril",
+   "ct": "anduril|system safety engineer",
+   "entry": false,
+   "first_seen": 1797325222,
+   "intern": false,
+   "last_seen": 1797325222,
+   "loc": "Bellevue, Washington, United States; Seattle, Washington, United States",
+   "new": true,
+   "posted": 1797325002.0,
+   "source": "greenhouse:Anduril",
+   "title": "System Safety Engineer",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007"
+  },
   "greenhouse.io/job/5357947008": {
    "company": "Anthropic",
    "ct": "anthropic|finance systems analyst tax",
@@ -36502,8 +36516,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3838,
- "saved_at": 1797325013,
+ "run_n": 3839,
+ "saved_at": 1797325320,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37442,31 +37456,31 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1797324617.6911035,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1797324617.6911035,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1797324617.6911035,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1797324617.6911035,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1797324617.6911035,
    "sig": "8e18d8a60a36"
   },
