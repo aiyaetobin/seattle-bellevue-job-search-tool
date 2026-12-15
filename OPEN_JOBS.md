@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1082 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1081 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -443,7 +443,6 @@ _1082 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer - Military Veterans | Seattle, WA; Redmond, WA | 2026-07-14 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/3179205/software-development-engineer-military-veterans) |
 | 🎓 | The Allen Institute for AI | Predoctoral Young Investigator - Open Ecosystem | Seattle, WA | 2026-07-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8054878) |
 | 🎓 | Anduril | 2026 Early Career Software Engineer | Seattle, WA | 2026-07-07 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/4802146007?gh_jid=4802146007&utm_source=aprameyak) |
-| 🎓 | Worldscape Technology | Game Engine Engineer - Platform | Redmond, WA | 2026-07-04 | 2026-11-30 | [apply](https://jobs.lever.co/worldscape-technology/599859f7-02f1-45f8-ae01-ff9a412d5743/apply) |
 | 🎓 | Preference Model | Member of Technical Staff New Grad - Machine Learning Capabilities | Seattle, WA | 2026-07-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application) |
 | 🎓 | Amazon | Robotics – Software Development Engineer | Seattle, WA; Bellevue, WA | 2026-06-17 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10452115/robotics-software-development-engineer) |
 | 🎓 | Snowflake | AI Research Scientist New Grad - Agents & Reinforcement Learning | Bellevue, WA | 2026-06-17 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698/application) |
@@ -806,6 +805,7 @@ _1082 full-time roles and 614 internships. 🎓 = looks entry-level / new-grad. 
 |  | F5 | Forward Deployed Engineer lll | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Senior-Forward-Deployed-Engineer_RP1038791) |
 |  | Adobe | Research Engineer | Seattle | 2026-11-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
 |  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
+|  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 
 ## Internships
 
