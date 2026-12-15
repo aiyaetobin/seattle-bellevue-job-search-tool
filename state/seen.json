@@ -3853,7 +3853,7 @@
    "entry": false,
    "first_seen": 1797009612,
    "intern": false,
-   "last_seen": 1797269111.4401166,
+   "last_seen": 1797355813.8409715,
    "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
    "new": true,
    "posted": 1796947200.0,
@@ -7500,7 +7500,7 @@
    "entry": false,
    "first_seen": 1797009612,
    "intern": false,
-   "last_seen": 1797269111.4401166,
+   "last_seen": 1797355813.8409715,
    "loc": "Seattle, Washington",
    "new": true,
    "posted": 1797009360.0,
@@ -10306,7 +10306,7 @@
    "entry": false,
    "first_seen": 1796922912,
    "intern": true,
-   "last_seen": 1797269111.4401166,
+   "last_seen": 1797355813.8409715,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796921715,
@@ -22227,7 +22227,7 @@
    "entry": false,
    "first_seen": 1796142911,
    "intern": false,
-   "last_seen": 1797269111.4401166,
+   "last_seen": 1797355813.8409715,
    "loc": "Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -36782,8 +36782,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3940,
- "saved_at": 1797355546,
+ "run_n": 3941,
+ "saved_at": 1797355881,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37169,7 +37169,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797354911.9751284,
    "sig": "a11139fa2cd9"
   },
