@@ -10082,7 +10082,7 @@
    "entry": false,
    "first_seen": 1796519713,
    "intern": true,
-   "last_seen": 1797212711.238893,
+   "last_seen": 1797299111.8968987,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796342400,
@@ -21331,6 +21331,20 @@
    "title": "Software Development Engineer - 2027 University Graduate",
    "url": "https://jobright.ai/jobs/info/6b206f9bcc9b43b09beb5888?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b2082fe5db7d5b78193cb07": {
+   "company": "Adobe",
+   "ct": "adobe|software development engineer university graduate",
+   "entry": true,
+   "first_seen": 1797299111,
+   "intern": false,
+   "last_seen": 1797299111,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797206400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Development Engineer - 2027 University Graduate",
+   "url": "https://jobright.ai/jobs/info/6b2082fe5db7d5b78193cb07?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -23383,7 +23397,7 @@
    "entry": false,
    "first_seen": 1796692819,
    "intern": false,
-   "last_seen": 1797212711.238893,
+   "last_seen": 1797299111.8968987,
    "loc": "Seattle",
    "new": true,
    "posted": 1796692663.194,
@@ -36418,8 +36432,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3751,
- "saved_at": 1797298853,
+ "run_n": 3752,
+ "saved_at": 1797299143,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
