@@ -1,15 +1,15 @@
 # Job-type trends
 
-_Updated 2026-12-15 20:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-15 20:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 161 roles (previous 7 days: 172)
+## Last 7 days: 162 roles (previous 7 days: 172)
 
 Plus **69 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 82 | 51% | 73 | +9 |
-| 2 | Infra / cloud / DevOps / SRE | 22 | 14% | 30 | -8 |
+| 2 | Infra / cloud / DevOps / SRE | 23 | 14% | 30 | -7 |
 | 3 | ML / AI / applied science | 20 | 12% | 30 | -10 |
 | 4 | Data engineering / analytics | 8 | 5% | 1 | +7 |
 | 5 | Embedded / firmware / hardware | 8 | 5% | 11 | -3 |
@@ -28,12 +28,12 @@ Plus **69 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md
 | Security | 6 | 8 | 5 | 3 |
 | QA / test automation | 5 | 6 | 2 | 3 |
 | Embedded / firmware / hardware | 8 | 11 | 5 | 2 |
-| Infra / cloud / DevOps / SRE | 22 | 30 | 18 | 8 |
+| Infra / cloud / DevOps / SRE | 23 | 30 | 18 | 8 |
 | Frontend / mobile / XR | 4 | 5 | 9 | 0 |
 | Solutions / support / sales eng | 3 | 5 | 0 | 3 |
 | General SWE / SDE | 82 | 73 | 41 | 41 |
 | Other | 3 | 3 | 2 | 3 |
-| **Total full-time** | 161 | 172 | 105 | 81 |
+| **Total full-time** | 162 | 172 | 105 | 81 |
 | Internships | 69 | 94 | 28 | 47 |
 
 ## Most active companies, last 7 days
@@ -42,9 +42,9 @@ Plus **69 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md
 - Blue Origin: 7
 - Boeing: 7
 - Microsoft: 7
+- Apple: 6
 - DMC Engineering: 6
 - Amazon Science: 5
-- Apple: 5
 - Boeing (subsidiaries): 4
 - ByteDance: 3
 - CoreWeave: 3

@@ -10250,7 +10250,7 @@
    "entry": false,
    "first_seen": 1796759413,
    "intern": true,
-   "last_seen": 1797279320.7701905,
+   "last_seen": 1797366011.1270044,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796757606,
@@ -22486,6 +22486,20 @@
    "source": "apple:seattle",
    "title": "Performance Qualification Engineer, PCC Release Engineering",
    "url": "https://jobs.apple.com/en-us/details/200699881/performance-qualification-engineer-pcc-release-engineering"
+  },
+  "jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services": {
+   "company": "Apple",
+   "ct": "apple|software engineer cloudos services",
+   "entry": false,
+   "first_seen": 1797366011,
+   "intern": false,
+   "last_seen": 1797366011,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1797292800.0,
+   "source": "apple:seattle",
+   "title": "Software Engineer, cloudOS Services",
+   "url": "https://jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services"
   },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
@@ -36950,8 +36964,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3974,
- "saved_at": 1797365766,
+ "run_n": 3975,
+ "saved_at": 1797366062,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37337,7 +37351,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797366011.1270044,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
