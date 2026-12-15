@@ -24,6 +24,20 @@
    "title": "Software Engineering New Grad",
    "url": "https://accenture.pinpointhq.com/en/postings/fff24465-85e4-4642-a888-8df902586f39?ats=pinpointhq"
   },
+  "accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691": {
+   "company": "Accenture",
+   "ct": "accenture|ai native engineer technology",
+   "entry": true,
+   "first_seen": 1797367210,
+   "intern": false,
+   "last_seen": 1797367210,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797292800,
+   "source": "simplify:newgrad",
+   "title": "AI Native Engineer - Technology",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691"
+  },
   "adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666": {
    "company": "Adobe",
    "ct": "adobe|software engineer intern",
@@ -5233,6 +5247,20 @@
    "source": "simplify:internships",
    "title": "Research Intern - OneDrive - SharePoint",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557138831": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern ai gpu optimization for inference",
+   "entry": false,
+   "first_seen": 1797367210,
+   "intern": true,
+   "last_seen": 1797367210,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797365030,
+   "source": "simplify:internships",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831"
   },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
@@ -36964,8 +36992,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3978,
- "saved_at": 1797366953,
+ "run_n": 3979,
+ "saved_at": 1797367247,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",

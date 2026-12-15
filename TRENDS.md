@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-15 20:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-15 20:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 162 roles (previous 7 days: 171)
+## Last 7 days: 163 roles (previous 7 days: 171)
 
 Plus **69 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 82 | 51% | 73 | +9 |
+| 1 | General SWE / SDE | 82 | 50% | 73 | +9 |
 | 2 | Infra / cloud / DevOps / SRE | 23 | 14% | 30 | -7 |
-| 3 | ML / AI / applied science | 20 | 12% | 30 | -10 |
+| 3 | ML / AI / applied science | 21 | 13% | 30 | -9 |
 | 4 | Data engineering / analytics | 8 | 5% | 1 | +7 |
 | 5 | Embedded / firmware / hardware | 8 | 5% | 11 | -3 |
 | 6 | Security | 6 | 4% | 8 | -2 |
@@ -24,7 +24,7 @@ Plus **69 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 8 | 1 | 7 | 5 |
-| ML / AI / applied science | 20 | 30 | 16 | 13 |
+| ML / AI / applied science | 21 | 30 | 16 | 13 |
 | Security | 6 | 8 | 5 | 3 |
 | QA / test automation | 5 | 6 | 2 | 3 |
 | Embedded / firmware / hardware | 8 | 11 | 5 | 2 |
@@ -33,7 +33,7 @@ Plus **69 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 3 | 5 | 0 | 3 |
 | General SWE / SDE | 82 | 73 | 41 | 41 |
 | Other | 3 | 3 | 2 | 3 |
-| **Total full-time** | 162 | 171 | 106 | 81 |
+| **Total full-time** | 163 | 171 | 106 | 81 |
 | Internships | 69 | 94 | 28 | 47 |
 
 ## Most active companies, last 7 days
