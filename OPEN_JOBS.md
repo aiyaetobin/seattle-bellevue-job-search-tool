@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1082 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1082 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -897,7 +897,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet Job Ads | Product Management Internship - AI Experiences Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
 | 🏫 | EngRadar | Software Engineering Intern | Tukwila, WA | 2026-12-06 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4498940810/) |
 | 🏫 | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA | 2026-12-06 | 2026-12-13 | [apply](https://zapply.jobs/l/d/greenhouse-usafacts-4532708009?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA | 2026-12-06 | 2026-12-13 | [apply](https://zapply.jobs/l/d/greenhouse-usafacts-4532708009?s=gh-internships-2027) |
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf) |
 | 🏫 | Microsoft | Research Intern - AI System Architecture Modeling and Performance | Redmond, WA +1 | 2026-12-05 | 2026-12-05 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115280) |
 | 🏫 | TerraPower | Operations Technical Data Intern | Everett, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
