@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1081 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1079 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -11,7 +11,6 @@ _1081 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Cummins | Product Engineering Advisor | Seattle, WA, United States | 2026-12-15 | 2026-12-15 | [apply](https://zapply.jobs/l/d/oracle-cummins-2443741?s=gh-new-grad-jobs-2027) |
 | 🎓 | Ryan | Full Stack AI Engineer | Washington | 2026-12-14 | 2026-12-15 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Adobe | Software Development Engineer - 2027 University Graduate | Seattle, WA | 2026-12-14 | 2026-12-15 | [apply](https://careers.adobe.com/us/en/job/ADOBUSR173579EXTERNALENUS/Software-Development-Engineer-2027-University-Graduate) |
-| 🎓 | Vailexa | On-Prem Kubernetes Platform Engineer | Seattle, WA | 2026-12-14 | 2026-12-15 | [apply](https://grnh.se/fwq4gycx9us) |
 | 🎓 | Cummins | Systems Engineering Product Specialist | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://zapply.jobs/l/d/oracle-cummins-2437067?s=gh-new-grad-jobs-2027) |
 | 🎓 | Microsoft | Software Engineer - CTJ - Poly | Redmond, WA, United States | 2026-12-14 | 2026-12-15 | [apply](https://jobright.ai/jobs/info/6b20a0e80f54700d3388fec1?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | ByteDance | Backend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://jobright.ai/jobs/info/6b2038938c0267a4944633ba?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -153,7 +152,6 @@ _1081 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563969 | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10608026/apply) |
 | 🎓 | Walmart | Software Engineer 3 | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1) |
 | 🎓 | Amazon | Software Development Engineer - Test - Amazon Fuse and MBD | Seattle, WA | 2026-11-17 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10608536/apply) |
-| 🎓 | ByteDance | Software Development Engineer Graduate (SDN Traffic Intelligence & Control) - 2026 Start (PhD) | Seattle, WA | 2026-11-14 | 2026-11-30 | [apply](https://www.linkedin.com/jobs/view/4475061179/) |
 | 🎓 | Amazon | Data Engineer - Flex Analytics | Bellevue, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10612772/apply) |
 | 🎓 | Amazon | Software Dev Engineer in Test - Amazon Leo Payload | Redmond, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10610933/apply) |
 | 🎓 | Amazon | Software Dev Engineer III - AMZ10563967 | Seattle, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10603658/apply) |
@@ -467,8 +465,8 @@ _1081 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Blue Origin | Testbed Validation Engineer - Blue Ring (TS/SCI Required) | Greater Seattle Area | 2026-12-15 | 2026-12-15 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Testbed-Validation-Engineer---Blue-Ring--TS-SCI-Required-_R76500-1) |
 |  | Boeing (subsidiaries) | Cybersecurity - Information System Security Officer | 2 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384-2) |
 |  | Amazon | Software Development Engineer, ACE RTX | Redmond, Washington, USA; US, WA, Redmond | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10628282/software-development-engineer-ace-rtx) |
-|  | Amazon | Software Development Engineer, EGSE | Redmond, Washington, USA; US, WA, Redmond | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628846/software-development-engineer-egse) |
 |  | Amazon | Software Development Engineer, Tax and Account Compliance Tech | Seattle, Washington, USA; US, WA, Seattle | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628909/software-development-engineer-tax-and-account-compliance-tech) |
+|  | Amazon | Software Development Engineer, EGSE | Redmond, Washington, USA; US, WA, Redmond | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628846/software-development-engineer-egse) |
 |  | Amazon | Software Development Engineer, EGSE | Redmond, Washington, USA; US, WA, Redmond | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628847/software-development-engineer-egse) |
 |  | Amazon | Software Development Engineer, Amazon Quick Suite | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-14 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10627376/software-development-engineer-amazon-quick-suite) |
 |  | Amazon | Software Development Engineer, Central Tracking OTA | Redmond, Washington, USA; US, WA, Redmond | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628145/software-development-engineer-central-tracking-ota) |
@@ -806,6 +804,8 @@ _1081 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Adobe | Research Engineer | Seattle | 2026-11-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
 |  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
+|  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
+|  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 
 ## Internships
 
