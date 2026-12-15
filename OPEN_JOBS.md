@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1080 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1080 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1240,7 +1240,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TikTok | Machine Learning Engineer Intern - Conversational AI | Seattle, WA | 2026-10-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670689681491364101) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-10 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30499?icims=1) |
 | 🏫 | Microsoft | Research Intern - Document Intelligence and Content Understanding | Redmond, WA | 2026-10-09 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557037649) |
-| 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30499) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30508) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, Washington | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30509) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-09 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30513?icims=1) |
