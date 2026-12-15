@@ -73,7 +73,6 @@ _1079 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Amazon.com | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-08 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10626301/applied-scientist-i-amazon-lists?cmpid=DA_INAD200785B) |
-| 🎓 | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | Amazon | Software Privacy Engineer, Trust Platform & Automation, Devices & Services Trust, Privacy, and Accessibility (TPA) | Bellevue, WA, United States | 2026-12-08 | 2026-12-08 | [apply](https://jobright.ai/jobs/info/6aa53440930bff471a29dadd?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Sinclair Inc. | Associate Engineer, Software Development | Seattle, WA, United States | 2026-12-08 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a22bdcb7d2a9b3f64dca3?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | AT&T | Sr Specialist Wireless Cloud Engineer | Bothell, WA, United States | 2026-12-08 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1ac49ab24cbc6d68329e52?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -464,6 +463,7 @@ _1079 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Amazon | Software Development Engineer, ACE RTX | Redmond, Washington, USA; US, WA, Redmond | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10628282/software-development-engineer-ace-rtx) |
 |  | Amazon | Software Development Engineer, CloudTrail  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628771/software-development-engineer-cloudtrail) |
 |  | Amazon | Systems Development Engineer, Amazon Leo Government | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10625956/systems-development-engineer-amazon-leo-government) |
 |  | Amazon | Software Development Engineer, Tax and Account Compliance Tech | Seattle, Washington, USA; US, WA, Seattle | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628909/software-development-engineer-tax-and-account-compliance-tech) |
