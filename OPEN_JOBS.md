@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1081 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1081 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -873,7 +873,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet | Software Engineering Intern - Vsactual | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Intern, Vsactual | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://go.vansh.nyc/1UF) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship, Knowledge Graph Team | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
-| 🏫 | T-Mobile | Product Owner Intern | Bellevue, WA | 2026-12-08 | 2026-12-09 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) |
 | 🏫 | T-Mobile | Software Engineering Intern, AI & Data Intelligence | Bellevue, WA | 2026-12-08 | 2026-12-09 | [apply](https://go.vansh.nyc/1Vu) |
 | 🏫 | Amazon | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev | Seattle, Washington, USA; US, WA, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) |
 | 🏫 | Internships at Echodyne | Summer Intern - Software Test Engineering  | Kirkland, WA | 2026-12-08 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006) |
