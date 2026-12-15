@@ -31016,6 +31016,20 @@
    "title": "Test Operations Engineer (Starlink)",
    "url": "https://www.linkedin.com/jobs/view/4501304459/"
   },
+  "linkedin.com/jobs/view/4501466484": {
+   "company": "Experis",
+   "ct": "experis|infrastructure engineer",
+   "entry": true,
+   "first_seen": 1797344112,
+   "intern": false,
+   "last_seen": 1797344112,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797335100.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Infrastructure Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501466484/"
+  },
   "linkedin.com/jobs/view/4501504948": {
    "company": "Amazon",
    "ct": "amazon|applied scientist amazon amazon",
@@ -36656,8 +36670,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3900,
- "saved_at": 1797343853,
+ "run_n": 3901,
+ "saved_at": 1797344154,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37043,8 +37057,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
-   "fail_since": 1797343216.0400133,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
