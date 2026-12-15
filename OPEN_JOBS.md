@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1080 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1080 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -815,6 +815,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 |---|---|---|---|---|---|---|
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://uscareers-docusign.icims.com/jobs/30499/job) |
 | 🏫 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
+| 🏫 | ByteDance | Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer | Seattle, WA, United States | 2026-12-15 | 2026-12-15 | [apply](https://jobright.ai/jobs/info/6b2135943e9ec7da831085ee?utm_campaign=1079&utm_source=git) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384737?s=gh-new-grad-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384639?s=gh-new-grad-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384737?s=gh-internships-2027) |

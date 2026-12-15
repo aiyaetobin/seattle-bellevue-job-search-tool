@@ -14234,7 +14234,7 @@
    "entry": false,
    "first_seen": 1796655625,
    "intern": false,
-   "last_seen": 1797261313.9820943,
+   "last_seen": 1797348011.3009412,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796655435.0,
@@ -21470,6 +21470,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer - CTJ - Poly",
    "url": "https://jobright.ai/jobs/info/6b20a0e80f54700d3388fec1?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b2135943e9ec7da831085ee": {
+   "company": "ByteDance",
+   "ct": "bytedance|software engineer intern distributed nosql database systems summer",
+   "entry": false,
+   "first_seen": 1797348011,
+   "intern": true,
+   "last_seen": 1797348011,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797292800.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer",
+   "url": "https://jobright.ai/jobs/info/6b2135943e9ec7da831085ee?utm_campaign=1079&utm_source=git"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -36698,8 +36712,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3913,
- "saved_at": 1797347747,
+ "run_n": 3914,
+ "saved_at": 1797348041,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37085,7 +37099,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797348011.3009412,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
