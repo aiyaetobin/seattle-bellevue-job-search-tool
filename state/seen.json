@@ -3881,7 +3881,7 @@
    "entry": false,
    "first_seen": 1797017710,
    "intern": false,
-   "last_seen": 1797277513.188642,
+   "last_seen": 1797364218.8616729,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1796947200.0,
@@ -21541,6 +21541,20 @@
    "title": "Software Engineer, Ground Network Systems (Starlink)",
    "url": "https://jobright.ai/jobs/info/6b2173293e9ec7da8310a734?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b217638f16ddea9fb4bf150": {
+   "company": "Shield",
+   "ct": "shield|june co op software engineer hardware test 6381",
+   "entry": false,
+   "first_seen": 1797364218,
+   "intern": true,
+   "last_seen": 1797364218,
+   "loc": "Seattle, Washington, United States",
+   "new": true,
+   "posted": 1797292800.0,
+   "source": "markdown:jobright-interns",
+   "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+   "url": "https://jobright.ai/jobs/info/6b217638f16ddea9fb4bf150?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -22325,7 +22339,7 @@
    "entry": false,
    "first_seen": 1796325613,
    "intern": false,
-   "last_seen": 1797277811.6252868,
+   "last_seen": 1797364218.8616729,
    "loc": "Seattle",
    "new": true,
    "posted": 1796256000.0,
@@ -36894,8 +36908,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3968,
- "saved_at": 1797363951,
+ "run_n": 3969,
+ "saved_at": 1797364316,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37286,8 +37300,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797363909.8728487,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -37835,27 +37848,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797364218.8616729,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797364218.8616729,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797364218.8616729,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797364218.8616729,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797364218.8616729,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
