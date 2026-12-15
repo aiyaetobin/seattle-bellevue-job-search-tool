@@ -4071,6 +4071,20 @@
    "title": "Embedded Software Engineer, Embedded Platform",
    "url": "https://www.amazon.jobs/en/jobs/10629331/embedded-software-engineer-embedded-platform"
   },
+  "amazon.jobs/job/10629546": {
+   "company": "Amazon",
+   "ct": "amazon|jr software development engineer seattle bellevue wa jr developer program",
+   "entry": true,
+   "first_seen": 1797352214,
+   "intern": false,
+   "last_seen": 1797352214,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797292800.0,
+   "source": "amazon:seattle-area",
+   "title": "Jr. Software Development Engineer - Seattle/Bellevue, WA, Jr. Developer Program",
+   "url": "https://www.amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -36712,8 +36726,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3928,
- "saved_at": 1797351950,
+ "run_n": 3929,
+ "saved_at": 1797352244,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37099,7 +37113,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797352214.1983745,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
