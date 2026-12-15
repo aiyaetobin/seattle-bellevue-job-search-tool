@@ -30630,7 +30630,7 @@
    "entry": false,
    "first_seen": 1796551811,
    "intern": true,
-   "last_seen": 1797243909.9849575,
+   "last_seen": 1797330311.3242762,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796426460.0,
@@ -30770,7 +30770,7 @@
    "entry": false,
    "first_seen": 1796551811,
    "intern": true,
-   "last_seen": 1797243909.9849575,
+   "last_seen": 1797330311.3242762,
    "loc": "Tukwila, WA",
    "new": true,
    "posted": 1796532420.0,
@@ -32722,7 +32722,7 @@
    "entry": false,
    "first_seen": 1796984114,
    "intern": true,
-   "last_seen": 1797243909.9849575,
+   "last_seen": 1797330311.3242762,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796882400.0,
@@ -36642,8 +36642,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3855,
- "saved_at": 1797330115,
+ "run_n": 3856,
+ "saved_at": 1797330357,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37582,32 +37582,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797330017.6237025,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797330017.6237025,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797330017.6237025,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797330017.6237025,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797330017.6237025,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
