@@ -3601,7 +3601,7 @@
    "entry": false,
    "first_seen": 1796844013,
    "intern": false,
-   "last_seen": 1797276912.0358894,
+   "last_seen": 1797363610.640241,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -4042,6 +4042,20 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer, Tax and Account Compliance Tech",
    "url": "https://www.amazon.jobs/en/jobs/10628909/software-development-engineer-tax-and-account-compliance-tech"
+  },
+  "amazon.jobs/job/10629008": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer s3 repair",
+   "entry": false,
+   "first_seen": 1797363610,
+   "intern": false,
+   "last_seen": 1797363610,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797292800.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, S3 Repair",
+   "url": "https://www.amazon.jobs/en/jobs/10629008/software-development-engineer-s3-repair"
   },
   "amazon.jobs/job/10629323": {
    "company": "Amazon",
@@ -31310,6 +31324,20 @@
    "title": "Research Scientist Intern - Audio AI",
    "url": "https://www.metacareers.com/jobs/1160814043168431"
   },
+  "metacareers.com/jobs/1209043004893414": {
+   "company": "Meta",
+   "ct": "meta|research science intern optimization and ml",
+   "entry": false,
+   "first_seen": 1797363610,
+   "intern": true,
+   "last_seen": 1797363610,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797361631,
+   "source": "simplify:internships",
+   "title": "Research Science Intern - Optimization and ML",
+   "url": "https://www.metacareers.com/jobs/1209043004893414"
+  },
   "metacareers.com/jobs/1218542847568705": {
    "company": "Meta",
    "ct": "meta|research scientist intern spatial reasoning localization",
@@ -31713,6 +31741,20 @@
    "source": "simplify:internships",
    "title": "Research Scientist Intern - Audio - Machine Learning and Computer Vision",
    "url": "https://www.metacareers.com/jobs/2211974449401350"
+  },
+  "metacareers.com/jobs/2220426085498247": {
+   "company": "Meta",
+   "ct": "meta|research scientist intern physical foundational model",
+   "entry": false,
+   "first_seen": 1797363610,
+   "intern": true,
+   "last_seen": 1797363610,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797361633,
+   "source": "simplify:internships",
+   "title": "Research Scientist Intern - Physical Foundational Model",
+   "url": "https://www.metacareers.com/jobs/2220426085498247"
   },
   "metacareers.com/jobs/2322361288548512": {
    "company": "Meta",
@@ -36852,8 +36894,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3966,
- "saved_at": 1797363364,
+ "run_n": 3967,
+ "saved_at": 1797363656,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37239,8 +37281,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797363011.6915758,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
