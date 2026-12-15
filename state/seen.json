@@ -10166,7 +10166,7 @@
    "entry": false,
    "first_seen": 1796667311,
    "intern": true,
-   "last_seen": 1797273017.2454681,
+   "last_seen": 1797359709.9794688,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796663845,
@@ -30840,7 +30840,7 @@
    "entry": false,
    "first_seen": 1796580911,
    "intern": true,
-   "last_seen": 1797273017.2454681,
+   "last_seen": 1797359709.9794688,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796429820.0,
@@ -34661,7 +34661,7 @@
    "ct": "copycat ai|founding product engineer ai",
    "entry": false,
    "first_seen": 1796061615,
-   "last_seen": 1797273017.2454681,
+   "last_seen": 1797359709.9794688,
    "loc": "Seattle, WA, US",
    "posted": 1795888815.7403257,
    "source": "yc:seattle",
@@ -36810,8 +36810,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3953,
- "saved_at": 1797359476,
+ "run_n": 3954,
+ "saved_at": 1797359755,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
