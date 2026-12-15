@@ -36502,8 +36502,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3834,
- "saved_at": 1797323766,
+ "run_n": 3835,
+ "saved_at": 1797324108,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37447,12 +37447,14 @@
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797324011.0278697,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797324011.0278697,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
@@ -37462,7 +37464,8 @@
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797324011.0278697,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
