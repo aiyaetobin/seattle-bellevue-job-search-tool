@@ -1,12 +1,11 @@
 # Open matching jobs
 
-_1081 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1080 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
-| 🎓 | Experis | Infrastructure Engineer | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4501466484/) |
 | 🎓 | Amazon | Comms Specialist - AI - Chips & Quantum Computing - AI - Chips & Quantum Computing | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/jobs/10628702/apply) |
 | 🎓 | Google | Customer Solutions Engineer, AI Infrastructure, Google Cloud | Kirkland, WA, USA | 2026-12-15 | 2026-12-15 | [apply](https://www.google.com/about/careers/applications/jobs/results/134024962674434758) |
 | 🎓 | Ryan | Full Stack AI Engineer | Washington | 2026-12-14 | 2026-12-15 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
@@ -806,6 +805,7 @@ _1081 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Adobe | Research Engineer | Seattle | 2026-11-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
 |  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
+|  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
 
 ## Internships
 
