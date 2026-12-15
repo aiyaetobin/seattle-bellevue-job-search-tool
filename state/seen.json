@@ -13710,6 +13710,20 @@
    "title": "Channel Solutions Engineer",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5271745007"
   },
+  "greenhouse.io/job/5271811007": {
+   "company": "Anduril",
+   "ct": "anduril|early career business operations analyst connected warfare",
+   "entry": true,
+   "first_seen": 1797329110,
+   "intern": false,
+   "last_seen": 1797329110,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1792620375,
+   "source": "simplify:newgrad",
+   "title": "Early Career Business Operations Analyst - Connected Warfare",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271811007"
+  },
   "greenhouse.io/job/5285246008": {
    "company": "Anthropic",
    "ct": "anthropic|research engineer computer use",
@@ -36614,8 +36628,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3851,
- "saved_at": 1797328846,
+ "run_n": 3852,
+ "saved_at": 1797329150,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37001,8 +37015,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797328814.9014556,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
