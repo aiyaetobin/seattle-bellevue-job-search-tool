@@ -35770,6 +35770,20 @@
    "title": "Research Intern - AI System Architecture Modeling and Performance",
    "url": "https://zapply.jobs/l/d/microsoft-200070031?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/microsoft-200071344?s=gh-internships-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern ai gpu optimization for inference",
+   "entry": false,
+   "first_seen": 1797362709,
+   "intern": true,
+   "last_seen": 1797362709,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": 1797359109.6884406,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "url": "https://zapply.jobs/l/d/microsoft-200071344?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/oracle-cummins-2437067?s=gh-new-grad-jobs-2027": {
    "company": "Cummins",
    "ct": "cummins|systems engineering product specialist",
@@ -36838,8 +36852,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3963,
- "saved_at": 1797362462,
+ "run_n": 3964,
+ "saved_at": 1797362740,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
