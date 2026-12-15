@@ -10110,7 +10110,7 @@
    "entry": false,
    "first_seen": 1796687111,
    "intern": true,
-   "last_seen": 1797206426.4137812,
+   "last_seen": 1797293112.6739569,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796671671,
@@ -32150,6 +32150,20 @@
    "title": "Quantitative Performance Analyst",
    "url": "https://russell.wd5.myworkdayjobs.com/russellinvestments/job/Seattle/Quantitative-Performance-Analyst_R-04179"
   },
+  "ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1": {
+   "company": "Ryan",
+   "ct": "ryan|full stack ai engineer",
+   "entry": true,
+   "first_seen": 1797293112,
+   "intern": false,
+   "last_seen": 1797293112,
+   "loc": "Washington",
+   "new": true,
+   "posted": 1797292442,
+   "source": "simplify:newgrad",
+   "title": "Full Stack AI Engineer",
+   "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1"
+  },
   "ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1": {
    "company": "Ryan",
    "ct": "ryan|full stack ai engineer may grads",
@@ -35980,7 +35994,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1797206426.4137812,
+   "last_seen": 1797293112.6739569,
    "loc": "Washington-Bellevue",
    "new": false,
    "posted": 1793524213.5121646,
@@ -36306,8 +36320,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3731,
- "saved_at": 1797292859,
+ "run_n": 3732,
+ "saved_at": 1797293142,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -36693,7 +36707,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797293112.6739569,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
