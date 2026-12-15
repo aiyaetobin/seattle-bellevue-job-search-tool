@@ -3503,7 +3503,7 @@
    "entry": true,
    "first_seen": 1796765110,
    "intern": false,
-   "last_seen": 1797284714.4123826,
+   "last_seen": 1797371411.2147129,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796688000.0,
@@ -4021,7 +4021,7 @@
    "entry": false,
    "first_seen": 1797284714,
    "intern": false,
-   "last_seen": 1797284714,
+   "last_seen": 1797371411.2147129,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1797206400.0,
@@ -4035,7 +4035,7 @@
    "entry": false,
    "first_seen": 1797285011,
    "intern": false,
-   "last_seen": 1797285011,
+   "last_seen": 1797371411.2147129,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1797206400.0,
@@ -16016,7 +16016,7 @@
    "entry": true,
    "first_seen": 1797024619,
    "intern": false,
-   "last_seen": 1797284714.4123826,
+   "last_seen": 1797371411.2147129,
    "loc": "Seattle",
    "new": true,
    "posted": 1797024373.0,
@@ -17439,7 +17439,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1797284714.4123826,
+   "last_seen": 1797371411.2147129,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -17511,7 +17511,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1797284714.4123826,
+   "last_seen": 1797371411.2147129,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -36174,6 +36174,20 @@
    "title": "Security Software Engineer Intern",
    "url": "https://zapply.jobs/l/d/sr-ServiceNow-744000162827365?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/workday-adobe-external-experienced-R173210?s=gh-internships-2027": {
+   "company": "Adobe",
+   "ct": "adobe|intern research scientist engineer",
+   "entry": false,
+   "first_seen": 1797371411,
+   "intern": true,
+   "last_seen": 1797371411,
+   "loc": "Seattle",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "2027 Intern - Research Scientist/Engineer",
+   "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173210?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/workday-adobe-external-experienced-R173210?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Adobe",
    "ct": "adobe|intern research scientist engineer",
@@ -37076,8 +37090,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3992,
- "saved_at": 1797371153,
+ "run_n": 3993,
+ "saved_at": 1797371455,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37463,7 +37477,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797371411.2147129,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
