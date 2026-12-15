@@ -3917,6 +3917,20 @@
    "title": "Software Development Engineer, Amazon People Insights and Experiences",
    "url": "https://www.amazon.jobs/jobs/10627344/software-development-engineer-amazon-people-insights-and-experiences-?cmpid=DA_INAD200785B"
   },
+  "amazon.jobs/job/10627376": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon quick suite",
+   "entry": false,
+   "first_seen": 1797294021,
+   "intern": false,
+   "last_seen": 1797294021,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1797206400.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Quick Suite",
+   "url": "https://www.amazon.jobs/en/jobs/10627376/software-development-engineer-amazon-quick-suite"
+  },
   "amazon.jobs/job/10627529": {
    "company": "Amazon",
    "ct": "amazon|software development engineer ads ai core infra",
@@ -7824,7 +7838,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1797207613.626856,
+   "last_seen": 1797294021.9874732,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796083200,
@@ -8016,7 +8030,7 @@
    "entry": true,
    "first_seen": 1796861415,
    "intern": false,
-   "last_seen": 1797207613.626856,
+   "last_seen": 1797294021.9874732,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796860171,
@@ -15472,7 +15486,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1797207613.626856,
+   "last_seen": 1797294021.9874732,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796153716,
@@ -15486,7 +15500,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1797207613.626856,
+   "last_seen": 1797294021.9874732,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796153728,
@@ -27055,7 +27069,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1797207613.626856,
+   "last_seen": 1797294021.9874732,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1788270669,
@@ -33012,7 +33026,7 @@
    "entry": false,
    "first_seen": 1796774722,
    "intern": true,
-   "last_seen": 1797207613.626856,
+   "last_seen": 1797294021.9874732,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796688000,
@@ -34576,7 +34590,7 @@
    "entry": false,
    "first_seen": 1796168711,
    "intern": true,
-   "last_seen": 1797207613.626856,
+   "last_seen": 1797294021.9874732,
    "loc": "Seattle, WA",
    "new": true,
    "posted": null,
@@ -36320,8 +36334,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3734,
- "saved_at": 1797293753,
+ "run_n": 3735,
+ "saved_at": 1797294120,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37260,27 +37274,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797294021.9874732,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797294021.9874732,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797294021.9874732,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797294021.9874732,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797294021.9874732,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
