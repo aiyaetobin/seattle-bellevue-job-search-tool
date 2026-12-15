@@ -17821,6 +17821,20 @@
    "title": "Software Engineer Intern- Engine-2027",
    "url": "https://grnh.se/fppa0l1i1us"
   },
+  "grnh.se/fwq4gycx9us": {
+   "company": "Vailexa",
+   "ct": "vailexa|on prem kubernetes platform engineer",
+   "entry": true,
+   "first_seen": 1797329411,
+   "intern": false,
+   "last_seen": 1797329411,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797228000.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "On-Prem Kubernetes Platform Engineer",
+   "url": "https://grnh.se/fwq4gycx9us"
+  },
   "grnh.se/fy86eafu9us": {
    "company": "Karman Space & Defense",
    "ct": "karman space defense|systems engineer i",
@@ -36628,8 +36642,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3852,
- "saved_at": 1797329150,
+ "run_n": 3853,
+ "saved_at": 1797329455,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37015,7 +37029,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797329411.240622,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
