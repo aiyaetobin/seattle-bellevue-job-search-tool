@@ -4043,6 +4043,20 @@
    "title": "Software Development Engineer, Tax and Account Compliance Tech",
    "url": "https://www.amazon.jobs/en/jobs/10628909/software-development-engineer-tax-and-account-compliance-tech"
   },
+  "amazon.jobs/job/10629323": {
+   "company": "Amazon",
+   "ct": "amazon|embedded software engineer amazon leo embedded platform sw",
+   "entry": false,
+   "first_seen": 1797345309,
+   "intern": false,
+   "last_seen": 1797345309,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1797292800.0,
+   "source": "amazon:seattle-area",
+   "title": "Embedded Software Engineer, Amazon Leo Embedded Platform SW",
+   "url": "https://www.amazon.jobs/en/jobs/10629323/embedded-software-engineer-amazon-leo-embedded-platform-sw"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -36670,8 +36684,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3904,
- "saved_at": 1797345135,
+ "run_n": 3905,
+ "saved_at": 1797345341,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37057,7 +37071,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797345022.5124276,
    "sig": "a11139fa2cd9"
   },
@@ -37611,32 +37625,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797345022.5124276,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797345022.5124276,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797345022.5124276,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797345022.5124276,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797345022.5124276,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {

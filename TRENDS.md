@@ -1,18 +1,18 @@
 # Job-type trends
 
-_Updated 2026-12-15 14:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-15 14:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 154 roles (previous 7 days: 179)
+## Last 7 days: 155 roles (previous 7 days: 179)
 
 Plus **62 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 78 | 51% | 78 | +0 |
+| 1 | General SWE / SDE | 78 | 50% | 78 | +0 |
 | 2 | Infra / cloud / DevOps / SRE | 21 | 14% | 31 | -10 |
 | 3 | ML / AI / applied science | 21 | 14% | 31 | -10 |
-| 4 | Data engineering / analytics | 6 | 4% | 2 | +4 |
-| 5 | Embedded / firmware / hardware | 6 | 4% | 11 | -5 |
+| 4 | Embedded / firmware / hardware | 7 | 5% | 11 | -4 |
+| 5 | Data engineering / analytics | 6 | 4% | 2 | +4 |
 | 6 | Security | 6 | 4% | 8 | -2 |
 | 7 | QA / test automation | 5 | 3% | 6 | -1 |
 | 8 | Frontend / mobile / XR | 4 | 3% | 5 | -1 |
@@ -27,18 +27,18 @@ Plus **62 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | ML / AI / applied science | 21 | 31 | 14 | 13 |
 | Security | 6 | 8 | 5 | 3 |
 | QA / test automation | 5 | 6 | 2 | 3 |
-| Embedded / firmware / hardware | 6 | 11 | 5 | 3 |
+| Embedded / firmware / hardware | 7 | 11 | 5 | 3 |
 | Infra / cloud / DevOps / SRE | 21 | 31 | 18 | 8 |
 | Frontend / mobile / XR | 4 | 5 | 9 | 0 |
 | Solutions / support / sales eng | 3 | 5 | 1 | 3 |
 | General SWE / SDE | 78 | 78 | 38 | 40 |
 | Other | 4 | 2 | 2 | 3 |
-| **Total full-time** | 154 | 179 | 100 | 81 |
+| **Total full-time** | 155 | 179 | 100 | 81 |
 | Internships | 62 | 99 | 25 | 47 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 36
+- Amazon: 37
 - Blue Origin: 7
 - Microsoft: 7
 - Boeing: 6
