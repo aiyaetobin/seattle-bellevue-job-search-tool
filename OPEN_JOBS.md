@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1076 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1075 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -758,7 +758,6 @@ _1076 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | Software Engineering MTS | 4 Locations incl. Seattle-area WA | 2026-11-11 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Senior-Software-Engineer_JR360316) |
 |  | SpaceX | Server Hardware Systems Engineer (Starlink) | Redmond, WA | 2026-11-10 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8934139002?gh_jid=8934139002) |
 |  | Anthropic | Security Risk & Compliance, SOX IT  | Seattle, WA | 2026-11-10 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5477464008) |
-|  | Apple | AI Research Scientist: Multimodal Foundation Models - Architecture, Pre-Training & Distillation | Seattle | 2026-11-10 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694380/ai-research-scientist-multimodal-foundation-models-architecture-pre-training-distillation) |
 |  | Nintendo of America | Application Security Engineer | Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://careers.nintendo.com/?gh_jid=4475136009) |
 |  | Apple | Software Engineer, Deployment Platform MultiDev | Seattle | 2026-11-09 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200694167/software-engineer-deployment-platform-multidev) |
 |  | Salesforce | Forward Deployed Engineer (FDE) - Data 360 | 11 Locations incl. Seattle-area WA | 2026-11-08 | 2026-12-08 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Forward-Deployed-Engineer--FDE----Data-360_JR357428) |
@@ -806,6 +805,7 @@ _1076 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
+|  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 
 ## Internships
 
