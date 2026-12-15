@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1077 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1076 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -516,7 +516,6 @@ _1077 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Dev Engineer, Developer Experience | Redmond, Washington, USA; US, WA, Redmond | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624883/software-dev-engineer-developer-experience) |
 |  | Amazon | Software Development Engineer | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624601/software-development-engineer) |
 |  | Amazon | Security Engineer, Stores Security - Healthcare Security  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624577/security-engineer-stores-security-healthcare-security) |
-|  | Amazon | DC Robotics Engineer, Data Center Robotics | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624751/dc-robotics-engineer-data-center-robotics) |
 |  | Apple | AIML - Machine Learning Researcher, MLR | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr) |
 |  | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://stripe.com/jobs/search?gh_jid=8465328) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Molecular Hematopathology Lab | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Molecular-Hematopathology-Lab_REQ-0000139266-2) |
@@ -806,6 +805,7 @@ _1077 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
+|  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 
 ## Internships
 
