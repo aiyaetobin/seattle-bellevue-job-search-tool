@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1078 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1078 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -813,9 +813,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
-| 🏫 | Adobe | 2027 Intern - Research Scientist/Engineer | Seattle |  | 2026-12-15 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173210?s=gh-internships-2027) |
-| 🏫 | Adobe | 2027 Intern - Research Scientist/Engineer | Seattle |  | 2026-12-15 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173210?s=gh-new-grad-jobs-2027) |
-| 🏫 | Adobe | 2027 Intern - Research Scientist/Engineer | Seattle |  | 2026-12-15 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173210?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Microsoft | Research Intern - AI GPU Optimization for Inference | Redmond, WA | 2026-12-15 | 2026-12-15 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557138831) |
 | 🏫 | Meta | Research Scientist Intern - Physical Foundational Model | Redmond, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.metacareers.com/jobs/2220426085498247) |
 | 🏫 | Meta | Research Science Intern - Optimization and ML | Redmond, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.metacareers.com/jobs/1209043004893414) |
