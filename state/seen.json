@@ -3951,7 +3951,7 @@
    "entry": false,
    "first_seen": 1797279012,
    "intern": false,
-   "last_seen": 1797279012,
+   "last_seen": 1797365413.2423062,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1797206400.0,
@@ -25169,6 +25169,20 @@
    "title": "June 2027 Co-Op Software Engineer - Hardware Test",
    "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"
   },
+  "jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333?embed=true": {
+   "company": "Shield AI",
+   "ct": "shield ai|software engineer co op hardware test",
+   "entry": false,
+   "first_seen": 1797365413,
+   "intern": true,
+   "last_seen": 1797365413,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797292800,
+   "source": "simplify:internships",
+   "title": "Software Engineer Co-op - Hardware Test",
+   "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true"
+  },
   "jobs.ashbyhq.com/shield/578bfbd2-cab2-4d83-8502-724c5da741b0": {
    "company": "Shield AI",
    "ct": "shield ai|fpga design engineer r5347",
@@ -36936,8 +36950,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3972,
- "saved_at": 1797365149,
+ "run_n": 3973,
+ "saved_at": 1797365456,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
