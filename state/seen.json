@@ -4057,6 +4057,20 @@
    "title": "Embedded Software Engineer, Amazon Leo Embedded Platform SW",
    "url": "https://www.amazon.jobs/en/jobs/10629323/embedded-software-engineer-amazon-leo-embedded-platform-sw"
   },
+  "amazon.jobs/job/10629331": {
+   "company": "Amazon",
+   "ct": "amazon|embedded software engineer embedded platform",
+   "entry": false,
+   "first_seen": 1797345913,
+   "intern": false,
+   "last_seen": 1797345913,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1797292800.0,
+   "source": "amazon:seattle-area",
+   "title": "Embedded Software Engineer, Embedded Platform",
+   "url": "https://www.amazon.jobs/en/jobs/10629331/embedded-software-engineer-embedded-platform"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -19083,7 +19097,7 @@
    "entry": true,
    "first_seen": 1796913310,
    "intern": false,
-   "last_seen": 1797259215.1456137,
+   "last_seen": 1797345913.0511024,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796860800.0,
@@ -36684,8 +36698,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 3906,
- "saved_at": 1797345646,
+ "run_n": 3907,
+ "saved_at": 1797345960,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37071,8 +37085,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
-   "fail_since": 1797345022.5124276,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
