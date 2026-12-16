@@ -8202,7 +8202,7 @@
    "entry": false,
    "first_seen": 1796595012,
    "intern": true,
-   "last_seen": 1797373821.139355,
+   "last_seen": 1797460510.5744941,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -10544,7 +10544,7 @@
    "entry": false,
    "first_seen": 1796854513,
    "intern": true,
-   "last_seen": 1797373821.139355,
+   "last_seen": 1797460510.5744941,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796774400,
@@ -10614,7 +10614,7 @@
    "entry": true,
    "first_seen": 1797027312,
    "intern": false,
-   "last_seen": 1797373821.139355,
+   "last_seen": 1797460510.5744941,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797027023,
@@ -13194,7 +13194,7 @@
    "entry": false,
    "first_seen": 1796421619,
    "intern": true,
-   "last_seen": 1797373821.139355,
+   "last_seen": 1797460510.5744941,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796421579.0,
@@ -22815,7 +22815,7 @@
    "entry": false,
    "first_seen": 1796421619,
    "intern": false,
-   "last_seen": 1797373821.139355,
+   "last_seen": 1797460510.5744941,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -33520,7 +33520,7 @@
    "entry": false,
    "first_seen": 1796940615,
    "intern": true,
-   "last_seen": 1797373821.139355,
+   "last_seen": 1797460510.5744941,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796860800.0,
@@ -37636,8 +37636,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4291,
- "saved_at": 1797460247,
+ "run_n": 4292,
+ "saved_at": 1797460539,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38023,7 +38023,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797460216.6427803,
    "sig": "a11139fa2cd9"
   },
@@ -38603,7 +38603,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 33,
+   "fail": 34,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
