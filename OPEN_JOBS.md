@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1074 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1074 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1236,7 +1236,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Meta | Research Scientist Intern - Robotics | Redmond, WA | 2026-10-12 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2586686598441521) |
 | 🏫 | Hasbro | IT & Software Intern | Renton, WA | 2026-10-12 | 2026-12-01 | [apply](https://go.vansh.nyc/CV) |
 | 🏫 | Databricks | Software Engineering Intern | Bellevue, WA | 2026-10-12 | 2026-12-01 | [apply](https://go.vansh.nyc/aD) |
-| 🏫 | Expedia Group | Applied Science Intern | Seattle, WA | 2026-10-12 | 2026-12-01 | [apply](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Applied-Science-Intern---PhD---2027---Austin--San-Jose--Seattle_R-110382-1) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - Conversational AI | Seattle, WA | 2026-10-10 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7670689681491364101) |
 | 🏫 | DocuSign | Software Engineer Intern | Seattle, WA | 2026-10-10 | 2026-12-01 | [apply](https://careers.docusign.com/jobs/30499?icims=1) |
 | 🏫 | Microsoft | Research Intern - Document Intelligence and Content Understanding | Redmond, WA | 2026-10-09 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557037649) |
