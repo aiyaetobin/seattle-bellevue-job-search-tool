@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-16 19:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-16 19:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 142 roles (previous 7 days: 189)
+## Last 7 days: 141 roles (previous 7 days: 189)
 
 Plus **64 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 73 | 51% | 85 | -12 |
-| 2 | ML / AI / applied science | 20 | 14% | 29 | -9 |
-| 3 | Infra / cloud / DevOps / SRE | 19 | 13% | 33 | -14 |
+| 1 | General SWE / SDE | 73 | 52% | 84 | -11 |
+| 2 | Infra / cloud / DevOps / SRE | 19 | 13% | 33 | -14 |
+| 3 | ML / AI / applied science | 19 | 13% | 30 | -11 |
 | 4 | Data engineering / analytics | 8 | 6% | 3 | +5 |
 | 5 | Embedded / firmware / hardware | 6 | 4% | 12 | -6 |
 | 6 | QA / test automation | 6 | 4% | 3 | +3 |
@@ -24,16 +24,16 @@ Plus **64 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 8 | 3 | 6 | 6 |
-| ML / AI / applied science | 20 | 29 | 16 | 14 |
+| ML / AI / applied science | 19 | 30 | 16 | 14 |
 | Security | 4 | 10 | 4 | 4 |
 | QA / test automation | 6 | 3 | 4 | 2 |
 | Embedded / firmware / hardware | 6 | 12 | 5 | 4 |
 | Infra / cloud / DevOps / SRE | 19 | 33 | 19 | 9 |
 | Frontend / mobile / XR | 2 | 5 | 7 | 5 |
 | Solutions / support / sales eng | 2 | 5 | 1 | 2 |
-| General SWE / SDE | 73 | 85 | 52 | 35 |
+| General SWE / SDE | 73 | 84 | 53 | 35 |
 | Other | 2 | 4 | 3 | 3 |
-| **Total full-time** | 142 | 189 | 117 | 84 |
+| **Total full-time** | 141 | 189 | 118 | 84 |
 | Internships | 64 | 99 | 33 | 47 |
 
 ## Most active companies, last 7 days
