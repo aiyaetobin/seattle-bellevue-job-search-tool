@@ -16534,6 +16534,20 @@
    "title": "Software Engineer ",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242"
   },
+  "greenhouse.io/job/8469412": {
+   "company": "Robinhood",
+   "ct": "robinhood|software engineer",
+   "entry": false,
+   "first_seen": 1797454510,
+   "intern": false,
+   "last_seen": 1797454510,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796842576.0,
+   "source": "greenhouse:Robinhood",
+   "title": "Software Engineer",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412"
+  },
   "greenhouse.io/job/8469895": {
    "company": "Smartsheet Job Ads",
    "ct": "smartsheet job ads|software engineering internship agent engineering",
@@ -37552,8 +37566,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4271,
- "saved_at": 1797454240,
+ "run_n": 4272,
+ "saved_at": 1797454541,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38518,7 +38532,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 13,
+   "fail": 14,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },

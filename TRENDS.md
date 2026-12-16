@@ -1,6 +1,6 @@
 # Job-type trends
 
-_Updated 2026-12-16 20:50 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-16 20:55 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
 ## Last 7 days: 146 roles (previous 7 days: 188)
 
@@ -31,9 +31,9 @@ Plus **66 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 19 | 33 | 19 | 9 |
 | Frontend / mobile / XR | 2 | 5 | 7 | 5 |
 | Solutions / support / sales eng | 2 | 4 | 2 | 2 |
-| General SWE / SDE | 73 | 84 | 55 | 35 |
+| General SWE / SDE | 73 | 84 | 55 | 34 |
 | Other | 2 | 4 | 3 | 3 |
-| **Total full-time** | 146 | 188 | 122 | 84 |
+| **Total full-time** | 146 | 188 | 122 | 83 |
 | Internships | 66 | 99 | 32 | 46 |
 
 ## Most active companies, last 7 days
