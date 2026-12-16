@@ -342,7 +342,7 @@
    "entry": false,
    "first_seen": 1796193416,
    "intern": false,
-   "last_seen": 1797364777.4214532,
+   "last_seen": 1797457011.2873244,
    "loc": "Greater Seattle Area",
    "new": false,
    "posted": 1796193435.2748399,
@@ -510,7 +510,7 @@
    "entry": false,
    "first_seen": 1797364777,
    "intern": false,
-   "last_seen": 1797364777,
+   "last_seen": 1797457011.2873244,
    "loc": "USA - Kent, WA",
    "new": true,
    "posted": 1797364788.9851654,
@@ -706,7 +706,7 @@
    "entry": false,
    "first_seen": 1797364777,
    "intern": false,
-   "last_seen": 1797364777,
+   "last_seen": 1797457011.2873244,
    "loc": "USA - Kent, WA",
    "new": true,
    "posted": 1797364802.8868723,
@@ -853,6 +853,20 @@
    "source": "workday:Cisco",
    "title": "Leader, Software Engineering (Remote)",
    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Leader--Software-Engineering--Remote-_2030224"
+  },
+  "cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Site-Reliability-Engineer_2032968-1": {
+   "company": "Cisco",
+   "ct": "cisco|site reliability engineer",
+   "entry": false,
+   "first_seen": 1797457011,
+   "intern": false,
+   "last_seen": 1797457011,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1797457097.7335305,
+   "source": "workday:Cisco",
+   "title": "Site Reliability Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Site-Reliability-Engineer_2032968-1"
   },
   "cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041": {
    "company": "Cisco",
@@ -1106,6 +1120,20 @@
    "title": "Research Scientist, Robotics Research -  PhD New College Grad 2026",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473"
   },
+  "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1797457011,
+   "intern": false,
+   "last_seen": 1797457011,
+   "loc": "US, WA, Seattle",
+   "new": true,
+   "posted": 1797457047.1602776,
+   "source": "workday:NVIDIA",
+   "title": "Research Scientist, Robotics Research -  PhD New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
+  },
   "remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Agentic-Software-Engineer_R_105958": {
    "company": "Remitly",
    "ct": "remitly|ai native software engineer",
@@ -1182,7 +1210,7 @@
    "entry": false,
    "first_seen": 1796836910,
    "intern": false,
-   "last_seen": 1796836910,
+   "last_seen": 1797457011.2873244,
    "loc": "8 Locations incl. Seattle-area WA",
    "new": true,
    "posted": 1794244948.5979378,
@@ -1336,7 +1364,7 @@
    "entry": false,
    "first_seen": 1796759780,
    "intern": false,
-   "last_seen": 1797301312.245847,
+   "last_seen": 1797457011.2873244,
    "loc": "11 Locations incl. Seattle-area WA",
    "new": true,
    "posted": 1794167816.4757693,
@@ -1666,6 +1694,20 @@
    "title": "Summer 2027 AI Engineering Internship",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737"
   },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer ai product innovation internship",
+   "entry": false,
+   "first_seen": 1797457011,
+   "intern": true,
+   "last_seen": 1797457011,
+   "loc": "Bellevue, Washington",
+   "new": true,
+   "posted": 1797457016.454088,
+   "source": "workday:T-Mobile",
+   "title": "Summer 2027 AI Product Innovation Internship",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364": {
    "company": "T-Mobile",
    "ct": "t mobile|summer software engineering ai data intelligence internship",
@@ -1806,6 +1848,20 @@
    "title": "Security Engineer, Level 4, Offensive Security",
    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Sunnyvale-California/Security-Engineer--Level-4--Offensive-Security_R0047780"
   },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics--DIDD-_REQ-0000138141-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|medical laboratory scientist trainee 1 division of infectious disease diagnostics didd",
+   "entry": false,
+   "first_seen": 1797457011,
+   "intern": false,
+   "last_seen": 1797457011,
+   "loc": "Renton, WA",
+   "new": true,
+   "posted": 1797457124.3477948,
+   "source": "workday:University of Washington",
+   "title": "Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics (DIDD)",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics--DIDD-_REQ-0000138141-1"
+  },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics_REQ-0000138240-1": {
    "company": "University of Washington",
    "ct": "university of washington|medical laboratory scientist trainee 1 division of infectious disease diagnostics",
@@ -1847,6 +1903,20 @@
    "source": "workday:University of Washington",
    "title": "Medical Laboratory Scientist Trainee/1, Renton Central Lab: Microbiology",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Renton-Central-Lab--Microbiology_REQ-0000138283-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist 1 uw virology lab temporary",
+   "entry": true,
+   "first_seen": 1797457011,
+   "intern": false,
+   "last_seen": 1797457011,
+   "loc": "Renton, WA",
+   "new": true,
+   "posted": 1797457124.3477855,
+   "source": "workday:University of Washington",
+   "title": "Research Scientist 1, UW Virology Lab (Temporary)",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297"
   },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Agent-Builder_REQ-0000139193": {
    "company": "University of Washington",
@@ -1903,6 +1973,20 @@
    "source": "workday:University of Washington",
    "title": "Application Developer",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Application-Developer_REQ-0000138758"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Business-Systems-Analyst---Population-Health_REQ-0000136601-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|business systems analyst population health",
+   "entry": false,
+   "first_seen": 1797457011,
+   "intern": false,
+   "last_seen": 1797457011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797457124.3477662,
+   "source": "workday:University of Washington",
+   "title": "Business Systems Analyst - Population Health",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Business-Systems-Analyst---Population-Health_REQ-0000136601-1"
   },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Database-and-Software-Developer---Temporary_REQ-0000137336": {
    "company": "University of Washington",
@@ -2001,6 +2085,20 @@
    "source": "workday:University of Washington",
    "title": "Medical Laboratory Scientist Trainee/1, UWMC \u2013 Montlake Transfusion Services",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000139431-1"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000139511-2": {
+   "company": "University of Washington",
+   "ct": "university of washington|medical laboratory scientist trainee 1 uwmc montlake transfusion services",
+   "entry": false,
+   "first_seen": 1797457011,
+   "intern": false,
+   "last_seen": 1797457011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797457117.4279718,
+   "source": "workday:University of Washington",
+   "title": "Medical Laboratory Scientist Trainee/1, UWMC \u2013 Montlake Transfusion Services",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--UWMC---Montlake-Transfusion-Services_REQ-0000139511-2"
   },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Network-Operations-Engineer_REQ-0000137511": {
    "company": "University of Washington",
@@ -2142,6 +2240,20 @@
    "title": "Systems Analyst - GHX",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Systems-Analyst---GHX_REQ-0000138395-1"
   },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Technical-Product-Analyst-3---UW-Medicine-IT-Services--100--FTE--100--remote--Days-_REQ-0000139731-1": {
+   "company": "University of Washington",
+   "ct": "university of washington|technical product analyst 3 uw medicine it services 100 fte 100 days",
+   "entry": false,
+   "first_seen": 1797457011,
+   "intern": false,
+   "last_seen": 1797457011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797457117.4279695,
+   "source": "workday:University of Washington",
+   "title": "Technical Product Analyst 3 - UW Medicine IT Services (100% FTE, 100% remote, Days)",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Technical-Product-Analyst-3---UW-Medicine-IT-Services--100--FTE--100--remote--Days-_REQ-0000139731-1"
+  },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Workday-Finance-Engineer_REQ-0000129735": {
    "company": "University of Washington",
    "ct": "university of washington|workday finance engineer",
@@ -2185,7 +2297,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1797413075,
+ "saved_at": 1797457138,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
