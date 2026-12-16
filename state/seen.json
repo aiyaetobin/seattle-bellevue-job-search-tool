@@ -13138,7 +13138,7 @@
    "entry": false,
    "first_seen": 1796831114,
    "intern": false,
-   "last_seen": 1797350709.1643023,
+   "last_seen": 1797437111.6652896,
    "loc": "Bellevue, Washington, United States; Everett, Washington, United States",
    "new": true,
    "posted": 1796830946.0,
@@ -33776,6 +33776,20 @@
    "title": "AI Engineer Intern",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737"
   },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135": {
+   "company": "T-Mobile",
+   "ct": "t mobile|ai product innovation intern",
+   "entry": false,
+   "first_seen": 1797437111,
+   "intern": true,
+   "last_seen": 1797437111,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797379200,
+   "source": "simplify:internships",
+   "title": "AI Product Innovation Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605": {
    "company": "T-Mobile",
    "ct": "t mobile|product owner intern",
@@ -35184,7 +35198,7 @@
    "entry": true,
    "first_seen": 1796138412,
    "intern": false,
-   "last_seen": 1797350709.1643023,
+   "last_seen": 1797437111.6652896,
    "loc": "Seattle, WA",
    "new": true,
    "posted": null,
@@ -37286,8 +37300,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4212,
- "saved_at": 1797436850,
+ "run_n": 4213,
+ "saved_at": 1797437146,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37673,13 +37687,14 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797436212.5824456,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797437111.6652896,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
