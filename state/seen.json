@@ -4253,6 +4253,20 @@
    "title": "Software Development Engineer, Network Operations",
    "url": "https://www.amazon.jobs/en/jobs/10630886/software-development-engineer-network-operations"
   },
+  "amazon.jobs/job/10631040": {
+   "company": "Amazon",
+   "ct": "amazon|software dev engineer 2 amazon talent evaluation",
+   "entry": false,
+   "first_seen": 1797452420,
+   "intern": false,
+   "last_seen": 1797452420,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Dev Engineer - 2, Amazon Talent Evaluation",
+   "url": "https://www.amazon.jobs/en/jobs/10631040/software-dev-engineer-2-amazon-talent-evaluation"
+  },
   "amazon.jobs/job/10631051": {
    "company": "Amazon",
    "ct": "amazon|business intelligence engineer amer data center capacity delivery",
@@ -10488,7 +10502,7 @@
    "entry": false,
    "first_seen": 1796759413,
    "intern": true,
-   "last_seen": 1797366011.1270044,
+   "last_seen": 1797452420.8906178,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796757606,
@@ -22857,7 +22871,7 @@
    "entry": false,
    "first_seen": 1797366011,
    "intern": false,
-   "last_seen": 1797366011,
+   "last_seen": 1797452420.8906178,
    "loc": "Seattle",
    "new": true,
    "posted": 1797292800.0,
@@ -37524,8 +37538,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4264,
- "saved_at": 1797452142,
+ "run_n": 4265,
+ "saved_at": 1797452518,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37911,8 +37925,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797451813.224397,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38465,33 +38478,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797452420.8906178,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797452420.8906178,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797452420.8906178,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797452420.8906178,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797452420.8906178,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 6,
+   "fail": 7,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
