@@ -4239,6 +4239,20 @@
    "title": "Data Engineer, Central InfraOps Analytics Team",
    "url": "https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team"
   },
+  "amazon.jobs/job/10631051": {
+   "company": "Amazon",
+   "ct": "amazon|business intelligence engineer amer data center capacity delivery",
+   "entry": false,
+   "first_seen": 1797444310,
+   "intern": false,
+   "last_seen": 1797444310,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "amazon:seattle-area",
+   "title": "Business Intelligence Engineer, AMER Data Center Capacity Delivery",
+   "url": "https://www.amazon.jobs/en/jobs/10631051/business-intelligence-engineer-amer-data-center-capacity-delivery"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -22925,6 +22939,20 @@
    "title": "Software Engineer",
    "url": "https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406"
   },
+  "jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4": {
+   "company": "Lambda",
+   "ct": "lambda|people data insights analyst",
+   "entry": false,
+   "first_seen": 1797444310,
+   "intern": false,
+   "last_seen": 1797444310,
+   "loc": "Bellevue Office",
+   "new": true,
+   "posted": 1797444012.477,
+   "source": "ashby:Lambda",
+   "title": "People Data & Insights Analyst",
+   "url": "https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4"
+  },
   "jobs.ashbyhq.com/Perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941": {
    "company": "Perplexity",
    "ct": "perplexity|member of technical staff software engineer enterprise ai products",
@@ -37342,8 +37370,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4236,
- "saved_at": 1797444052,
+ "run_n": 4237,
+ "saved_at": 1797444359,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37729,14 +37757,12 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797443710.6640928,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797444015.9148455,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
