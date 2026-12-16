@@ -13471,7 +13471,7 @@
    "ct": "coreweave|technical support engineer bare metal",
    "entry": false,
    "first_seen": 1796015145,
-   "last_seen": 1797377708.4556653,
+   "last_seen": 1797464112.6653223,
    "loc": "Sunnyvale, CA / San Francisco, CA / Bellevue, WA / New York, NY",
    "posted": 1790022032.0,
    "source": "greenhouse:CoreWeave",
@@ -23512,6 +23512,20 @@
    "source": "ashby:Writer",
    "title": "Security engineer, detection and response",
    "url": "https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b"
+  },
+  "jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5": {
+   "company": "Writer",
+   "ct": "writer|ai deployment engineer west",
+   "entry": false,
+   "first_seen": 1797464112,
+   "intern": false,
+   "last_seen": 1797464112,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797463919.873,
+   "source": "ashby:Writer",
+   "title": "AI deployment engineer (West)",
+   "url": "https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5"
   },
   "jobs.ashbyhq.com/aim/9d21e0a9-874e-4f48-97c4-007827d1689f": {
    "company": "Aim",
@@ -37664,8 +37678,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4303,
- "saved_at": 1797463843,
+ "run_n": 4304,
+ "saved_at": 1797464157,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38051,8 +38065,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797463812.2544074,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38631,7 +38644,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 45,
+   "fail": 46,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
