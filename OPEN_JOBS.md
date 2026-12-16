@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1065 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -502,7 +502,6 @@ _1065 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. 
 |  | Starbucks | decision scientist, Business Planning & Analysis | Seattle, WA, US | 2026-12-10 | 2026-12-10 | [apply](https://starbucks.eightfold.ai/careers/job/481082104039) |
 |  | Salesforce | Data Scientist - MTS | Washington - Bellevue | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953) |
 |  | CoreWeave | Software Engineer, Weave - W&B | San Francisco, CA / Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006) |
-|  | City of Seattle | Application Developer (ITP-B, BU) | Seattle, WA |  | 2026-12-10 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5575463/application-developer-itp-b-bu) |
 |  | Amazon | Software Development Engineer, AWS Quick | Seattle, Washington, USA; US, WA, Seattle | 2026-12-10 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick) |
 |  | CoreWeave | Cloud Infrastructure Engineer | Dallas, TX / Bellevue, WA / Sunnyvale, CA | 2026-12-09 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) |
 |  | Baseten | Docs Engineer | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e) |
@@ -806,6 +805,7 @@ _1065 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
+|  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 
 ## Internships
 
@@ -1157,7 +1157,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Adobe | Machine Learning Engineer Intern | Seattle, WA | 2026-10-24 | 2026-12-01 | [apply](https://go.vansh.nyc/BO) |
 | 🏫 | Meta | Research Scientist Intern - AI Core Machine Learning | Seattle, WA; Bellevue, WA | 2026-10-23 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1648122343381284) |
 | 🏫 | Meta | Research Scientist Intern - Meta Recommendation Systems - Core ML | Seattle, WA; Bellevue, WA | 2026-10-23 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1023154190171838) |
-| 🏫 | MongoDB | Software Engineer Intern | Seattle, WA | 2026-10-23 | 2026-12-01 | [apply](https://www.mongodb.com/careers/job/?gh_jid=8209134) |
 | 🏫 | Amazon | Software Development Engineer Intern, Amazon Leo | Redmond, WA | 2026-10-23 | 2026-12-01 | [apply](https://go.vansh.nyc/hR) |
 | 🏫 | Amazon | Economics Intern - Structural IO | Seattle, WA; Bellevue, WA | 2026-10-23 | 2026-12-01 | [apply](https://amazon.jobs/en/jobs/10564110/phd-economics-intern-structural-io-summer-2027) |
 | 🏫 | Amazon | Data Science Intern | Seattle, WA | 2026-10-23 | 2026-12-01 | [apply](https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) |
