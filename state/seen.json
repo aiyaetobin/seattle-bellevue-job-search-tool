@@ -5198,7 +5198,7 @@
    "entry": true,
    "first_seen": 1796855110,
    "intern": false,
-   "last_seen": 1797295511.898038,
+   "last_seen": 1797388218.1712084,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796774400.0,
@@ -20393,7 +20393,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1797089715.4950495,
+   "last_seen": 1797388218.1712084,
    "loc": "Bellevue, WA, United States",
    "new": false,
    "posted": 1795996800.0,
@@ -21253,7 +21253,7 @@
    "entry": false,
    "first_seen": 1796782216,
    "intern": true,
-   "last_seen": 1797089715.4950495,
+   "last_seen": 1797388218.1712084,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796688000.0,
@@ -31288,7 +31288,7 @@
    "entry": false,
    "first_seen": 1797041713,
    "intern": true,
-   "last_seen": 1797301516.8901742,
+   "last_seen": 1797388218.1712084,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797036900.0,
@@ -37188,8 +37188,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4048,
- "saved_at": 1797387956,
+ "run_n": 4049,
+ "saved_at": 1797388315,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38128,27 +38128,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797388218.1712084,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797388218.1712084,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797388218.1712084,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797388218.1712084,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797388218.1712084,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
