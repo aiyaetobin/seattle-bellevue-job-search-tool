@@ -36996,6 +36996,20 @@
    "title": "Compiler Software Engineering Intern - Summer 2027",
    "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1797450610,
+   "intern": false,
+   "last_seen": 1797450610,
+   "loc": "US, WA, Seattle",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-data-2027",
+   "title": "Research Scientist, Robotics Research - PhD New College Grad 2027",
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-data-science-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-jobs-2027": {
    "company": "NVIDIA",
    "ct": "nvidia|research scientist robotics research phd new college grad",
@@ -37426,8 +37440,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4258,
- "saved_at": 1797450341,
+ "run_n": 4259,
+ "saved_at": 1797450646,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37813,8 +37827,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797450011.0772917,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38393,7 +38406,8 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
   "oracle:Oracle": {
