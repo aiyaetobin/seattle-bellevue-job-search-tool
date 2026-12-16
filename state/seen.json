@@ -4155,6 +4155,20 @@
    "title": "Applied Scientist, Amazon Cryptographic Libraries, Amazon Cryptographic Libraries",
    "url": "https://www.amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries"
   },
+  "amazon.jobs/job/10630465": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer kiro",
+   "entry": false,
+   "first_seen": 1797440708,
+   "intern": false,
+   "last_seen": 1797440708,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Kiro",
+   "url": "https://www.amazon.jobs/en/jobs/10630465/software-development-engineer-kiro"
+  },
   "amazon.jobs/job/10630497": {
    "company": "Amazon",
    "ct": "amazon|software development engineer amazon leo e commerce",
@@ -37314,8 +37328,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4224,
- "saved_at": 1797440469,
+ "run_n": 4225,
+ "saved_at": 1797440767,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37701,7 +37715,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797440417.7536712,
    "sig": "a11139fa2cd9"
   },
