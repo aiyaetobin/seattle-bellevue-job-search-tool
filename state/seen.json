@@ -23465,6 +23465,20 @@
    "title": "Infrastructure engineer",
    "url": "https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2"
   },
+  "jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4": {
+   "company": "Writer",
+   "ct": "writer|design engineer",
+   "entry": false,
+   "first_seen": 1797464410,
+   "intern": false,
+   "last_seen": 1797464410,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797464237.435,
+   "source": "ashby:Writer",
+   "title": "Design engineer (US)",
+   "url": "https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4"
+  },
   "jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db": {
    "company": "Writer",
    "ct": "writer|design engineer",
@@ -37678,8 +37692,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4304,
- "saved_at": 1797464157,
+ "run_n": 4305,
+ "saved_at": 1797464455,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38644,7 +38658,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 46,
+   "fail": 47,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
