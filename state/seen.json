@@ -4884,6 +4884,20 @@
    "title": "Software Engineer",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557054037": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer security",
+   "entry": true,
+   "first_seen": 1797451530,
+   "intern": false,
+   "last_seen": 1797451530,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797450186,
+   "source": "simplify:newgrad",
+   "title": "Software Engineer Security",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557054069": {
    "company": "Microsoft",
    "ct": "microsoft|research intern research in software engineering ml systems agents",
@@ -5415,6 +5429,20 @@
    "source": "simplify:internships",
    "title": "Research Intern - AI GPU Optimization for Inference",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831"
+  },
+  "apply.careers.microsoft.com/careers/job/1970393557139312": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern efficient ai",
+   "entry": false,
+   "first_seen": 1797451530,
+   "intern": true,
+   "last_seen": 1797451530,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797450187,
+   "source": "simplify:internships",
+   "title": "Research Intern - Efficient AI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312"
   },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
@@ -8223,6 +8251,20 @@
    "source": "simplify:internships",
    "title": "AI Research Intern - Launch",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599"
+  },
+  "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600": {
+   "company": "CrowdStrike",
+   "ct": "crowdstrike|marketing and analytics launch intern",
+   "entry": false,
+   "first_seen": 1797451530,
+   "intern": true,
+   "last_seen": 1797451530,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797379200,
+   "source": "simplify:internships",
+   "title": "Marketing and Analytics Launch Intern",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600"
   },
   "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622": {
    "company": "CrowdStrike",
@@ -14612,7 +14654,7 @@
    "entry": true,
    "first_seen": 1797365112,
    "intern": false,
-   "last_seen": 1797365112,
+   "last_seen": 1797451530.8807886,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797348857,
@@ -16503,6 +16545,20 @@
    "source": "greenhouse:Databricks",
    "title": "Systems PhD - Software Engineer ",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002"
+  },
+  "greenhouse.io/job/8489274": {
+   "company": "Flexport",
+   "ct": "flexport|security engineer corporate security",
+   "entry": false,
+   "first_seen": 1797451530,
+   "intern": false,
+   "last_seen": 1797451530,
+   "loc": "Bellevue, Washington, United States",
+   "new": true,
+   "posted": 1797451344.0,
+   "source": "greenhouse:Flexport",
+   "title": "Security Engineer, Corporate Security",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8489274"
   },
   "greenhouse.io/job/8490141": {
    "company": "Flexport",
@@ -22773,7 +22829,7 @@
    "entry": false,
    "first_seen": 1797365112,
    "intern": false,
-   "last_seen": 1797365112,
+   "last_seen": 1797451530.8807886,
    "loc": "Seattle",
    "new": true,
    "posted": 1797292800.0,
@@ -32588,6 +32644,20 @@
    "title": "Research Scientist New Grad - Robotics Research",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473"
   },
+  "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research",
+   "entry": true,
+   "first_seen": 1797451530,
+   "intern": false,
+   "last_seen": 1797451530,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797379200,
+   "source": "simplify:newgrad",
+   "title": "Research Scientist - Robotics Research",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
+  },
   "nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607": {
    "company": "NVIDIA",
    "ct": "nvidia|compiler software engineering intern summer",
@@ -37440,8 +37510,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4261,
- "saved_at": 1797451256,
+ "run_n": 4262,
+ "saved_at": 1797451561,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37827,8 +37897,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797451216.1745992,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38407,7 +38476,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
