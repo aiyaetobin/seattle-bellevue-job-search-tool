@@ -20125,7 +20125,7 @@
    "entry": true,
    "first_seen": 1797010820,
    "intern": false,
-   "last_seen": 1797357317.6912608,
+   "last_seen": 1797444015.9148455,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -20353,7 +20353,7 @@
    "entry": true,
    "first_seen": 1797010820,
    "intern": false,
-   "last_seen": 1797357317.6912608,
+   "last_seen": 1797444015.9148455,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -20367,7 +20367,7 @@
    "entry": true,
    "first_seen": 1797010820,
    "intern": false,
-   "last_seen": 1797357317.6912608,
+   "last_seen": 1797444015.9148455,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -36204,6 +36204,20 @@
    "title": "Research Intern - AI GPU Optimization for Inference",
    "url": "https://zapply.jobs/l/d/microsoft-200071344?s=gh-internships-2027"
   },
+  "zapply.jobs/l/d/microsoft-200071502?s=gh-internships-2027": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern efficient ai",
+   "entry": false,
+   "first_seen": 1797444015,
+   "intern": true,
+   "last_seen": 1797444015,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": 1797440416.1448393,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Research Intern - Efficient AI",
+   "url": "https://zapply.jobs/l/d/microsoft-200071502?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/oracle-cummins-2437067?s=gh-new-grad-jobs-2027": {
    "company": "Cummins",
    "ct": "cummins|systems engineering product specialist",
@@ -37328,8 +37342,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4235,
- "saved_at": 1797443741,
+ "run_n": 4236,
+ "saved_at": 1797444052,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37715,13 +37729,14 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797443710.6640928,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797444015.9148455,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {

@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1057 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1057 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -814,6 +814,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🏫 | T-Mobile | Summer 2027 AI Product Innovation Internship | Bellevue, Washington |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ385135?s=gh-internships-2027) |
+| 🏫 | Microsoft | Research Intern - Efficient AI | Redmond, Washington, United States | 2026-12-16 | 2026-12-16 | [apply](https://zapply.jobs/l/d/microsoft-200071502?s=gh-internships-2027) |
 | 🏫 | Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
 | 🏫 | T-Mobile | AI Product Innovation Intern | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) |
 | 🏫 | Amazon | 2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD) | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) |
