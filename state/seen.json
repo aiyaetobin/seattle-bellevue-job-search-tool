@@ -3853,7 +3853,7 @@
    "entry": false,
    "first_seen": 1796978412,
    "intern": false,
-   "last_seen": 1797324915.6221402,
+   "last_seen": 1797411622.0867884,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796947200.0,
@@ -5198,7 +5198,7 @@
    "entry": false,
    "first_seen": 1796632216,
    "intern": true,
-   "last_seen": 1797324915.6221402,
+   "last_seen": 1797411622.0867884,
    "loc": "United States, Washington, Redmond",
    "new": true,
    "posted": 1796601600.0,
@@ -10152,7 +10152,7 @@
    "entry": false,
    "first_seen": 1796286013,
    "intern": true,
-   "last_seen": 1797324915.6221402,
+   "last_seen": 1797411622.0867884,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1794434011,
@@ -14006,7 +14006,7 @@
    "entry": false,
    "first_seen": 1797325222,
    "intern": false,
-   "last_seen": 1797325222,
+   "last_seen": 1797411622.0867884,
    "loc": "Bellevue, Washington, United States; Seattle, Washington, United States",
    "new": true,
    "posted": 1797325002.0,
@@ -21765,6 +21765,20 @@
    "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
    "url": "https://jobright.ai/jobs/info/6b217638f16ddea9fb4bf150?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b222d2c93b485be5433da38": {
+   "company": "Brooks Running",
+   "ct": "brooks running|run research data science intern undergraduate",
+   "entry": false,
+   "first_seen": 1797411622,
+   "intern": true,
+   "last_seen": 1797411622,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797292800.0,
+   "source": "markdown:jobright-data-interns",
+   "title": "Run Research Data Science Intern (Undergraduate)",
+   "url": "https://jobright.ai/jobs/info/6b222d2c93b485be5433da38?utm_campaign=1066&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -29318,7 +29332,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1797324915.6221402,
+   "last_seen": 1797411622.0867884,
    "loc": "Seattle, WA",
    "new": false,
    "posted": 1794365507,
@@ -37244,8 +37258,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4127,
- "saved_at": 1797411346,
+ "run_n": 4128,
+ "saved_at": 1797411720,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37631,12 +37645,14 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797411622.0867884,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797411622.0867884,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -38184,27 +38200,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797411622.0867884,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797411622.0867884,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797411622.0867884,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797411622.0867884,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797411622.0867884,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
