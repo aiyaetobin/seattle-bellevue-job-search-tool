@@ -2729,7 +2729,7 @@
    "ct": "amazon|network development engineer aws adc networking",
    "entry": false,
    "first_seen": 1796058310,
-   "last_seen": 1797356415.998453,
+   "last_seen": 1797443111.5503378,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "posted": 1795996800.0,
    "source": "amazon:seattle-area",
@@ -12611,7 +12611,7 @@
    "ct": "terrapower|reactor dfma engineer",
    "entry": false,
    "first_seen": 1796051111,
-   "last_seen": 1797356415.998453,
+   "last_seen": 1797443111.5503378,
    "loc": "Bellevue, Washington, United States",
    "posted": 1778702720.0,
    "source": "greenhouse:TerraPower",
@@ -14844,7 +14844,7 @@
    "entry": false,
    "first_seen": 1796837710,
    "intern": false,
-   "last_seen": 1797356415.998453,
+   "last_seen": 1797443111.5503378,
    "loc": "Kent, Washington",
    "new": true,
    "posted": 1793399488.0,
@@ -35584,7 +35584,7 @@
    "entry": false,
    "first_seen": 1797356415,
    "intern": true,
-   "last_seen": 1797356415,
+   "last_seen": 1797443111.5503378,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": null,
@@ -35598,7 +35598,7 @@
    "entry": false,
    "first_seen": 1797356415,
    "intern": true,
-   "last_seen": 1797356415,
+   "last_seen": 1797443111.5503378,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": null,
@@ -37328,8 +37328,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4232,
- "saved_at": 1797442841,
+ "run_n": 4233,
+ "saved_at": 1797443141,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37715,7 +37715,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797443111.5503378,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
