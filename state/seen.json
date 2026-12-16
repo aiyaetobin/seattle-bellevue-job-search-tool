@@ -4295,6 +4295,20 @@
    "title": "Security Engineer I, RTA Security Engineering",
    "url": "https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering"
   },
+  "amazon.jobs/job/10631549": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo",
+   "entry": false,
+   "first_seen": 1797463509,
+   "intern": false,
+   "last_seen": 1797463509,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo",
+   "url": "https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -37650,8 +37664,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4301,
- "saved_at": 1797463260,
+ "run_n": 4302,
+ "saved_at": 1797463570,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38616,7 +38630,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 43,
+   "fail": 44,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
