@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1062 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -514,7 +514,6 @@ _1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | Lambda | Software Engineer - Fleet Orchestration Data Platform | Bellevue Office | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd) |
 |  | Snowflake | Software Development Engineer | US-WA-Bellevue | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457) |
 |  | Anthropic | Research Engineer / Scientist,  Pretraining Alignment | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
-|  | Amazon | Software Development Engineer, Amazon MSK | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk) |
 |  | Amazon | Security Engineer, Stores Security - Healthcare Security  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624577/security-engineer-stores-security-healthcare-security) |
 |  | Apple | AIML - Machine Learning Researcher, MLR | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr) |
 |  | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://stripe.com/jobs/search?gh_jid=8465328) |
@@ -806,6 +805,7 @@ _1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
 |  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
+|  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
 
 ## Internships
 
@@ -813,6 +813,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | TerraPower | AI Developer Intern | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | 🏫 | Microsoft | Research Intern - Efficient AI | Redmond, WA | 2026-12-16 | 2026-12-16 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557139312) |
 | 🏫 | T-Mobile | Summer 2027 AI Product Innovation Internship | Bellevue, Washington |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ385135?s=gh-internships-2027) |
 | 🏫 | Microsoft | Research Intern - Efficient AI | Redmond, Washington, United States | 2026-12-16 | 2026-12-16 | [apply](https://zapply.jobs/l/d/microsoft-200071502?s=gh-internships-2027) |

@@ -13244,6 +13244,20 @@
    "title": "Program Engineer, RIM & TEDEV",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4544466009"
   },
+  "greenhouse.io/job/4557005009": {
+   "company": "TerraPower",
+   "ct": "terrapower|ai developer intern",
+   "entry": false,
+   "first_seen": 1797453013,
+   "intern": true,
+   "last_seen": 1797453013,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797452921.0,
+   "source": "greenhouse:TerraPower",
+   "title": "AI Developer Intern",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009"
+  },
   "greenhouse.io/job/4577764006": {
    "company": "CoreWeave",
    "ct": "coreweave|software engineer kubernetes",
@@ -37538,8 +37552,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4266,
- "saved_at": 1797452751,
+ "run_n": 4267,
+ "saved_at": 1797453043,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37925,7 +37939,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797453013.3707278,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38504,7 +38519,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 8,
+   "fail": 9,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
