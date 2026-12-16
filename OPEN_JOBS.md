@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1077 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1078 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -14,7 +14,6 @@ _1077 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Software Engineer, Ground Network Systems (Starlink) | Redmond, WA, United States | 2026-12-15 | 2026-12-15 | [apply](https://jobright.ai/jobs/info/6b2173293e9ec7da8310a734?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Ryan | Full Stack AI Engineer | Washington | 2026-12-14 | 2026-12-15 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Adobe | Software Development Engineer - 2027 University Graduate | Seattle, WA | 2026-12-14 | 2026-12-15 | [apply](https://careers.adobe.com/us/en/job/ADOBUSR173579EXTERNALENUS/Software-Development-Engineer-2027-University-Graduate) |
-| 🎓 | Cummins | Systems Engineering Product Specialist | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://zapply.jobs/l/d/oracle-cummins-2437067?s=gh-new-grad-jobs-2027) |
 | 🎓 | Microsoft | Software Engineer - CTJ - Poly | Redmond, WA, United States | 2026-12-14 | 2026-12-15 | [apply](https://jobright.ai/jobs/info/6b20a0e80f54700d3388fec1?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | ByteDance | Backend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://jobright.ai/jobs/info/6b2038938c0267a4944633ba?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | The Boeing Company | Associate Software Test Engineer | Kent, WA | 2026-12-13 | 2026-12-13 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) |
@@ -456,6 +455,9 @@ _1077 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
 |  | Databricks | Forward Deployed Engineer | Bellevue, Washington; Seattle, Washington | 2026-12-16 | 2026-12-16 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) |
 |  | SpaceX | Hardware Test Engineer (Starlink) | Redmond, WA | 2026-12-16 | 2026-12-16 | [apply](https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002) |
+|  | Amazon | Software Development Engineer, Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce) |
+|  | Amazon | Software Development Engineer, Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630498/software-development-engineer-amazon-leo-e-commerce) |
+|  | Amazon | Software Development Engineer, Tax and Account Compliance Tech, Tax and Account Compliance Tech | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630499/software-development-engineer-tax-and-account-compliance-tech-tax-and-account-compliance-tech) |
 |  | Amazon | Applied Scientist, Amazon Cryptographic Libraries, Amazon Cryptographic Libraries | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) |
 |  | Visa | SW Engineer | US - Bellevue, WA | 2026-12-15 | 2026-12-15 | [apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Bellevue-WA/SW-Engineer_REF088996W) |
 |  | NVIDIA | System Software Integration and CI Engineer | 4 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Integration-and-CI-Engineer_JR2031406) |
@@ -470,7 +472,6 @@ _1077 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Embedded Software Engineer, Amazon Leo Embedded Platform SW | Redmond, Washington, USA; US, WA, Redmond | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10629323/embedded-software-engineer-amazon-leo-embedded-platform-sw) |
 |  | Amazon | Embedded Software Engineer, Embedded Platform | Redmond, Washington, USA; US, WA, Redmond | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10629331/embedded-software-engineer-embedded-platform) |
 |  | Amazon | Software Development Engineer, S3 Repair | Seattle, Washington, USA; US, WA, Seattle | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10629008/software-development-engineer-s3-repair) |
-|  | Amazon | Software Development Engineer, ACE RTX | Redmond, Washington, USA; US, WA, Redmond | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10628282/software-development-engineer-ace-rtx) |
 |  | Apple |  Analytics Quality, Tools & Automation Engineer  | Seattle | 2026-12-15 | 2026-12-15 | [apply](https://jobs.apple.com/en-us/details/200699605/analytics-quality-tools-automation-engineer) |
 |  | Apple | Software Engineer, cloudOS Services | Seattle | 2026-12-15 | 2026-12-15 | [apply](https://jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services) |
 |  | Apple | Performance Qualification Engineer, PCC Release Engineering | Seattle | 2026-12-15 | 2026-12-15 | [apply](https://jobs.apple.com/en-us/details/200699881/performance-qualification-engineer-pcc-release-engineering) |
@@ -503,6 +504,7 @@ _1077 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Starbucks | decision scientist, Business Planning & Analysis | Seattle, WA, US | 2026-12-10 | 2026-12-10 | [apply](https://starbucks.eightfold.ai/careers/job/481082104039) |
 |  | Salesforce | Data Scientist - MTS | Washington - Bellevue | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953) |
 |  | CoreWeave | Software Engineer, Weave - W&B | San Francisco, CA / Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006) |
+|  | City of Seattle | Application Developer (ITP-B, BU) | Seattle, WA |  | 2026-12-10 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5575463/application-developer-itp-b-bu) |
 |  | Amazon | Software Development Engineer, AWS Quick | Seattle, Washington, USA; US, WA, Seattle | 2026-12-10 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick) |
 |  | Amazon | Software Development Engineer, AWS Simple Storage Service, S3  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-10 | 2026-12-10 | [apply](https://www.amazon.jobs/en/jobs/10626449/software-development-engineer-aws-simple-storage-service-s3) |
 |  | CoreWeave | Cloud Infrastructure Engineer | Dallas, TX / Bellevue, WA / Sunnyvale, CA | 2026-12-09 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) |
@@ -518,7 +520,6 @@ _1077 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Amazon MSK | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk) |
 |  | Amazon | Software Development Engineer, Amazon Customer Service | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624585/software-development-engineer-amazon-customer-service) |
 |  | Amazon | Software Development Engineer, AWS Context | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10625105/software-development-engineer-aws-context) |
-|  | Amazon | Software Development Engineer | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624601/software-development-engineer) |
 |  | Amazon | Security Engineer, Stores Security - Healthcare Security  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624577/security-engineer-stores-security-healthcare-security) |
 |  | Apple | AIML - Machine Learning Researcher, MLR | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr) |
 |  | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://stripe.com/jobs/search?gh_jid=8465328) |
@@ -805,7 +806,6 @@ _1077 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | Remitly | AI Native Software Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Agentic-Software-Engineer_R_105958) |
 |  | F5 | SRE, AI Inference Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/AI-Inference-Engineer_RP1038660) |
 |  | F5 | Forward Deployed Engineer lll | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Senior-Forward-Deployed-Engineer_RP1038791) |
-|  | Adobe | Research Engineer | Seattle | 2026-11-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
 
 ## Internships
 
