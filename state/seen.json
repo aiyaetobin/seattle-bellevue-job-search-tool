@@ -36996,6 +36996,20 @@
    "title": "Compiler Software Engineering Intern - Summer 2027",
    "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028607?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-jobs-2027": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1797450310,
+   "intern": false,
+   "last_seen": 1797450310,
+   "loc": "US, WA, Seattle",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Research Scientist, Robotics Research - PhD New College Grad 2027",
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/workday-philips-jobs-and-careers-594989?s=gh-internships-2027": {
    "company": "Philips",
    "ct": "philips|intern ai agentic embedded software development bothell wa summer",
@@ -37412,8 +37426,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4257,
- "saved_at": 1797450058,
+ "run_n": 4258,
+ "saved_at": 1797450341,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37799,7 +37813,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797450011.0772917,
    "sig": "a11139fa2cd9"
   },
