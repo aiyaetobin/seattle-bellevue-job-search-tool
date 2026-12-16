@@ -37192,6 +37192,20 @@
    "title": "Summer 2027 AI Engineering Internship",
    "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384737?s=gh-new-grad-jobs-2027"
   },
+  "zapply.jobs/l/d/workday-tmobile-external-REQ385135?s=gh-internships-2027": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer ai product innovation internship",
+   "entry": false,
+   "first_seen": 1797440417,
+   "intern": true,
+   "last_seen": 1797440417,
+   "loc": "Bellevue, Washington",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Summer 2027 AI Product Innovation Internship",
+   "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ385135?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027": {
    "company": "Viavi Solutions",
    "ct": "viavi solutions|engineering intern ms level",
@@ -37300,8 +37314,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4223,
- "saved_at": 1797440145,
+ "run_n": 4224,
+ "saved_at": 1797440469,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37687,7 +37701,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797440417.7536712,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
