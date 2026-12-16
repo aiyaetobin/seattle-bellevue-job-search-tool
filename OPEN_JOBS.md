@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1079 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1078 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -10,7 +10,6 @@ _1079 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) |
 | 🎓 | Amazon | Comms Specialist - AI - Chips & Quantum Computing - AI - Chips & Quantum Computing | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/jobs/10628702/apply) |
 | 🎓 | Google | Customer Solutions Engineer, AI Infrastructure, Google Cloud | Kirkland, WA, USA | 2026-12-15 | 2026-12-15 | [apply](https://www.google.com/about/careers/applications/jobs/results/134024962674434758) |
-| 🎓 | Cummins | Product Engineering Advisor | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://cummins.jobs/89807051F58240ABAD1300E3575217AB/job/) |
 | 🎓 | Accenture | AI Native Engineer - Technology | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691) |
 | 🎓 | SpaceX | Software Engineer, Ground Network Systems (Starlink) | Redmond, WA, United States | 2026-12-15 | 2026-12-15 | [apply](https://jobright.ai/jobs/info/6b2173293e9ec7da8310a734?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Ryan | Full Stack AI Engineer | Washington | 2026-12-14 | 2026-12-15 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
@@ -806,6 +805,7 @@ _1079 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | ERC Citizen Developer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/ERC-Intelligent-Automation-Analyst_REQ-0000136936) |
 |  | Remitly | AI Native Software Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Agentic-Software-Engineer_R_105958) |
 |  | F5 | SRE, AI Inference Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/AI-Inference-Engineer_RP1038660) |
+|  | F5 | Forward Deployed Engineer lll | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Senior-Forward-Deployed-Engineer_RP1038791) |
 
 ## Internships
 
@@ -864,6 +864,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Salesforce (internships) | Summer 2027 Intern - DevOps Engineer - Security & Government | 2 Locations incl. Seattle-area WA | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1) |
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | 2 Locations incl. Seattle-area WA | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | 🏫 | Salesforce | DevOps Engineer Intern, Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://go.vansh.nyc/1X0) |
+| 🏫 | GE Vernova | GE Vernova- Grid Engineering Internship - Summer 2026 | Bellevue |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5056822?s=gh-internships-2027) |
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-11 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | 🏫 | Microsoft | Research Intern - Quantum Error Correction | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
 | 🏫 | Crane Co. | Test Engineering Intern | Lynnwood, Washington |  | 2026-12-10 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027) |
@@ -947,7 +948,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NT) |
 | 🏫 | Moloco | Machine Learning Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | 🏫 | Moloco | Software Engineer Intern | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
-| 🏫 | Crane Co. | Intern Data Analytics - IT programs | Lynnwood, Washington |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | Crane Co. | Data Analytics Intern, IT Programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1NJ) |
 | 🏫 | Microsoft | UX Engineer: Intern Opportunities for University Students | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4496761586/) |
 | 🏫 | Microsoft | Applied Scientist: Internship Opportunities, Turing | Redmond, Washington, United States |  | 2026-12-01 | [apply](https://zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-data-science-jobs-2027) |
