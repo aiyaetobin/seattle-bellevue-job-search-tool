@@ -8158,7 +8158,7 @@
    "entry": true,
    "first_seen": 1796865612,
    "intern": false,
-   "last_seen": 1797298511.0134456,
+   "last_seen": 1797385212.0298367,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796796000.0,
@@ -17946,6 +17946,20 @@
    "source": "greenhouse:SpaceX",
    "title": "Test Operations Engineer (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8980096002?gh_jid=8980096002"
+  },
+  "greenhouse.io/job/8984921002": {
+   "company": "Databricks",
+   "ct": "databricks|forward deployed engineer",
+   "entry": false,
+   "first_seen": 1797385212,
+   "intern": false,
+   "last_seen": 1797385212,
+   "loc": "Bellevue, Washington; Seattle, Washington",
+   "new": true,
+   "posted": 1797385065.0,
+   "source": "greenhouse:Databricks",
+   "title": "Forward Deployed Engineer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002"
   },
   "greenhouse.io/job/8985662002": {
    "company": "SpaceX",
@@ -37132,8 +37146,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4038,
- "saved_at": 1797384939,
+ "run_n": 4039,
+ "saved_at": 1797385247,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
