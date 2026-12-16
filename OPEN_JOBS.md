@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1068 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1065 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -26,8 +26,8 @@ _1068 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | Backend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://jobright.ai/jobs/info/6b2038938c0267a4944633ba?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Microsoft | Software Engineer - Red Team | Redmond, WA | 2026-12-13 | 2026-12-14 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557136543) |
 | 🎓 | The Boeing Company | Associate Software Test Engineer | Kent, WA | 2026-12-13 | 2026-12-13 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) |
-| 🎓 | Olympus Corporation | Software Implementation Engineer I Job Details / Olympus Corporation of the Americas | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b0fde816aaa284d4e1fde16?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Olympus Corporation | Software Implementation Engineer I Job Details / Olympus Corporation of the Americas | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b0fde816aaa284d4e1fde16?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer (Missouri S&T Spring 2027) | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008?utm_source=aprameyak) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer (NC State Spring 2027) | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=aprameyak) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer (WashU Spring 2027) | Seattle, WA | 2026-12-12 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008?utm_source=aprameyak) |
@@ -485,16 +485,13 @@ _1068 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Central Tracking OTA | Redmond, Washington, USA; US, WA, Redmond | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10628145/software-development-engineer-central-tracking-ota) |
 |  | Amazon | Systems Development Engineer, Amazon Leo Government | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10625956/systems-development-engineer-amazon-leo-government) |
 |  | Stoke Space | Hardware Integration Engineer  | Kent, Washington | 2026-12-11 | 2026-12-11 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004) |
-|  | Blue Origin | Reliability Engineer - Satellite & Payloads - TeraWave | Greater Seattle Area | 2026-12-11 | 2026-12-11 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Reliability-Engineer---Satellite---Payloads---TeraWave_R77168) |
 |  | Blue Origin | EEE Parts Engineer — Satellite & Payloads - TeraWave | Greater Seattle Area | 2026-12-11 | 2026-12-11 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/EEE-Parts-Engineer---Satellite---Payloads---TeraWave_R77169) |
 |  | Boeing | Structures & Payloads Design Engineer | USA - Tukwila, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Structures---Payloads-Design-Engineer_JR2026500197-1) |
 |  | Boeing | Product Data Configuration Management Specialist - Engineering | USA - Tukwila, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715-1) |
 |  | DocuSign | Software Engineer | Seattle, Washington | 2026-12-11 | 2026-12-11 | [apply](https://careers.docusign.com/jobs/34357) |
-|  | Nordstrom | Project Specialist - Quality Assurance & Product Integrity, Hybrid (Seattle, WA) | Seattle, WA | 2026-12-11 | 2026-12-11 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Project-Specialist---Quality-Assurance---Product-Integrity--Hybrid--Seattle--WA-_R-876641) |
 |  | Salesforce | Site Reliability Engineer - Gov Cloud | 5 Locations incl. Seattle-area WA | 2026-12-11 | 2026-12-11 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273) |
 |  | Boeing (subsidiaries) | Product Data Configuration Management Specialist - Engineering | USA - Tukwila, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715) |
 |  | DocuSign | Software Engineer | Seattle, Washington | 2026-12-11 | 2026-12-11 | [apply](https://careers.docusign.com/jobs/34356) |
-|  | Cisco | AI Security Engineer (Remote) | 6 Locations incl. Seattle-area WA | 2026-12-11 | 2026-12-11 | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/New-York-New-York-US/AI-Security-Engineer--Remote-_2032659) |
 |  | SpaceX | Test Operations Engineer (Starlink) | Redmond, WA | 2026-12-11 | 2026-12-11 | [apply](https://boards.greenhouse.io/spacex/jobs/8980096002?gh_jid=8980096002) |
 |  | Amazon | SDE, Constellation Operations, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10627195/sde-constellation-operations-amazon-leo) |
 |  | Amazon | Data Engineer | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10627022/data-engineer) |
@@ -505,6 +502,7 @@ _1068 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 |  | Starbucks | decision scientist, Business Planning & Analysis | Seattle, WA, US | 2026-12-10 | 2026-12-10 | [apply](https://starbucks.eightfold.ai/careers/job/481082104039) |
 |  | Salesforce | Data Scientist - MTS | Washington - Bellevue | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953) |
 |  | CoreWeave | Software Engineer, Weave - W&B | San Francisco, CA / Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006) |
+|  | City of Seattle | Application Developer (ITP-B, BU) | Seattle, WA |  | 2026-12-10 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5575463/application-developer-itp-b-bu) |
 |  | Amazon | Software Development Engineer, AWS Quick | Seattle, Washington, USA; US, WA, Seattle | 2026-12-10 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick) |
 |  | CoreWeave | Cloud Infrastructure Engineer | Dallas, TX / Bellevue, WA / Sunnyvale, CA | 2026-12-09 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) |
 |  | Baseten | Docs Engineer | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e) |
@@ -577,7 +575,6 @@ _1068 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Vehicle Engineer, Aviation (Starlink) | Woodinville, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8967528002?gh_jid=8967528002) |
 |  | SpaceX | Flight Software Engineer (Starlink Mobile)  | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002) |
 |  | Plaid | Integrations Operations Engineer | Seattle Office | 2026-12-01 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07) |
-|  | Blue Origin | Blue Ring Emulation Engineer - (TS/SCI Desired) | Greater Seattle Area | 2026-12-01 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Blue-Ring-Emulation-Engineer----TS-SCI-Desired-_R70508) |
 |  | SpaceX | Infrastructure Security Engineer, Bare Metal & Platform | Seattle, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002) |
 |  | SpaceX | Wireless Software Engineer (Starlink) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) |
 |  | Amazon | Front-End Engineer, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10618399/front-end-engineer-amazon-leo) |
@@ -806,6 +803,9 @@ _1068 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
+|  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
+|  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
+|  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
 
 ## Internships
 
