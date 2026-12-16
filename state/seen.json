@@ -4211,6 +4211,20 @@
    "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
    "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd"
   },
+  "amazon.jobs/job/10630858": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer central infraops analytics team",
+   "entry": false,
+   "first_seen": 1797434710,
+   "intern": false,
+   "last_seen": 1797434710,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "amazon:seattle-area",
+   "title": "Data Engineer, Central InfraOps Analytics Team",
+   "url": "https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -14416,7 +14430,7 @@
    "entry": false,
    "first_seen": 1796655625,
    "intern": false,
-   "last_seen": 1797348011.3009412,
+   "last_seen": 1797434710.1113076,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796655435.0,
@@ -37272,8 +37286,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4204,
- "saved_at": 1797434451,
+ "run_n": 4205,
+ "saved_at": 1797434755,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
