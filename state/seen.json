@@ -10544,7 +10544,7 @@
    "entry": false,
    "first_seen": 1797182112,
    "intern": true,
-   "last_seen": 1797355216.0689518,
+   "last_seen": 1797441616.8931475,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797130163,
@@ -13482,7 +13482,7 @@
    "entry": false,
    "first_seen": 1796835618,
    "intern": false,
-   "last_seen": 1797355216.0689518,
+   "last_seen": 1797441616.8931475,
    "loc": "New York, NY / San Francisco, CA / Bellevue, WA",
    "new": true,
    "posted": 1796835584.0,
@@ -37328,8 +37328,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4227,
- "saved_at": 1797441347,
+ "run_n": 4228,
+ "saved_at": 1797441654,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37715,8 +37715,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 4,
-   "fail_since": 1797440417.7536712,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
