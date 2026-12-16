@@ -1,14 +1,14 @@
 # Job-type trends
 
-_Updated 2026-12-16 02:45 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-16 02:50 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 152 roles (previous 7 days: 179)
+## Last 7 days: 151 roles (previous 7 days: 180)
 
 Plus **62 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 79 | 52% | 78 | +1 |
+| 1 | General SWE / SDE | 78 | 52% | 79 | -1 |
 | 2 | Infra / cloud / DevOps / SRE | 21 | 14% | 31 | -10 |
 | 3 | ML / AI / applied science | 21 | 14% | 29 | -8 |
 | 4 | Data engineering / analytics | 7 | 5% | 2 | +5 |
@@ -31,14 +31,14 @@ Plus **62 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 21 | 31 | 19 | 9 |
 | Frontend / mobile / XR | 3 | 4 | 7 | 5 |
 | Solutions / support / sales eng | 2 | 6 | 0 | 2 |
-| General SWE / SDE | 79 | 78 | 50 | 40 |
+| General SWE / SDE | 78 | 79 | 50 | 40 |
 | Other | 2 | 3 | 3 | 3 |
-| **Total full-time** | 152 | 179 | 117 | 87 |
+| **Total full-time** | 151 | 180 | 117 | 87 |
 | Internships | 62 | 99 | 34 | 46 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 34
+- Amazon: 33
 - Boeing: 7
 - DMC Engineering: 6
 - Amazon Science: 5
