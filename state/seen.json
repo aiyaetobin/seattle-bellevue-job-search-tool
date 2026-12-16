@@ -18037,7 +18037,7 @@
    "entry": false,
    "first_seen": 1796669413,
    "intern": false,
-   "last_seen": 1797362415.5775197,
+   "last_seen": 1797449110.1605,
    "loc": "Woodinville, WA",
    "new": true,
    "posted": 1796669367.0,
@@ -25822,7 +25822,7 @@
    "ct": "snowflake|software engineer engineering systems continuous integration",
    "entry": false,
    "first_seen": 1796063710,
-   "last_seen": 1797362415.5775197,
+   "last_seen": 1797449110.1605,
    "loc": "US-WA-Bellevue",
    "posted": 1796063589.744,
    "source": "ashby:Snowflake",
@@ -36252,7 +36252,7 @@
    "entry": false,
    "first_seen": 1797362709,
    "intern": true,
-   "last_seen": 1797362709,
+   "last_seen": 1797449110.1605,
    "loc": "Redmond, Washington, United States",
    "new": true,
    "posted": 1797359109.6884406,
@@ -37398,8 +37398,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4253,
- "saved_at": 1797448856,
+ "run_n": 4254,
+ "saved_at": 1797449146,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37785,7 +37785,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797449110.1605,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
