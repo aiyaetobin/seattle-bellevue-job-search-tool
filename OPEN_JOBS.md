@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1077 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1076 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -536,7 +536,6 @@ _1077 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Zoox | Software Engineer - Perception Metrics Platform | Seattle, WA | 2026-12-07 | 2026-12-08 | [apply](https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452) |
 |  | SpaceX | Quality Systems Engineer  | Woodinville, WA | 2026-12-07 | 2026-12-07 | [apply](https://boards.greenhouse.io/spacex/jobs/8973368002?gh_jid=8973368002) |
 |  | Anthropic | Product Engineer, Finetuning  | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |
-|  | Amazon | Software Development Engineer, Fleet Telematics and Traceability | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-07 | 2026-12-07 | [apply](https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability) |
 |  | Apple | Software Applications Engineer - User Interface iOS | Seattle | 2026-12-07 | 2026-12-07 | [apply](https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios) |
 |  | DoorDash | Software Engineer, Compute | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) |
 |  | Snap | Software Engineer, C++, Specs | 2 Locations incl. Seattle-area WA | 2026-12-05 | 2026-12-05 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693-1) |
@@ -806,6 +805,7 @@ _1077 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | F5 | SRE, AI Inference Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/AI-Inference-Engineer_RP1038660) |
 |  | F5 | Forward Deployed Engineer lll | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Senior-Forward-Deployed-Engineer_RP1038791) |
 |  | Adobe | Research Engineer | Seattle | 2026-11-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
+|  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
 
 ## Internships
 
