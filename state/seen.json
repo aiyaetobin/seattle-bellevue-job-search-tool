@@ -4239,6 +4239,20 @@
    "title": "Data Engineer, Central InfraOps Analytics Team",
    "url": "https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team"
   },
+  "amazon.jobs/job/10630886": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer network operations",
+   "entry": false,
+   "first_seen": 1797445817,
+   "intern": false,
+   "last_seen": 1797445817,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Network Operations",
+   "url": "https://www.amazon.jobs/en/jobs/10630886/software-development-engineer-network-operations"
+  },
   "amazon.jobs/job/10631051": {
    "company": "Amazon",
    "ct": "amazon|business intelligence engineer amer data center capacity delivery",
@@ -21957,7 +21971,7 @@
    "entry": false,
    "first_seen": 1796753414,
    "intern": false,
-   "last_seen": 1797359414.314982,
+   "last_seen": 1797445817.5800455,
    "loc": "Seattle",
    "new": true,
    "posted": 1796688000.0,
@@ -22766,6 +22780,20 @@
    "source": "apple:seattle",
    "title": "Software Engineer, cloudOS Services",
    "url": "https://jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services"
+  },
+  "jobs.apple.com/en-us/details/200699911/ase-observability-engineer": {
+   "company": "Apple",
+   "ct": "apple|ase observability engineer",
+   "entry": false,
+   "first_seen": 1797445817,
+   "intern": false,
+   "last_seen": 1797445817,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "apple:seattle",
+   "title": "ASE Observability Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200699911/ase-observability-engineer"
   },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
@@ -32760,7 +32788,7 @@
    "entry": true,
    "first_seen": 1796580611,
    "intern": false,
-   "last_seen": 1797359414.314982,
+   "last_seen": 1797445817.5800455,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -37370,8 +37398,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4242,
- "saved_at": 1797445561,
+ "run_n": 4243,
+ "saved_at": 1797445915,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37757,7 +37785,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797445817.5800455,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38310,27 +38339,32 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797445817.5800455,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797445817.5800455,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797445817.5800455,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797445817.5800455,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797445817.5800455,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
