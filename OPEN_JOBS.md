@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1065 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -463,6 +463,7 @@ _1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Tax and Account Compliance Tech, Tax and Account Compliance Tech | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630499/software-development-engineer-tax-and-account-compliance-tech-tax-and-account-compliance-tech) |
 |  | Amazon | Data Engineer, Central InfraOps Analytics Team | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team) |
 |  | Amazon | Business Intelligence Engineer, AMER Data Center Capacity Delivery | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10631051/business-intelligence-engineer-amer-data-center-capacity-delivery) |
+|  | Apple | Machine Translation Quality Engineer | Seattle | 2026-12-16 | 2026-12-16 | [apply](https://jobs.apple.com/en-us/details/200694940/machine-translation-quality-engineer) |
 |  | Apple | ASE Observability Engineer | Seattle | 2026-12-16 | 2026-12-16 | [apply](https://jobs.apple.com/en-us/details/200699911/ase-observability-engineer) |
 |  | Visa | SW Engineer | US - Bellevue, WA | 2026-12-15 | 2026-12-15 | [apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Bellevue-WA/SW-Engineer_REF088996W) |
 |  | NVIDIA | System Software Integration and CI Engineer | 4 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Integration-and-CI-Engineer_JR2031406) |
@@ -805,7 +806,6 @@ _1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
-|  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 
 ## Internships
 

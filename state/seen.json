@@ -22553,6 +22553,20 @@
    "title": "Software Development Engineer, Vision Products Software",
    "url": "https://jobs.apple.com/en-us/details/200694513/software-development-engineer-vision-products-software"
   },
+  "jobs.apple.com/en-us/details/200694940/machine-translation-quality-engineer": {
+   "company": "Apple",
+   "ct": "apple|machine translation quality engineer",
+   "entry": false,
+   "first_seen": 1797465309,
+   "intern": false,
+   "last_seen": 1797465309,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "apple:seattle",
+   "title": "Machine Translation Quality Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200694940/machine-translation-quality-engineer"
+  },
   "jobs.apple.com/en-us/details/200695237/software-engineer-application-developer-experience": {
    "company": "Apple",
    "ct": "apple|software engineer application developer experience",
@@ -37692,8 +37706,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4307,
- "saved_at": 1797465076,
+ "run_n": 4308,
+ "saved_at": 1797465339,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38079,7 +38093,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797465309.5561872,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38658,7 +38673,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 49,
+   "fail": 50,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
