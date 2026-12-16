@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1060 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -43,7 +43,6 @@ _1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Boeing (subsidiaries) | Associate Software Test Engineer | USA - Kent, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709) |
 | 🎓 | Boeing | Associate Software Test Engineer | USA - Kent, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709-1) |
 | 🎓 | University of Washington | Research Scientist 1 - UW Virology Lab - Temporary | Seattle, WA | 2026-12-11 | 2026-12-13 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297) |
-| 🎓 | Seattle Children's Hospital | Research Scientist I - Heczey Lab | Seattle, WA | 2026-12-11 | 2026-12-13 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/en-US/external/job/Seattle-WA/Research-Scientist-I---Heczey-Lab_R265531) |
 | 🎓 | Microsoft | Software Engineer - CTJ - TS/SCI | Reston, VA · Redmond, WA · MD | 2026-12-11 | 2026-12-11 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |
 | 🎓 | DigitalOcean | Associate Cloud Support Engineer | Seattle, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6b1c6fff75a7562d0085cef0?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Chewy | Software Engineer I | Bellevue, WA, United States | 2026-12-11 | 2026-12-11 | [apply](https://jobright.ai/jobs/info/6affa53c865dbcc3f26fe29d?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -81,7 +80,6 @@ _1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Electroimpact | Software Programmer | Mukilteo, WA | 2026-12-04 | 2026-12-06 | [apply](https://portal.dynamicsats.com/JobListing/Details/06afd8b2-ca70-435a-80d3-55ecefe3b361/cb80f2d9-d744-f111-88b5-0022480923be) |
 | 🎓 | SingleStore | Software Engineer-Helios-New Grad 2027 | Seattle, WA | 2026-12-04 | 2026-12-09 | [apply](https://grnh.se/kn03vnhi1us) |
 | 🎓 | Microsoft | Data and Applied Scientist | Redmond, WA | 2026-12-03 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114664) |
-| 🎓 | SpaceX | RF Front-End Module Design Engineer - RFIC Engineering | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) |
 | 🎓 | Anduril | 2027 Early Career Systems Engineer | Seattle, WA | 2026-12-03 | 2026-12-10 | [apply](https://grnh.se/v7u1aibk7us) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
 | 🎓 | Whatnot | Machine Learning Engineer, Applied AI | Seattle, WA |  | 2026-12-01 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/RI0Y07c-machine-learning-engineer-applied-ai) |
@@ -263,7 +261,6 @@ _1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | TikTok | Research Scientist Graduate | Seattle, WA | 2026-10-13 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7695929967028750645) |
 | 🎓 | TikTok | Research Scientist New Grad | Seattle, WA | 2026-10-13 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7695927144126253317) |
 | 🎓 | TikTok | New Grad 2027: Research Scientist Graduate | Seattle, WA | 2026-10-13 | 2026-11-30 | [apply](https://go.vansh.nyc/Dh) |
-| 🎓 | Meta | Software Engineer - Systems | Bellevue, WA | 2026-10-10 | 2026-12-03 | [apply](https://www.metacareers.com/jobs/1515325607094247) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - Conversational AI | Seattle, WA | 2026-10-09 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7670685495206857013) |
 | 🎓 | TikTok | New Grad 2027: Machine Learning Engineer, Conversational AI | Seattle, WA | 2026-10-09 | 2026-11-30 | [apply](https://go.vansh.nyc/HY) |
 | 🎓 | Anduril | 2027 Early Career Systems Engineer | Seattle, Washington, United States | 2026-10-09 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007) |
@@ -279,6 +276,7 @@ _1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | West Monroe | Data & Analytics Consultant | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://westmonroe.com/careers/job-details-students?gh_jid=6167522004) |
 | 🎓 | Atlassian | Data Engineer New Grad | Seattle, WA | 2026-10-05 | 2026-11-30 | [apply](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job) |
 | 🎓 | Atlassian | New Grad 2027: Data Engineer | Seattle, WA | 2026-10-05 | 2026-11-30 | [apply](https://go.vansh.nyc/1u2) |
+| 🎓 | Meta | Software Engineer - Systems | Bellevue, WA | 2026-10-02 | 2026-12-16 | [apply](https://www.metacareers.com/jobs/2590816078008008) |
 | 🎓 | ExtraHop | Support Engineer I \| Seattle, WA | Seattle, WA | 2026-10-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/extrahopnetworks/jobs/6215921004) |
 | 🎓 | Amazon | Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC | Seattle, WA | 2026-10-02 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc) |
 | 🎓 | Imagine One | Hardware/Software Management Support | Washington, USA | 2026-10-02 | 2026-11-30 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&jobId=584389) |
@@ -290,7 +288,6 @@ _1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Whatnot | Software Engineer, Data Developer Platform | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/qqW5amq-software-engineer-data-developer-platform) |
 | 🎓 | Whatnot | Software Engineer, Safety Experience | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/TTSIua2-software-engineer-safety-experience) |
 | 🎓 | Whatnot | Data Scientist, Seller Merchant | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://www.ycombinator.com/companies/whatnot/jobs/niF7oVu-data-scientist-seller-merchant) |
-| 🎓 | University of Washington | Research Scientist/Engineer Assistant | Seattle, WA | 2026-10-01 | 2026-11-30 | [apply](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1) |
 | 🎓 | Atlassian | Data Scientist Graduate | Seattle, WA | 2026-09-30 | 2026-11-30 | [apply](https://campus-americas.icims.com/jobs/26000/data-scientist%2c-2027-graduate-u.s./job) |
 | 🎓 | Atlassian | New Grad 2027: Data Scientist (Master's) | Seattle, WA | 2026-09-30 | 2026-11-30 | [apply](https://go.vansh.nyc/1tY) |
 | 🎓 | Meta | Software Engineer - Machine Learning | Seattle, WA | 2026-09-29 | 2026-12-11 | [apply](https://www.metacareers.com/jobs/1411980221041400) |
@@ -806,6 +803,9 @@ _1063 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
 |  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
+|  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
+|  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
+|  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
 
 ## Internships
 
@@ -813,6 +813,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | T-Mobile | Summer 2027 AI Product Innovation Internship | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) |
+| 🏫 | TerraPower | AI Developer Intern | Bellevue, WA |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/greenhouse-terrapowerllc-4557005009?s=gh-internships-2027) |
 | 🏫 | TerraPower | AI Developer Intern | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | 🏫 | Microsoft | Research Intern - Efficient AI | Redmond, WA | 2026-12-16 | 2026-12-16 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557139312) |
 | 🏫 | T-Mobile | Summer 2027 AI Product Innovation Internship | Bellevue, Washington |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ385135?s=gh-internships-2027) |
@@ -905,6 +907,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Smartsheet Job Ads | Product Management Internship - AI Experiences Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
 | 🏫 | EngRadar | Software Engineering Intern | Tukwila, WA | 2026-12-06 | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4498940810/) |
 | 🏫 | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA | 2026-12-06 | 2026-12-13 | [apply](https://zapply.jobs/l/d/greenhouse-usafacts-4532708009?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA | 2026-12-06 | 2026-12-13 | [apply](https://zapply.jobs/l/d/greenhouse-usafacts-4532708009?s=gh-internships-2027) |
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf) |
 | 🏫 | Microsoft | Research Intern - AI System Architecture Modeling and Performance | Redmond, WA +1 | 2026-12-05 | 2026-12-05 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115280) |
 | 🏫 | TerraPower | Operations Technical Data Intern | Everett, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |

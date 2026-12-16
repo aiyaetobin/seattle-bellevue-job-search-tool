@@ -32414,6 +32414,20 @@
    "title": "Research Scientist Intern - Robotics",
    "url": "https://www.metacareers.com/jobs/2586686598441521"
   },
+  "metacareers.com/jobs/2590816078008008": {
+   "company": "Meta",
+   "ct": "meta|software engineer systems",
+   "entry": true,
+   "first_seen": 1797454814,
+   "intern": false,
+   "last_seen": 1797454814,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1790974814.8713636,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Engineer - Systems",
+   "url": "https://www.metacareers.com/jobs/2590816078008008"
+  },
   "metacareers.com/jobs/2615214025585454": {
    "company": "Meta",
    "ct": "meta|research scientist intern multi agent systems and memory",
@@ -34320,6 +34334,20 @@
    "title": "Summer 2027 AI Engineering Internship",
    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737"
   },
+  "tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135": {
+   "company": "T-Mobile",
+   "ct": "t mobile|summer ai product innovation internship",
+   "entry": false,
+   "first_seen": 1797454814,
+   "intern": true,
+   "last_seen": 1797454814,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797454814.854939,
+   "source": "markdown:speedyapply-ai-interns-2027",
+   "title": "Summer 2027 AI Product Innovation Internship",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135"
+  },
   "tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364": {
    "company": "T-Mobile",
    "ct": "t mobile|summer software engineering ai data intelligence internship",
@@ -35994,6 +36022,20 @@
    "title": "Network Operations Engineer (Starlink Mobile)",
    "url": "https://zapply.jobs/l/d/greenhouse-spacex-8975263002?s=gh-new-grad-it-jobs-2027"
   },
+  "zapply.jobs/l/d/greenhouse-terrapowerllc-4557005009?s=gh-internships-2027": {
+   "company": "TerraPower",
+   "ct": "terrapower|ai developer intern",
+   "entry": false,
+   "first_seen": 1797454814,
+   "intern": true,
+   "last_seen": 1797454814,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": null,
+   "source": "markdown:zapply-interns-2027",
+   "title": "AI Developer Intern",
+   "url": "https://zapply.jobs/l/d/greenhouse-terrapowerllc-4557005009?s=gh-internships-2027"
+  },
   "zapply.jobs/l/d/greenhouse-truveta-6249810004?s=gh-internships-2027": {
    "company": "Truveta",
    "ct": "truveta|winter software engineering intern",
@@ -37566,8 +37608,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4272,
- "saved_at": 1797454541,
+ "run_n": 4273,
+ "saved_at": 1797454848,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37953,7 +37995,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797454814.7566152,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38532,7 +38575,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 14,
+   "fail": 15,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
