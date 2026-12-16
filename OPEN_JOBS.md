@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1057 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1058 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -439,6 +439,7 @@ _1057 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Flexport | Security Engineer, Product Security | Bellevue, Washington, United States | 2026-12-16 | 2026-12-16 | [apply](https://job-boards.greenhouse.io/flexport/jobs/8490141) |
 |  | Lambda | People Data & Insights Analyst | Bellevue Office | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4) |
 |  | Databricks | Forward Deployed Engineer | Bellevue, Washington; Seattle, Washington | 2026-12-16 | 2026-12-16 | [apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) |
 |  | SpaceX | Hardware Test Engineer (Starlink) | Redmond, WA | 2026-12-16 | 2026-12-16 | [apply](https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002) |
@@ -805,7 +806,6 @@ _1057 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
 |  | Shield AI | Ground System Full Stack Software Engineer (R4787) | Seattle, WA, US | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/fe8d16f9-53a0-49f9-9014-73f0c93253e4) |
 |  | Nuance Labs | Member of Technical Staff — Product Engineer | Seattle, Washington | 2026-10-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4470870009) |
-|  | Perplexity | Member of Technical Staff (Site Reliability Engineer, Cloud Infrastructure) | Seattle | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/5fe2b80d-9d59-42bb-90e6-9a0b78d7d403) |
 
 ## Internships
 

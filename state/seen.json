@@ -16504,6 +16504,20 @@
    "title": "Systems PhD - Software Engineer ",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002"
   },
+  "greenhouse.io/job/8490141": {
+   "company": "Flexport",
+   "ct": "flexport|security engineer product security",
+   "entry": false,
+   "first_seen": 1797449709,
+   "intern": false,
+   "last_seen": 1797449709,
+   "loc": "Bellevue, Washington, United States",
+   "new": true,
+   "posted": 1797449421.0,
+   "source": "greenhouse:Flexport",
+   "title": "Security Engineer, Product Security",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8490141"
+  },
   "greenhouse.io/job/8565090002": {
    "company": "SpaceX",
    "ct": "spacex|hardware test engineer starlink",
@@ -37398,8 +37412,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4255,
- "saved_at": 1797449443,
+ "run_n": 4256,
+ "saved_at": 1797449741,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37785,8 +37799,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797449110.1605,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
