@@ -16512,7 +16512,7 @@
    "entry": false,
    "first_seen": 1796769015,
    "intern": false,
-   "last_seen": 1797375315.2586002,
+   "last_seen": 1797462013.6953282,
    "loc": "San Francisco, Seattle",
    "new": true,
    "posted": 1796768888.0,
@@ -24085,7 +24085,7 @@
    "entry": false,
    "first_seen": 1796250013,
    "intern": false,
-   "last_seen": 1797375315.2586002,
+   "last_seen": 1797462013.6953282,
    "loc": "Seattle",
    "new": true,
    "posted": 1787658143.562,
@@ -25310,7 +25310,7 @@
    "ct": "plaid|software engineer security engineering",
    "entry": false,
    "first_seen": 1796051111,
-   "last_seen": 1797375315.2586002,
+   "last_seen": 1797462013.6953282,
    "loc": "Seattle Office",
    "posted": 1792543066.534,
    "source": "ashby:Plaid",
@@ -34662,7 +34662,7 @@
    "entry": false,
    "first_seen": 1797115514,
    "intern": true,
-   "last_seen": 1797375315.2586002,
+   "last_seen": 1797462013.6953282,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797033600.0,
@@ -37636,8 +37636,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4296,
- "saved_at": 1797461740,
+ "run_n": 4297,
+ "saved_at": 1797462050,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38023,7 +38023,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797462013.6953282,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38602,7 +38603,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 38,
+   "fail": 39,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
