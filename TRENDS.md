@@ -1,10 +1,10 @@
 # Job-type trends
 
-_Updated 2026-12-16 15:55 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-16 16:00 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 142 roles (previous 7 days: 187)
+## Last 7 days: 141 roles (previous 7 days: 188)
 
-Plus **63 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md.
+Plus **62 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Plus **63 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | 5 | Embedded / firmware / hardware | 6 | 4% | 12 | -6 |
 | 6 | QA / test automation | 6 | 4% | 3 | +3 |
 | 7 | Security | 4 | 3% | 10 | -6 |
-| 8 | Frontend / mobile / XR | 3 | 2% | 4 | -1 |
+| 8 | Frontend / mobile / XR | 2 | 1% | 5 | -3 |
 | 9 | Other | 2 | 1% | 3 | -1 |
 | 10 | Solutions / support / sales eng | 2 | 1% | 5 | -3 |
 
@@ -29,16 +29,16 @@ Plus **63 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | QA / test automation | 6 | 3 | 4 | 2 |
 | Embedded / firmware / hardware | 6 | 12 | 5 | 4 |
 | Infra / cloud / DevOps / SRE | 19 | 33 | 19 | 9 |
-| Frontend / mobile / XR | 3 | 4 | 7 | 5 |
+| Frontend / mobile / XR | 2 | 5 | 7 | 5 |
 | Solutions / support / sales eng | 2 | 5 | 1 | 2 |
 | General SWE / SDE | 72 | 85 | 50 | 35 |
 | Other | 2 | 3 | 3 | 3 |
-| **Total full-time** | 142 | 187 | 115 | 84 |
-| Internships | 63 | 99 | 33 | 49 |
+| **Total full-time** | 141 | 188 | 115 | 84 |
+| Internships | 62 | 99 | 33 | 49 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 36
+- Amazon: 35
 - Boeing: 7
 - DMC Engineering: 6
 - Amazon Science: 5
