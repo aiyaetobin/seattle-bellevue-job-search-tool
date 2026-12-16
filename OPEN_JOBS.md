@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1065 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -12,6 +12,7 @@ _1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Microsoft | Software Engineer Security | Redmond, WA | 2026-12-16 | 2026-12-16 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
 | 🎓 | NVIDIA | Research Scientist - Robotics Research | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) |
 | 🎓 | Microsoft | Software Engineer - CTJ - Poly | Redmond, WA, United States | 2026-12-16 | 2026-12-16 | [apply](https://jobright.ai/jobs/info/6b226328665b591caac39b93?utm_campaign=Software%20Engineering&utm_source=1103) |
+| 🎓 | Amazon | Security Engineer I, RTA Security Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering) |
 | 🎓 | Shield AI | Structures Design Engineer I, Launch & Recovery (6751) | Seattle, WA, US | 2026-12-15 | 2026-12-15 | [apply](https://jobs.ashbyhq.com/shield/ad3adcde-7061-4503-af4d-e2c7de6c91a9) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) |
 | 🎓 | Amazon | Comms Specialist - AI - Chips & Quantum Computing - AI - Chips & Quantum Computing | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/jobs/10628702/apply) |
@@ -805,7 +806,6 @@ _1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
-|  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 
 ## Internships
 

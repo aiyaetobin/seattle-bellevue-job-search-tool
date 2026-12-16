@@ -4281,6 +4281,20 @@
    "title": "Business Intelligence Engineer, AMER Data Center Capacity Delivery",
    "url": "https://www.amazon.jobs/en/jobs/10631051/business-intelligence-engineer-amer-data-center-capacity-delivery"
   },
+  "amazon.jobs/job/10631544": {
+   "company": "Amazon",
+   "ct": "amazon|security engineer i rta security engineering",
+   "entry": true,
+   "first_seen": 1797463214,
+   "intern": false,
+   "last_seen": 1797463214,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "amazon:seattle-area",
+   "title": "Security Engineer I, RTA Security Engineering",
+   "url": "https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -13636,7 +13650,7 @@
    "entry": false,
    "first_seen": 1796944212,
    "intern": false,
-   "last_seen": 1797376810.1396625,
+   "last_seen": 1797463214.446122,
    "loc": "Dallas, TX / Bellevue, WA / Sunnyvale, CA",
    "new": true,
    "posted": 1796850375.0,
@@ -22843,7 +22857,7 @@
    "entry": false,
    "first_seen": 1796770510,
    "intern": false,
-   "last_seen": 1797376810.1396625,
+   "last_seen": 1797463214.446122,
    "loc": "Seattle",
    "new": true,
    "posted": 1796688000.0,
@@ -34270,7 +34284,7 @@
    "entry": false,
    "first_seen": 1796770510,
    "intern": true,
-   "last_seen": 1797376810.1396625,
+   "last_seen": 1797463214.446122,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796688000.0,
@@ -37636,8 +37650,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4300,
- "saved_at": 1797462961,
+ "run_n": 4301,
+ "saved_at": 1797463260,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38602,7 +38616,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 42,
+   "fail": 43,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },

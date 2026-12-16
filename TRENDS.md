@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-16 23:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-16 23:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 147 roles (previous 7 days: 188)
+## Last 7 days: 148 roles (previous 7 days: 188)
 
 Plus **66 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md.
 
@@ -12,7 +12,7 @@ Plus **66 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | 2 | ML / AI / applied science | 21 | 14% | 30 | -9 |
 | 3 | Infra / cloud / DevOps / SRE | 18 | 12% | 34 | -16 |
 | 4 | Data engineering / analytics | 8 | 5% | 3 | +5 |
-| 5 | Security | 7 | 5% | 9 | -2 |
+| 5 | Security | 8 | 5% | 9 | -1 |
 | 6 | Embedded / firmware / hardware | 6 | 4% | 11 | -5 |
 | 7 | Other | 6 | 4% | 4 | +2 |
 | 8 | QA / test automation | 6 | 4% | 3 | +3 |
@@ -25,7 +25,7 @@ Plus **66 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|
 | Data engineering / analytics | 8 | 3 | 6 | 6 |
 | ML / AI / applied science | 21 | 30 | 17 | 14 |
-| Security | 7 | 9 | 6 | 4 |
+| Security | 8 | 9 | 6 | 4 |
 | QA / test automation | 6 | 3 | 4 | 2 |
 | Embedded / firmware / hardware | 6 | 11 | 6 | 4 |
 | Infra / cloud / DevOps / SRE | 18 | 34 | 20 | 9 |
@@ -33,12 +33,12 @@ Plus **66 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 2 | 4 | 2 | 2 |
 | General SWE / SDE | 71 | 85 | 55 | 33 |
 | Other | 6 | 4 | 3 | 3 |
-| **Total full-time** | 147 | 188 | 126 | 82 |
+| **Total full-time** | 148 | 188 | 126 | 82 |
 | Internships | 66 | 99 | 32 | 46 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 39
+- Amazon: 40
 - Boeing: 7
 - Apple: 6
 - DMC Engineering: 6
