@@ -1,19 +1,19 @@
 # Job-type trends
 
-_Updated 2026-12-16 00:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-16 00:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 151 roles (previous 7 days: 176)
+## Last 7 days: 152 roles (previous 7 days: 176)
 
 Plus **61 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 78 | 52% | 76 | +2 |
+| 1 | General SWE / SDE | 78 | 51% | 76 | +2 |
 | 2 | Infra / cloud / DevOps / SRE | 21 | 14% | 31 | -10 |
 | 3 | ML / AI / applied science | 21 | 14% | 29 | -8 |
 | 4 | Data engineering / analytics | 7 | 5% | 2 | +5 |
 | 5 | Embedded / firmware / hardware | 7 | 5% | 12 | -5 |
-| 6 | QA / test automation | 5 | 3% | 4 | +1 |
+| 6 | QA / test automation | 6 | 4% | 4 | +2 |
 | 7 | Security | 5 | 3% | 9 | -4 |
 | 8 | Frontend / mobile / XR | 3 | 2% | 4 | -1 |
 | 9 | Other | 2 | 1% | 3 | -1 |
@@ -26,14 +26,14 @@ Plus **61 internships** (previous 7 days: 99), listed separately in OPEN_JOBS.md
 | Data engineering / analytics | 7 | 2 | 6 | 6 |
 | ML / AI / applied science | 21 | 29 | 19 | 12 |
 | Security | 5 | 9 | 5 | 3 |
-| QA / test automation | 5 | 4 | 3 | 2 |
+| QA / test automation | 6 | 4 | 3 | 2 |
 | Embedded / firmware / hardware | 7 | 12 | 5 | 3 |
 | Infra / cloud / DevOps / SRE | 21 | 31 | 20 | 9 |
 | Frontend / mobile / XR | 3 | 4 | 7 | 5 |
 | Solutions / support / sales eng | 2 | 6 | 0 | 3 |
 | General SWE / SDE | 78 | 76 | 50 | 39 |
 | Other | 2 | 3 | 3 | 3 |
-| **Total full-time** | 151 | 176 | 118 | 85 |
+| **Total full-time** | 152 | 176 | 118 | 85 |
 | Internships | 61 | 99 | 34 | 47 |
 
 ## Most active companies, last 7 days
