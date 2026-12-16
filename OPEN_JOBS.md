@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1060 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1057 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -19,7 +19,6 @@ _1060 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Ryan | Full Stack AI Engineer | Washington | 2026-12-14 | 2026-12-15 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Adobe | Software Development Engineer - 2027 University Graduate | Seattle, WA | 2026-12-14 | 2026-12-15 | [apply](https://careers.adobe.com/us/en/job/ADOBUSR173579EXTERNALENUS/Software-Development-Engineer-2027-University-Graduate) |
 | 🎓 | ByteDance | Backend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://jobright.ai/jobs/info/6b2038938c0267a4944633ba?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Microsoft | Software Engineer - Red Team | Redmond, WA | 2026-12-13 | 2026-12-14 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557136543) |
 | 🎓 | The Boeing Company | Associate Software Test Engineer | Kent, WA | 2026-12-13 | 2026-12-13 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I Job Details / Olympus Corporation of the Americas | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b0fde816aaa284d4e1fde16?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -67,7 +66,6 @@ _1060 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1VF) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ27736.1 | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://www.amazon.jobs/jobs/10623945/apply) |
 | 🎓 | FS Studio | Robot Teleoperator | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
-| 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Amazon.com | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-08 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10626301/applied-scientist-i-amazon-lists?cmpid=DA_INAD200785B) |
 | 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577?utm_source=aprameyak) |
@@ -505,7 +503,6 @@ _1060 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snowflake | Software Development Engineer | US-WA-Bellevue | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457) |
 |  | Anthropic | Research Engineer / Scientist,  Pretraining Alignment | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
 |  | Amazon | Software Development Engineer, Amazon MSK | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk) |
-|  | Amazon | Software Development Engineer, Amazon Customer Service | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624585/software-development-engineer-amazon-customer-service) |
 |  | Amazon | Security Engineer, Stores Security - Healthcare Security  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624577/security-engineer-stores-security-healthcare-security) |
 |  | Apple | AIML - Machine Learning Researcher, MLR | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr) |
 |  | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://stripe.com/jobs/search?gh_jid=8465328) |
@@ -806,6 +803,9 @@ _1060 full-time roles and 618 internships. 🎓 = looks entry-level / new-grad. 
 |  | Perplexity | Member of Technical Staff (Site Reliability Engineer, Cloud Infrastructure) | Seattle | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/5fe2b80d-9d59-42bb-90e6-9a0b78d7d403) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, GPU Cluster Infrastructure) | Seattle | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/886f4ab3-e691-45ed-b2db-069edf6f5413) |
 |  | Zoox | Machine Learning Engineer - Vision Foundation Models | Seattle, WA | 2026-10-27 | 2026-11-30 | [apply](https://jobs.lever.co/zoox/06f146c2-25f6-40fd-8393-4f92ce518929) |
+|  | DocuSign | Cloud Ops Engineer | Seattle, Washington | 2026-10-27 | 2026-11-30 | [apply](https://careers.docusign.com/jobs/30602) |
+|  | Starfish Space | Embedded Software Engineer | Tukwila, Washington | 2026-10-26 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/b9e696b4-6306-4730-a9c5-d827e89ef2bd) |
+|  | Stripe | iOS Engineer, Identity | Seattle, WA | 2026-10-26 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8311082) |
 
 ## Internships
 
