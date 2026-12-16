@@ -16492,6 +16492,20 @@
    "title": "IT Systems Engineer",
    "url": "https://amperity.com/careers?gh_jid=8466522#openpositions"
   },
+  "greenhouse.io/job/8469242": {
+   "company": "Robinhood",
+   "ct": "robinhood|software engineer",
+   "entry": false,
+   "first_seen": 1797451813,
+   "intern": false,
+   "last_seen": 1797451813,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1796840570.0,
+   "source": "greenhouse:Robinhood",
+   "title": "Software Engineer ",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242"
+  },
   "greenhouse.io/job/8469895": {
    "company": "Smartsheet Job Ads",
    "ct": "smartsheet job ads|software engineering internship agent engineering",
@@ -25581,7 +25595,7 @@
    "entry": false,
    "first_seen": 1797365413,
    "intern": true,
-   "last_seen": 1797365413,
+   "last_seen": 1797451813.224397,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797292800,
@@ -37510,8 +37524,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4262,
- "saved_at": 1797451561,
+ "run_n": 4263,
+ "saved_at": 1797451848,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -37897,7 +37911,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797451813.224397,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38476,7 +38491,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 4,
+   "fail": 5,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
