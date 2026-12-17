@@ -19865,6 +19865,20 @@
    "title": "Applied Scientist, Amazon Cryptographic Libraries",
    "url": "https://jobright.ai/jobs/info/6a974d59f5337b2cf7321665?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6a975484e4e60e4b8da5da23": {
+   "company": "Clearwater Analytics",
+   "ct": "clearwater analytics|gen ai intern",
+   "entry": false,
+   "first_seen": 1797510908,
+   "intern": true,
+   "last_seen": 1797510908,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Gen AI Intern",
+   "url": "https://jobright.ai/jobs/info/6a975484e4e60e4b8da5da23?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6aa53440930bff471a29dadd": {
    "company": "Amazon",
    "ct": "amazon|software privacy engineer trust platform automation devices services trust privacy and accessibility tpa",
@@ -37930,8 +37944,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4461,
- "saved_at": 1797510653,
+ "run_n": 4462,
+ "saved_at": 1797510954,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38896,7 +38910,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 203,
+   "fail": 204,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
