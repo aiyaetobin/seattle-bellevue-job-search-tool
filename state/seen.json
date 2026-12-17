@@ -4281,6 +4281,20 @@
    "title": "Business Intelligence Engineer, AMER Data Center Capacity Delivery",
    "url": "https://www.amazon.jobs/en/jobs/10631051/business-intelligence-engineer-amer-data-center-capacity-delivery"
   },
+  "amazon.jobs/job/10631460": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer alexa personal agents",
+   "entry": false,
+   "first_seen": 1797468310,
+   "intern": false,
+   "last_seen": 1797468310,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Alexa Personal Agents",
+   "url": "https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents"
+  },
   "amazon.jobs/job/10631544": {
    "company": "Amazon",
    "ct": "amazon|security engineer i rta security engineering",
@@ -37748,8 +37762,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4318,
- "saved_at": 1797468048,
+ "run_n": 4319,
+ "saved_at": 1797468352,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38714,7 +38728,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 60,
+   "fail": 61,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
