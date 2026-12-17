@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1057 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1057 full-time roles and 626 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -818,7 +818,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Carollo Engineers | Infrastructure Engineering Intern - Civil/Environmental | Seattle, WA, United States | 2026-12-17 | 2026-12-17 | [apply](https://jobright.ai/jobs/info/6b06322c3e56157448ed4411?utm_campaign=1079&utm_source=git) |
 | 🏫 | Carollo Engineers | Infrastructure Engineering Intern - Civil / Mechanical | Seattle, WA, United States | 2026-12-17 | 2026-12-17 | [apply](https://jobright.ai/jobs/info/6b063237dbad4c4bd2505171?utm_campaign=1079&utm_source=git) |
 | 🏫 | Clearwater Analytics | Gen AI Intern | Seattle, WA, United States | 2026-12-17 | 2026-12-17 | [apply](https://jobright.ai/jobs/info/6a975484e4e60e4b8da5da23?utm_campaign=1079&utm_source=git) |
-| 🏫 | TerraPower | AI Developer Intern | Bellevue, WA | 2026-12-16 | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503287285/) |
+| 🏫 | TerraPower | AI Developer Intern | Bellevue, WA | 2026-12-16 | 2026-12-17 | [apply](https://grnh.se/900kzfym9us) |
 | 🏫 | Smartsheet | Software Engineer Intern - Create, Onboarding & Learning Team | Bellevue, WA | 2026-12-16 | 2026-12-17 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) |
 | 🏫 | Smartsheet Job Ads | Software Engineer Intern, Create, Onboarding & Learning Team | Bellevue, WA | 2026-12-16 | 2026-12-17 | [apply](https://go.vansh.nyc/23s) |
 | 🏫 | T-Mobile | Summer 2027 AI Product Innovation Internship | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) |
@@ -852,6 +852,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384639?s=gh-internships-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384737?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384639?s=gh-new-grad-data-science-jobs-2027) |
+| 🏫 | Viavi Solutions | Engineering Intern - MS Level | Bothell, WA USA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-internships-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |

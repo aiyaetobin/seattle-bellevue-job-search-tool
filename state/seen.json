@@ -5016,7 +5016,7 @@
    "entry": true,
    "first_seen": 1797451530,
    "intern": false,
-   "last_seen": 1797451530,
+   "last_seen": 1797538210.519881,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797450186,
@@ -5562,7 +5562,7 @@
    "entry": false,
    "first_seen": 1797451530,
    "intern": true,
-   "last_seen": 1797451530,
+   "last_seen": 1797538210.519881,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797450187,
@@ -8384,7 +8384,7 @@
    "entry": false,
    "first_seen": 1797451530,
    "intern": true,
-   "last_seen": 1797451530,
+   "last_seen": 1797538210.519881,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797379200,
@@ -14836,7 +14836,7 @@
    "entry": true,
    "first_seen": 1797365112,
    "intern": false,
-   "last_seen": 1797451530.8807886,
+   "last_seen": 1797538210.519881,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797348857,
@@ -16790,7 +16790,7 @@
    "entry": false,
    "first_seen": 1797451530,
    "intern": false,
-   "last_seen": 1797451530,
+   "last_seen": 1797538210.519881,
    "loc": "Bellevue, Washington, United States",
    "new": true,
    "posted": 1797451344.0,
@@ -18450,6 +18450,20 @@
    "source": "greenhouse:SpaceX",
    "title": "Software Security Engineer, Access Control and Secrets (Starlink) ",
    "url": "https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002"
+  },
+  "grnh.se/900kzfym9us": {
+   "company": "TerraPower",
+   "ct": "terrapower|ai developer intern",
+   "entry": false,
+   "first_seen": 1797538210,
+   "intern": true,
+   "last_seen": 1797538210,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797464520.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "AI Developer Intern",
+   "url": "https://grnh.se/900kzfym9us"
   },
   "grnh.se/bbtj7od12us": {
    "company": "Atoms",
@@ -23207,7 +23221,7 @@
    "entry": false,
    "first_seen": 1797365112,
    "intern": false,
-   "last_seen": 1797451530.8807886,
+   "last_seen": 1797538210.519881,
    "loc": "Seattle",
    "new": true,
    "posted": 1797292800.0,
@@ -33196,7 +33210,7 @@
    "entry": true,
    "first_seen": 1797451530,
    "intern": false,
-   "last_seen": 1797451530,
+   "last_seen": 1797538210.519881,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797379200,
@@ -38038,7 +38052,7 @@
    "entry": false,
    "first_seen": 1797275112,
    "intern": true,
-   "last_seen": 1797448511.015006,
+   "last_seen": 1797538210.519881,
    "loc": "Bothell, WA USA",
    "new": true,
    "posted": null,
@@ -38140,8 +38154,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4554,
- "saved_at": 1797538147,
+ "run_n": 4555,
+ "saved_at": 1797538443,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38527,7 +38541,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797538210.519881,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38941,7 +38956,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 48,
+   "fail": 49,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39107,7 +39122,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 296,
+   "fail": 297,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
