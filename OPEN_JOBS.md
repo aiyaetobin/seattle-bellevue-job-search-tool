@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1064 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1063 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -58,7 +58,6 @@ _1064 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer, Robotics Manipulation and Automation - 2027 | Seattle, WA | 2026-12-10 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation--?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | Software Dev Engineer III - AMZ10618419 - API Gateway Workflows Team | Seattle, WA | 2026-12-10 | 2026-12-13 | [apply](https://www.amazon.jobs/jobs/10624937/apply) |
 | 🎓 | Amazon | Front-End Engineer II - AMZ10587263 | Seattle, WA | 2026-12-10 | 2026-12-13 | [apply](https://www.amazon.jobs/jobs/10624933/apply) |
-| 🎓 | Amazon.com Services LLC | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://zapply.jobs/l/d/amazon-bbf76329-dca3-451e-a167-e5de576706b3?s=gh-new-grad-jobs-2027) |
 | 🎓 | Amazon.com Services LLC | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://zapply.jobs/l/d/amazon-bbf76329-dca3-451e-a167-e5de576706b3?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | Second Order Effects | Embedded Engineer | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6a79bf4bbb6ca93ae5617fd4?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Sinclair | Associate Engineer - Software Development | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
@@ -806,6 +805,7 @@ _1064 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
+|  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
 
 ## Internships
 
