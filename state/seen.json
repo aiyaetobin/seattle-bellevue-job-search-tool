@@ -19658,7 +19658,7 @@
    "ct": "tiktok usds joint venture|software engineer graduate e commerce",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796265311.7791471,
+   "last_seen": 1797514810.5408094,
    "loc": "Seattle, WA, United States",
    "posted": 1795651200.0,
    "source": "markdown:jobright-newgrad",
@@ -37944,8 +37944,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4475,
- "saved_at": 1797514543,
+ "run_n": 4476,
+ "saved_at": 1797514845,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38910,7 +38910,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 217,
+   "fail": 218,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
