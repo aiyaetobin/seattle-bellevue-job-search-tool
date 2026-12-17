@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1063 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1062 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -79,7 +79,6 @@ _1063 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Amazon.com | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-08 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10626301/applied-scientist-i-amazon-lists?cmpid=DA_INAD200785B) |
-| 🎓 | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle |  | 2026-12-08 | [apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577?utm_source=aprameyak) |
 | 🎓 | Adobe | 2027 University Graduate - Research Scientist/Engineerr | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582?utm_source=aprameyak) |
 | 🎓 | Amazon | Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027 | Seattle, Washington, USA; US, WA, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027) |
@@ -806,6 +805,7 @@ _1063 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. 
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
+|  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 
 ## Internships
 
