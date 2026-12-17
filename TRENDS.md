@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-17 17:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-17 17:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 138 roles (previous 7 days: 168)
+## Last 7 days: 139 roles (previous 7 days: 168)
 
 Plus **61 internships** (previous 7 days: 97), listed separately in OPEN_JOBS.md.
 
@@ -11,11 +11,11 @@ Plus **61 internships** (previous 7 days: 97), listed separately in OPEN_JOBS.md
 | 1 | General SWE / SDE | 64 | 46% | 78 | -14 |
 | 2 | ML / AI / applied science | 22 | 16% | 28 | -6 |
 | 3 | Infra / cloud / DevOps / SRE | 17 | 12% | 24 | -7 |
-| 4 | Security | 9 | 7% | 7 | +2 |
+| 4 | Security | 9 | 6% | 7 | +2 |
 | 5 | Data engineering / analytics | 7 | 5% | 4 | +3 |
 | 6 | QA / test automation | 7 | 5% | 3 | +4 |
-| 7 | Other | 5 | 4% | 4 | +1 |
-| 8 | Embedded / firmware / hardware | 4 | 3% | 11 | -7 |
+| 7 | Embedded / firmware / hardware | 5 | 4% | 11 | -6 |
+| 8 | Other | 5 | 4% | 4 | +1 |
 | 9 | Solutions / support / sales eng | 2 | 1% | 4 | -2 |
 | 10 | Frontend / mobile / XR | 1 | 1% | 5 | -4 |
 
@@ -27,18 +27,18 @@ Plus **61 internships** (previous 7 days: 97), listed separately in OPEN_JOBS.md
 | ML / AI / applied science | 22 | 28 | 21 | 13 |
 | Security | 9 | 7 | 7 | 5 |
 | QA / test automation | 7 | 3 | 4 | 2 |
-| Embedded / firmware / hardware | 4 | 11 | 8 | 4 |
+| Embedded / firmware / hardware | 5 | 11 | 8 | 4 |
 | Infra / cloud / DevOps / SRE | 17 | 24 | 27 | 10 |
 | Frontend / mobile / XR | 1 | 5 | 7 | 5 |
 | Solutions / support / sales eng | 2 | 4 | 2 | 1 |
 | General SWE / SDE | 64 | 78 | 60 | 39 |
 | Other | 5 | 4 | 4 | 3 |
-| **Total full-time** | 138 | 168 | 147 | 88 |
-| Internships | 61 | 97 | 50 | 42 |
+| **Total full-time** | 139 | 168 | 147 | 88 |
+| Internships | 61 | 97 | 50 | 41 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 34
+- Amazon: 35
 - Apple: 8
 - Boeing: 7
 - DMC Engineering: 6
