@@ -30,7 +30,7 @@
    "entry": true,
    "first_seen": 1797367210,
    "intern": false,
-   "last_seen": 1797453610.1057866,
+   "last_seen": 1797540312.4659808,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797292800,
@@ -4559,7 +4559,7 @@
    "entry": true,
    "first_seen": 1796238914,
    "intern": false,
-   "last_seen": 1796325613.3690696,
+   "last_seen": 1797540312.4659808,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796169600.0,
@@ -5422,7 +5422,7 @@
    "entry": false,
    "first_seen": 1796674211,
    "intern": true,
-   "last_seen": 1797453610.1057866,
+   "last_seen": 1797540312.4659808,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796660280.0,
@@ -5562,7 +5562,7 @@
    "entry": false,
    "first_seen": 1797367210,
    "intern": true,
-   "last_seen": 1797453610.1057866,
+   "last_seen": 1797540312.4659808,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797365030,
@@ -13282,7 +13282,7 @@
    "entry": false,
    "first_seen": 1796414718,
    "intern": true,
-   "last_seen": 1797453610.1057866,
+   "last_seen": 1797540312.4659808,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796414555.0,
@@ -18499,7 +18499,7 @@
    "entry": false,
    "first_seen": 1796847312,
    "intern": true,
-   "last_seen": 1797453610.1057866,
+   "last_seen": 1797540312.4659808,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -18553,7 +18553,7 @@
    "entry": false,
    "first_seen": 1796847312,
    "intern": true,
-   "last_seen": 1797453610.1057866,
+   "last_seen": 1797540312.4659808,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -25697,6 +25697,20 @@
    "title": "AI Security Engineer",
    "url": "https://jobs.ashbyhq.com/plaid/bc64da24-0699-4611-8e62-49ffafe2a3e9"
   },
+  "jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b": {
+   "company": "Plaid",
+   "ct": "plaid|data scientist",
+   "entry": false,
+   "first_seen": 1797540312,
+   "intern": false,
+   "last_seen": 1797540312,
+   "loc": "Seattle Office",
+   "new": true,
+   "posted": 1797540080.653,
+   "source": "ashby:Plaid",
+   "title": "Data Scientist",
+   "url": "https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b"
+  },
   "jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2": {
    "company": "Plaid",
    "ct": "plaid|software engineer security engineering",
@@ -31778,7 +31792,7 @@
    "entry": false,
    "first_seen": 1796587814,
    "intern": true,
-   "last_seen": 1797453610.1057866,
+   "last_seen": 1797540312.4659808,
    "loc": "Seattle metropolitan area, WA",
    "new": true,
    "posted": 1796419260.0,
@@ -38168,8 +38182,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4561,
- "saved_at": 1797540242,
+ "run_n": 4562,
+ "saved_at": 1797540545,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38555,7 +38569,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
+   "fail": 4,
    "fail_since": 1797539414.5112963,
    "sig": "a11139fa2cd9"
   },
@@ -38970,7 +38984,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 55,
+   "fail": 56,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39136,7 +39150,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 303,
+   "fail": 304,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
