@@ -23327,6 +23327,20 @@
    "title": "ASE Observability - Software Engineer",
    "url": "https://jobs.apple.com/en-us/details/200699911/ase-observability-software-engineer"
   },
+  "jobs.apple.com/en-us/details/200701054/analytics-quality-tools-automation-engineer": {
+   "company": "Apple",
+   "ct": "apple|analytics quality tools automation engineer",
+   "entry": false,
+   "first_seen": 1797549610,
+   "intern": false,
+   "last_seen": 1797549610,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "apple:seattle",
+   "title": " Analytics Quality, Tools & Automation Engineer ",
+   "url": "https://jobs.apple.com/en-us/details/200701054/analytics-quality-tools-automation-engineer"
+  },
   "jobs.ashbyhq.com/Braintrust/15f6868c-4172-4568-b39f-d9047c092ca8": {
    "company": "Braintrust",
    "ct": "braintrust|platform support engineer",
@@ -38252,8 +38266,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4593,
- "saved_at": 1797549546,
+ "run_n": 4594,
+ "saved_at": 1797549843,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38639,8 +38653,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797549313.918648,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39054,7 +39067,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 87,
+   "fail": 88,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39220,7 +39233,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 335,
+   "fail": 336,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },

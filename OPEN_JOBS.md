@@ -456,6 +456,7 @@ _1060 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Amazon Quick Suite | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632520/software-development-engineer-amazon-quick-suite) |
 |  | Amazon | Embedded Software Engineer, Leo Autopilot | Redmond, Washington, USA; US, WA, Redmond | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632106/embedded-software-engineer-leo-autopilot) |
 |  | Amazon | Software Development Engineer, Alexa Personal Agents | Seattle, Washington, USA; US, WA, Seattle | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents) |
+|  | Apple |  Analytics Quality, Tools & Automation Engineer  | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.apple.com/en-us/details/200701054/analytics-quality-tools-automation-engineer) |
 |  | Apple | AI Security Engineer - Red Team | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.apple.com/en-us/details/200690603/ai-security-engineer-red-team) |
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4) |
 |  | Writer | AI deployment engineer (West) | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5) |
@@ -742,7 +743,6 @@ _1060 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Forward Deployment Engineer | 2 Locations incl. Seattle-area WA | 2026-11-17 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Forward-Deployment-Engineer_REQ383003-1) |
 |  | SpaceX | Network Engineer (Enterprise Product Development)  | Redmond, WA | 2026-11-16 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8943806002?gh_jid=8943806002) |
 |  | Apple | AI Applied Scientist, AI Evaluation Science | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695298/ai-applied-scientist-ai-evaluation-science) |
-|  | Apple | AI Measurement Scientist, AI Evaluation Platform | Seattle | 2026-11-16 | 2026-11-30 | [apply](https://jobs.apple.com/en-us/details/200695284/ai-measurement-scientist-ai-evaluation-platform) |
 |  | Lambda | Software Engineer - Data Center Tooling | Bellevue Office | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97) |
 |  | Baseten | Software Engineer - Cloud Platform | Seattle | 2026-11-14 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/bbf1b1a9-c90e-438d-8e5c-2bac67cc8df0) |
 |  | Superhuman | Data Engineer, Foundations  | Hub - Seattle | 2026-11-13 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/1eb01ef7-8fef-4a7c-ae90-adfdaa46b9b0) |
