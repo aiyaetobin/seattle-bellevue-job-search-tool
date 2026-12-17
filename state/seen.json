@@ -16792,7 +16792,7 @@
    "entry": false,
    "first_seen": 1797024011,
    "intern": true,
-   "last_seen": 1797456310.6061878,
+   "last_seen": 1797542715.9092636,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796947200.0,
@@ -18464,6 +18464,20 @@
    "source": "greenhouse:SpaceX",
    "title": "Software Engineer, Ground Network Systems (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002"
+  },
+  "greenhouse.io/job/8986193002": {
+   "company": "Twitch",
+   "ct": "twitch|software engineer i creator monetization",
+   "entry": true,
+   "first_seen": 1797542715,
+   "intern": false,
+   "last_seen": 1797542715,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797542637.0,
+   "source": "greenhouse:Twitch",
+   "title": "Software Engineer I, Creator Monetization",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8986193002"
   },
   "greenhouse.io/job/8989836002": {
    "company": "SpaceX",
@@ -38196,8 +38210,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4569,
- "saved_at": 1797542643,
+ "run_n": 4570,
+ "saved_at": 1797542949,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38583,8 +38597,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797542111.69277,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38998,7 +39011,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 63,
+   "fail": 64,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39164,7 +39177,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 311,
+   "fail": 312,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },

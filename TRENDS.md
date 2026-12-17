@@ -1,6 +1,6 @@
 # Job-type trends
 
-_Updated 2026-12-17 21:20 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-17 21:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
 ## Last 7 days: 143 roles (previous 7 days: 170)
 
@@ -40,8 +40,8 @@ Plus **59 internships** (previous 7 days: 97), listed separately in OPEN_JOBS.md
 
 - Amazon: 38
 - Apple: 10
-- Boeing: 6
 - DMC Engineering: 6
+- Boeing: 5
 - University of Washington: 5
 - Blue Origin: 4
 - Boeing (subsidiaries): 4
