@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1060 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1059 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -57,7 +57,6 @@ _1060 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer, Robotics Manipulation and Automation - 2027 | Seattle, WA | 2026-12-10 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation--?cmpid=DA_INAD200785B) |
 | 🎓 | Amazon | Software Dev Engineer III - AMZ10618419 - API Gateway Workflows Team | Seattle, WA | 2026-12-10 | 2026-12-13 | [apply](https://www.amazon.jobs/jobs/10624937/apply) |
 | 🎓 | Amazon | Front-End Engineer II - AMZ10587263 | Seattle, WA | 2026-12-10 | 2026-12-13 | [apply](https://www.amazon.jobs/jobs/10624933/apply) |
-| 🎓 | Amazon.com Services LLC | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://zapply.jobs/l/d/amazon-bbf76329-dca3-451e-a167-e5de576706b3?s=gh-new-grad-jobs-2027) |
 | 🎓 | Amazon.com Services LLC | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-10 | 2026-12-10 | [apply](https://zapply.jobs/l/d/amazon-bbf76329-dca3-451e-a167-e5de576706b3?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | Second Order Effects | Embedded Engineer | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6a79bf4bbb6ca93ae5617fd4?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Sinclair | Associate Engineer - Software Development | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
@@ -806,6 +805,7 @@ _1060 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 |  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 |  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
 |  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
+|  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
 
 ## Internships
 
