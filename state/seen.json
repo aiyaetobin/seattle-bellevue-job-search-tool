@@ -22311,6 +22311,20 @@
    "title": "Data Scientist",
    "url": "https://jobright.ai/jobs/info/6b23287fd650a1260a42b2c0?utm_campaign=1066&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b24413279cb96bfd8bf196f": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer idna",
+   "entry": true,
+   "first_seen": 1797543616,
+   "intern": false,
+   "last_seen": 1797543616,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer IDNA",
+   "url": "https://jobright.ai/jobs/info/6b24413279cb96bfd8bf196f?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -38210,8 +38224,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4572,
- "saved_at": 1797543543,
+ "run_n": 4573,
+ "saved_at": 1797543849,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39011,7 +39025,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 66,
+   "fail": 67,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39177,7 +39191,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 314,
+   "fail": 315,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
