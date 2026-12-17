@@ -22073,6 +22073,20 @@
    "title": "Software Engineering Internship - Create, Onboarding & Learning Team",
    "url": "https://jobright.ai/jobs/info/6b231d41714c4b0694cf22c2?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b23287fd650a1260a42b2c0": {
+   "company": "Amazon",
+   "ct": "amazon|data scientist",
+   "entry": false,
+   "first_seen": 1797474613,
+   "intern": true,
+   "last_seen": 1797474613,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "markdown:jobright-data-interns",
+   "title": "Data Scientist",
+   "url": "https://jobright.ai/jobs/info/6b23287fd650a1260a42b2c0?utm_campaign=1066&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -37804,8 +37818,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4339,
- "saved_at": 1797474412,
+ "run_n": 4340,
+ "saved_at": 1797474665,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38191,8 +38205,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797474315.0728328,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38745,38 +38758,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797474315.0728328,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797474315.0728328,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797474315.0728328,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797474315.0728328,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797474315.0728328,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 81,
+   "fail": 82,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
