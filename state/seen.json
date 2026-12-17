@@ -34956,7 +34956,7 @@
    "entry": true,
    "first_seen": 1797135011,
    "intern": false,
-   "last_seen": 1797394511.328702,
+   "last_seen": 1797481212.4160619,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796962211.7389207,
@@ -37188,7 +37188,7 @@
    "entry": false,
    "first_seen": 1796865910,
    "intern": true,
-   "last_seen": 1797388817.5000138,
+   "last_seen": 1797481212.4160619,
    "loc": "Lynnwood, Washington",
    "new": true,
    "posted": null,
@@ -37874,8 +37874,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4361,
- "saved_at": 1797480950,
+ "run_n": 4362,
+ "saved_at": 1797481252,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38840,7 +38840,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 103,
+   "fail": 104,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
