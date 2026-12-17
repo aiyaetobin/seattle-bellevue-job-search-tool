@@ -4337,6 +4337,20 @@
    "title": "Data Scientist Intern",
    "url": "https://amazon.jobs/en/jobs/10631567/data-scientist"
   },
+  "amazon.jobs/job/10631605": {
+   "company": "Amazon",
+   "ct": "amazon|machine learning engineer",
+   "entry": false,
+   "first_seen": 1797551134,
+   "intern": false,
+   "last_seen": 1797551134,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "amazon:seattle-area",
+   "title": "Machine Learning Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10631605/machine-learning-engineer"
+  },
   "amazon.jobs/job/10632106": {
    "company": "Amazon",
    "ct": "amazon|embedded software engineer leo autopilot",
@@ -23849,7 +23863,7 @@
    "entry": false,
    "first_seen": 1797464410,
    "intern": false,
-   "last_seen": 1797464410,
+   "last_seen": 1797551134.9327466,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797464237.435,
@@ -33476,7 +33490,7 @@
    "entry": false,
    "first_seen": 1797291611,
    "intern": true,
-   "last_seen": 1797464719.6974487,
+   "last_seen": 1797551134.9327466,
    "loc": "Issaquah, WA",
    "new": true,
    "posted": 1797206400,
@@ -38266,8 +38280,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4598,
- "saved_at": 1797551041,
+ "run_n": 4599,
+ "saved_at": 1797551367,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39067,7 +39081,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 92,
+   "fail": 93,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39207,33 +39221,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797551134.9327466,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797551134.9327466,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797551134.9327466,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797551134.9327466,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797551134.9327466,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 340,
+   "fail": 341,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
