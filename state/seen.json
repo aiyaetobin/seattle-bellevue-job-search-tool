@@ -8464,7 +8464,7 @@
    "entry": false,
    "first_seen": 1796279111,
    "intern": true,
-   "last_seen": 1797404717.1045837,
+   "last_seen": 1797491410.5399435,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796256000.0,
@@ -8478,7 +8478,7 @@
    "entry": false,
    "first_seen": 1796279111,
    "intern": true,
-   "last_seen": 1797404717.1045837,
+   "last_seen": 1797491410.5399435,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796256000.0,
@@ -16498,7 +16498,7 @@
    "entry": false,
    "first_seen": 1796452811,
    "intern": false,
-   "last_seen": 1797404717.1045837,
+   "last_seen": 1797491410.5399435,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796452750.0,
@@ -23415,7 +23415,7 @@
    "entry": false,
    "first_seen": 1796279111,
    "intern": true,
-   "last_seen": 1797404717.1045837,
+   "last_seen": 1797491410.5399435,
    "loc": "Kirkland, WA",
    "new": true,
    "posted": 1796256000.0,
@@ -31554,7 +31554,7 @@
    "entry": false,
    "first_seen": 1796279111,
    "intern": true,
-   "last_seen": 1797404717.1045837,
+   "last_seen": 1797491410.5399435,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796273520.0,
@@ -37874,8 +37874,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4396,
- "saved_at": 1797491153,
+ "run_n": 4397,
+ "saved_at": 1797491450,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38261,13 +38261,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797491410.5399435,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797491110.4729872,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -38841,7 +38841,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 138,
+   "fail": 139,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
