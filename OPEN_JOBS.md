@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1065 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -442,6 +442,7 @@ _1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | City of Seattle | Strategic Advisor 2, Engineering Plans & Review | Seattle, WA |  | 2026-12-17 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5583405/strategic-advisor-2-engineering-plans-review) |
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4) |
 |  | Writer | AI deployment engineer (West) | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Division of Infectious Disease Diagnostics (DIDD) | Renton, WA | 2026-12-16 | 2026-12-16 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics--DIDD-_REQ-0000138141-1) |
@@ -805,7 +806,6 @@ _1064 full-time roles and 621 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
-|  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 
 ## Internships
 

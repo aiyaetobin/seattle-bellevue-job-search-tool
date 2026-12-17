@@ -3055,7 +3055,7 @@
    "entry": true,
    "first_seen": 1796167212,
    "intern": false,
-   "last_seen": 1797379221.1099575,
+   "last_seen": 1797465910.3634727,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -3629,7 +3629,7 @@
    "entry": true,
    "first_seen": 1796859613,
    "intern": false,
-   "last_seen": 1797379221.1099575,
+   "last_seen": 1797465910.3634727,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796858594,
@@ -3643,7 +3643,7 @@
    "entry": true,
    "first_seen": 1796859613,
    "intern": false,
-   "last_seen": 1797379221.1099575,
+   "last_seen": 1797465910.3634727,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796858594,
@@ -5254,7 +5254,7 @@
    "entry": true,
    "first_seen": 1796772910,
    "intern": false,
-   "last_seen": 1797379221.1099575,
+   "last_seen": 1797465910.3634727,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796772006,
@@ -12668,6 +12668,20 @@
    "title": "Application Developer (ITP-B, BU)",
    "url": "https://www.governmentjobs.com/careers/seattle/jobs/5575463/application-developer-itp-b-bu"
   },
+  "governmentjobs.com/careers/seattle/jobs/5583405/strategic-advisor-2-engineering-plans-review": {
+   "company": "City of Seattle",
+   "ct": "city of seattle|strategic advisor 2 engineering plans review",
+   "entry": false,
+   "first_seen": 1797465910,
+   "intern": false,
+   "last_seen": 1797465910,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": null,
+   "source": "neogov:City of Seattle",
+   "title": "Strategic Advisor 2, Engineering Plans & Review",
+   "url": "https://www.governmentjobs.com/careers/seattle/jobs/5583405/strategic-advisor-2-engineering-plans-review"
+  },
   "greenhouse.io/job/4010025201": {
    "company": "Appen",
    "ct": "appen|data collection moderator ai projects",
@@ -13650,7 +13664,7 @@
    "entry": false,
    "first_seen": 1796686509,
    "intern": false,
-   "last_seen": 1797379221.1099575,
+   "last_seen": 1797465910.3634727,
    "loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
    "new": true,
    "posted": 1796686254.0,
@@ -16470,7 +16484,7 @@
    "entry": false,
    "first_seen": 1796686509,
    "intern": true,
-   "last_seen": 1797379221.1099575,
+   "last_seen": 1797465910.3634727,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796671671,
@@ -31330,7 +31344,7 @@
    "entry": false,
    "first_seen": 1796166912,
    "intern": true,
-   "last_seen": 1797379221.1099575,
+   "last_seen": 1797465910.3634727,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796141700.0,
@@ -37720,8 +37734,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4309,
- "saved_at": 1797465650,
+ "run_n": 4310,
+ "saved_at": 1797465944,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38107,7 +38121,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
+   "fail": 3,
    "fail_since": 1797465309.5561872,
    "sig": "a11139fa2cd9"
   },
@@ -38687,7 +38701,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 51,
+   "fail": 52,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
