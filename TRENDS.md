@@ -1,22 +1,22 @@
 # Job-type trends
 
-_Updated 2026-12-17 21:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-17 21:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 142 roles (previous 7 days: 170)
+## Last 7 days: 143 roles (previous 7 days: 170)
 
 Plus **59 internships** (previous 7 days: 97), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 63 | 44% | 80 | -17 |
-| 2 | ML / AI / applied science | 25 | 18% | 27 | -2 |
+| 2 | ML / AI / applied science | 25 | 17% | 27 | -2 |
 | 3 | Infra / cloud / DevOps / SRE | 18 | 13% | 24 | -6 |
 | 4 | Data engineering / analytics | 9 | 6% | 4 | +5 |
 | 5 | Security | 9 | 6% | 7 | +2 |
 | 6 | QA / test automation | 7 | 5% | 3 | +4 |
-| 7 | Other | 5 | 4% | 4 | +1 |
+| 7 | Other | 5 | 3% | 4 | +1 |
 | 8 | Embedded / firmware / hardware | 4 | 3% | 11 | -7 |
-| 9 | Solutions / support / sales eng | 2 | 1% | 4 | -2 |
+| 9 | Solutions / support / sales eng | 3 | 2% | 4 | -1 |
 | - | Frontend / mobile / XR | 0 | 0% | 6 | -6 |
 
 ## Last 4 weeks (newest first)
@@ -30,15 +30,15 @@ Plus **59 internships** (previous 7 days: 97), listed separately in OPEN_JOBS.md
 | Embedded / firmware / hardware | 4 | 11 | 8 | 4 |
 | Infra / cloud / DevOps / SRE | 18 | 24 | 27 | 10 |
 | Frontend / mobile / XR | 0 | 6 | 7 | 5 |
-| Solutions / support / sales eng | 2 | 4 | 2 | 1 |
+| Solutions / support / sales eng | 3 | 4 | 2 | 1 |
 | General SWE / SDE | 63 | 80 | 60 | 37 |
 | Other | 5 | 4 | 4 | 3 |
-| **Total full-time** | 142 | 170 | 148 | 86 |
+| **Total full-time** | 143 | 170 | 148 | 86 |
 | Internships | 59 | 97 | 50 | 41 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 37
+- Amazon: 38
 - Apple: 10
 - Boeing: 6
 - DMC Engineering: 6
