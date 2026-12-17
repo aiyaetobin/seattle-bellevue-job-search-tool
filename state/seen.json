@@ -10292,7 +10292,7 @@
    "entry": false,
    "first_seen": 1796170512,
    "intern": true,
-   "last_seen": 1797383113.7511363,
+   "last_seen": 1797469811.1761987,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793923200,
@@ -14626,7 +14626,7 @@
    "entry": false,
    "first_seen": 1796776520,
    "intern": false,
-   "last_seen": 1797383113.7511363,
+   "last_seen": 1797469811.1761987,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796776224.0,
@@ -15052,7 +15052,7 @@
    "entry": false,
    "first_seen": 1796257512,
    "intern": false,
-   "last_seen": 1797383113.7511363,
+   "last_seen": 1797469811.1761987,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1794156122.0,
@@ -17899,7 +17899,7 @@
    "ct": "spacex|infrastructure security engineer bare metal platform",
    "entry": false,
    "first_seen": 1796084418,
-   "last_seen": 1797383113.7511363,
+   "last_seen": 1797469811.1761987,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796084219.0,
@@ -18037,7 +18037,7 @@
    "ct": "spacex|wireless software engineer starlink",
    "entry": false,
    "first_seen": 1796084112,
-   "last_seen": 1797383113.7511363,
+   "last_seen": 1797469811.1761987,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796083923.0,
@@ -18275,7 +18275,7 @@
    "entry": false,
    "first_seen": 1796950213,
    "intern": false,
-   "last_seen": 1797383113.7511363,
+   "last_seen": 1797469811.1761987,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796950051.0,
@@ -28007,7 +28007,7 @@
    "entry": false,
    "first_seen": 1796343924,
    "intern": true,
-   "last_seen": 1797383113.7511363,
+   "last_seen": 1797469811.1761987,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796256000.0,
@@ -31897,6 +31897,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Machine Learning Engineer, TikTok Risk & Integrity",
    "url": "https://www.linkedin.com/jobs/view/4502719583/"
+  },
+  "linkedin.com/jobs/view/4503287285": {
+   "company": "TerraPower",
+   "ct": "terrapower|ai developer intern",
+   "entry": false,
+   "first_seen": 1797469811,
+   "intern": true,
+   "last_seen": 1797469811,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797464520.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "AI Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4503287285/"
   },
   "ltm.ripplehire.com/candidate?lang=en&token=f9vUr0UMypUS4tK1whPG": {
    "company": "LTM Limited",
@@ -37762,8 +37776,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4323,
- "saved_at": 1797469561,
+ "run_n": 4324,
+ "saved_at": 1797469870,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38154,7 +38168,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797469811.1761987,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -38728,7 +38743,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 65,
+   "fail": 66,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
