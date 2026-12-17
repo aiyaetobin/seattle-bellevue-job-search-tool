@@ -19426,7 +19426,7 @@
    "ct": "stoke space|software integration engineer hil",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1797450011.0772917,
+   "last_seen": 1797536412.759331,
    "loc": "Kent, Washington, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -32324,7 +32324,7 @@
    "entry": false,
    "first_seen": 1797363610,
    "intern": true,
-   "last_seen": 1797450011.0772917,
+   "last_seen": 1797536412.759331,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797361631,
@@ -32742,7 +32742,7 @@
    "entry": false,
    "first_seen": 1797363610,
    "intern": true,
-   "last_seen": 1797450011.0772917,
+   "last_seen": 1797536412.759331,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797361633,
@@ -38112,8 +38112,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4548,
- "saved_at": 1797536343,
+ "run_n": 4549,
+ "saved_at": 1797536645,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38913,7 +38913,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 42,
+   "fail": 43,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39079,7 +39079,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 290,
+   "fail": 291,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
