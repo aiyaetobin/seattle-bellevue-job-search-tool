@@ -444,7 +444,6 @@ _1062 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
-|  | Plaid | Data Scientist | Seattle Office | 2026-12-17 | 2026-12-17 | [apply](https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b) |
 |  | OpenAI | Software Engineer, Distributed Systems Reliability | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) |
 |  | Allen Institute for AI | Research Scientist, Scientific Discovery | Seattle, WA | 2026-12-17 | 2026-12-17 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865) |
 |  | Rivet Industries | AI Platform Engineer | Bellevue, WA | 2026-12-17 | 2026-12-17 | [apply](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) |
@@ -513,6 +512,7 @@ _1062 full-time roles and 622 internships. 🎓 = looks entry-level / new-grad. 
 |  | Starbucks | decision scientist, Business Planning & Analysis | Seattle, WA, US | 2026-12-10 | 2026-12-10 | [apply](https://starbucks.eightfold.ai/careers/job/481082104039) |
 |  | Salesforce | Data Scientist - MTS | Washington - Bellevue | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953) |
 |  | CoreWeave | Software Engineer, Weave - W&B | San Francisco, CA / Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006) |
+|  | City of Seattle | Application Developer (ITP-B, BU) | Seattle, WA |  | 2026-12-10 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5575463/application-developer-itp-b-bu) |
 |  | CoreWeave | Cloud Infrastructure Engineer | Dallas, TX / Bellevue, WA / Sunnyvale, CA | 2026-12-09 | 2026-12-10 | [apply](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) |
 |  | Baseten | Docs Engineer | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e) |
 |  | Boeing | Cybersecurity - Information System Security Officer | 2 Locations incl. Seattle-area WA | 2026-12-09 | 2026-12-09 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384) |
