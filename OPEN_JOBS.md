@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1054 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1055 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -441,6 +441,7 @@ _1054 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | OpenAI | Software Engineer, Distributed Systems Reliability | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) |
 |  | Allen Institute for AI | Research Scientist, Scientific Discovery | Seattle, WA | 2026-12-17 | 2026-12-17 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865) |
 |  | Rivet Industries | AI Platform Engineer | Bellevue, WA | 2026-12-17 | 2026-12-17 | [apply](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) |
 |  | SpaceX | Software Security Engineer, Access Control and Secrets (Starlink)  | Redmond, WA | 2026-12-17 | 2026-12-17 | [apply](https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002) |
@@ -805,7 +806,6 @@ _1054 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
 |  | Shield AI | Weapons Integration Engineer (6323) | Seattle, WA, US | 2026-10-29 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/shield/a8dc283d-389c-47b8-845b-32aef162fbfb) |
 |  | Shield AI | Ground System Full Stack Software Engineer (R4787) | Seattle, WA, US | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/fe8d16f9-53a0-49f9-9014-73f0c93253e4) |
-|  | Nuance Labs | Member of Technical Staff — Product Engineer | Seattle, Washington | 2026-10-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4470870009) |
 
 ## Internships
 

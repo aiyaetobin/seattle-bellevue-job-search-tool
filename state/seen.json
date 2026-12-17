@@ -24985,6 +24985,20 @@
    "title": "Software Engineer, Developer Productivity",
    "url": "https://jobs.ashbyhq.com/openai/2cba0d45-7a4f-4f38-ac73-3f8633bf0349"
   },
+  "jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23": {
+   "company": "OpenAI",
+   "ct": "openai|software engineer distributed systems reliability",
+   "entry": false,
+   "first_seen": 1797535214,
+   "intern": false,
+   "last_seen": 1797535214,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1797535169.06,
+   "source": "ashby:OpenAI",
+   "title": "Software Engineer, Distributed Systems Reliability",
+   "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23"
+  },
   "jobs.ashbyhq.com/openai/38ddaa2c-a490-427a-8457-0e92bf00138c": {
    "company": "OpenAI",
    "ct": "openai|chatgpt performance engineer",
@@ -38098,8 +38112,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4544,
- "saved_at": 1797535144,
+ "run_n": 4545,
+ "saved_at": 1797535448,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38485,8 +38499,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797534911.3318038,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38900,7 +38913,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 38,
+   "fail": 39,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39066,7 +39079,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 286,
+   "fail": 287,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
