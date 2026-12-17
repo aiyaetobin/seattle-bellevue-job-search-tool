@@ -4351,6 +4351,20 @@
    "title": "Embedded Software Engineer, Leo Autopilot",
    "url": "https://www.amazon.jobs/en/jobs/10632106/embedded-software-engineer-leo-autopilot"
   },
+  "amazon.jobs/job/10632116": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer agentic ai velocity labs",
+   "entry": false,
+   "first_seen": 1797528909,
+   "intern": false,
+   "last_seen": 1797528909,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Agentic AI, Velocity Labs",
+   "url": "https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -20384,7 +20398,7 @@
    "ct": "twitch|software dev engineer i security platform",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796265311.7791471,
+   "last_seen": 1797528909.2659097,
    "loc": "Seattle, WA, United States",
    "posted": 1795651200.0,
    "source": "markdown:jobright-newgrad",
@@ -38000,8 +38014,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4522,
- "saved_at": 1797528855,
+ "run_n": 4523,
+ "saved_at": 1797529142,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38801,7 +38815,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 16,
+   "fail": 17,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -38941,38 +38955,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797528623.329345,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797528623.329345,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797528623.329345,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797528623.329345,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797528623.329345,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 264,
+   "fail": 265,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
