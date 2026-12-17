@@ -16700,6 +16700,20 @@
    "title": "Security Engineer, Product Security",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8490141"
   },
+  "greenhouse.io/job/8497149": {
+   "company": "Smartsheet",
+   "ct": "smartsheet|software engineer intern create onboarding learning team",
+   "entry": false,
+   "first_seen": 1797475210,
+   "intern": true,
+   "last_seen": 1797475210,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797462934,
+   "source": "simplify:internships",
+   "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"
+  },
   "greenhouse.io/job/8565090002": {
    "company": "SpaceX",
    "ct": "spacex|hardware test engineer starlink",
@@ -34146,6 +34160,20 @@
    "title": "Software Engineer Intern - Information Security - Spring 2027",
    "url": "https://www.tesla.com/careers/search/job/281473"
   },
+  "tesla.com/careers/search/job/293242": {
+   "company": "Tesla",
+   "ct": "tesla|machine learning software engineer intern information security",
+   "entry": false,
+   "first_seen": 1797475210,
+   "intern": true,
+   "last_seen": 1797475210,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797473240,
+   "source": "simplify:internships",
+   "title": "Machine Learning Software Engineer Intern - Information Security",
+   "url": "https://www.tesla.com/careers/search/job/293242"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1": {
    "company": "T-Mobile",
    "ct": "t mobile|embedded software engineer broadband cpe",
@@ -37818,8 +37846,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4341,
- "saved_at": 1797474940,
+ "run_n": 4342,
+ "saved_at": 1797475250,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38784,7 +38812,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 83,
+   "fail": 84,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
