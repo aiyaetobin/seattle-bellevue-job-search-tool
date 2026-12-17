@@ -25767,6 +25767,20 @@
    "title": "Software Engineer Intern - XR Team - Fall 2026",
    "url": "https://jobs.ashbyhq.com/rivet/4e02461a-9f6c-4d3c-a511-6d54f31999bc/application?embed=true&utm_source=aprameyak"
   },
+  "jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be": {
+   "company": "Rivet Industries",
+   "ct": "rivet industries|ai platform engineer",
+   "entry": false,
+   "first_seen": 1797526210,
+   "intern": false,
+   "last_seen": 1797526210,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797526143.141,
+   "source": "ashby:Rivet Industries",
+   "title": "AI Platform Engineer",
+   "url": "https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be"
+  },
   "jobs.ashbyhq.com/rivet/ad4422a9-729d-462e-97fb-567c3695a714": {
    "company": "Rivet Industries",
    "ct": "rivet industries|ml researcher",
@@ -37972,8 +37986,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4513,
- "saved_at": 1797526148,
+ "run_n": 4514,
+ "saved_at": 1797526443,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38773,7 +38787,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 7,
+   "fail": 8,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -38939,7 +38953,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 255,
+   "fail": 256,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
