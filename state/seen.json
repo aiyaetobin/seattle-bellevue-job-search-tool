@@ -27585,6 +27585,20 @@
    "title": "Software Developer Intern",
    "url": "https://jobs.paccar.com/job/Renton-2027-Winter-Internship-Software-Developer-Intern-WA-98057/1435928733/?ats=successfactors"
   },
+  "jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233?ats=successfactors": {
+   "company": "Paccar",
+   "ct": "paccar|product market intelligence intern",
+   "entry": false,
+   "first_seen": 1797505509,
+   "intern": true,
+   "last_seen": 1797505509,
+   "loc": "Renton, WA",
+   "new": true,
+   "posted": 1796772479,
+   "source": "simplify:internships",
+   "title": "Product & Market Intelligence Intern",
+   "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors"
+  },
   "jobs.pse.com/job/Kent-Engineer-In-Training-Customer-and-System-Projects-WA-98032/1447076200?feedId=291300": {
    "company": "Puget Sound Energy",
    "ct": "puget sound energy|engineer in training customer and system projects",
@@ -37902,8 +37916,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4443,
- "saved_at": 1797505250,
+ "run_n": 4444,
+ "saved_at": 1797505550,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38289,8 +38303,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797505216.5872002,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38869,7 +38882,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 185,
+   "fail": 186,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
