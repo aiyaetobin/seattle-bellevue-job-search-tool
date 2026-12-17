@@ -16019,7 +16019,7 @@
    "ct": "waymo|system safety engineer strategic programs integration",
    "entry": false,
    "first_seen": 1796047811,
-   "last_seen": 1797432909.3389616,
+   "last_seen": 1797519310.3288307,
    "loc": "Mountain View, CA, USA, Kirkland, WA, USA",
    "posted": 1790205183.0,
    "source": "greenhouse:Waymo",
@@ -20814,6 +20814,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Front-End Engineer \u2013 2027 (US)",
    "url": "https://jobright.ai/jobs/info/6b060baa45a65b5da366dc2a?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b063237dbad4c4bd2505171": {
+   "company": "Carollo Engineers",
+   "ct": "carollo engineers|infrastructure engineering intern civil mechanical",
+   "entry": false,
+   "first_seen": 1797519310,
+   "intern": true,
+   "last_seen": 1797519310,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Infrastructure Engineering Intern - Civil / Mechanical",
+   "url": "https://jobright.ai/jobs/info/6b063237dbad4c4bd2505171?utm_campaign=1079&utm_source=git"
   },
   "jobright.ai/jobs/info/6b067de508cc74812e5e90bd": {
    "company": "Identity Digital Inc.",
@@ -37944,8 +37958,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4490,
- "saved_at": 1797519050,
+ "run_n": 4491,
+ "saved_at": 1797519352,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38331,8 +38345,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 3,
-   "fail_since": 1797518410.3278553,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38911,7 +38924,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 232,
+   "fail": 233,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
