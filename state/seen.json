@@ -4323,6 +4323,20 @@
    "title": "Software Development Engineer, Amazon Leo",
    "url": "https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo"
   },
+  "amazon.jobs/job/10631567": {
+   "company": "Amazon",
+   "ct": "amazon|data scientist intern",
+   "entry": false,
+   "first_seen": 1797477011,
+   "intern": true,
+   "last_seen": 1797477011,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797474308,
+   "source": "simplify:internships",
+   "title": "Data Scientist Intern",
+   "url": "https://amazon.jobs/en/jobs/10631567/data-scientist"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -4614,7 +4628,7 @@
    "ct": "microsoft|software engineer",
    "entry": true,
    "first_seen": 1796003387,
-   "last_seen": 1797390610.6773438,
+   "last_seen": 1797477011.8204427,
    "loc": "Redmond, WA",
    "posted": 1793054508,
    "source": "simplify:newgrad",
@@ -37846,8 +37860,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4347,
- "saved_at": 1797476761,
+ "run_n": 4348,
+ "saved_at": 1797477046,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38233,8 +38247,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797476418.737005,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38813,7 +38826,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 89,
+   "fail": 90,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
