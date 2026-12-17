@@ -4379,6 +4379,20 @@
    "title": "Data Engineer I, Veritas, Security Tools Foundation",
    "url": "https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation"
   },
+  "amazon.jobs/job/10632481": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon leo trust services amazon leo trust services",
+   "entry": false,
+   "first_seen": 1797537017,
+   "intern": false,
+   "last_seen": 1797537017,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
+   "url": "https://www.amazon.jobs/en/jobs/10632481/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -22541,6 +22555,20 @@
    "title": "AI Security Engineer - Red Team",
    "url": "https://jobs.apple.com/en-us/details/200690601/ai-security-engineer-red-team"
   },
+  "jobs.apple.com/en-us/details/200690603/ai-security-engineer-red-team": {
+   "company": "Apple",
+   "ct": "apple|ai security engineer red team",
+   "entry": false,
+   "first_seen": 1797537017,
+   "intern": false,
+   "last_seen": 1797537017,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "apple:seattle",
+   "title": "AI Security Engineer - Red Team",
+   "url": "https://jobs.apple.com/en-us/details/200690603/ai-security-engineer-red-team"
+  },
   "jobs.apple.com/en-us/details/200690606/technical-enablement-engineer": {
    "company": "Apple",
    "ct": "apple|technical enablement engineer",
@@ -37674,7 +37702,7 @@
    "entry": true,
    "first_seen": 1797450610,
    "intern": false,
-   "last_seen": 1797450610,
+   "last_seen": 1797537017.177683,
    "loc": "US, WA, Seattle",
    "new": true,
    "posted": null,
@@ -38112,8 +38140,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4550,
- "saved_at": 1797536967,
+ "run_n": 4551,
+ "saved_at": 1797537251,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38499,8 +38527,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797536735.258677,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38914,7 +38941,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 44,
+   "fail": 45,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39054,38 +39081,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797536735.258677,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797536735.258677,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797536735.258677,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797536735.258677,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797536735.258677,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 292,
+   "fail": 293,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
