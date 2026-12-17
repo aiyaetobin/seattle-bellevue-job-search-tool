@@ -4273,7 +4273,7 @@
    "entry": false,
    "first_seen": 1797444310,
    "intern": false,
-   "last_seen": 1797444310,
+   "last_seen": 1797530714.2652876,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1797379200.0,
@@ -20475,7 +20475,7 @@
    "entry": true,
    "first_seen": 1797010820,
    "intern": false,
-   "last_seen": 1797444015.9148455,
+   "last_seen": 1797530714.2652876,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -20703,7 +20703,7 @@
    "entry": true,
    "first_seen": 1797010820,
    "intern": false,
-   "last_seen": 1797444015.9148455,
+   "last_seen": 1797530714.2652876,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -20717,7 +20717,7 @@
    "entry": true,
    "first_seen": 1797010820,
    "intern": false,
-   "last_seen": 1797444015.9148455,
+   "last_seen": 1797530714.2652876,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -23379,7 +23379,7 @@
    "entry": false,
    "first_seen": 1797444310,
    "intern": false,
-   "last_seen": 1797444310,
+   "last_seen": 1797530714.2652876,
    "loc": "Bellevue Office",
    "new": true,
    "posted": 1797444012.477,
@@ -38042,8 +38042,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4528,
- "saved_at": 1797530647,
+ "run_n": 4529,
+ "saved_at": 1797530947,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38429,8 +38429,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797530415.36871,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38844,7 +38843,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 22,
+   "fail": 23,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39010,7 +39009,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 270,
+   "fail": 271,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
