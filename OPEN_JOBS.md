@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1055 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -13,12 +13,12 @@ _1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2027 | US, WA, Seattle |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2027 | US, WA, Seattle |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-jobs-2027) |
 | 🎓 | Microsoft | Software Engineer Security | Redmond, WA | 2026-12-16 | 2026-12-16 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
+| 🎓 | NVIDIA | Research Scientist - Robotics Research - PhD New College Grad 2027 | Seattle, WA | 2026-12-16 | 2026-12-17 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) |
 | 🎓 | NVIDIA | Research Scientist - Robotics Research | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) |
 | 🎓 | Microsoft | Software Engineer - CTJ - Poly | Redmond, WA, United States | 2026-12-16 | 2026-12-16 | [apply](https://jobright.ai/jobs/info/6b226328665b591caac39b93?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Security Engineer I, RTA Security Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering) |
 | 🎓 | Shield AI | Structures Design Engineer I, Launch & Recovery (6751) | Seattle, WA, US | 2026-12-15 | 2026-12-15 | [apply](https://jobs.ashbyhq.com/shield/ad3adcde-7061-4503-af4d-e2c7de6c91a9) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) |
-| 🎓 | Amazon | Comms Specialist - AI - Chips & Quantum Computing - AI - Chips & Quantum Computing | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/jobs/10628702/apply) |
 | 🎓 | Google | Customer Solutions Engineer, AI Infrastructure, Google Cloud | Kirkland, WA, USA | 2026-12-15 | 2026-12-15 | [apply](https://www.google.com/about/careers/applications/jobs/results/134024962674434758) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563993 | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://www.amazon.jobs/jobs/10628823/apply) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563933 | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://www.amazon.jobs/jobs/10628822/apply) |
@@ -103,8 +103,8 @@ _1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA) | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa) |
 | 🎓 | Amazon | Software Development Engineer Intern, AWS Database - 2027 (US) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) |
 | 🎓 | Amazon | Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa) |
-| 🎓 | Amazon | Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US) | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us) |
 | 🎓 | Amazon | Software Development Engineer (Embedded Systems) Early Career - 2027 (US) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) |
+| 🎓 | Amazon | Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US) | Redmond, Washington, USA; US, WA, Redmond |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us) |
 | 🎓 | Amazon | Security Engineer Internship – 2027 (US) | Seattle, Washington, USA; US, WA, Seattle |  | 2026-11-30 | [apply](https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us) |
 | 🎓 | Rivet Industries | Software Engineer, XR Team | Bellevue, WA | 2026-11-29 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) |
 | 🎓 | Rivet Industries | Software Engineer New Grad - XR Team | Bellevue, WA | 2026-11-29 | 2026-12-02 | [apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true) |
@@ -112,7 +112,6 @@ _1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Twitch | Software Dev Engineer I - Security Platform | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aebc4cef40efa43f4a1a7df?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | TikTok USDS Joint Venture | Software Engineer Graduate (E-Commerce) - 2027 Start | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a798c5bb17cba5690362eeb?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Nooks | Software Engineer | Seattle, WA, United States | 2026-11-26 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6aeab18d913589212b1f8803?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | PitchBook | AI Enablement Specialist | Seattle, WA | 2026-11-25 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006) |
 | 🎓 | SpaceX | Software Engineer - Ground Network - Starlink | Redmond, WA | 2026-11-25 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
 | 🎓 | Amazon | Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | 🎓 | Amazon | New Grad 2027: Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://go.vansh.nyc/1Iv) |
@@ -167,7 +166,6 @@ _1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Boeing | Associate Software Test Engineer (P-8 Mission Systems) | Kent, WA | 2026-11-10 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240-1?utm_source=aprameyak) |
 | 🎓 | The Boeing Company | Associate Software Test Engineer (P-8 Mission Systems) | Kent, WA | 2026-11-10 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer--P-8-Mission-Systems-_JR2026496240?utm_source=aprameyak) |
 | 🎓 | WSP | Environmental Data Analytics Specialist | Seattle, WA; Redmond, WA | 2026-11-09 | 2026-11-30 | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98898) |
-| 🎓 | Amazon | Research Scientist - Special Projects | Seattle, WA | 2026-11-07 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10601186/apply) |
 | 🎓 | Imagine One | Software Tester | Washington, USA | 2026-11-07 | 2026-11-30 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&jobId=585422) |
 | 🎓 | Amazon | Software Dev Eng II-AMZ001658 | Seattle, WA | 2026-11-07 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10600216/apply) |
 | 🎓 | Shield AI | Software Engineer 1 New Grad - Internal Tools | Seattle, WA | 2026-11-07 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902/application?embed=true) |
@@ -276,7 +274,6 @@ _1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce Knowledge Graph | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694054165508557109) |
 | 🎓 | TikTok | New Grad 2027: Machine Learning Engineer, E-Commerce Knowledge Graph | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://go.vansh.nyc/HR) |
 | 🎓 | Network Bio | AI Scientist | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/networkbio/jobs/5445891008) |
-| 🎓 | West Monroe | Data & Analytics Consultant | Seattle, WA | 2026-10-06 | 2026-11-30 | [apply](https://westmonroe.com/careers/job-details-students?gh_jid=6167522004) |
 | 🎓 | Atlassian | Data Engineer New Grad | Seattle, WA | 2026-10-05 | 2026-11-30 | [apply](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job) |
 | 🎓 | Atlassian | New Grad 2027: Data Engineer | Seattle, WA | 2026-10-05 | 2026-11-30 | [apply](https://go.vansh.nyc/1u2) |
 | 🎓 | Meta | Software Engineer - Systems | Bellevue, WA | 2026-10-02 | 2026-12-16 | [apply](https://www.metacareers.com/jobs/2590816078008008) |
@@ -806,6 +803,9 @@ _1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
 |  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
 |  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
+|  | Shield AI | Weapons Integration Engineer (6323) | Seattle, WA, US | 2026-10-29 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/shield/a8dc283d-389c-47b8-845b-32aef162fbfb) |
+|  | Shield AI | Ground System Full Stack Software Engineer (R4787) | Seattle, WA, US | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/fe8d16f9-53a0-49f9-9014-73f0c93253e4) |
+|  | Nuance Labs | Member of Technical Staff — Product Engineer | Seattle, Washington | 2026-10-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4470870009) |
 
 ## Internships
 

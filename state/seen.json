@@ -33186,6 +33186,20 @@
    "title": "Research Scientist - Robotics Research - PhD New College Grad 2026",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473"
   },
+  "nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1797530109,
+   "intern": false,
+   "last_seen": 1797530109,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797443709.383757,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist - Robotics Research - PhD New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
+  },
   "nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-wa-seattle/research-scientist--robotics-research----phd-new-college-grad-2026_jr2011473": {
    "company": "NVIDIA",
    "ct": "nvidia|research scientist new grad - robotics research",
@@ -38028,8 +38042,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4526,
- "saved_at": 1797530045,
+ "run_n": 4527,
+ "saved_at": 1797530342,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38415,8 +38429,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797529811.7006338,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38830,7 +38843,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 20,
+   "fail": 21,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -38996,7 +39009,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 268,
+   "fail": 269,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
