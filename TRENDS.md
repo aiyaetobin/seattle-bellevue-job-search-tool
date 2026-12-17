@@ -1,8 +1,8 @@
 # Job-type trends
 
-_Updated 2026-12-17 01:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-17 01:45 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 141 roles (previous 7 days: 168)
+## Last 7 days: 141 roles (previous 7 days: 167)
 
 Plus **56 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md.
 
@@ -10,7 +10,7 @@ Plus **56 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 66 | 47% | 79 | -13 |
 | 2 | ML / AI / applied science | 20 | 14% | 28 | -8 |
-| 3 | Infra / cloud / DevOps / SRE | 17 | 12% | 26 | -9 |
+| 3 | Infra / cloud / DevOps / SRE | 17 | 12% | 25 | -8 |
 | 4 | Security | 9 | 6% | 7 | +2 |
 | 5 | Data engineering / analytics | 8 | 6% | 2 | +6 |
 | 6 | QA / test automation | 7 | 5% | 3 | +4 |
@@ -28,12 +28,12 @@ Plus **56 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md
 | Security | 9 | 7 | 7 | 5 |
 | QA / test automation | 7 | 3 | 4 | 2 |
 | Embedded / firmware / hardware | 4 | 11 | 7 | 4 |
-| Infra / cloud / DevOps / SRE | 17 | 26 | 24 | 12 |
+| Infra / cloud / DevOps / SRE | 17 | 25 | 25 | 12 |
 | Frontend / mobile / XR | 2 | 4 | 7 | 5 |
 | Solutions / support / sales eng | 2 | 4 | 2 | 2 |
 | General SWE / SDE | 66 | 79 | 57 | 41 |
 | Other | 6 | 4 | 3 | 3 |
-| **Total full-time** | 141 | 168 | 139 | 93 |
+| **Total full-time** | 141 | 167 | 140 | 93 |
 | Internships | 56 | 94 | 50 | 43 |
 
 ## Most active companies, last 7 days
