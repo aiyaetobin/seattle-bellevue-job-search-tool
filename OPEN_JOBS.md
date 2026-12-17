@@ -8,6 +8,7 @@ _1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 |---|---|---|---|---|---|---|
 | 🎓 | Mintegral | Machine Learning Engineer – Ads Ranking, Recommendation & Optimization (New Grad / PhD Welcome) | Seattle, WA | 2026-12-17 | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4443819327/) |
 | 🎓 | Mintegral | Software Engineer – Ads AI Infrastructure (New Grad / PhD Welcome) | Seattle, WA | 2026-12-17 | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4443817255/) |
+| 🎓 | Amazon | Data Engineer I, Veritas, Security Tools Foundation | Seattle, Washington, USA; US, WA, Seattle | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation) |
 | 🎓 | University of Washington | Research Scientist 1, UW Virology Lab (Temporary) | Renton, WA | 2026-12-16 | 2026-12-16 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297) |
 | 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2027 | US, WA, Seattle |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-data-science-jobs-2027) |
 | 🎓 | NVIDIA | Research Scientist, Robotics Research - PhD New College Grad 2027 | US, WA, Seattle |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031792?s=gh-new-grad-jobs-2027) |
@@ -519,7 +520,6 @@ _1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. 
 |  | Lambda | Software Engineer - Fleet Orchestration Data Platform | Bellevue Office | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd) |
 |  | Snowflake | Software Development Engineer | US-WA-Bellevue | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457) |
 |  | Anthropic | Research Engineer / Scientist,  Pretraining Alignment | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
-|  | Amazon | Security Engineer, Stores Security - Healthcare Security  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-09 | 2026-12-09 | [apply](https://www.amazon.jobs/en/jobs/10624577/security-engineer-stores-security-healthcare-security) |
 |  | Apple | AIML - Machine Learning Researcher, MLR | Seattle | 2026-12-09 | 2026-12-09 | [apply](https://jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr) |
 |  | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://stripe.com/jobs/search?gh_jid=8465328) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Molecular Hematopathology Lab | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Medical-Laboratory-Scientist-Trainee-1--Molecular-Hematopathology-Lab_REQ-0000139266-2) |
