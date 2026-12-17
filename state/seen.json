@@ -4393,6 +4393,20 @@
    "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
    "url": "https://www.amazon.jobs/en/jobs/10632481/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services"
   },
+  "amazon.jobs/job/10632520": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon quick suite",
+   "entry": false,
+   "first_seen": 1797539414,
+   "intern": false,
+   "last_seen": 1797539414,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Quick Suite",
+   "url": "https://www.amazon.jobs/en/jobs/10632520/software-development-engineer-amazon-quick-suite"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -13404,7 +13418,7 @@
    "entry": false,
    "first_seen": 1797453013,
    "intern": true,
-   "last_seen": 1797453013,
+   "last_seen": 1797539414.5112963,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797452921.0,
@@ -38154,8 +38168,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4558,
- "saved_at": 1797539351,
+ "run_n": 4559,
+ "saved_at": 1797539647,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38541,7 +38555,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797539414.5112963,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38955,7 +38970,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 52,
+   "fail": 53,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39121,7 +39136,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 300,
+   "fail": 301,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
