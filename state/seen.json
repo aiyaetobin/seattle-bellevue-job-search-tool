@@ -13306,7 +13306,7 @@
    "entry": false,
    "first_seen": 1796421019,
    "intern": true,
-   "last_seen": 1797373509.8658307,
+   "last_seen": 1797531311.4955895,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796420948.0,
@@ -35978,6 +35978,34 @@
    "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
    "url": "https://zapply.jobs/l/d/amazon-04fba0c4-1a5d-46d5-a69a-04bc82fec77e?s=gh-new-grad-data-science-jobs-2027"
   },
+  "zapply.jobs/l/d/amazon-0970ecc0-7eb5-45f6-bb59-a32c11283998?s=gh-new-grad-data-science-jobs-2027": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer i veritas security tools foundation",
+   "entry": true,
+   "first_seen": 1797531311,
+   "intern": false,
+   "last_seen": 1797531311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797466511.945692,
+   "source": "markdown:zapply-data-2027",
+   "title": "Data Engineer I, Veritas, Security Tools Foundation",
+   "url": "https://zapply.jobs/l/d/amazon-0970ecc0-7eb5-45f6-bb59-a32c11283998?s=gh-new-grad-data-science-jobs-2027"
+  },
+  "zapply.jobs/l/d/amazon-0970ecc0-7eb5-45f6-bb59-a32c11283998?s=gh-new-grad-jobs-2027": {
+   "company": "Amazon",
+   "ct": "amazon|data engineer i veritas security tools foundation",
+   "entry": true,
+   "first_seen": 1797531311,
+   "intern": false,
+   "last_seen": 1797531311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797466511.8111358,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Data Engineer I, Veritas, Security Tools Foundation",
+   "url": "https://zapply.jobs/l/d/amazon-0970ecc0-7eb5-45f6-bb59-a32c11283998?s=gh-new-grad-jobs-2027"
+  },
   "zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-data-science-jobs-2027": {
    "company": "Amazon.com Services LLC",
    "ct": "amazon com services|data engineer i",
@@ -38042,8 +38070,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4530,
- "saved_at": 1797531261,
+ "run_n": 4531,
+ "saved_at": 1797531544,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38429,12 +38457,14 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797531311.4955895,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797531311.4955895,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -38843,7 +38873,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 24,
+   "fail": 25,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -38983,38 +39013,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797531029.4417305,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797531029.4417305,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797531029.4417305,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797531029.4417305,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797531029.4417305,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 272,
+   "fail": 273,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
