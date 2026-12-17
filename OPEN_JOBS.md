@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1061 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1060 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -474,7 +474,6 @@ _1061 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce) |
 |  | Amazon | Software Development Engineer, Amazon Leo e-commerce | Redmond, Washington, USA; US, WA, Redmond | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630498/software-development-engineer-amazon-leo-e-commerce) |
 |  | Amazon | Software Development Engineer, Network Operations | Redmond, Washington, USA; US, WA, Redmond | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630886/software-development-engineer-network-operations) |
-|  | Amazon | Software Dev Engineer - 2, Amazon Talent Evaluation | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10631040/software-dev-engineer-2-amazon-talent-evaluation) |
 |  | Amazon | Software Development Engineer, Tax and Account Compliance Tech, Tax and Account Compliance Tech | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630499/software-development-engineer-tax-and-account-compliance-tech-tax-and-account-compliance-tech) |
 |  | Amazon | Data Engineer, Central InfraOps Analytics Team | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team) |
 |  | Amazon | Business Intelligence Engineer, AMER Data Center Capacity Delivery | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10631051/business-intelligence-engineer-amer-data-center-capacity-delivery) |
@@ -806,6 +805,7 @@ _1061 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
+|  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 
 ## Internships
 

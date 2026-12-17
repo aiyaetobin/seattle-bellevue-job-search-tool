@@ -14710,7 +14710,7 @@
    "entry": false,
    "first_seen": 1796683468,
    "intern": false,
-   "last_seen": 1797462611.499452,
+   "last_seen": 1797549313.918648,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796683391.0,
@@ -18164,7 +18164,7 @@
    "ct": "spacex|infrastructure engineer starlink",
    "entry": false,
    "first_seen": 1796077813,
-   "last_seen": 1797462611.499452,
+   "last_seen": 1797549313.918648,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796077744.0,
@@ -23165,7 +23165,7 @@
    "entry": false,
    "first_seen": 1796423721,
    "intern": false,
-   "last_seen": 1797462611.499452,
+   "last_seen": 1797549313.918648,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -38252,8 +38252,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4592,
- "saved_at": 1797549243,
+ "run_n": 4593,
+ "saved_at": 1797549546,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38639,7 +38639,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797549313.918648,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39053,7 +39054,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 86,
+   "fail": 87,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39219,7 +39220,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 334,
+   "fail": 335,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
