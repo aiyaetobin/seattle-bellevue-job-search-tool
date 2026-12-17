@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1058 full-time roles and 625 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1058 full-time roles and 624 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -826,7 +826,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TerraPower | AI Developer Intern | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://go.vansh.nyc/22Y) |
 | 🏫 | TerraPower | AI Developer Intern | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | 🏫 | Microsoft | Research Intern - Efficient AI | Redmond, WA | 2026-12-16 | 2026-12-16 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557139312) |
-| 🏫 | T-Mobile | Summer 2027 AI Product Innovation Internship | Bellevue, Washington |  | 2026-12-16 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ385135?s=gh-internships-2027) |
 | 🏫 | Microsoft | Research Intern - Efficient AI | Redmond, Washington, United States | 2026-12-16 | 2026-12-16 | [apply](https://zapply.jobs/l/d/microsoft-200071502?s=gh-internships-2027) |
 | 🏫 | Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
 | 🏫 | T-Mobile | AI Product Innovation Intern | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) |
