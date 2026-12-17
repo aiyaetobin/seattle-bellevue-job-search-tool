@@ -441,6 +441,7 @@ _1056 full-time roles and 626 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Allen Institute for AI | Research Scientist, Scientific Discovery | Seattle, WA | 2026-12-17 | 2026-12-17 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865) |
 |  | Rivet Industries | AI Platform Engineer | Bellevue, WA | 2026-12-17 | 2026-12-17 | [apply](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) |
 |  | SpaceX | Software Security Engineer, Access Control and Secrets (Starlink)  | Redmond, WA | 2026-12-17 | 2026-12-17 | [apply](https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002) |
 |  | City of Seattle | Strategic Advisor 2, Engineering Plans & Review | Seattle, WA |  | 2026-12-17 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5583405/strategic-advisor-2-engineering-plans-review) |
@@ -496,7 +497,6 @@ _1056 full-time roles and 626 internships. 🎓 = looks entry-level / new-grad. 
 |  | Boeing (subsidiaries) | Product Data Configuration Management Specialist - Engineering | USA - Tukwila, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715) |
 |  | DocuSign | Software Engineer | Seattle, Washington | 2026-12-11 | 2026-12-11 | [apply](https://careers.docusign.com/jobs/34356) |
 |  | SpaceX | Test Operations Engineer (Starlink) | Redmond, WA | 2026-12-11 | 2026-12-11 | [apply](https://boards.greenhouse.io/spacex/jobs/8980096002?gh_jid=8980096002) |
-|  | Amazon | SDE, Constellation Operations, Amazon Leo | Redmond, Washington, USA; US, WA, Redmond | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10627195/sde-constellation-operations-amazon-leo) |
 |  | Amazon | Data Engineer | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-11 | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10627022/data-engineer) |
 |  | Apple | Software Developer Platform SRE | Seattle | 2026-12-11 | 2026-12-11 | [apply](https://jobs.apple.com/en-us/details/200698625/software-developer-platform-sre) |
 |  | Stoke Space | Integration Responsible Engineer | Kent, Washington | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6288815004) |
