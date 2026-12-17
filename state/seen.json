@@ -10278,7 +10278,7 @@
    "entry": false,
    "first_seen": 1796151012,
    "intern": true,
-   "last_seen": 1797449412.634269,
+   "last_seen": 1797535812.9184299,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796150270,
@@ -14232,7 +14232,7 @@
    "entry": false,
    "first_seen": 1796670320,
    "intern": false,
-   "last_seen": 1797449412.634269,
+   "last_seen": 1797535812.9184299,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1786566076.0,
@@ -18345,7 +18345,7 @@
    "entry": false,
    "first_seen": 1796669413,
    "intern": false,
-   "last_seen": 1797449110.1605,
+   "last_seen": 1797535812.9184299,
    "loc": "Woodinville, WA",
    "new": true,
    "posted": 1796669367.0,
@@ -22247,7 +22247,7 @@
    "entry": false,
    "first_seen": 1796843712,
    "intern": false,
-   "last_seen": 1797449412.634269,
+   "last_seen": 1797535812.9184299,
    "loc": "Seattle",
    "new": true,
    "posted": 1796774400.0,
@@ -22955,7 +22955,7 @@
    "entry": false,
    "first_seen": 1796151618,
    "intern": false,
-   "last_seen": 1797449412.634269,
+   "last_seen": 1797535812.9184299,
    "loc": "Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -26326,7 +26326,7 @@
    "ct": "snowflake|software engineer engineering systems continuous integration",
    "entry": false,
    "first_seen": 1796063710,
-   "last_seen": 1797449110.1605,
+   "last_seen": 1797535812.9184299,
    "loc": "US-WA-Bellevue",
    "posted": 1796063589.744,
    "source": "ashby:Snowflake",
@@ -36938,7 +36938,7 @@
    "entry": false,
    "first_seen": 1797362709,
    "intern": true,
-   "last_seen": 1797449110.1605,
+   "last_seen": 1797535812.9184299,
    "loc": "Redmond, Washington, United States",
    "new": true,
    "posted": 1797359109.6884406,
@@ -38112,8 +38112,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4546,
- "saved_at": 1797535742,
+ "run_n": 4547,
+ "saved_at": 1797536046,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38499,7 +38499,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797535812.9184299,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38913,7 +38914,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 40,
+   "fail": 41,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39079,7 +39080,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 288,
+   "fail": 289,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
