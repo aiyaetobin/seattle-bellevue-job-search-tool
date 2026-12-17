@@ -32938,7 +32938,7 @@
    "entry": true,
    "first_seen": 1797454814,
    "intern": false,
-   "last_seen": 1797454814,
+   "last_seen": 1797541218.2848365,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1790974814.8713636,
@@ -34886,7 +34886,7 @@
    "entry": false,
    "first_seen": 1797454814,
    "intern": true,
-   "last_seen": 1797454814,
+   "last_seen": 1797541218.2848365,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797454814.854939,
@@ -36602,7 +36602,7 @@
    "entry": false,
    "first_seen": 1797454814,
    "intern": true,
-   "last_seen": 1797454814,
+   "last_seen": 1797541218.2848365,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": null,
@@ -38182,8 +38182,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4564,
- "saved_at": 1797541160,
+ "run_n": 4565,
+ "saved_at": 1797541451,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38983,7 +38983,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 58,
+   "fail": 59,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39123,38 +39123,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797540928.4519906,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797540928.4519906,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797540928.4519906,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797540928.4519906,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797540928.4519906,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 306,
+   "fail": 307,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
