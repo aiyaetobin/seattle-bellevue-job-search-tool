@@ -29838,6 +29838,34 @@
    "title": "Engineer Software",
    "url": "https://www.linkedin.com/jobs/view/4436241112/"
   },
+  "linkedin.com/jobs/view/4443817255": {
+   "company": "Mintegral",
+   "ct": "mintegral|software engineer ads ai infrastructure new grad phd welcome",
+   "entry": true,
+   "first_seen": 1797495311,
+   "intern": false,
+   "last_seen": 1797495311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797490140.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Software Engineer \u2013 Ads AI Infrastructure (New Grad / PhD Welcome)",
+   "url": "https://www.linkedin.com/jobs/view/4443817255/"
+  },
+  "linkedin.com/jobs/view/4443819327": {
+   "company": "Mintegral",
+   "ct": "mintegral|machine learning engineer ads ranking recommendation optimization new grad phd welcome",
+   "entry": true,
+   "first_seen": 1797495311,
+   "intern": false,
+   "last_seen": 1797495311,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797490140.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Machine Learning Engineer \u2013 Ads Ranking, Recommendation & Optimization (New Grad / PhD Welcome)",
+   "url": "https://www.linkedin.com/jobs/view/4443819327/"
+  },
   "linkedin.com/jobs/view/4446288143": {
    "company": "TikTok",
    "ct": "tiktok|software development engineer intern global e commerce quality platform ai test automation summer",
@@ -37874,8 +37902,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4409,
- "saved_at": 1797495082,
+ "run_n": 4410,
+ "saved_at": 1797495377,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38840,7 +38868,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 151,
+   "fail": 152,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },

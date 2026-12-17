@@ -1,17 +1,17 @@
 # Job-type trends
 
-_Updated 2026-12-17 08:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-17 08:15 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 137 roles (previous 7 days: 169)
+## Last 7 days: 139 roles (previous 7 days: 169)
 
 Plus **60 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 65 | 47% | 78 | -13 |
-| 2 | ML / AI / applied science | 20 | 15% | 27 | -7 |
+| 2 | ML / AI / applied science | 22 | 16% | 27 | -5 |
 | 3 | Infra / cloud / DevOps / SRE | 17 | 12% | 24 | -7 |
-| 4 | Security | 9 | 7% | 7 | +2 |
+| 4 | Security | 9 | 6% | 7 | +2 |
 | 5 | Data engineering / analytics | 7 | 5% | 4 | +3 |
 | 6 | QA / test automation | 7 | 5% | 3 | +4 |
 | 7 | Other | 5 | 4% | 5 | +0 |
@@ -24,7 +24,7 @@ Plus **60 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 7 | 4 | 7 | 6 |
-| ML / AI / applied science | 20 | 27 | 21 | 14 |
+| ML / AI / applied science | 22 | 27 | 21 | 14 |
 | Security | 9 | 7 | 7 | 5 |
 | QA / test automation | 7 | 3 | 4 | 2 |
 | Embedded / firmware / hardware | 4 | 12 | 7 | 4 |
@@ -33,7 +33,7 @@ Plus **60 internships** (previous 7 days: 94), listed separately in OPEN_JOBS.md
 | Solutions / support / sales eng | 2 | 4 | 2 | 1 |
 | General SWE / SDE | 65 | 78 | 59 | 40 |
 | Other | 5 | 5 | 3 | 3 |
-| **Total full-time** | 137 | 169 | 143 | 91 |
+| **Total full-time** | 139 | 169 | 143 | 91 |
 | Internships | 60 | 94 | 51 | 42 |
 
 ## Most active companies, last 7 days
