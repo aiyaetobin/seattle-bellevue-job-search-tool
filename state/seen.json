@@ -25765,7 +25765,7 @@
    "entry": true,
    "first_seen": 1796209813,
    "intern": false,
-   "last_seen": 1797421519.0973103,
+   "last_seen": 1797508210.8537815,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1795910400,
@@ -37916,8 +37916,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4452,
- "saved_at": 1797507944,
+ "run_n": 4453,
+ "saved_at": 1797508241,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38303,7 +38303,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797507911.5308902,
    "sig": "a11139fa2cd9"
   },
@@ -38883,7 +38883,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 194,
+   "fail": 195,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
