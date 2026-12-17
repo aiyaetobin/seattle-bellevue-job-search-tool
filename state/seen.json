@@ -7492,7 +7492,7 @@
    "entry": true,
    "first_seen": 1797297311,
    "intern": false,
-   "last_seen": 1797383720.0863187,
+   "last_seen": 1797470410.8854878,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797228000.0,
@@ -22059,6 +22059,20 @@
    "title": "Software Engineer - CTJ - Poly",
    "url": "https://jobright.ai/jobs/info/6b226328665b591caac39b93?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b231d41714c4b0694cf22c2": {
+   "company": "Smartsheet",
+   "ct": "smartsheet|software engineering internship create onboarding learning team",
+   "entry": false,
+   "first_seen": 1797470410,
+   "intern": true,
+   "last_seen": 1797470410,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1797379200.0,
+   "source": "markdown:jobright-interns",
+   "title": "Software Engineering Internship - Create, Onboarding & Learning Team",
+   "url": "https://jobright.ai/jobs/info/6b231d41714c4b0694cf22c2?utm_campaign=1079&utm_source=git"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -36252,7 +36266,7 @@
    "entry": false,
    "first_seen": 1797123911,
    "intern": true,
-   "last_seen": 1797383720.0863187,
+   "last_seen": 1797470410.8854878,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796519112.2875009,
@@ -37776,8 +37790,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4325,
- "saved_at": 1797470158,
+ "run_n": 4326,
+ "saved_at": 1797470447,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38168,8 +38182,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797469811.1761987,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -38743,7 +38756,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 67,
+   "fail": 68,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
