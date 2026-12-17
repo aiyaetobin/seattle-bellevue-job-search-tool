@@ -7096,7 +7096,7 @@
    "entry": true,
    "first_seen": 1797129611,
    "intern": false,
-   "last_seen": 1797389110.8178492,
+   "last_seen": 1797475827.7133112,
    "loc": "Kent, WA",
    "new": true,
    "posted": 1797120000.0,
@@ -37846,8 +37846,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4343,
- "saved_at": 1797475545,
+ "run_n": 4344,
+ "saved_at": 1797475924,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38233,8 +38233,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797475509.7783213,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -38787,33 +38786,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797475827.7133112,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797475827.7133112,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797475827.7133112,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797475827.7133112,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797475827.7133112,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 85,
+   "fail": 86,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
