@@ -20815,6 +20815,20 @@
    "title": "Front-End Engineer \u2013 2027 (US)",
    "url": "https://jobright.ai/jobs/info/6b060baa45a65b5da366dc2a?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b06322c3e56157448ed4411": {
+   "company": "Carollo Engineers",
+   "ct": "carollo engineers|infrastructure engineering intern civil environmental",
+   "entry": false,
+   "first_seen": 1797523216,
+   "intern": true,
+   "last_seen": 1797523216,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "markdown:jobright-interns",
+   "title": "Infrastructure Engineering Intern - Civil/Environmental",
+   "url": "https://jobright.ai/jobs/info/6b06322c3e56157448ed4411?utm_campaign=1079&utm_source=git"
+  },
   "jobright.ai/jobs/info/6b063237dbad4c4bd2505171": {
    "company": "Carollo Engineers",
    "ct": "carollo engineers|infrastructure engineering intern civil mechanical",
@@ -37958,8 +37972,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4503,
- "saved_at": 1797522944,
+ "run_n": 4504,
+ "saved_at": 1797523246,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38345,7 +38359,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797522909.3362758,
    "sig": "a11139fa2cd9"
   },
@@ -38925,7 +38939,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 245,
+   "fail": 246,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
