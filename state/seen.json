@@ -32290,6 +32290,20 @@
    "title": "AI Engineer Intern",
    "url": "https://www.linkedin.com/jobs/view/4501741645/"
   },
+  "linkedin.com/jobs/view/4502027826": {
+   "company": "Amazon Science",
+   "ct": "amazon science|applied scientist delivery experience dex science",
+   "entry": true,
+   "first_seen": 1797553211,
+   "intern": false,
+   "last_seen": 1797553211,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1797547800.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Applied Scientist - Delivery Experience, DEX Science",
+   "url": "https://www.linkedin.com/jobs/view/4502027826/"
+  },
   "linkedin.com/jobs/view/4502719583": {
    "company": "TikTok USDS Joint Venture",
    "ct": "tiktok usds joint venture|machine learning engineer tiktok risk integrity",
@@ -38280,8 +38294,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4605,
- "saved_at": 1797553148,
+ "run_n": 4606,
+ "saved_at": 1797553444,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38667,7 +38681,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797553211.3649905,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39081,7 +39096,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 99,
+   "fail": 100,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39247,7 +39262,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 347,
+   "fail": 348,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
