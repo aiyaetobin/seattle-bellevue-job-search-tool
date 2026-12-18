@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1061 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1063 full-time roles and 616 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | University of Washington | Research Scientist/Engineer 1 | Seattle, WA | 2026-12-18 | 2026-12-18 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000139982) |
 | 🎓 | NVIDIA | Developer Technology Engineer New Grad - AI | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | 🎓 | Amazon Science | Applied Scientist - Delivery Experience, DEX Science | Bellevue, WA | 2026-12-17 | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502027826/) |
 | 🎓 | Mintegral | Machine Learning Engineer – Ads Ranking, Recommendation & Optimization (New Grad / PhD Welcome) | Seattle, WA | 2026-12-17 | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4443819327/) |
@@ -445,6 +446,7 @@ _1061 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | HPE | HPC & AI Performance Engineer | 2 Locations incl. Seattle-area WA | 2026-12-18 | 2026-12-18 | [apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Seattle-Washington-United-States-of-America/HPC---AI-Performance-Engineer_1206826-3) |
 |  | Amazon | Software Development Engineer, Amazon Cloud Management Foundations | Seattle, Washington, USA; US, WA, Seattle | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations) |
 |  | Amazon | Software Development Engineer, Leo Telemetry Platform | Redmond, Washington, USA; US, WA, Redmond | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform) |
 |  | Amazon | Software Development Engineer, Leo Telemetry Platform | Redmond, Washington, USA; US, WA, Redmond | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10632742/software-development-engineer-leo-telemetry-platform) |
@@ -804,8 +806,6 @@ _1061 full-time roles and 617 internships. 🎓 = looks entry-level / new-grad. 
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
-|  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
-|  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
 
 ## Internships
 
@@ -846,7 +846,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384639?s=gh-internships-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384737?s=gh-new-grad-data-science-jobs-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, Washington |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-tmobile-external-REQ384639?s=gh-new-grad-data-science-jobs-2027) |
-| 🏫 | Viavi Solutions | Engineering Intern - MS Level | Bothell, WA USA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/workday-viavisolutions-careers-260005459?s=gh-internships-2027) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA |  | 2026-12-14 | [apply](https://zapply.jobs/l/d/rippling-overland-ai-37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e?s=gh-internships-2027) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
