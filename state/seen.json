@@ -23779,6 +23779,20 @@
    "title": "People Data & Insights Analyst",
    "url": "https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4"
   },
+  "jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a": {
+   "company": "Lambda",
+   "ct": "lambda|software engineer identity access management",
+   "entry": false,
+   "first_seen": 1797635115,
+   "intern": false,
+   "last_seen": 1797635115,
+   "loc": "Bellevue Office",
+   "new": true,
+   "posted": 1797635051.78,
+   "source": "ashby:Lambda",
+   "title": "Software Engineer \u2013 Identity & Access Management",
+   "url": "https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a"
+  },
   "jobs.ashbyhq.com/Perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941": {
    "company": "Perplexity",
    "ct": "perplexity|member of technical staff software engineer enterprise ai products",
@@ -38630,8 +38644,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4881,
- "saved_at": 1797635072,
+ "run_n": 4882,
+ "saved_at": 1797635349,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39017,8 +39031,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797634840.4377651,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39433,7 +39446,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 375,
+   "fail": 376,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39573,38 +39586,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797634840.4377651,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797634840.4377651,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797634840.4377651,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797634840.4377651,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797634840.4377651,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 623,
+   "fail": 624,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },

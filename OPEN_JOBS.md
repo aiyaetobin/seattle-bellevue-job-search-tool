@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1060 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1061 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -442,6 +442,7 @@ _1060 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Lambda | Software Engineer – Identity & Access Management | Bellevue Office | 2026-12-18 | 2026-12-18 | [apply](https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a) |
 |  | Nintendo of America | Engineer, Cloud Infrastructure (NTD) | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://careers.nintendo.com/?gh_jid=4559351009) |
 |  | Nintendo of America | Engineer, Security (NTD) | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://careers.nintendo.com/?gh_jid=4560328009) |
 |  | Nintendo of America | Assoc Engineer [NTD] | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://careers.nintendo.com/?gh_jid=4557423009) |
@@ -805,7 +806,6 @@ _1060 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
-|  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
 
 ## Internships
 
