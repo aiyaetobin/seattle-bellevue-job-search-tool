@@ -10642,7 +10642,7 @@
    "entry": false,
    "first_seen": 1796687111,
    "intern": true,
-   "last_seen": 1797466211.7660682,
+   "last_seen": 1797552628.7134578,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796671671,
@@ -33724,7 +33724,7 @@
    "entry": true,
    "first_seen": 1797293112,
    "intern": false,
-   "last_seen": 1797466211.7660682,
+   "last_seen": 1797552628.7134578,
    "loc": "Washington",
    "new": true,
    "posted": 1797292442,
@@ -38280,8 +38280,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4603,
- "saved_at": 1797552544,
+ "run_n": 4604,
+ "saved_at": 1797552860,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38667,7 +38667,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797552310.962333,
    "sig": "a11139fa2cd9"
   },
@@ -39082,7 +39082,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 97,
+   "fail": 98,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39222,33 +39222,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797552628.7134578,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797552628.7134578,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797552628.7134578,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797552628.7134578,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797552628.7134578,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 345,
+   "fail": 346,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
