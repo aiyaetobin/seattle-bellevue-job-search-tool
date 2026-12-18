@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1053 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1053 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -993,8 +993,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - AI Software Systems | Redmond, WA | 2026-11-18 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075527) |
 | 🏫 | Microsoft | Research Intern - Computer Vision and Deep Learning | Redmond, WA | 2026-11-18 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075490) |
 | 🏫 | Truveta | Software Engineer Intern | Seattle, WA | 2026-11-18 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
-| 🏫 | Rakuten International | Intern - Software Engineer, AI User Experience | Bellevue, WA | 2026-11-18 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4491751409/) |
-| 🏫 | Futurepillar | Full Stack Software Engineer Intern - Summer 2027 | Seattle, WA | 2026-11-18 | 2026-12-01 | [apply](https://www.linkedin.com/jobs/view/4491816545/) |
 | 🏫 | Tencent | IT Operations Intern | Washington-Bellevue | 2026-11-18 | 2026-12-18 | [apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/IT-Operations-Intern_R107720?utm_source=zapply) |
 | 🏫 | Expedia Group | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 2026-11-18 | 2026-12-18 | [apply](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310?utm_source=zapply) |
 | 🏫 | Microsoft | Research Intern - Firmware Security | Redmond, WA | 2026-11-18 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075140) |
