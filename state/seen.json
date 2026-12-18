@@ -5646,7 +5646,7 @@
    "entry": true,
    "first_seen": 1797275412,
    "intern": false,
-   "last_seen": 1797542411.3382394,
+   "last_seen": 1797629713.738692,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797120000.0,
@@ -5786,7 +5786,7 @@
    "entry": false,
    "first_seen": 1796591417,
    "intern": true,
-   "last_seen": 1797543310.7851188,
+   "last_seen": 1797629713.738692,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796340300.0,
@@ -16876,7 +16876,7 @@
    "entry": false,
    "first_seen": 1796764513,
    "intern": true,
-   "last_seen": 1797543310.7851188,
+   "last_seen": 1797629713.738692,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796688000.0,
@@ -22535,6 +22535,20 @@
    "title": "Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start",
    "url": "https://jobright.ai/jobs/info/6b250de4b389ac6326abebf7?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6b259bdd8adab3bec560abeb": {
+   "company": "Wipro",
+   "ct": "wipro|software test engineer",
+   "entry": true,
+   "first_seen": 1797629713,
+   "intern": false,
+   "last_seen": 1797629713,
+   "loc": "Redmond, Washington, United States",
+   "new": true,
+   "posted": 1797465600.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Test Engineer",
+   "url": "https://jobright.ai/jobs/info/6b259bdd8adab3bec560abeb?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -22555,7 +22569,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1797543310.7851188,
+   "last_seen": 1797629713.738692,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -24341,7 +24355,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1797543310.7851188,
+   "last_seen": 1797629713.738692,
    "loc": "Seattle",
    "new": true,
    "posted": 1796418350.769,
@@ -24463,7 +24477,7 @@
    "entry": false,
    "first_seen": 1796418611,
    "intern": false,
-   "last_seen": 1797543310.7851188,
+   "last_seen": 1797629713.738692,
    "loc": "Seattle",
    "new": true,
    "posted": 1796418302.28,
@@ -26477,7 +26491,7 @@
    "entry": true,
    "first_seen": 1797370508,
    "intern": false,
-   "last_seen": 1797543310.7851188,
+   "last_seen": 1797629713.738692,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": 1797370331.199,
@@ -28039,7 +28053,7 @@
    "entry": false,
    "first_seen": 1796764513,
    "intern": false,
-   "last_seen": 1797543310.7851188,
+   "last_seen": 1797629713.738692,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796675988.528,
@@ -38588,8 +38602,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4862,
- "saved_at": 1797629651,
+ "run_n": 4863,
+ "saved_at": 1797629946,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38975,8 +38989,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797629417.8033903,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39391,7 +39404,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 356,
+   "fail": 357,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39557,7 +39570,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 604,
+   "fail": 605,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
