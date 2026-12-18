@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-18 19:35 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-18 19:40 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 123 roles (previous 7 days: 178)
+## Last 7 days: 121 roles (previous 7 days: 180)
 
 Plus **52 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 49 | 40% | 87 | -38 |
+| 1 | General SWE / SDE | 48 | 40% | 88 | -40 |
 | 2 | ML / AI / applied science | 28 | 23% | 25 | +3 |
-| 3 | Infra / cloud / DevOps / SRE | 16 | 13% | 26 | -10 |
+| 3 | Infra / cloud / DevOps / SRE | 15 | 12% | 27 | -12 |
 | 4 | Data engineering / analytics | 8 | 7% | 5 | +3 |
 | 5 | Security | 7 | 6% | 8 | -1 |
 | 6 | Other | 5 | 4% | 4 | +1 |
@@ -28,12 +28,12 @@ Plus **52 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md
 | Security | 7 | 8 | 7 | 5 |
 | QA / test automation | 3 | 7 | 5 | 3 |
 | Embedded / firmware / hardware | 4 | 9 | 9 | 5 |
-| Infra / cloud / DevOps / SRE | 16 | 26 | 29 | 10 |
+| Infra / cloud / DevOps / SRE | 15 | 27 | 29 | 10 |
 | Frontend / mobile / XR | 0 | 5 | 8 | 5 |
 | Solutions / support / sales eng | 3 | 2 | 4 | 1 |
-| General SWE / SDE | 49 | 87 | 66 | 35 |
+| General SWE / SDE | 48 | 88 | 66 | 35 |
 | Other | 5 | 4 | 4 | 1 |
-| **Total full-time** | 123 | 178 | 168 | 80 |
+| **Total full-time** | 121 | 180 | 168 | 80 |
 | Internships | 52 | 93 | 67 | 37 |
 
 ## Most active companies, last 7 days
@@ -45,6 +45,6 @@ Plus **52 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md
 - Amazon Science: 4
 - DMC Engineering: 4
 - Microsoft: 4
-- Blue Origin: 3
 - SpaceX: 3
 - Adobe: 2
+- Boeing (subsidiaries): 2
