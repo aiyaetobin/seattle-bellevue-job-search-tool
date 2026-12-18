@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1053 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1054 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -441,6 +441,7 @@ _1053 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
 |  | HPE | HPC & AI Performance Engineer | 2 Locations incl. Seattle-area WA | 2026-12-18 | 2026-12-18 | [apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Seattle-Washington-United-States-of-America/HPC---AI-Performance-Engineer_1206826-3) |
 |  | Amazon | Software Development Engineer, Amazon Cloud Management Foundations | Seattle, Washington, USA; US, WA, Seattle | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations) |
+|  | Amazon | Software Engineer- AI/ML, Amazon Neuron Training | Seattle, Washington, USA; US, WA, Seattle | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training) |
 |  | Amazon | Software Development Engineer, Leo Telemetry Platform | Redmond, Washington, USA; US, WA, Redmond | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform) |
 |  | Amazon | Software Development Engineer, Leo Telemetry Platform | Redmond, Washington, USA; US, WA, Redmond | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10632742/software-development-engineer-leo-telemetry-platform) |
 |  | OpenAI | Software Engineer, Distributed Systems Reliability | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) |
@@ -805,7 +806,6 @@ _1053 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
 |  | Shield AI | Weapons Integration Engineer (6323) | Seattle, WA, US | 2026-10-29 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/shield/a8dc283d-389c-47b8-845b-32aef162fbfb) |
 |  | Shield AI | Ground System Full Stack Software Engineer (R4787) | Seattle, WA, US | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/fe8d16f9-53a0-49f9-9014-73f0c93253e4) |
-|  | Nuance Labs | Member of Technical Staff — Product Engineer | Seattle, Washington | 2026-10-28 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4470870009) |
 
 ## Internships
 
@@ -834,6 +834,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Shield | Software Engineer Co-op, Hardware Test | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://go.vansh.nyc/21D) |
 | 🏫 | Shield AI | June 2027 Co-Op Software Engineer - Hardware Test | Seattle, WA, US | 2026-12-15 | 2026-12-15 | [apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://uscareers-docusign.icims.com/jobs/30499/job) |
+| 🏫 | Viavi Solutions | Engineering Intern - MS Level | Bothell, WA USA | 2026-12-15 | 2026-12-18 | [apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Intern---MS-Level_260005459?utm_source=zapply) |
 | 🏫 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | 🏫 | Shield AI | Software Engineer Co-op - Hardware Test | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
 | 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |

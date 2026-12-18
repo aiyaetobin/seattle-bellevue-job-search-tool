@@ -4491,6 +4491,20 @@
    "title": "Software Development Engineer, Leo Telemetry Platform",
    "url": "https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform"
   },
+  "amazon.jobs/job/10633341": {
+   "company": "Amazon",
+   "ct": "amazon|software engineer ai ml amazon neuron training",
+   "entry": false,
+   "first_seen": 1797618017,
+   "intern": false,
+   "last_seen": 1797618017,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797552000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Engineer- AI/ML, Amazon Neuron Training",
+   "url": "https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -38504,8 +38518,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4824,
- "saved_at": 1797617951,
+ "run_n": 4825,
+ "saved_at": 1797618251,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38891,8 +38905,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797617415.0970545,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39307,7 +39320,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 318,
+   "fail": 319,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39473,7 +39486,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 566,
+   "fail": 567,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
