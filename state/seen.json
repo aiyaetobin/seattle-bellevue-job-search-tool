@@ -13576,7 +13576,7 @@
    "entry": false,
    "first_seen": 1796182812,
    "intern": false,
-   "last_seen": 1797480617.0998147,
+   "last_seen": 1797567331.3033478,
    "loc": "Kirkland, WA",
    "new": true,
    "posted": 1796182612.0,
@@ -13804,7 +13804,7 @@
    "entry": false,
    "first_seen": 1796701512,
    "intern": false,
-   "last_seen": 1797480617.0998147,
+   "last_seen": 1797567331.3033478,
    "loc": "Kirkland, WA",
    "new": true,
    "posted": 1796701372.0,
@@ -38350,8 +38350,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4653,
- "saved_at": 1797567248,
+ "run_n": 4654,
+ "saved_at": 1797567563,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38742,8 +38742,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797567016.435277,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -39152,7 +39151,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 147,
+   "fail": 148,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39292,33 +39291,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797567331.3033478,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797567331.3033478,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797567331.3033478,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797567331.3033478,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797567331.3033478,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 395,
+   "fail": 396,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
