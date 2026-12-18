@@ -8654,6 +8654,20 @@
    "title": "Intern, AI-Powered Competitive Intelligence & Revenue Analytics",
    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14511?utm_source=aprameyak"
   },
+  "emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101066": {
+   "company": "WSP",
+   "ct": "wsp|experienced professional data science",
+   "entry": true,
+   "first_seen": 1797594615,
+   "intern": false,
+   "last_seen": 1797594615,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797335415.660856,
+   "source": "markdown:zapply-data-2027",
+   "title": "Experienced Professional, Data Science",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101066?utm_source=zapply"
+  },
   "emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952": {
    "company": "WSP",
    "ct": "wsp|transportation data analyst intern summer",
@@ -26157,7 +26171,7 @@
    "entry": true,
    "first_seen": 1796209813,
    "intern": false,
-   "last_seen": 1797508210.8537815,
+   "last_seen": 1797594615.185345,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1795910400,
@@ -38434,8 +38448,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4745,
- "saved_at": 1797594549,
+ "run_n": 4746,
+ "saved_at": 1797594848,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39235,7 +39249,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 239,
+   "fail": 240,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39401,7 +39415,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 487,
+   "fail": 488,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
