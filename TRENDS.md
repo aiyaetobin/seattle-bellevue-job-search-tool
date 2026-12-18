@@ -1,18 +1,18 @@
 # Job-type trends
 
-_Updated 2026-12-18 19:01 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-18 19:05 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 128 roles (previous 7 days: 173)
+## Last 7 days: 125 roles (previous 7 days: 175)
 
-Plus **53 internships** (previous 7 days: 91), listed separately in OPEN_JOBS.md.
+Plus **52 internships** (previous 7 days: 92), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 52 | 41% | 84 | -32 |
-| 2 | ML / AI / applied science | 30 | 23% | 23 | +7 |
-| 3 | Infra / cloud / DevOps / SRE | 16 | 12% | 26 | -10 |
+| 1 | General SWE / SDE | 50 | 40% | 85 | -35 |
+| 2 | ML / AI / applied science | 29 | 23% | 24 | +5 |
+| 3 | Infra / cloud / DevOps / SRE | 16 | 13% | 26 | -10 |
 | 4 | Data engineering / analytics | 8 | 6% | 5 | +3 |
-| 5 | Security | 7 | 5% | 8 | -1 |
+| 5 | Security | 7 | 6% | 8 | -1 |
 | 6 | Other | 5 | 4% | 4 | +1 |
 | 7 | Embedded / firmware / hardware | 4 | 3% | 9 | -5 |
 | 8 | QA / test automation | 3 | 2% | 7 | -4 |
@@ -24,17 +24,17 @@ Plus **53 internships** (previous 7 days: 91), listed separately in OPEN_JOBS.md
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
 | Data engineering / analytics | 8 | 5 | 7 | 3 |
-| ML / AI / applied science | 30 | 23 | 29 | 12 |
+| ML / AI / applied science | 29 | 24 | 29 | 12 |
 | Security | 7 | 8 | 7 | 5 |
 | QA / test automation | 3 | 7 | 5 | 3 |
 | Embedded / firmware / hardware | 4 | 9 | 9 | 5 |
 | Infra / cloud / DevOps / SRE | 16 | 26 | 29 | 10 |
 | Frontend / mobile / XR | 0 | 5 | 8 | 5 |
 | Solutions / support / sales eng | 3 | 2 | 4 | 1 |
-| General SWE / SDE | 52 | 84 | 66 | 35 |
+| General SWE / SDE | 50 | 85 | 66 | 35 |
 | Other | 5 | 4 | 4 | 1 |
-| **Total full-time** | 128 | 173 | 168 | 80 |
-| Internships | 53 | 91 | 67 | 37 |
+| **Total full-time** | 125 | 175 | 168 | 80 |
+| Internships | 52 | 92 | 67 | 37 |
 
 ## Most active companies, last 7 days
 
