@@ -7129,6 +7129,20 @@
    "title": "Associate Software Engineer\u2013Embedded",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Engineer-Embedded_JR2026531176-1"
   },
+  "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Cybersecurity---Information-System-Security-Officer_JR2026527862-1": {
+   "company": "Boeing",
+   "ct": "boeing|cybersecurity information system security officer",
+   "entry": true,
+   "first_seen": 1797570314,
+   "intern": false,
+   "last_seen": 1797570314,
+   "loc": "USA - Kent, WA",
+   "new": true,
+   "posted": 1796965515.2600665,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Cybersecurity - Information System Security Officer",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Cybersecurity---Information-System-Security-Officer_JR2026527862-1?utm_source=zapply"
+  },
   "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-2": {
    "company": "Boeing",
    "ct": "boeing|software engineer associate or experienced",
@@ -8731,6 +8745,20 @@
    "source": "simplify:newgrad",
    "title": "Graduate Machine Learning Scientist - PhD",
    "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Machine-Learning-Science-Graduate---PhD---2026---San-Jose--Seattle_R-98587-1"
+  },
+  "expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310": {
+   "company": "Expedia Group",
+   "ct": "expedia|security engineering intern seattle",
+   "entry": false,
+   "first_seen": 1797570314,
+   "intern": true,
+   "last_seen": 1797570314,
+   "loc": "Washington - Seattle",
+   "new": true,
+   "posted": 1794978315.2644637,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Security Engineering Intern - 2027 - Seattle",
+   "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310?utm_source=zapply"
   },
   "expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311": {
    "company": "Expedia Group",
@@ -33466,6 +33494,20 @@
    "title": "Research Scientist - Robotics Research - PhD New College Grad 2027",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
   },
+  "nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792": {
+   "company": "NVIDIA",
+   "ct": "nvidia|research scientist robotics research phd new college grad",
+   "entry": true,
+   "first_seen": 1797570314,
+   "intern": false,
+   "last_seen": 1797570314,
+   "loc": "US, WA, Seattle",
+   "new": true,
+   "posted": 1797483915.225575,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Research Scientist, Robotics Research - PhD New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792?utm_source=zapply"
+  },
   "nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-wa-seattle/research-scientist--robotics-research----phd-new-college-grad-2026_jr2011473": {
    "company": "NVIDIA",
    "ct": "nvidia|research scientist new grad - robotics research",
@@ -38350,8 +38392,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4663,
- "saved_at": 1797570251,
+ "run_n": 4664,
+ "saved_at": 1797570548,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38737,8 +38779,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797570018.009394,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39152,7 +39193,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 157,
+   "fail": 158,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39318,7 +39359,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 405,
+   "fail": 406,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
