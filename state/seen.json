@@ -4161,7 +4161,7 @@
    "entry": true,
    "first_seen": 1797352214,
    "intern": false,
-   "last_seen": 1797352214,
+   "last_seen": 1797627639.7057633,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1797292800.0,
@@ -13608,6 +13608,20 @@
    "title": "Assoc Engineer [NTD]",
    "url": "https://careers.nintendo.com/?gh_jid=4557423009"
   },
+  "greenhouse.io/job/4560328009": {
+   "company": "Nintendo of America",
+   "ct": "nintendo of america|engineer security ntd",
+   "entry": false,
+   "first_seen": 1797627639,
+   "intern": false,
+   "last_seen": 1797627639,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797627614.0,
+   "source": "greenhouse:Nintendo of America",
+   "title": "Engineer, Security (NTD)",
+   "url": "https://careers.nintendo.com/?gh_jid=4560328009"
+  },
   "greenhouse.io/job/4577764006": {
    "company": "CoreWeave",
    "ct": "coreweave|software engineer kubernetes",
@@ -16918,7 +16932,7 @@
    "entry": false,
    "first_seen": 1797454510,
    "intern": false,
-   "last_seen": 1797540928.4519906,
+   "last_seen": 1797627639.7057633,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796842576.0,
@@ -33218,7 +33232,7 @@
    "entry": true,
    "first_seen": 1797454814,
    "intern": false,
-   "last_seen": 1797541218.2848365,
+   "last_seen": 1797627639.7057633,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1790974814.8713636,
@@ -35222,7 +35236,7 @@
    "entry": false,
    "first_seen": 1797454814,
    "intern": true,
-   "last_seen": 1797541218.2848365,
+   "last_seen": 1797627639.7057633,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797454814.854939,
@@ -38560,8 +38574,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4855,
- "saved_at": 1797627548,
+ "run_n": 4856,
+ "saved_at": 1797627871,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38947,7 +38961,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797627639.7057633,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39362,7 +39377,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 349,
+   "fail": 350,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39502,33 +39517,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797627639.7057633,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797627639.7057633,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797627639.7057633,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797627639.7057633,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797627639.7057633,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 597,
+   "fail": 598,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
