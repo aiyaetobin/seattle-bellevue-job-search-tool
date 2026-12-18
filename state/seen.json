@@ -7250,7 +7250,7 @@
    "entry": true,
    "first_seen": 1797129611,
    "intern": false,
-   "last_seen": 1797475827.7133112,
+   "last_seen": 1797562511.831297,
    "loc": "Kent, WA",
    "new": true,
    "posted": 1797120000.0,
@@ -38336,8 +38336,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4637,
- "saved_at": 1797562448,
+ "run_n": 4638,
+ "saved_at": 1797562744,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38728,8 +38728,7 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797561911.035392,
+   "fail": 0,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -39138,7 +39137,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 131,
+   "fail": 132,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39304,7 +39303,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 379,
+   "fail": 380,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
