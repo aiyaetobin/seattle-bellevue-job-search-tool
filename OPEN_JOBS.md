@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1054 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1055 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -604,6 +604,7 @@ _1054 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | Overland AI | System Safety Engineer | Seattle, WA |  | 2026-11-30 | [apply](https://ats.rippling.com/overland-ai/jobs/13900e35-58c8-4631-af72-e4f0e8595de2) |
 |  | Overland AI | Systems Engineer | Seattle, WA |  | 2026-11-30 | [apply](https://ats.rippling.com/overland-ai/jobs/3c7eb5e9-3441-4592-8f41-ef420cc8299c) |
 |  | Golden Analytics | Full Stack Engineer | Bellevue, WA |  | 2026-11-30 | [apply](https://ats.rippling.com/golden/jobs/c01266d3-10bf-4495-bc0c-ba6ac5c01514) |
+|  | Salesforce | Machine Learning Engineer - MTS | 3 Locations incl. Seattle-area WA | 2026-11-30 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439) |
 |  | TikTok | Machine Learning Engineer, Recommendation, Alliance E-Commerce | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7346326177919650098) |
 |  | TikTok |  AI/LLM Network Software Development Engineer | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7586803947446503685) |
 |  | TikTok | Site Reliability Engineer - Data Infrastructure | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7317393782285256969) |
@@ -805,7 +806,6 @@ _1054 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
 |  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
 |  | Shield AI | Weapons Integration Engineer (6323) | Seattle, WA, US | 2026-10-29 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/shield/a8dc283d-389c-47b8-845b-32aef162fbfb) |
-|  | Shield AI | Ground System Full Stack Software Engineer (R4787) | Seattle, WA, US | 2026-10-28 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/fe8d16f9-53a0-49f9-9014-73f0c93253e4) |
 
 ## Internships
 
