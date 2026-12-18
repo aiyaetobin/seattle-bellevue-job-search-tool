@@ -20106,7 +20106,7 @@
    "ct": "systimmune|statistical programmer",
    "entry": true,
    "first_seen": 1796051111,
-   "last_seen": 1796137511.9289913,
+   "last_seen": 1797558003.3746645,
    "loc": "Bothell, WA, United States",
    "posted": 1795564800.0,
    "source": "markdown:jobright-data",
@@ -38336,8 +38336,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4621,
- "saved_at": 1797557948,
+ "run_n": 4622,
+ "saved_at": 1797558236,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39137,7 +39137,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 115,
+   "fail": 116,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39303,7 +39303,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 363,
+   "fail": 364,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
