@@ -1,14 +1,14 @@
 # Job-type trends
 
-_Updated 2026-12-18 18:05 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-18 18:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 129 roles (previous 7 days: 170)
+## Last 7 days: 129 roles (previous 7 days: 171)
 
 Plus **53 internships** (previous 7 days: 91), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 54 | 42% | 81 | -27 |
+| 1 | General SWE / SDE | 54 | 42% | 82 | -28 |
 | 2 | ML / AI / applied science | 29 | 22% | 23 | +6 |
 | 3 | Infra / cloud / DevOps / SRE | 16 | 12% | 26 | -10 |
 | 4 | Data engineering / analytics | 8 | 6% | 5 | +3 |
@@ -31,9 +31,9 @@ Plus **53 internships** (previous 7 days: 91), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 16 | 26 | 29 | 10 |
 | Frontend / mobile / XR | 0 | 5 | 8 | 5 |
 | Solutions / support / sales eng | 3 | 2 | 4 | 1 |
-| General SWE / SDE | 54 | 81 | 66 | 35 |
+| General SWE / SDE | 54 | 82 | 66 | 35 |
 | Other | 5 | 4 | 4 | 1 |
-| **Total full-time** | 129 | 170 | 168 | 80 |
+| **Total full-time** | 129 | 171 | 168 | 80 |
 | Internships | 53 | 91 | 67 | 38 |
 
 ## Most active companies, last 7 days
