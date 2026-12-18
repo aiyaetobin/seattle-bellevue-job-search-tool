@@ -4449,6 +4449,34 @@
    "title": "Software Development Engineer, Amazon Cloud Management Foundations",
    "url": "https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations"
   },
+  "amazon.jobs/job/10632742": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer leo telemetry platform",
+   "entry": false,
+   "first_seen": 1797557110,
+   "intern": false,
+   "last_seen": 1797557110,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1797552000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Leo Telemetry Platform",
+   "url": "https://www.amazon.jobs/en/jobs/10632742/software-development-engineer-leo-telemetry-platform"
+  },
+  "amazon.jobs/job/10632743": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer leo telemetry platform",
+   "entry": false,
+   "first_seen": 1797557110,
+   "intern": false,
+   "last_seen": 1797557110,
+   "loc": "Redmond, Washington, USA; US, WA, Redmond",
+   "new": true,
+   "posted": 1797552000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Leo Telemetry Platform",
+   "url": "https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -10460,7 +10488,7 @@
    "entry": false,
    "first_seen": 1796345116,
    "intern": true,
-   "last_seen": 1797470710.0932558,
+   "last_seen": 1797557110.3617122,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796256000,
@@ -10530,7 +10558,7 @@
    "entry": false,
    "first_seen": 1796431519,
    "intern": true,
-   "last_seen": 1797470710.0932558,
+   "last_seen": 1797557110.3617122,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796421579,
@@ -23137,7 +23165,7 @@
    "entry": false,
    "first_seen": 1796258419,
    "intern": false,
-   "last_seen": 1797470710.0932558,
+   "last_seen": 1797557110.3617122,
    "loc": "Seattle",
    "new": true,
    "posted": 1796256000.0,
@@ -25157,7 +25185,7 @@
    "entry": false,
    "first_seen": 1796258713,
    "intern": false,
-   "last_seen": 1797470710.0932558,
+   "last_seen": 1797557110.3617122,
    "loc": "Seattle",
    "new": true,
    "posted": 1796258447.557,
@@ -38308,8 +38336,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4618,
- "saved_at": 1797557049,
+ "run_n": 4619,
+ "saved_at": 1797557343,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38695,8 +38723,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797556815.7334378,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39110,7 +39137,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 112,
+   "fail": 113,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39276,7 +39303,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 360,
+   "fail": 361,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
