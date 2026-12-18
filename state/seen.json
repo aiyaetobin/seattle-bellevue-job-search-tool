@@ -20610,7 +20610,7 @@
    "ct": "nooks|software engineer",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1797511210.25151,
+   "last_seen": 1797597615.624602,
    "loc": "Seattle, WA, United States",
    "posted": 1795651200.0,
    "source": "markdown:jobright-newgrad",
@@ -38448,8 +38448,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4755,
- "saved_at": 1797597546,
+ "run_n": 4756,
+ "saved_at": 1797597848,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38835,7 +38835,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797597313.70802,
    "sig": "a11139fa2cd9"
   },
@@ -39250,7 +39250,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 249,
+   "fail": 250,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39416,7 +39416,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 497,
+   "fail": 498,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
