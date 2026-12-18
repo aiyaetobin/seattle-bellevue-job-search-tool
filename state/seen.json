@@ -919,7 +919,7 @@
    "ct": "amazon|systems development engineer, oisl test automation",
    "entry": false,
    "first_seen": 1796003387,
-   "last_seen": 1797534911.3318038,
+   "last_seen": 1797621315.9068193,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "posted": null,
    "source": "amazon:seattle-area",
@@ -13686,7 +13686,7 @@
    "entry": false,
    "first_seen": 1796928910,
    "intern": false,
-   "last_seen": 1797534911.3318038,
+   "last_seen": 1797621315.9068193,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1741969833.0,
@@ -13958,7 +13958,7 @@
    "entry": false,
    "first_seen": 1796928611,
    "intern": false,
-   "last_seen": 1797534911.3318038,
+   "last_seen": 1797621315.9068193,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1753478479.0,
@@ -23249,7 +23249,7 @@
    "entry": false,
    "first_seen": 1796236219,
    "intern": false,
-   "last_seen": 1797534911.3318038,
+   "last_seen": 1797621315.9068193,
    "loc": "Seattle",
    "new": true,
    "posted": 1796169600.0,
@@ -27881,7 +27881,7 @@
    "entry": false,
    "first_seen": 1796928611,
    "intern": false,
-   "last_seen": 1797534911.3318038,
+   "last_seen": 1797621315.9068193,
    "loc": "Redmond, Washington",
    "new": true,
    "posted": 1796928430.151,
@@ -36160,7 +36160,7 @@
    "entry": true,
    "first_seen": 1797015910,
    "intern": false,
-   "last_seen": 1797534911.3318038,
+   "last_seen": 1797621315.9068193,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -36174,7 +36174,7 @@
    "entry": true,
    "first_seen": 1797015910,
    "intern": false,
-   "last_seen": 1797534911.3318038,
+   "last_seen": 1797621315.9068193,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -36188,7 +36188,7 @@
    "entry": false,
    "first_seen": 1797015910,
    "intern": true,
-   "last_seen": 1797534911.3318038,
+   "last_seen": 1797621315.9068193,
    "loc": "Seattle",
    "new": true,
    "posted": null,
@@ -38518,8 +38518,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4836,
- "saved_at": 1797621261,
+ "run_n": 4837,
+ "saved_at": 1797621548,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39320,7 +39320,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 330,
+   "fail": 331,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39460,38 +39460,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797621029.948775,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797621029.948775,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797621029.948775,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797621029.948775,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797621029.948775,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 578,
+   "fail": 579,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
