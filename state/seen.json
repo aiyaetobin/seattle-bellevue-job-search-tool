@@ -38,6 +38,20 @@
    "title": "AI Native Engineer - Technology",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691"
   },
+  "accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863": {
+   "company": "Accenture",
+   "ct": "accenture|ai ml computational scientist intern",
+   "entry": false,
+   "first_seen": 1797626114,
+   "intern": true,
+   "last_seen": 1797626114,
+   "loc": "Seattle, WA; Redmond, WA",
+   "new": true,
+   "posted": 1797552000,
+   "source": "simplify:internships",
+   "title": "AI/ML Computational Scientist Intern",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863"
+  },
   "adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666": {
    "company": "Adobe",
    "ct": "adobe|software engineer intern",
@@ -38532,8 +38546,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4850,
- "saved_at": 1797626049,
+ "run_n": 4851,
+ "saved_at": 1797626348,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38919,8 +38933,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797625815.166734,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39335,7 +39348,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 344,
+   "fail": 345,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39501,7 +39514,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 592,
+   "fail": 593,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
