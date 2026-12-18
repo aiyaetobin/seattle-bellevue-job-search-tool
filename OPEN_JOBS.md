@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1062 full-time roles and 589 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1062 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -884,7 +884,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Internships at Echodyne | Summer Intern - Software Test Engineering  | Kirkland, WA | 2026-12-08 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006) |
 | 🏫 | T-Mobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364?utm_source=aprameyak) |
 | 🏫 | Bristol Myers Squibb | Summer Intern - AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle, WA | 2026-12-07 | 2026-12-08 | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308) |
-| 🏫 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | 2026-12-07 | 2026-12-07 | [apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
 | 🏫 | Pinterest | Software Engineer Intern, AI Enablement | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1U7) |
 | 🏫 | Pinterest | Software Engineer Intern, AI Enablement (USA) | Seattle, WA, US | 2026-12-07 | 2026-12-07 | [apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | 🏫 | Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Redmond, WA | 2026-12-07 | 2026-12-07 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557114913?domain=microsoft.com) |
