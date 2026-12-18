@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1057 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1058 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -441,6 +441,7 @@ _1057 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Nintendo of America | Assoc Engineer [NTD] | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://careers.nintendo.com/?gh_jid=4557423009) |
 |  | HPE | HPC & AI Performance Engineer | 2 Locations incl. Seattle-area WA | 2026-12-18 | 2026-12-18 | [apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Seattle-Washington-United-States-of-America/HPC---AI-Performance-Engineer_1206826-3) |
 |  | Amazon | Software Development Engineer, Amazon Cloud Management Foundations | Seattle, Washington, USA; US, WA, Seattle | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations) |
 |  | Amazon | Software Engineer- AI/ML, Amazon Neuron Training | Seattle, Washington, USA; US, WA, Seattle | 2026-12-18 | 2026-12-18 | [apply](https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training) |
@@ -805,7 +806,6 @@ _1057 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 |  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
 |  | Plaid | Data Engineer | Seattle Office | 2026-10-30 | 2026-12-18 | [apply](https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7) |
-|  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
 
 ## Internships
 

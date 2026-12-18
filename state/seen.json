@@ -2718,7 +2718,7 @@
    "entry": true,
    "first_seen": 1796501710,
    "intern": false,
-   "last_seen": 1797540620.4458807,
+   "last_seen": 1797627315.328222,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793909710.4938295,
@@ -5576,7 +5576,7 @@
    "entry": false,
    "first_seen": 1796502011,
    "intern": true,
-   "last_seen": 1797540620.4458807,
+   "last_seen": 1797627315.328222,
    "loc": "Redmond, WA +1",
    "new": true,
    "posted": 1796502011.6072328,
@@ -8496,7 +8496,7 @@
    "entry": false,
    "first_seen": 1796502011,
    "intern": true,
-   "last_seen": 1797540620.4458807,
+   "last_seen": 1797627315.328222,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796415611.3726203,
@@ -11500,7 +11500,7 @@
    "entry": false,
    "first_seen": 1797367519,
    "intern": true,
-   "last_seen": 1797540620.4458807,
+   "last_seen": 1797627315.328222,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797354782,
@@ -13593,6 +13593,20 @@
    "source": "greenhouse:TerraPower",
    "title": "AI Developer Intern",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009"
+  },
+  "greenhouse.io/job/4557423009": {
+   "company": "Nintendo of America",
+   "ct": "nintendo of america|assoc engineer ntd",
+   "entry": false,
+   "first_seen": 1797627315,
+   "intern": false,
+   "last_seen": 1797627315,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797627105.0,
+   "source": "greenhouse:Nintendo of America",
+   "title": "Assoc Engineer [NTD]",
+   "url": "https://careers.nintendo.com/?gh_jid=4557423009"
   },
   "greenhouse.io/job/4577764006": {
    "company": "CoreWeave",
@@ -21023,7 +21037,7 @@
    "entry": true,
    "first_seen": 1797108020,
    "intern": false,
-   "last_seen": 1797540620.4458807,
+   "last_seen": 1797627315.328222,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1797033600.0,
@@ -21463,7 +21477,7 @@
    "entry": true,
    "first_seen": 1797108020,
    "intern": false,
-   "last_seen": 1797540620.4458807,
+   "last_seen": 1797627315.328222,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1797033600.0,
@@ -22289,7 +22303,7 @@
    "entry": true,
    "first_seen": 1797280811,
    "intern": false,
-   "last_seen": 1797540620.4458807,
+   "last_seen": 1797627315.328222,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1797206400.0,
@@ -27575,7 +27589,7 @@
    "entry": false,
    "first_seen": 1796502011,
    "intern": true,
-   "last_seen": 1797540620.4458807,
+   "last_seen": 1797627315.328222,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796502011.660278,
@@ -38546,8 +38560,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4854,
- "saved_at": 1797627247,
+ "run_n": 4855,
+ "saved_at": 1797627548,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38933,8 +38947,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797626715.1057515,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39349,7 +39362,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 348,
+   "fail": 349,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39515,7 +39528,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 596,
+   "fail": 597,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
