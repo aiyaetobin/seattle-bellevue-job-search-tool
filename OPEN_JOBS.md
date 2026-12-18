@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1065 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1063 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -45,7 +45,6 @@ _1065 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-11 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-11 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-11 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008) |
-| 🎓 | Seattle Children's | Research Scientist I - Heczey Lab | Seattle, WA | 2026-12-11 | 2026-12-11 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Research-Scientist-I---Heczey-Lab_R265531) |
 | 🎓 | Constellation Space | Research Scientist (PhD) | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/5wOLMow-research-scientist-phd) |
 | 🎓 | Constellation Space | Founding Engineer | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/45bmSUg-founding-engineer) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer - Mines Spring 2027 | Seattle, WA | 2026-12-11 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008) |
@@ -503,7 +502,6 @@ _1065 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Performance Qualification Engineer, PCC Release Engineering | Seattle | 2026-12-15 | 2026-12-15 | [apply](https://jobs.apple.com/en-us/details/200699881/performance-qualification-engineer-pcc-release-engineering) |
 |  | Amazon | Systems Development Engineer, Amazon Leo Government | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-14 | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10625956/systems-development-engineer-amazon-leo-government) |
 |  | Stoke Space | Hardware Integration Engineer  | Kent, Washington | 2026-12-11 | 2026-12-11 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004) |
-|  | Blue Origin | EEE Parts Engineer — Satellite & Payloads - TeraWave | Greater Seattle Area | 2026-12-11 | 2026-12-11 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/EEE-Parts-Engineer---Satellite---Payloads---TeraWave_R77169) |
 |  | Boeing | Structures & Payloads Design Engineer | USA - Tukwila, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Structures---Payloads-Design-Engineer_JR2026500197-1) |
 |  | Boeing | Product Data Configuration Management Specialist - Engineering | USA - Tukwila, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Product-Data-Configuration-Management-Specialist---Engineering_JR2026531715-1) |
 |  | DocuSign | Software Engineer | Seattle, Washington | 2026-12-11 | 2026-12-11 | [apply](https://careers.docusign.com/jobs/34357) |
@@ -806,6 +804,8 @@ _1065 full-time roles and 619 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
 |  | Salesforce | GovCloud Software Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681) |
 |  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
+|  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
+|  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 
 ## Internships
 
