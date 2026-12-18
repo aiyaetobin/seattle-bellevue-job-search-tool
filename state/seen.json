@@ -4329,7 +4329,7 @@
    "entry": false,
    "first_seen": 1797477011,
    "intern": true,
-   "last_seen": 1797477011,
+   "last_seen": 1797563413.534276,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797474308,
@@ -4768,7 +4768,7 @@
    "ct": "microsoft|software engineer",
    "entry": true,
    "first_seen": 1796003387,
-   "last_seen": 1797477011.8204427,
+   "last_seen": 1797563413.534276,
    "loc": "Redmond, WA",
    "posted": 1793054508,
    "source": "simplify:newgrad",
@@ -38350,8 +38350,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4640,
- "saved_at": 1797563348,
+ "run_n": 4641,
+ "saved_at": 1797563646,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38737,7 +38737,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797563115.046205,
    "sig": "a11139fa2cd9"
   },
@@ -39152,7 +39152,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 134,
+   "fail": 135,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39318,7 +39318,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 382,
+   "fail": 383,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
