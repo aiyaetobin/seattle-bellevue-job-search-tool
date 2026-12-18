@@ -30,7 +30,7 @@
    "entry": true,
    "first_seen": 1797367210,
    "intern": false,
-   "last_seen": 1797540312.4659808,
+   "last_seen": 1797626715.1057515,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797292800,
@@ -4671,7 +4671,7 @@
    "entry": true,
    "first_seen": 1796238914,
    "intern": false,
-   "last_seen": 1797540312.4659808,
+   "last_seen": 1797626715.1057515,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796169600.0,
@@ -5534,7 +5534,7 @@
    "entry": false,
    "first_seen": 1796674211,
    "intern": true,
-   "last_seen": 1797540312.4659808,
+   "last_seen": 1797626715.1057515,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796660280.0,
@@ -5674,7 +5674,7 @@
    "entry": false,
    "first_seen": 1797367210,
    "intern": true,
-   "last_seen": 1797540312.4659808,
+   "last_seen": 1797626715.1057515,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1797365030,
@@ -13450,7 +13450,7 @@
    "entry": false,
    "first_seen": 1796414718,
    "intern": true,
-   "last_seen": 1797540312.4659808,
+   "last_seen": 1797626715.1057515,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796414555.0,
@@ -18681,7 +18681,7 @@
    "entry": false,
    "first_seen": 1796847312,
    "intern": true,
-   "last_seen": 1797540312.4659808,
+   "last_seen": 1797626715.1057515,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -18735,7 +18735,7 @@
    "entry": false,
    "first_seen": 1796847312,
    "intern": true,
-   "last_seen": 1797540312.4659808,
+   "last_seen": 1797626715.1057515,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -32030,7 +32030,7 @@
    "entry": false,
    "first_seen": 1796587814,
    "intern": true,
-   "last_seen": 1797540312.4659808,
+   "last_seen": 1797626715.1057515,
    "loc": "Seattle metropolitan area, WA",
    "new": true,
    "posted": 1796419260.0,
@@ -38546,8 +38546,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4852,
- "saved_at": 1797626647,
+ "run_n": 4853,
+ "saved_at": 1797626948,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38933,7 +38933,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797626715.1057515,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39348,7 +39349,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 346,
+   "fail": 347,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39514,7 +39515,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 594,
+   "fail": 595,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
