@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1058 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1057 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -23,7 +23,6 @@ _1058 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Security Engineer I, RTA Security Engineering | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering) |
 | 🎓 | Shield AI | Structures Design Engineer I, Launch & Recovery (6751) | Seattle, WA, US | 2026-12-15 | 2026-12-15 | [apply](https://jobs.ashbyhq.com/shield/ad3adcde-7061-4503-af4d-e2c7de6c91a9) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) |
-| 🎓 | WSP | Experienced Professional, Data Science | Seattle, WA, United States | 2026-12-15 | 2026-12-18 | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101066?utm_source=zapply) |
 | 🎓 | Google | Customer Solutions Engineer, AI Infrastructure, Google Cloud | Kirkland, WA, USA | 2026-12-15 | 2026-12-15 | [apply](https://www.google.com/about/careers/applications/jobs/results/134024962674434758) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563993 | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://www.amazon.jobs/jobs/10628823/apply) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563933 | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://www.amazon.jobs/jobs/10628822/apply) |
@@ -806,6 +805,7 @@ _1058 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. 
 |  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 |  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
 |  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
+|  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
 
 ## Internships
 
