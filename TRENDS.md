@@ -1,17 +1,17 @@
 # Job-type trends
 
-_Updated 2026-12-18 19:25 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-18 19:30 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 124 roles (previous 7 days: 177)
+## Last 7 days: 123 roles (previous 7 days: 178)
 
 Plus **51 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 50 | 40% | 86 | -36 |
+| 1 | General SWE / SDE | 49 | 40% | 87 | -38 |
 | 2 | ML / AI / applied science | 28 | 23% | 25 | +3 |
 | 3 | Infra / cloud / DevOps / SRE | 16 | 13% | 26 | -10 |
-| 4 | Data engineering / analytics | 8 | 6% | 5 | +3 |
+| 4 | Data engineering / analytics | 8 | 7% | 5 | +3 |
 | 5 | Security | 7 | 6% | 8 | -1 |
 | 6 | Other | 5 | 4% | 4 | +1 |
 | 7 | Embedded / firmware / hardware | 4 | 3% | 9 | -5 |
@@ -31,9 +31,9 @@ Plus **51 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md
 | Infra / cloud / DevOps / SRE | 16 | 26 | 29 | 10 |
 | Frontend / mobile / XR | 0 | 5 | 8 | 5 |
 | Solutions / support / sales eng | 3 | 2 | 4 | 1 |
-| General SWE / SDE | 50 | 86 | 66 | 35 |
+| General SWE / SDE | 49 | 87 | 66 | 35 |
 | Other | 5 | 4 | 4 | 1 |
-| **Total full-time** | 124 | 177 | 168 | 80 |
+| **Total full-time** | 123 | 178 | 168 | 80 |
 | Internships | 51 | 93 | 67 | 37 |
 
 ## Most active companies, last 7 days
@@ -41,9 +41,9 @@ Plus **51 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md
 - Amazon: 37
 - Apple: 8
 - University of Washington: 6
-- DMC Engineering: 5
 - NVIDIA: 5
 - Amazon Science: 4
+- DMC Engineering: 4
 - Microsoft: 4
 - Blue Origin: 3
 - SpaceX: 3
