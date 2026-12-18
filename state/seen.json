@@ -22513,7 +22513,7 @@
    "entry": true,
    "first_seen": 1797543616,
    "intern": false,
-   "last_seen": 1797543616,
+   "last_seen": 1797630028.3685465,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1797465600.0,
@@ -22534,6 +22534,20 @@
    "source": "markdown:jobright-interns",
    "title": "Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start",
    "url": "https://jobright.ai/jobs/info/6b250de4b389ac6326abebf7?utm_campaign=1079&utm_source=git"
+  },
+  "jobright.ai/jobs/info/6b2597f614df4cb6e63c5a6d": {
+   "company": "Coldstream",
+   "ct": "coldstream|data analyst",
+   "entry": true,
+   "first_seen": 1797630028,
+   "intern": false,
+   "last_seen": 1797630028,
+   "loc": "Seattle, WA, United States",
+   "new": true,
+   "posted": 1797552000.0,
+   "source": "markdown:jobright-data",
+   "title": "Data Analyst",
+   "url": "https://jobright.ai/jobs/info/6b2597f614df4cb6e63c5a6d?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   "jobright.ai/jobs/info/6b259bdd8adab3bec560abeb": {
    "company": "Wipro",
@@ -38602,8 +38616,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4863,
- "saved_at": 1797629946,
+ "run_n": 4864,
+ "saved_at": 1797630260,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38989,7 +39003,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797630028.3685465,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39404,7 +39419,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 357,
+   "fail": 358,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39544,33 +39559,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797630028.3685465,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797630028.3685465,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797630028.3685465,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797630028.3685465,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797630028.3685465,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 605,
+   "fail": 606,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
