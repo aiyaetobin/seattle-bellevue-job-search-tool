@@ -16904,7 +16904,7 @@
    "entry": false,
    "first_seen": 1796769015,
    "intern": false,
-   "last_seen": 1797548431.1121483,
+   "last_seen": 1797634840.4377651,
    "loc": "San Francisco, Seattle",
    "new": true,
    "posted": 1796768888.0,
@@ -24771,7 +24771,7 @@
    "entry": false,
    "first_seen": 1796250013,
    "intern": false,
-   "last_seen": 1797548431.1121483,
+   "last_seen": 1797634840.4377651,
    "loc": "Seattle",
    "new": true,
    "posted": 1787658143.562,
@@ -26024,7 +26024,7 @@
    "ct": "plaid|software engineer security engineering",
    "entry": false,
    "first_seen": 1796051111,
-   "last_seen": 1797548431.1121483,
+   "last_seen": 1797634840.4377651,
    "loc": "Seattle Office",
    "posted": 1792543066.534,
    "source": "ashby:Plaid",
@@ -35586,7 +35586,7 @@
    "entry": false,
    "first_seen": 1797115514,
    "intern": true,
-   "last_seen": 1797548431.1121483,
+   "last_seen": 1797634840.4377651,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797033600.0,
@@ -38630,8 +38630,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4880,
- "saved_at": 1797634745,
+ "run_n": 4881,
+ "saved_at": 1797635072,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39017,7 +39017,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797634840.4377651,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39432,7 +39433,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 374,
+   "fail": 375,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39572,33 +39573,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797634840.4377651,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797634840.4377651,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797634840.4377651,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797634840.4377651,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797634840.4377651,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 622,
+   "fail": 623,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
