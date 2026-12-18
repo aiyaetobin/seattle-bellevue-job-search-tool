@@ -10754,7 +10754,7 @@
    "entry": true,
    "first_seen": 1796793611,
    "intern": false,
-   "last_seen": 1797486011.5922148,
+   "last_seen": 1797572414.9316869,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796793102,
@@ -35528,6 +35528,20 @@
    "title": "Robotics Intern",
    "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/COOP---EFI-FIT-Intern_260005313-1"
   },
+  "viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Intern---MS-Level_260005459": {
+   "company": "Viavi Solutions",
+   "ct": "viavi solutions|engineering intern ms level",
+   "entry": false,
+   "first_seen": 1797572414,
+   "intern": true,
+   "last_seen": 1797572414,
+   "loc": "Bothell, WA USA",
+   "new": true,
+   "posted": 1797313215.3777516,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Engineering Intern - MS Level",
+   "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Intern---MS-Level_260005459?utm_source=zapply"
+  },
   "visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Bellevue-WA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF089920W-2": {
    "company": "Visa",
    "ct": "visa|sophomore internship program software engineer intern bellevue",
@@ -38406,8 +38420,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4670,
- "saved_at": 1797572353,
+ "run_n": 4671,
+ "saved_at": 1797572648,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39207,7 +39221,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 164,
+   "fail": 165,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39347,38 +39361,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797572121.4518943,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797572121.4518943,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797572121.4518943,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797572121.4518943,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797572121.4518943,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 412,
+   "fail": 413,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
