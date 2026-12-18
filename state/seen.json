@@ -10824,7 +10824,7 @@
    "entry": false,
    "first_seen": 1796922912,
    "intern": true,
-   "last_seen": 1797529211.52865,
+   "last_seen": 1797615617.561753,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796921715,
@@ -16694,7 +16694,7 @@
    "entry": false,
    "first_seen": 1796663412,
    "intern": true,
-   "last_seen": 1797529211.52865,
+   "last_seen": 1797615617.561753,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": 1796663272.0,
@@ -23207,7 +23207,7 @@
    "entry": false,
    "first_seen": 1796142911,
    "intern": false,
-   "last_seen": 1797529211.52865,
+   "last_seen": 1797615617.561753,
    "loc": "Seattle",
    "new": true,
    "posted": 1796083200.0,
@@ -35548,6 +35548,20 @@
    "title": "Research Scientist/Engineer 1",
    "url": "https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000138842"
   },
+  "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000139982": {
+   "company": "University of Washington",
+   "ct": "university of washington|research scientist engineer 1",
+   "entry": true,
+   "first_seen": 1797615617,
+   "intern": false,
+   "last_seen": 1797615617,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797529217.8776975,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "Research Scientist/Engineer 1",
+   "url": "https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000139982"
+  },
   "uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-Engineer-Assistant_REQ-0000137562-1": {
    "company": "University of Washington",
    "ct": "university of washington|research scientist engineer assistant",
@@ -38490,8 +38504,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4816,
- "saved_at": 1797615546,
+ "run_n": 4817,
+ "saved_at": 1797615850,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39292,7 +39306,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 310,
+   "fail": 311,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39458,7 +39472,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 558,
+   "fail": 559,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
