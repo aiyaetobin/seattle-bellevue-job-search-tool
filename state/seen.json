@@ -3937,7 +3937,7 @@
    "entry": true,
    "first_seen": 1797027012,
    "intern": false,
-   "last_seen": 1797546555.4820027,
+   "last_seen": 1797632958.5512278,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796947200.0,
@@ -18401,7 +18401,7 @@
    "entry": false,
    "first_seen": 1796161215,
    "intern": false,
-   "last_seen": 1797546555.4820027,
+   "last_seen": 1797632958.5512278,
    "loc": "Woodinville, WA",
    "new": true,
    "posted": 1796161185.0,
@@ -38616,8 +38616,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4873,
- "saved_at": 1797632944,
+ "run_n": 4874,
+ "saved_at": 1797633191,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39418,7 +39418,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 367,
+   "fail": 368,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39584,7 +39584,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 615,
+   "fail": 616,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
