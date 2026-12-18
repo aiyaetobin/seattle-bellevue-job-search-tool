@@ -32506,7 +32506,7 @@
    "entry": true,
    "first_seen": 1796967613,
    "intern": false,
-   "last_seen": 1797487222.3378775,
+   "last_seen": 1797573914.1134067,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1792042813.3716252,
@@ -32618,7 +32618,7 @@
    "entry": true,
    "first_seen": 1796967613,
    "intern": false,
-   "last_seen": 1797487222.3378775,
+   "last_seen": 1797573914.1134067,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1790660413.3719883,
@@ -34468,7 +34468,7 @@
    "entry": false,
    "first_seen": 1797314709,
    "intern": true,
-   "last_seen": 1797487512.2903264,
+   "last_seen": 1797573914.1134067,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796601600,
@@ -34482,7 +34482,7 @@
    "entry": false,
    "first_seen": 1797314709,
    "intern": true,
-   "last_seen": 1797487512.2903264,
+   "last_seen": 1797573914.1134067,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797206400,
@@ -34496,7 +34496,7 @@
    "entry": false,
    "first_seen": 1797314709,
    "intern": true,
-   "last_seen": 1797487512.2903264,
+   "last_seen": 1797573914.1134067,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797206400,
@@ -38420,8 +38420,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4675,
- "saved_at": 1797573853,
+ "run_n": 4676,
+ "saved_at": 1797574146,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38807,8 +38807,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797573314.2598407,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39222,7 +39221,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 169,
+   "fail": 170,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39388,7 +39387,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 417,
+   "fail": 418,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
