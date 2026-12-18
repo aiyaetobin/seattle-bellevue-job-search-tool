@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-18 21:00 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-18 21:05 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 121 roles (previous 7 days: 179)
+## Last 7 days: 122 roles (previous 7 days: 178)
 
 Plus **53 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 49 | 40% | 86 | -37 |
+| 1 | General SWE / SDE | 49 | 40% | 85 | -36 |
 | 2 | ML / AI / applied science | 27 | 22% | 25 | +2 |
-| 3 | Infra / cloud / DevOps / SRE | 15 | 12% | 27 | -12 |
+| 3 | Infra / cloud / DevOps / SRE | 16 | 13% | 27 | -11 |
 | 4 | Data engineering / analytics | 8 | 7% | 5 | +3 |
 | 5 | Security | 8 | 7% | 8 | +0 |
 | 6 | Other | 5 | 4% | 4 | +1 |
@@ -28,12 +28,12 @@ Plus **53 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md
 | Security | 8 | 8 | 7 | 5 |
 | QA / test automation | 3 | 7 | 5 | 2 |
 | Embedded / firmware / hardware | 3 | 10 | 9 | 5 |
-| Infra / cloud / DevOps / SRE | 15 | 27 | 29 | 10 |
+| Infra / cloud / DevOps / SRE | 16 | 27 | 29 | 10 |
 | Frontend / mobile / XR | 0 | 5 | 8 | 5 |
 | Solutions / support / sales eng | 3 | 2 | 4 | 1 |
-| General SWE / SDE | 49 | 86 | 68 | 34 |
+| General SWE / SDE | 49 | 85 | 69 | 34 |
 | Other | 5 | 4 | 4 | 1 |
-| **Total full-time** | 121 | 179 | 171 | 78 |
+| **Total full-time** | 122 | 178 | 172 | 78 |
 | Internships | 53 | 93 | 67 | 37 |
 
 ## Most active companies, last 7 days
@@ -45,6 +45,6 @@ Plus **53 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md
 - Amazon Science: 4
 - DMC Engineering: 4
 - Microsoft: 4
+- Nintendo of America: 3
 - SpaceX: 3
 - Adobe: 2
-- Boeing (subsidiaries): 2

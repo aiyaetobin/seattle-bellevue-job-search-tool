@@ -13608,6 +13608,20 @@
    "title": "Assoc Engineer [NTD]",
    "url": "https://careers.nintendo.com/?gh_jid=4557423009"
   },
+  "greenhouse.io/job/4559351009": {
+   "company": "Nintendo of America",
+   "ct": "nintendo of america|engineer cloud infrastructure ntd",
+   "entry": false,
+   "first_seen": 1797627912,
+   "intern": false,
+   "last_seen": 1797627912,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797627689.0,
+   "source": "greenhouse:Nintendo of America",
+   "title": "Engineer, Cloud Infrastructure (NTD)",
+   "url": "https://careers.nintendo.com/?gh_jid=4559351009"
+  },
   "greenhouse.io/job/4560328009": {
    "company": "Nintendo of America",
    "ct": "nintendo of america|engineer security ntd",
@@ -38574,8 +38588,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4856,
- "saved_at": 1797627871,
+ "run_n": 4857,
+ "saved_at": 1797628145,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38961,7 +38975,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797627639.7057633,
    "sig": "a11139fa2cd9"
   },
@@ -39377,7 +39391,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 350,
+   "fail": 351,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39517,38 +39531,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797627639.7057633,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797627639.7057633,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797627639.7057633,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797627639.7057633,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797627639.7057633,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 598,
+   "fail": 599,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
