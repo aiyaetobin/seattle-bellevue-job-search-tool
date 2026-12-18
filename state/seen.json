@@ -11494,6 +11494,20 @@
    "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
    "url": "https://go.vansh.nyc/23s"
   },
+  "go.vansh.nyc/24k": {
+   "company": "NVIDIA",
+   "ct": "nvidia|developer technology engineer ai master s",
+   "entry": true,
+   "first_seen": 1797582918,
+   "intern": false,
+   "last_seen": 1797582918,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797582017,
+   "source": "simplify:vanshb03-2027",
+   "title": "Developer Technology Engineer, AI (Master's)",
+   "url": "https://go.vansh.nyc/24k"
+  },
   "go.vansh.nyc/36": {
    "company": "Stoke Space",
    "ct": "stoke space|software engineer intern",
@@ -38420,8 +38434,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4706,
- "saved_at": 1797582869,
+ "run_n": 4707,
+ "saved_at": 1797583151,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39221,7 +39235,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 200,
+   "fail": 201,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39361,38 +39375,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797582337.123694,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797582337.123694,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797582337.123694,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797582337.123694,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797582337.123694,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 448,
+   "fail": 449,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
