@@ -16972,7 +16972,7 @@
    "entry": false,
    "first_seen": 1797449709,
    "intern": false,
-   "last_seen": 1797536110.4479737,
+   "last_seen": 1797622514.1171343,
    "loc": "Bellevue, Washington, United States",
    "new": true,
    "posted": 1797449421.0,
@@ -33762,6 +33762,20 @@
    "title": "Software Programmer",
    "url": "https://portal.dynamicsats.com/JobListing/Details/06afd8b2-ca70-435a-80d3-55ecefe3b361/cb80f2d9-d744-f111-88b5-0022480923be"
   },
+  "proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1": {
+   "company": "Proofpoint",
+   "ct": "proofpoint|ai engineer intern",
+   "entry": false,
+   "first_seen": 1797622514,
+   "intern": true,
+   "last_seen": 1797622514,
+   "loc": "Washington",
+   "new": true,
+   "posted": 1797552000,
+   "source": "simplify:internships",
+   "title": "AI Engineer Intern",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1"
+  },
   "quickenloans.wd5.myworkdayjobs.com/en-US/rocket_careers/job/Seattle-WA/Software-Developer-I_R-083083": {
    "company": "Rocket Companies",
    "ct": "rocket companies|software developer i",
@@ -38518,8 +38532,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4840,
- "saved_at": 1797622464,
+ "run_n": 4841,
+ "saved_at": 1797622747,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39320,7 +39334,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 334,
+   "fail": 335,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39460,38 +39474,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797622232.2050893,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797622232.2050893,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797622232.2050893,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797622232.2050893,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797622232.2050893,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 582,
+   "fail": 583,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
