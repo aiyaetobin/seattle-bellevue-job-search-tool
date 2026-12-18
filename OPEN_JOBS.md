@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1056 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1055 full-time roles and 594 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -491,7 +491,6 @@ _1056 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | Software Engineering, (MTS) Identity Access Management (Mulesoft) | 2 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1) |
 |  | Blue Origin | Testbed Validation Engineer - Blue Ring (TS/SCI Required) | Greater Seattle Area | 2026-12-15 | 2026-12-15 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Testbed-Validation-Engineer---Blue-Ring--TS-SCI-Required-_R76500-1) |
 |  | Boeing (subsidiaries) | Cybersecurity - Information System Security Officer | 2 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384-2) |
-|  | Amazon | Embedded Software Engineer, Amazon Leo Embedded Platform SW | Redmond, Washington, USA; US, WA, Redmond | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10629323/embedded-software-engineer-amazon-leo-embedded-platform-sw) |
 |  | Apple |  Analytics Quality, Tools & Automation Engineer  | Seattle | 2026-12-15 | 2026-12-15 | [apply](https://jobs.apple.com/en-us/details/200699605/analytics-quality-tools-automation-engineer) |
 |  | Apple | Software Engineer, cloudOS Services | Seattle | 2026-12-15 | 2026-12-15 | [apply](https://jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services) |
 |  | Apple | Software Big Data Engineer - Apple Services Engineering | Seattle | 2026-12-15 | 2026-12-17 | [apply](https://jobs.apple.com/en-us/details/200699666/software-big-data-engineer-apple-services-engineering) |
@@ -806,6 +805,7 @@ _1056 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. 
 |  | Snowflake | Software Engineer - Trust & Platform Security | US-WA-Bellevue | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f) |
 |  | Shield AI | Modeling & Simulation Engineer (R4869) | Seattle, WA, US | 2026-10-30 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225) |
 |  | Apple | Software Engineer - Traffic, Envoy | Seattle | 2026-10-30 | 2026-12-01 | [apply](https://jobs.apple.com/en-us/details/200692658/software-engineer-traffic-envoy) |
+|  | Shield AI | Weapons Integration Engineer (6323) | Seattle, WA, US | 2026-10-29 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/shield/a8dc283d-389c-47b8-845b-32aef162fbfb) |
 
 ## Internships
 
@@ -858,6 +858,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Constellation Space | Machine Learning Intern (Winter/Spring) | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/uNNvl6i-machine-learning-intern-winter-spring) |
 | 🏫 | GE Vernova | GE Vernova GridOS Software Test Engineer - Intern - Summer 2027 | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://careers.gevernova.com/ge-vernova-gridos-software-test-engineer-intern-summer-2027/job/R5049907) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - AI Experience Team | Bellevue, WA | 2026-12-11 | 2026-12-11 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
+| 🏫 | Snohomish County PUD | Summer IT Intern Job Details / Snohomish PUD | Everett, WA, United States | 2026-12-11 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b1c980375a7562d0085d8f0?utm_campaign=1079&utm_source=git) |
 | 🏫 | CrowdStrike | IT Launch Intern (Summer 2027) | 3 Locations incl. Seattle-area WA | 2026-12-10 | 2026-12-10 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035) |
 | 🏫 | Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
 | 🏫 | CrowdStrike | IT Launch Intern (Summer 2027) | 3 Locations incl. Seattle-area WA | 2026-12-10 | 2026-12-10 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046) |

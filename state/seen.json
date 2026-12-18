@@ -22191,7 +22191,7 @@
    "entry": false,
    "first_seen": 1797046812,
    "intern": true,
-   "last_seen": 1797133511.0799737,
+   "last_seen": 1797607217.063172,
    "loc": "Everett, WA, United States",
    "new": true,
    "posted": 1796947200.0,
@@ -33792,7 +33792,7 @@
    "entry": false,
    "first_seen": 1797174612,
    "intern": true,
-   "last_seen": 1797520519.6344912,
+   "last_seen": 1797607217.063172,
    "loc": "15400 SE 30th Pl, Bellevue, WA, 98007-6546, US",
    "new": true,
    "posted": 1797130163.0,
@@ -38462,8 +38462,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4788,
- "saved_at": 1797607152,
+ "run_n": 4789,
+ "saved_at": 1797607450,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39263,7 +39263,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 282,
+   "fail": 283,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39429,7 +39429,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 530,
+   "fail": 531,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
