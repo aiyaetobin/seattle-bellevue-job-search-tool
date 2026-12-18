@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1061 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1060 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -559,7 +559,6 @@ _1061 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | Apple | Embedded Machine Learning Engineer, Wireless Technologies & Ecosystems | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems) |
 |  | Apple | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) |
 |  | Apple | Safety System Product FEM Engineer | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.apple.com/en-us/details/200697974/safety-system-product-fem-engineer) |
-|  | Salesforce | Software Engineer: Customer Centric Engineering | 4 Locations incl. Seattle-area WA | 2026-12-03 | 2026-12-03 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681) |
 |  | Snowflake | AI Deployment Strategist  | US-WA-Bellevue | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) |
 |  | SpaceX | Build Engineer (Enterprise Products) | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8969606002?gh_jid=8969606002) |
 |  | SpaceX | Software Engineer (Starlink Transit) | Redmond, WA | 2026-12-03 | 2026-12-03 | [apply](https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002) |
@@ -806,6 +805,7 @@ _1061 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
+|  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
 
 ## Internships
 
