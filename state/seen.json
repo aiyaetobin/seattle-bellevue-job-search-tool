@@ -19910,7 +19910,7 @@
    "ct": "tiktok usds joint venture|software engineer graduate e commerce",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1797514810.5408094,
+   "last_seen": 1797601213.9184241,
    "loc": "Seattle, WA, United States",
    "posted": 1795651200.0,
    "source": "markdown:jobright-newgrad",
@@ -38462,8 +38462,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4767,
- "saved_at": 1797601147,
+ "run_n": 4768,
+ "saved_at": 1797601446,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38849,7 +38849,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797601213.9184241,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39263,7 +39264,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 261,
+   "fail": 262,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39429,7 +39430,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 509,
+   "fail": 510,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
