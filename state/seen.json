@@ -4371,7 +4371,7 @@
    "entry": false,
    "first_seen": 1797551134,
    "intern": false,
-   "last_seen": 1797551134,
+   "last_seen": 1797637830.5957835,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1797465600.0,
@@ -24129,7 +24129,7 @@
    "entry": false,
    "first_seen": 1797464410,
    "intern": false,
-   "last_seen": 1797551134.9327466,
+   "last_seen": 1797637830.5957835,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797464237.435,
@@ -33812,7 +33812,7 @@
    "entry": false,
    "first_seen": 1797291611,
    "intern": true,
-   "last_seen": 1797551134.9327466,
+   "last_seen": 1797637830.5957835,
    "loc": "Issaquah, WA",
    "new": true,
    "posted": 1797206400,
@@ -38658,8 +38658,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4890,
- "saved_at": 1797637748,
+ "run_n": 4891,
+ "saved_at": 1797638062,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39460,7 +39460,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 384,
+   "fail": 385,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39600,33 +39600,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797637830.5957835,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797637830.5957835,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797637830.5957835,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797637830.5957835,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797637830.5957835,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 632,
+   "fail": 633,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
