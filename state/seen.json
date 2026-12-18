@@ -8454,7 +8454,7 @@
    "entry": false,
    "first_seen": 1796595012,
    "intern": true,
-   "last_seen": 1797547046.2232075,
+   "last_seen": 1797633462.2783654,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796364000.0,
@@ -10824,7 +10824,7 @@
    "entry": false,
    "first_seen": 1796854513,
    "intern": true,
-   "last_seen": 1797547046.2232075,
+   "last_seen": 1797633462.2783654,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796774400,
@@ -10894,7 +10894,7 @@
    "entry": true,
    "first_seen": 1797027312,
    "intern": false,
-   "last_seen": 1797547046.2232075,
+   "last_seen": 1797633462.2783654,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797027023,
@@ -13516,7 +13516,7 @@
    "entry": false,
    "first_seen": 1796421619,
    "intern": true,
-   "last_seen": 1797547046.2232075,
+   "last_seen": 1797633462.2783654,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796421579.0,
@@ -22563,6 +22563,20 @@
    "title": "Software Test Engineer",
    "url": "https://jobright.ai/jobs/info/6b259bdd8adab3bec560abeb?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19": {
+   "company": "Nintendo",
+   "ct": "nintendo|assoc engineer ntd https jobright ai jobs info 6b259d4f14df4cb6e63c5f19 utm campaign software 20engineering utm source 1103",
+   "entry": true,
+   "first_seen": 1797633462,
+   "intern": false,
+   "last_seen": 1797633462,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1797552000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "[Assoc Engineer [NTD]](https://jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19?utm_campaign=Software%20Engineering&utm_source=1103)",
+   "url": "https://jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -23417,7 +23431,7 @@
    "entry": false,
    "first_seen": 1796421619,
    "intern": false,
-   "last_seen": 1797547046.2232075,
+   "last_seen": 1797633462.2783654,
    "loc": "Seattle",
    "new": true,
    "posted": 1796342400.0,
@@ -26479,7 +26493,7 @@
    "entry": false,
    "first_seen": 1797460216,
    "intern": false,
-   "last_seen": 1797546803.217002,
+   "last_seen": 1797633462.2783654,
    "loc": "Seattle, WA, US",
    "new": true,
    "posted": 1793292029.232,
@@ -34402,7 +34416,7 @@
    "entry": false,
    "first_seen": 1796940615,
    "intern": true,
-   "last_seen": 1797547046.2232075,
+   "last_seen": 1797633462.2783654,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796860800.0,
@@ -38616,8 +38630,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4875,
- "saved_at": 1797633436,
+ "run_n": 4876,
+ "saved_at": 1797633694,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39418,7 +39432,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 369,
+   "fail": 370,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39558,33 +39572,38 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797633462.2783654,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797633462.2783654,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797633462.2783654,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797633462.2783654,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797633462.2783654,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 617,
+   "fail": 618,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
