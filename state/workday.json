@@ -1470,6 +1470,20 @@
    "title": "Data Scientist - MTS",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953"
   },
+  "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Network-Engineer--Multiple-Levels-_JR372299": {
+   "company": "Salesforce",
+   "ct": "salesforce|network engineer multiple levels",
+   "entry": false,
+   "first_seen": 1797637910,
+   "intern": false,
+   "last_seen": 1797637910,
+   "loc": "Washington - Bellevue",
+   "new": true,
+   "posted": 1797637950.328911,
+   "source": "workday:Salesforce",
+   "title": "Network Engineer (Multiple Levels)",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Network-Engineer--Multiple-Levels-_JR372299"
+  },
   "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Product-Security_JR358978": {
    "company": "Salesforce",
    "ct": "salesforce|product security engineer",
@@ -2339,7 +2353,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1797637133,
+ "saved_at": 1797638027,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
