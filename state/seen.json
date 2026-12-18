@@ -25931,6 +25931,20 @@
    "title": "Integrations Operations Engineer",
    "url": "https://jobs.ashbyhq.com/plaid/f3d63f67-d689-469b-b6fc-e88301496ee3"
   },
+  "jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7": {
+   "company": "Plaid",
+   "ct": "plaid|data engineer",
+   "entry": false,
+   "first_seen": 1797609013,
+   "intern": false,
+   "last_seen": 1797609013,
+   "loc": "Seattle Office",
+   "new": true,
+   "posted": 1793377595.482,
+   "source": "ashby:Plaid",
+   "title": "Data Engineer",
+   "url": "https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7"
+  },
   "jobs.ashbyhq.com/preference-model/44642065-e592-44ba-810d-a019703463b6": {
    "company": "Preference Model",
    "ct": "preference model|member of technical staff new grad machine learning capabilities",
@@ -38462,8 +38476,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4794,
- "saved_at": 1797608947,
+ "run_n": 4795,
+ "saved_at": 1797609246,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38849,7 +38863,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797609013.914127,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39263,7 +39278,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 288,
+   "fail": 289,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39429,7 +39444,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 536,
+   "fail": 537,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
