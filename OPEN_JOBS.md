@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1060 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1061 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | NVIDIA | Developer Technology Engineer New Grad - AI | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | 🎓 | Amazon Science | Applied Scientist - Delivery Experience, DEX Science | Bellevue, WA | 2026-12-17 | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502027826/) |
 | 🎓 | Mintegral | Machine Learning Engineer – Ads Ranking, Recommendation & Optimization (New Grad / PhD Welcome) | Seattle, WA | 2026-12-17 | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4443819327/) |
 | 🎓 | Mintegral | Software Engineer – Ads AI Infrastructure (New Grad / PhD Welcome) | Seattle, WA | 2026-12-17 | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4443817255/) |
@@ -805,7 +806,6 @@ _1060 full-time roles and 620 internships. 🎓 = looks entry-level / new-grad. 
 |  | T-Mobile | Embedded Software Engineer - Broadband CPE | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Embedded-Software-Engineer---Broadband-CPE_REQ377384-1) |
 |  | Anthropic | Research Engineer / Scientist, Pre-training | Seattle, WA | 2026-11-02 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) |
 |  | Perplexity | Member of Technical Staff (Software Engineer, API Platform) | Seattle | 2026-10-31 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516) |
-|  | Stoke Space | Stage Responsible Engineer (RE)  | Kent, Washington | 2026-10-30 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6239630004) |
 
 ## Internships
 

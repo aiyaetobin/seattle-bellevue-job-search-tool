@@ -33304,6 +33304,20 @@
    "title": "Identity Security Engineer 1 - HYBRID",
    "url": "https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-1---HYBRID_R-900375"
   },
+  "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1": {
+   "company": "NVIDIA",
+   "ct": "nvidia|developer technology engineer new grad ai",
+   "entry": true,
+   "first_seen": 1797563115,
+   "intern": false,
+   "last_seen": 1797563115,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797561035,
+   "source": "simplify:newgrad",
+   "title": "Developer Technology Engineer New Grad - AI",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
+  },
   "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260": {
    "company": "NVIDIA",
    "ct": "nvidia|research and engineering intern agentic systems intelligence",
@@ -38336,8 +38350,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4639,
- "saved_at": 1797563067,
+ "run_n": 4640,
+ "saved_at": 1797563348,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38723,7 +38737,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797563115.046205,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39137,7 +39152,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 133,
+   "fail": 134,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39277,38 +39292,33 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797562835.2670045,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797562835.2670045,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797562835.2670045,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797562835.2670045,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797562835.2670045,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 381,
+   "fail": 382,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
