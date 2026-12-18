@@ -1,16 +1,16 @@
 # Job-type trends
 
-_Updated 2026-12-18 01:05 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-18 01:10 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 136 roles (previous 7 days: 166)
+## Last 7 days: 137 roles (previous 7 days: 166)
 
 Plus **52 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
 | 1 | General SWE / SDE | 57 | 42% | 83 | -26 |
-| 2 | ML / AI / applied science | 28 | 21% | 21 | +7 |
-| 3 | Infra / cloud / DevOps / SRE | 16 | 12% | 24 | -8 |
+| 2 | ML / AI / applied science | 28 | 20% | 21 | +7 |
+| 3 | Infra / cloud / DevOps / SRE | 17 | 12% | 24 | -7 |
 | 4 | Data engineering / analytics | 8 | 6% | 5 | +3 |
 | 5 | Security | 8 | 6% | 8 | +0 |
 | 6 | QA / test automation | 7 | 5% | 4 | +3 |
@@ -28,17 +28,17 @@ Plus **52 internships** (previous 7 days: 93), listed separately in OPEN_JOBS.md
 | Security | 8 | 8 | 7 | 5 |
 | QA / test automation | 7 | 4 | 4 | 3 |
 | Embedded / firmware / hardware | 4 | 9 | 9 | 5 |
-| Infra / cloud / DevOps / SRE | 16 | 24 | 29 | 10 |
+| Infra / cloud / DevOps / SRE | 17 | 24 | 29 | 10 |
 | Frontend / mobile / XR | 0 | 5 | 8 | 5 |
 | Solutions / support / sales eng | 3 | 3 | 3 | 1 |
 | General SWE / SDE | 57 | 83 | 62 | 38 |
 | Other | 5 | 4 | 4 | 3 |
-| **Total full-time** | 136 | 166 | 160 | 89 |
+| **Total full-time** | 137 | 166 | 160 | 89 |
 | Internships | 52 | 93 | 63 | 39 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 34
+- Amazon: 35
 - Apple: 9
 - DMC Engineering: 6
 - University of Washington: 5

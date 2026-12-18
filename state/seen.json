@@ -4435,6 +4435,20 @@
    "title": "Software Development Engineer, Amazon Customer Service ",
    "url": "https://www.amazon.jobs/en/jobs/10632577/software-development-engineer-amazon-customer-service"
   },
+  "amazon.jobs/job/10632736": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer amazon cloud management foundations",
+   "entry": false,
+   "first_seen": 1797556214,
+   "intern": false,
+   "last_seen": 1797556214,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797552000.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Amazon Cloud Management Foundations",
+   "url": "https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -10404,7 +10418,7 @@
    "entry": false,
    "first_seen": 1796170512,
    "intern": true,
-   "last_seen": 1797469811.1761987,
+   "last_seen": 1797556214.0213463,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793923200,
@@ -14752,7 +14766,7 @@
    "entry": false,
    "first_seen": 1796776520,
    "intern": false,
-   "last_seen": 1797469811.1761987,
+   "last_seen": 1797556214.0213463,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796776224.0,
@@ -15178,7 +15192,7 @@
    "entry": false,
    "first_seen": 1796257512,
    "intern": false,
-   "last_seen": 1797469811.1761987,
+   "last_seen": 1797556214.0213463,
    "loc": "Seattle, Washington, United States",
    "new": true,
    "posted": 1794156122.0,
@@ -18067,7 +18081,7 @@
    "ct": "spacex|infrastructure security engineer bare metal platform",
    "entry": false,
    "first_seen": 1796084418,
-   "last_seen": 1797469811.1761987,
+   "last_seen": 1797556214.0213463,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796084219.0,
@@ -18205,7 +18219,7 @@
    "ct": "spacex|wireless software engineer starlink",
    "entry": false,
    "first_seen": 1796084112,
-   "last_seen": 1797469811.1761987,
+   "last_seen": 1797556214.0213463,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796083923.0,
@@ -18443,7 +18457,7 @@
    "entry": false,
    "first_seen": 1796950213,
    "intern": false,
-   "last_seen": 1797469811.1761987,
+   "last_seen": 1797556214.0213463,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1796950051.0,
@@ -28385,7 +28399,7 @@
    "entry": false,
    "first_seen": 1796343924,
    "intern": true,
-   "last_seen": 1797469811.1761987,
+   "last_seen": 1797556214.0213463,
    "loc": "Mukilteo, WA",
    "new": true,
    "posted": 1796256000.0,
@@ -38294,8 +38308,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4615,
- "saved_at": 1797556150,
+ "run_n": 4616,
+ "saved_at": 1797556447,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -38681,12 +38695,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797556214.0213463,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797555917.663023,
    "sig": "d7d6a03960da"
   },
@@ -39096,7 +39111,7 @@
   },
   "jibe:DocuSign": {
    "alerted": false,
-   "fail": 109,
+   "fail": 110,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39262,7 +39277,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 357,
+   "fail": 358,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
