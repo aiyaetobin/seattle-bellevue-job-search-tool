@@ -5696,6 +5696,20 @@
    "title": "Research Intern - Efficient AI",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312"
   },
+  "apply.careers.microsoft.com/careers/job/1970393557140508": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern ai systems architecture codesign",
+   "entry": false,
+   "first_seen": 1797636913,
+   "intern": true,
+   "last_seen": 1797636913,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1797635285,
+   "source": "simplify:internships",
+   "title": "Research Intern - AI Systems Architecture & Codesign",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508"
+  },
   "apply.careers.microsoft.com/careers?filter_include_relocation=0&filter_include_remote=1&location=untied+states&pid=1970393556922923&query=intern&sort_by=relevance&start=0": {
    "company": "Microsoft",
    "ct": "microsoft|software engineer intern cloud distributed backend",
@@ -38644,8 +38658,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4887,
- "saved_at": 1797636852,
+ "run_n": 4888,
+ "saved_at": 1797637146,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39446,7 +39460,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 381,
+   "fail": 382,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39612,7 +39626,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 629,
+   "fail": 630,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
