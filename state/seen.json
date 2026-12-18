@@ -3531,7 +3531,7 @@
    "entry": true,
    "first_seen": 1796765110,
    "intern": false,
-   "last_seen": 1797544217.4489858,
+   "last_seen": 1797630914.6589386,
    "loc": "Seattle, Washington, USA; US, WA, Seattle",
    "new": true,
    "posted": 1796688000.0,
@@ -16646,7 +16646,7 @@
    "entry": true,
    "first_seen": 1797024619,
    "intern": false,
-   "last_seen": 1797544217.4489858,
+   "last_seen": 1797630914.6589386,
    "loc": "Seattle",
    "new": true,
    "posted": 1797024373.0,
@@ -18153,7 +18153,7 @@
    "ct": "spacex|software engineer linux kernel",
    "entry": false,
    "first_seen": 1796071813,
-   "last_seen": 1797544217.4489858,
+   "last_seen": 1797630914.6589386,
    "loc": "Seattle, WA",
    "posted": 1796071623.0,
    "source": "greenhouse:SpaceX",
@@ -18225,7 +18225,7 @@
    "ct": "spacex|software engineer kernels cuda c",
    "entry": false,
    "first_seen": 1796072110,
-   "last_seen": 1797544217.4489858,
+   "last_seen": 1797630914.6589386,
    "loc": "Seattle, WA",
    "posted": 1796071811.0,
    "source": "greenhouse:SpaceX",
@@ -38616,8 +38616,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4866,
- "saved_at": 1797630849,
+ "run_n": 4867,
+ "saved_at": 1797631147,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39418,7 +39418,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 360,
+   "fail": 361,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39584,7 +39584,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 608,
+   "fail": 609,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
