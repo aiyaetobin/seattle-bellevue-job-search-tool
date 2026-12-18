@@ -34692,6 +34692,20 @@
    "title": "Software Engineer New Grad",
    "url": "https://stripe.com/jobs/search?gh_jid=8128744"
   },
+  "tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/IT-Operations-Intern_R107720": {
+   "company": "Tencent",
+   "ct": "tencent|it operations intern",
+   "entry": false,
+   "first_seen": 1797611420,
+   "intern": true,
+   "last_seen": 1797611420,
+   "loc": "Washington-Bellevue",
+   "new": true,
+   "posted": 1795019420.952969,
+   "source": "markdown:zapply-it-2027",
+   "title": "IT Operations Intern",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/IT-Operations-Intern_R107720?utm_source=zapply"
+  },
   "tesla.com/careers/search/job/254590": {
    "company": "Tesla",
    "ct": "tesla|software engineer intern information security",
@@ -38476,8 +38490,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4802,
- "saved_at": 1797611345,
+ "run_n": 4803,
+ "saved_at": 1797611653,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39278,7 +39292,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 296,
+   "fail": 297,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39444,7 +39458,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 544,
+   "fail": 545,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
