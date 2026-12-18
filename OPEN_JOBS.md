@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1054 full-time roles and 593 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1054 full-time roles and 592 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1146,7 +1146,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Amazon | Applied Science Intern - Gen AI & Large Language Models | Seattle, WA; Bellevue, WA | 2026-10-23 | 2026-12-01 | [apply](https://amazon.jobs/en/jobs/10564589/2027-applied-science-internship-gen-ai-large-language-models-united-states-phd-student-science-recruiting) |
 | 🏫 | Shield AI | June 2027 Co-op - Reliability Engineering #5953 | Seattle, WA | 2026-10-23 | 2026-12-01 | [apply](https://jobs.lever.co/shieldai/bef440ce-0365-4de7-9b1e-b1288cdaf7f3?utm_source=aprameyak) |
 | 🏫 | Meta | Research Scientist Intern - AI Alignment | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2356892281747003) |
-| 🏫 | Meta | Research Scientist Intern - Multi-Agent Systems and Memory | Seattle, WA; Bellevue, WA | 2026-10-22 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2615214025585454) |
 | 🏫 | Meta | Research Scientist Intern - Feed Recommendations | Bellevue, WA | 2026-10-22 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/29044546168568671) |
 | 🏫 | Meta | Research Scientist Intern - FAIR - Multimodal Foundations | Bellevue, WA | 2026-10-22 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2322361288548512) |
 | 🏫 | Meta | Research Scientist Intern - Physical Engineering AI | Seattle, WA | 2026-10-22 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1081255008061721) |
