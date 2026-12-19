@@ -1,11 +1,13 @@
 # Open matching jobs
 
-_1063 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1062 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Amazon | Software Development Engineer | Seattle, WA | 2026-12-18 | 2026-12-19 | [apply](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
+| 🎓 | Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA | 2026-12-18 | 2026-12-19 | [apply](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
 | 🎓 | NVIDIA | Developer Technology Engineer, AI (Master's) | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://go.vansh.nyc/24k) |
 | 🎓 | University of Washington | Research Scientist/Engineer 1 | Seattle, WA | 2026-12-18 | 2026-12-18 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000139982) |
 | 🎓 | NVIDIA | Developer Technology Engineer New Grad - AI | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
@@ -31,13 +33,12 @@ _1063 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563993 | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://www.amazon.jobs/jobs/10628823/apply) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563933 | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://www.amazon.jobs/jobs/10628822/apply) |
 | 🎓 | T-Mobile | Associate Engineer,  Software - Mobile App Development | 3 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1) |
+| 🎓 | Amazon | Jr. Software Development Engineer - Seattle/Bellevue, WA, Jr. Developer Program | Seattle, Washington, USA; US, WA, Seattle | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) |
 | 🎓 | Accenture | AI Native Engineer - Technology | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691) |
 | 🎓 | SpaceX | Software Engineer, Ground Network Systems (Starlink) | Redmond, WA, United States | 2026-12-15 | 2026-12-15 | [apply](https://jobright.ai/jobs/info/6b2173293e9ec7da8310a734?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Amazon | Jr. Software Development Engineer - Seattle/Bellevue, WA, Jr. Developer Program | Seattle, Washington, USA; US, WA, Seattle | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) |
 | 🎓 | Ryan | Full Stack AI Engineer | Washington | 2026-12-14 | 2026-12-15 | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | 🎓 | Adobe | Software Development Engineer - 2027 University Graduate | Seattle, WA | 2026-12-14 | 2026-12-15 | [apply](https://careers.adobe.com/us/en/job/ADOBUSR173579EXTERNALENUS/Software-Development-Engineer-2027-University-Graduate) |
 | 🎓 | ByteDance | Backend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-14 | 2026-12-14 | [apply](https://jobright.ai/jobs/info/6b2038938c0267a4944633ba?utm_campaign=Software%20Engineering&utm_source=1103) |
-| 🎓 | Microsoft | Software Engineer - Red Team | Redmond, WA | 2026-12-13 | 2026-12-14 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557136543) |
 | 🎓 | The Boeing Company | Associate Software Test Engineer | Kent, WA | 2026-12-13 | 2026-12-13 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I Job Details / Olympus Corporation of the Americas | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b0fde816aaa284d4e1fde16?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Olympus Corporation | Software Implementation Engineer I | Seattle, WA, United States | 2026-12-12 | 2026-12-12 | [apply](https://jobright.ai/jobs/info/6b00b578e0dc961959283951?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -76,7 +77,6 @@ _1063 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | 2026-12-09 | 2026-12-09 | [apply](https://go.vansh.nyc/1VF) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ27736.1 | Seattle, WA | 2026-12-09 | 2026-12-10 | [apply](https://www.amazon.jobs/jobs/10623945/apply) |
 | 🎓 | FS Studio | Robot Teleoperator | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) |
-| 🎓 | Microsoft | Site Reliability Engineer | Redmond, WA | 2026-12-09 | 2026-12-09 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557115217) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-08 | 2026-12-08 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🎓 | Amazon.com | Applied Scientist I, Amazon Lists | Seattle, WA | 2026-12-08 | 2026-12-11 | [apply](https://www.amazon.jobs/jobs/10626301/applied-scientist-i-amazon-lists?cmpid=DA_INAD200785B) |
 | 🎓 | Adobe | 2027 University Graduate - Applied Scientist | Seattle, WA | 2026-12-08 | 2026-12-08 | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577?utm_source=aprameyak) |

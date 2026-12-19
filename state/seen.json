@@ -298,6 +298,20 @@
    "title": "EFA Network Software Engineer 1 - Annapurna Labs",
    "url": "https://amazon.jobs/en/jobs/10481932/efa-network-software-engineer-i-annapurna-labs"
   },
+  "amazon.jobs/job/10508336": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer",
+   "entry": true,
+   "first_seen": 1797639012,
+   "intern": false,
+   "last_seen": 1797639012,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797637979,
+   "source": "simplify:newgrad",
+   "title": "Software Development Engineer",
+   "url": "https://amazon.jobs/en/jobs/10508336/software-development-engineer"
+  },
   "amazon.jobs/job/10513110": {
    "company": "Amazon",
    "ct": "amazon|software development engineer - amazon leo",
@@ -4518,6 +4532,20 @@
    "source": "amazon:seattle-area",
    "title": "Software Engineer- AI/ML, Amazon Neuron Training",
    "url": "https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training"
+  },
+  "amazon.jobs/job/10633785": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer new grad product knowledge store",
+   "entry": true,
+   "first_seen": 1797639012,
+   "intern": false,
+   "last_seen": 1797639012,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797637974,
+   "source": "simplify:newgrad",
+   "title": "Software Development Engineer New Grad - Product Knowledge Store",
+   "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store"
   },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
@@ -38658,8 +38686,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4894,
- "saved_at": 1797638948,
+ "run_n": 4895,
+ "saved_at": 1797639245,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39045,7 +39073,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797639012.8502622,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39460,7 +39489,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 388,
+   "fail": 389,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39626,7 +39655,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": false,
    "alerted_at": 1797034213.0762815,
-   "fail": 636,
+   "fail": 637,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
