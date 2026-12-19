@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1065 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1066 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -12,6 +12,7 @@ _1065 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | NVIDIA | Developer Technology Engineer, AI (Master's) | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://go.vansh.nyc/24k) |
 | 🎓 | University of Washington | Research Scientist/Engineer 1 | Seattle, WA | 2026-12-18 | 2026-12-18 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-Engineer-1_REQ-0000139982) |
 | 🎓 | NVIDIA | Developer Technology Engineer New Grad - AI | Redmond, WA | 2026-12-18 | 2026-12-18 | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
+| 🎓 | Nintendo | Assoc Engineer (NTD) | Redmond, WA, United States | 2026-12-18 | 2026-12-19 | [apply](https://jobright.ai/jobs/info/6b25ce82b389ac6326ac3c55?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Nintendo | [Assoc Engineer [NTD]](https://jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19?utm_campaign=Software%20Engineering&utm_source=1103) | Redmond, WA, United States | 2026-12-18 | 2026-12-18 | [apply](https://jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Coldstream | Data Analyst | Seattle, WA, United States | 2026-12-18 | 2026-12-18 | [apply](https://jobright.ai/jobs/info/6b2597f614df4cb6e63c5a6d?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 🎓 | Amazon Science | Applied Scientist - Delivery Experience, DEX Science | Bellevue, WA | 2026-12-17 | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502027826/) |
@@ -805,7 +806,6 @@ _1065 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | Remitly | AI Native Software Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Agentic-Software-Engineer_R_105958) |
 |  | F5 | SRE, AI Inference Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/AI-Inference-Engineer_RP1038660) |
 |  | F5 | Forward Deployed Engineer lll | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Senior-Forward-Deployed-Engineer_RP1038791) |
-|  | Adobe | Research Engineer | Seattle | 2026-11-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
 
 ## Internships
 

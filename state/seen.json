@@ -3797,7 +3797,7 @@
    "entry": true,
    "first_seen": 1796951714,
    "intern": false,
-   "last_seen": 1797557715.7557688,
+   "last_seen": 1797644316.919611,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796882400.0,
@@ -22647,6 +22647,20 @@
    "title": "[Assoc Engineer [NTD]](https://jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19?utm_campaign=Software%20Engineering&utm_source=1103)",
    "url": "https://jobright.ai/jobs/info/6b259d4f14df4cb6e63c5f19?utm_campaign=Software%20Engineering&utm_source=1103"
   },
+  "jobright.ai/jobs/info/6b25ce82b389ac6326ac3c55": {
+   "company": "Nintendo",
+   "ct": "nintendo|assoc engineer ntd",
+   "entry": true,
+   "first_seen": 1797644316,
+   "intern": false,
+   "last_seen": 1797644316,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1797552000.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Assoc Engineer (NTD)",
+   "url": "https://jobright.ai/jobs/info/6b25ce82b389ac6326ac3c55?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
    "ct": "apple|aiml machine learning researcher mlr",
@@ -26789,7 +26803,7 @@
    "entry": false,
    "first_seen": 1796778310,
    "intern": false,
-   "last_seen": 1797557715.7557688,
+   "last_seen": 1797644316.919611,
    "loc": "US-WA-Bellevue",
    "new": true,
    "posted": 1796778014.709,
@@ -28179,7 +28193,7 @@
    "entry": false,
    "first_seen": 1796259012,
    "intern": false,
-   "last_seen": 1797557715.7557688,
+   "last_seen": 1797644316.919611,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796257756.546,
@@ -32618,7 +32632,7 @@
    "entry": false,
    "first_seen": 1797124812,
    "intern": true,
-   "last_seen": 1797557715.7557688,
+   "last_seen": 1797644316.919611,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797122340.0,
@@ -38714,8 +38728,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4912,
- "saved_at": 1797644304,
+ "run_n": 4913,
+ "saved_at": 1797644549,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39516,7 +39530,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 406,
+   "fail": 407,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39682,7 +39696,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797639316.1179016,
-   "fail": 654,
+   "fail": 655,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
