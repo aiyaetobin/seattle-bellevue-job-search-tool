@@ -11592,6 +11592,20 @@
    "title": "Developer Technology Engineer, AI (Master's)",
    "url": "https://go.vansh.nyc/24k"
   },
+  "go.vansh.nyc/25B": {
+   "company": "Amazon",
+   "ct": "amazon|junior software development engineer intern junior developer program",
+   "entry": false,
+   "first_seen": 1797639613,
+   "intern": true,
+   "last_seen": 1797639613,
+   "loc": "Seattle, WA; Bellevue, WA",
+   "new": true,
+   "posted": 1797638178,
+   "source": "simplify:vanshb03-interns-2027",
+   "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+   "url": "https://go.vansh.nyc/25B"
+  },
   "go.vansh.nyc/36": {
    "company": "Stoke Space",
    "ct": "stoke space|software engineer intern",
@@ -32604,7 +32618,7 @@
    "entry": true,
    "first_seen": 1797553211,
    "intern": false,
-   "last_seen": 1797553211,
+   "last_seen": 1797639613.3334095,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797547800.0,
@@ -38686,8 +38700,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4896,
- "saved_at": 1797639549,
+ "run_n": 4897,
+ "saved_at": 1797639846,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39073,13 +39087,13 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 2,
-   "fail_since": 1797639012.8502622,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797639613.3334095,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -39489,7 +39503,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 390,
+   "fail": 391,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39655,7 +39669,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797639316.1179016,
-   "fail": 638,
+   "fail": 639,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
