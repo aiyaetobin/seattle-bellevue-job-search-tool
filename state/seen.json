@@ -32828,7 +32828,7 @@
    "entry": true,
    "first_seen": 1796967613,
    "intern": false,
-   "last_seen": 1797573914.1134067,
+   "last_seen": 1797660320.1643453,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1792042813.3716252,
@@ -32940,7 +32940,7 @@
    "entry": true,
    "first_seen": 1796967613,
    "intern": false,
-   "last_seen": 1797573914.1134067,
+   "last_seen": 1797660320.1643453,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1790660413.3719883,
@@ -34804,7 +34804,7 @@
    "entry": false,
    "first_seen": 1797314709,
    "intern": true,
-   "last_seen": 1797573914.1134067,
+   "last_seen": 1797660320.1643453,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1796601600,
@@ -34818,7 +34818,7 @@
    "entry": false,
    "first_seen": 1797314709,
    "intern": true,
-   "last_seen": 1797573914.1134067,
+   "last_seen": 1797660320.1643453,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797206400,
@@ -34832,7 +34832,7 @@
    "entry": false,
    "first_seen": 1797314709,
    "intern": true,
-   "last_seen": 1797573914.1134067,
+   "last_seen": 1797660320.1643453,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1797206400,
@@ -38784,8 +38784,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4966,
- "saved_at": 1797660252,
+ "run_n": 4967,
+ "saved_at": 1797660553,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39171,8 +39171,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1797660019.689571,
+   "fail": 0,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39587,7 +39586,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 460,
+   "fail": 461,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39753,7 +39752,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797639316.1179016,
-   "fail": 708,
+   "fail": 709,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
