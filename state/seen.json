@@ -8454,7 +8454,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1797553532.350337,
+   "last_seen": 1797640214.558887,
    "loc": "Lynnwood, WA",
    "new": true,
    "posted": 1796083200,
@@ -8674,7 +8674,7 @@
    "entry": true,
    "first_seen": 1796861415,
    "intern": false,
-   "last_seen": 1797553532.350337,
+   "last_seen": 1797640214.558887,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796860171,
@@ -11605,6 +11605,20 @@
    "source": "simplify:vanshb03-interns-2027",
    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
    "url": "https://go.vansh.nyc/25B"
+  },
+  "go.vansh.nyc/25J": {
+   "company": "Amazon",
+   "ct": "amazon|new grad software development engineer product knowledge store",
+   "entry": true,
+   "first_seen": 1797640214,
+   "intern": false,
+   "last_seen": 1797640214,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797637974,
+   "source": "simplify:vanshb03-2027",
+   "title": "New Grad: Software Development Engineer, Product Knowledge Store",
+   "url": "https://go.vansh.nyc/25J"
   },
   "go.vansh.nyc/36": {
    "company": "Stoke Space",
@@ -16368,7 +16382,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1797553532.350337,
+   "last_seen": 1797640214.558887,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796153716,
@@ -16382,7 +16396,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1797553532.350337,
+   "last_seen": 1797640214.558887,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1796153728,
@@ -28721,7 +28735,7 @@
    "entry": false,
    "first_seen": 1796168413,
    "intern": true,
-   "last_seen": 1797553532.350337,
+   "last_seen": 1797640214.558887,
    "loc": "Bellevue, WA",
    "new": true,
    "posted": 1788270669,
@@ -38700,8 +38714,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4898,
- "saved_at": 1797640146,
+ "run_n": 4899,
+ "saved_at": 1797640447,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39087,7 +39101,8 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797640214.558887,
    "sig": "a11139fa2cd9"
   },
   "eightfold:Starbucks": {
@@ -39502,7 +39517,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 392,
+   "fail": 393,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39668,7 +39683,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797639316.1179016,
-   "fail": 640,
+   "fail": 641,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
