@@ -38714,8 +38714,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 4905,
- "saved_at": 1797642248,
+ "run_n": 4906,
+ "saved_at": 1797642548,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -39101,7 +39101,7 @@
   },
   "eightfold:Netflix": {
    "alerted": false,
-   "fail": 1,
+   "fail": 2,
    "fail_since": 1797642014.950582,
    "sig": "a11139fa2cd9"
   },
@@ -39517,7 +39517,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 399,
+   "fail": 400,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -39683,7 +39683,7 @@
   "oracle:JPMorgan Chase": {
    "alerted": true,
    "alerted_at": 1797639316.1179016,
-   "fail": 647,
+   "fail": 648,
    "fail_since": 1797450610.3273513,
    "sig": "416a3a6004a7"
   },
