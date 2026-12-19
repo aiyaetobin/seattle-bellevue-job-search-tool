@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1058 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1058 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -1173,7 +1173,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Atlassian | Security Engineer Intern | Seattle, WA | 2026-10-18 | 2026-12-01 | [apply](https://go.vansh.nyc/QW) |
 | 🏫 | Microsoft | Research Intern - MSR AI Interaction and Learning | Redmond, WA | 2026-10-16 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557042156) |
 | 🏫 | Microsoft | Research Intern - Efficient AI Software Systems | Redmond, WA | 2026-10-16 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557041731) |
-| 🏫 | Microsoft | Researcher Intern - Coreai | Redmond, WA | 2026-10-15 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557027387) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694360101507762485) |
 | 🏫 | TikTok | Machine Learning Engineer Intern, E-Commerce Recommendation/Search Alliance | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://go.vansh.nyc/CA) |
 | 🏫 | TikTok | Machine Learning Engineer Intern - E-Commerce Recommendation Video | Seattle, WA | 2026-10-14 | 2026-12-01 | [apply](https://lifeattiktok.com/search/7694362230074673461) |
