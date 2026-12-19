@@ -2353,7 +2353,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1797670377,
+ "saved_at": 1797671325,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -2383,14 +2383,12 @@
  "sources": {
   "workday:Adobe": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "465a772b2cdb"
   },
   "workday:Blue Origin": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "9c7ea463959a"
   },
   "workday:Boeing": {
@@ -2405,20 +2403,17 @@
   },
   "workday:Chewy": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "329a4ec22f17"
   },
   "workday:Cisco": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "0010a830b33a"
   },
   "workday:CrowdStrike": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "c35b3223bf8f"
   },
   "workday:Expedia": {
@@ -2428,20 +2423,17 @@
   },
   "workday:F5": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "a9bf4b197388"
   },
   "workday:HPE": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "5e10be9fc436"
   },
   "workday:NVIDIA": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
@@ -2451,8 +2443,7 @@
   },
   "workday:Remitly": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
@@ -2472,8 +2463,7 @@
   },
   "workday:Seattle Children's": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "3b67338d3d7c"
   },
   "workday:Snap": {
@@ -2493,8 +2483,7 @@
   },
   "workday:University of Washington": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "e32e0f3fcee9"
   },
   "workday:Visa": {
@@ -2504,14 +2493,12 @@
   },
   "workday:Workday": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "e59b231d865b"
   },
   "workday:Zillow": {
    "alerted": false,
-   "fail": 8,
-   "fail_since": 1797664010.7202435,
+   "fail": 0,
    "sig": "cc71547de5a6"
   }
  },
