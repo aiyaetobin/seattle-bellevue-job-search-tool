@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1067 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1062 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -34,7 +34,6 @@ _1067 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Google | Customer Solutions Engineer, AI Infrastructure, Google Cloud | Kirkland, WA, USA | 2026-12-15 | 2026-12-15 | [apply](https://www.google.com/about/careers/applications/jobs/results/134024962674434758) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563993 | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://www.amazon.jobs/jobs/10628823/apply) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563933 | Seattle, WA | 2026-12-15 | 2026-12-16 | [apply](https://www.amazon.jobs/jobs/10628822/apply) |
-| 🎓 | T-Mobile | Associate Engineer,  Software - Mobile App Development | 3 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1) |
 | 🎓 | Amazon | Jr. Software Development Engineer - Seattle/Bellevue, WA, Jr. Developer Program | Seattle, Washington, USA; US, WA, Seattle | 2026-12-15 | 2026-12-15 | [apply](https://www.amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) |
 | 🎓 | Accenture | AI Native Engineer - Technology | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691) |
 | 🎓 | SpaceX | Software Engineer, Ground Network Systems (Starlink) | Redmond, WA, United States | 2026-12-15 | 2026-12-15 | [apply](https://jobright.ai/jobs/info/6b2173293e9ec7da8310a734?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -56,7 +55,6 @@ _1067 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Constellation Space | Research Scientist (PhD) | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/5wOLMow-research-scientist-phd) |
 | 🎓 | Constellation Space | Founding Engineer | Seattle |  | 2026-12-11 | [apply](https://www.ycombinator.com/companies/constellation-space/jobs/45bmSUg-founding-engineer) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer - Mines Spring 2027 | Seattle, WA | 2026-12-11 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008) |
-| 🎓 | University of Washington | Research Scientist 1, UW Virology Lab (Temporary) | Seattle, WA | 2026-12-11 | 2026-12-11 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297) |
 | 🎓 | Boeing (subsidiaries) | Associate Software Test Engineer | USA - Kent, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709) |
 | 🎓 | Boeing | Associate Software Test Engineer | USA - Kent, WA | 2026-12-11 | 2026-12-11 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709-1) |
 | 🎓 | Boeing | Cybersecurity - Information System Security Officer | USA - Kent, WA | 2026-12-11 | 2026-12-18 | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Kent-WA/Cybersecurity---Information-System-Security-Officer_JR2026527862-1?utm_source=zapply) |
@@ -501,8 +499,6 @@ _1067 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Engineer, Ground Network Systems (Starlink) | Redmond, WA | 2026-12-15 | 2026-12-15 | [apply](https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002) |
 |  | Anduril | System Safety Engineer | Bellevue, Washington, United States; Seattle, Washington, United States | 2026-12-15 | 2026-12-15 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007) |
 |  | Snap | Security Engineer, Level 4, Offensive Security | 3 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Sunnyvale-California/Security-Engineer--Level-4--Offensive-Security_R0047780) |
-|  | Salesforce | Software Engineering, (MTS) Identity Access Management (Mulesoft) | 2 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1) |
-|  | Blue Origin | Testbed Validation Engineer - Blue Ring (TS/SCI Required) | Greater Seattle Area | 2026-12-15 | 2026-12-15 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Testbed-Validation-Engineer---Blue-Ring--TS-SCI-Required-_R76500-1) |
 |  | Boeing (subsidiaries) | Cybersecurity - Information System Security Officer | 2 Locations incl. Seattle-area WA | 2026-12-15 | 2026-12-15 | [apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Tukwila-WA/Cybersecurity---Information-System-Security-Officer_JR2026521384-2) |
 |  | Apple |  Analytics Quality, Tools & Automation Engineer  | Seattle | 2026-12-15 | 2026-12-15 | [apply](https://jobs.apple.com/en-us/details/200699605/analytics-quality-tools-automation-engineer) |
 |  | Apple | Software Engineer, cloudOS Services | Seattle | 2026-12-15 | 2026-12-15 | [apply](https://jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services) |
@@ -555,7 +551,6 @@ _1067 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 |  | DoorDash | Software Engineer, Compute | Seattle, WA | 2026-12-05 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) |
 |  | Snap | Software Engineer, C++, Specs | 2 Locations incl. Seattle-area WA | 2026-12-05 | 2026-12-05 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693-1) |
 |  | Anthropic | Offensive Hardware Security Engineer, Platform Security | Seattle, WA | 2026-12-04 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5501536008) |
-|  | Blue Origin | Master Scheduler - Customer Deployment Engineer | 2 Locations incl. Seattle-area WA | 2026-12-04 | 2026-12-04 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Customer-Deployment-Engineer---Master-Scheduler_R69104) |
 |  | Starfish Space | Experienced Software Engineer | Tukwila, Washington | 2026-12-04 | 2026-12-04 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/fb0c28e5-abd5-462e-918c-5224f87695bc) |
 |  | SpaceX | Site Reliability Engineer (Silicon Engineering)    | Redmond, WA | 2026-12-04 | 2026-12-04 | [apply](https://boards.greenhouse.io/spacex/jobs/8973113002?gh_jid=8973113002) |
 |  | Baseten | Systems Engineer, Fleet Infrastructure | Seattle | 2026-12-04 | 2026-12-04 | [apply](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
@@ -806,6 +801,11 @@ _1067 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | ERC Citizen Developer | Seattle, WA | 2026-11-02 | 2026-12-02 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/ERC-Intelligent-Automation-Analyst_REQ-0000136936) |
 |  | Remitly | AI Native Software Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Agentic-Software-Engineer_R_105958) |
 |  | F5 | SRE, AI Inference Engineer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/AI-Inference-Engineer_RP1038660) |
+|  | F5 | Forward Deployed Engineer lll | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Senior-Forward-Deployed-Engineer_RP1038791) |
+|  | Adobe | Research Engineer | Seattle | 2026-11-02 | 2026-12-02 | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886) |
+|  | Salesforce | Software Engineering MTS | Washington - Bellevue | 2026-11-02 | 2026-12-02 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS_JR355208-1) |
+|  | Blue Origin | CNC Machining and CAM Automation Engineer | 3 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/CNC-Machining-and-CAM-Automation-Engineer_R69447) |
+|  | Blue Origin | MK1 Mission Analysis Infrastructure Developer | 2 Locations incl. Seattle-area WA | 2026-11-02 | 2026-12-02 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/MK1-Mission-Analysis-Infrastructure-Developer_R74156) |
 
 ## Internships
 
@@ -991,7 +991,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - AI Software Systems | Redmond, WA | 2026-11-18 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075527) |
 | 🏫 | Microsoft | Research Intern - Computer Vision and Deep Learning | Redmond, WA | 2026-11-18 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075490) |
 | 🏫 | Truveta | Software Engineer Intern | Seattle, WA | 2026-11-18 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
-| 🏫 | Tencent | IT Operations Intern | Washington-Bellevue | 2026-11-18 | 2026-12-18 | [apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-Washington-Bellevue/IT-Operations-Intern_R107720?utm_source=zapply) |
 | 🏫 | Expedia Group | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 2026-11-18 | 2026-12-18 | [apply](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310?utm_source=zapply) |
 | 🏫 | Microsoft | Research Intern - Firmware Security | Redmond, WA | 2026-11-18 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075140) |
 | 🏫 | Microsoft | Research Intern - Frontier Tuning | Redmond, WA | 2026-11-17 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557075074) |
